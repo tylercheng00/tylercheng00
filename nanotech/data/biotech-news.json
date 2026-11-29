@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:14:15.524996Z",
+  "updatedAt": "2026-11-29T20:05:05.143659Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -95,28 +95,6 @@
         "en": "N4-acetylcytidine in synthetic mRNA: enhanced protein yield without loss of translational fidelity"
       },
       "url": "https://www.nature.com/articles/s41392-026-03101-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d44edd2076e9cbe0",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Programmable immunity: Logic-gated CAR T cells for precision cancer therapy"
-      },
-      "summary": {
-        "en": "Programmable immunity: Logic-gated CAR T cells for precision cancer therapy"
-      },
-      "url": "https://www.nature.com/articles/s41568-026-00994-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -253,6 +231,28 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "93e02becb4e76988",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
+      },
+      "summary": {
+        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03351-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
