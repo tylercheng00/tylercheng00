@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:46:03.470631Z",
+  "updatedAt": "2026-11-30T06:54:43.172831Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -13,10 +13,7 @@
     "sciencedaily-biotech",
     "pubmed-eutils"
   ],
-  "errors": [
-    "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "2bcc0c67fac13efc",
@@ -129,6 +126,50 @@
       }
     },
     {
+      "id": "18352e5847c76568",
+      "publishedAt": "2026-11-25T18:42:40Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Rare Disease Framework"
+      },
+      "summary": {
+        "en": "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ..."
+      },
+      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "82693ee39f9819e3",
+      "publishedAt": "2026-11-25T17:22:13Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024"
+      },
+      "summary": {
+        "en": "The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm."
+      },
+      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "c5338289ec5002c0",
       "publishedAt": "2026-11-25T16:24:00Z",
       "source": "BioPharma Dive",
@@ -143,6 +184,50 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ed19728092d936c5",
+      "publishedAt": "2026-11-25T16:13:37Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Phase 1 IND Guidance Documents"
+      },
+      "summary": {
+        "en": "Find FDA Guidance Documents related to Phase 1 IND submissions"
+      },
+      "url": "http://www.fda.gov/industry/phase-1-investigational-new-drug-ind-navigator/phase-1-ind-guidance-documents",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bc3d2106750edd83",
+      "publishedAt": "2026-11-25T15:02:40Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA CBER Webinar: Considerations for the Development of CAR T Cell Products - 03/07/2024"
+      },
+      "summary": {
+        "en": "The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, March 7 at 1:00 p.m."
+      },
+      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-considerations-development-car-t-cell-products-03072024",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -261,6 +346,50 @@
       }
     },
     {
+      "id": "b72cd5dbe3b8fa7f",
+      "publishedAt": "2026-11-23T18:25:08Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+      },
+      "summary": {
+        "en": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f3bce6bac1efd8dd",
+      "publishedAt": "2026-11-23T15:55:37Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+      },
+      "summary": {
+        "en": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "946c39f644df85fe",
       "publishedAt": "2026-11-23T10:00:00Z",
       "source": "BioPharma Dive",
@@ -283,86 +412,20 @@
       }
     },
     {
-      "id": "cf675863745eb75d",
-      "publishedAt": "2026-11-27T01:05:56Z",
-      "source": "ScienceDaily",
+      "id": "16998746c4fb494b",
+      "publishedAt": "2026-11-18T19:13:26Z",
+      "source": "FDA",
       "title": {
-        "en": "These bizarre prehistoric mammals may have been misunderstood for 150 years"
+        "en": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease"
       },
       "summary": {
-        "en": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how…"
+        "en": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds)."
       },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
       "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8953e1490a73aa80",
-      "publishedAt": "2026-11-23T10:45:53Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Mysterious new viruses reveal a missing link in evolution"
-      },
-      "summary": {
-        "en": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden capabilities far beyond simply…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d4dafcb66499fa42",
-      "publishedAt": "2026-11-22T11:31:14Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "DNA’s secret sunscreen may have helped life survive on early Earth"
-      },
-      "summary": {
-        "en": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1c66389d1efbe2e8",
-      "publishedAt": "2026-11-21T14:06:15Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "A 50-year-old theory about evolution may have been wrong all along"
-      },
-      "summary": {
-        "en": "A decades-old theory suggesting that evolution protects its most important genes from mutations has been dealt a major blow. An extensive new analysis of mutations in bacteria and yeast found no evidence that essential genes mutate less frequently than other genes. Researchers…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261119194538.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
