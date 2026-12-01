@@ -1,28 +1,12 @@
 {
   "day": "2026-12-01",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-01T01:23:23.221052Z",
+  "updatedAt": "2026-12-01T04:34:07.571066Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-01": [
-      {
-        "id": "cc3266fbd1af4028",
-        "publishedAt": "2026-12-01",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-          "zh-Hans": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-          "en": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。報導寫道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。报道写道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 1 December: STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA. The report says: Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
       {
         "id": "d73f4d16d42a141b",
         "publishedAt": "2026-11-30",
@@ -56,69 +40,117 @@
         }
       },
       {
-        "id": "d0bbcf59c1c84161",
+        "id": "7c3cd12f80b50210",
         "publishedAt": "2026-11-30",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
         "title": {
-          "zh-Hant": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-          "zh-Hans": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-          "en": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs"
+          "zh-Hant": "Novartis pill posts mixed results against tough-to-treat skin disease",
+          "zh-Hans": "Novartis pill posts mixed results against tough-to-treat skin disease",
+          "en": "Novartis pill posts mixed results against tough-to-treat skin disease"
         },
         "body": {
-          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。報導寫道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。报道写道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 30 November: STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs. The report says: BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Novartis pill posts mixed results against tough-to-treat skin disease」。報導寫道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Novartis pill posts mixed results against tough-to-treat skin disease」。报道写道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 30 November: Novartis pill posts mixed results against tough-to-treat skin disease. The report says: The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       },
       {
-        "id": "85093e1ebd664099",
+        "id": "5ecf201ceb3341e9",
         "publishedAt": "2026-11-30",
         "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+        "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-          "zh-Hans": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-          "en": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial"
+          "zh-Hant": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "zh-Hans": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "en": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks"
         },
         "body": {
-          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。報導寫道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。报道写道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 30 November: STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial. The report says: Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。報導寫道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。报道写道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 November: Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks. The report says: At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "ac11217517709832",
+        "publishedAt": "2026-11-30",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+          "zh-Hans": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+          "en": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。報導寫道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。报道写道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       }
     ],
     "2026-11-30": [
       {
-        "id": "2bcc0c67fac13efc",
-        "publishedAt": "2026-11-27",
+        "id": "17b5e8ae90b7e446",
+        "publishedAt": "2026-11-30",
         "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+        "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "zh-Hans": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
+          "zh-Hant": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+          "zh-Hans": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+          "en": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead"
         },
         "body": {
-          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。報導寫道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。报道写道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 27 November: STAT+: FDA extends assessment of experimental Vertex kidney drug. The report says: The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。報導寫道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。报道写道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 November: Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead. The report says: “In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       },
       {
-        "id": "b89c36c1acbe7f1e",
-        "publishedAt": "2026-11-25",
+        "id": "1757f65583a78668",
+        "publishedAt": "2026-11-27",
         "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
+        "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "zh-Hans": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "en": "STAT+: FDA approves Cogent’s drug for rare stomach cancer"
+          "zh-Hant": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
+          "zh-Hans": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
+          "en": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them"
         },
         "body": {
-          "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。報導寫道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。报道写道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "STAT, 25 November: STAT+: FDA approves Cogent’s drug for rare stomach cancer. The report says: Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。報導寫道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。报道写道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 27 November: Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them. The report says: Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "0e7c478a53a2ce04",
+        "publishedAt": "2026-11-27",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
+          "zh-Hans": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
+          "en": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。報導寫道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。报道写道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 27 November: Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks. The report says: Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "dca691070e9acb13",
+        "publishedAt": "2026-11-26",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
+          "zh-Hans": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
+          "en": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 11 月 26 日 的報導，題目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。報導寫道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 26 日 的报道，题目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。报道写道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 26 November: In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs. The report says: Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       },
       {
@@ -135,107 +167,11 @@
           "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "82693ee39f9819e3",
-        "publishedAt": "2026-11-25",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
-        "title": {
-          "zh-Hant": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-          "zh-Hans": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-          "en": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。報導寫道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。报道写道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 25 November: FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024. The report says: The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "c5338289ec5002c0",
-        "publishedAt": "2026-11-25",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-        "title": {
-          "zh-Hant": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "zh-Hans": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "en": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       }
     ],
     "2026-11-29": [
       {
-        "id": "2bcc0c67fac13efc",
-        "publishedAt": "2026-11-27",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "zh-Hans": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。報導寫道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。报道写道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 27 November: STAT+: FDA extends assessment of experimental Vertex kidney drug. The report says: The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "b89c36c1acbe7f1e",
-        "publishedAt": "2026-11-25",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "zh-Hans": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "en": "STAT+: FDA approves Cogent’s drug for rare stomach cancer"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。報導寫道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。报道写道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "STAT, 25 November: STAT+: FDA approves Cogent’s drug for rare stomach cancer. The report says: Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        }
-      },
-      {
-        "id": "18352e5847c76568",
-        "publishedAt": "2026-11-25",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
-        "title": {
-          "zh-Hant": "Rare Disease Framework",
-          "zh-Hans": "Rare Disease Framework",
-          "en": "Rare Disease Framework"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "82693ee39f9819e3",
-        "publishedAt": "2026-11-25",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
-        "title": {
-          "zh-Hant": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-          "zh-Hans": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-          "en": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。報導寫道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。报道写道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 25 November: FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024. The report says: The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
         "id": "c5338289ec5002c0",
         "publishedAt": "2026-11-25",
         "source": "BioPharma Dive",
@@ -249,109 +185,157 @@
           "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "eee6b935b46704f6",
+        "publishedAt": "2026-11-25",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
+        "title": {
+          "zh-Hant": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
+          "zh-Hans": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
+          "en": "Medicare sets 2028 prices for 13 new drugs under Biden-era law"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。報導寫道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。报道写道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 25 November: Medicare sets 2028 prices for 13 new drugs under Biden-era law. The report says: Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "0fc887a01ff2ece7",
+        "publishedAt": "2026-11-24",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
+        "title": {
+          "zh-Hant": "FDA approves BridgeBio muscular dystrophy drug",
+          "zh-Hans": "FDA approves BridgeBio muscular dystrophy drug",
+          "en": "FDA approves BridgeBio muscular dystrophy drug"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA approves BridgeBio muscular dystrophy drug」。報導寫道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+          "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA approves BridgeBio muscular dystrophy drug」。报道写道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+          "en": "BioPharma Dive, 24 November: FDA approves BridgeBio muscular dystrophy drug. The report says: Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+        }
+      },
+      {
+        "id": "9e9f16d7dd8f991b",
+        "publishedAt": "2026-11-24",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
+        "title": {
+          "zh-Hant": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
+          "zh-Hans": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
+          "en": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。報導寫道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。报道写道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 24 November: FDA clears Roche’s oral SERD as treatment in early-stage breast cancer. The report says: The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "f3bce6bac1efd8dd",
+        "publishedAt": "2026-11-23",
+        "source": "FDA",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+        "title": {
+          "zh-Hant": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+          "zh-Hans": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+          "en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+        },
+        "body": {
+          "zh-Hant": "FDA 在 11 月 23 日 的報導，題目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。報導寫道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+          "zh-Hans": "FDA 在 11 月 23 日 的报道，题目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。报道写道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+          "en": "FDA, 23 November: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years. The report says: The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
         }
       }
     ],
     "2026-11-28": [
       {
-        "id": "2bcc0c67fac13efc",
-        "publishedAt": "2026-11-27",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "zh-Hans": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。報導寫道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。报道写道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 27 November: STAT+: FDA extends assessment of experimental Vertex kidney drug. The report says: The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "b89c36c1acbe7f1e",
-        "publishedAt": "2026-11-25",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "zh-Hans": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "en": "STAT+: FDA approves Cogent’s drug for rare stomach cancer"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。報導寫道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。报道写道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "STAT, 25 November: STAT+: FDA approves Cogent’s drug for rare stomach cancer. The report says: Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        }
-      },
-      {
-        "id": "18352e5847c76568",
-        "publishedAt": "2026-11-25",
+        "id": "e73a5cd25bfa2c2a",
+        "publishedAt": "2026-11-23",
         "source": "FDA biologics",
-        "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+        "url": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
         "title": {
-          "zh-Hant": "Rare Disease Framework",
-          "zh-Hans": "Rare Disease Framework",
-          "en": "Rare Disease Framework"
+          "zh-Hant": "CBER Rare Disease Program",
+          "zh-Hans": "CBER Rare Disease Program",
+          "en": "CBER Rare Disease Program"
         },
         "body": {
-          "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「CBER Rare Disease Program」。報導寫道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「CBER Rare Disease Program」。报道写道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 23 November: CBER Rare Disease Program. The report says: Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       },
       {
-        "id": "82693ee39f9819e3",
-        "publishedAt": "2026-11-25",
+        "id": "107382e4532327c4",
+        "publishedAt": "2026-11-23",
         "source": "FDA biologics",
-        "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
+        "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
         "title": {
-          "zh-Hant": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-          "zh-Hans": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-          "en": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024"
+          "zh-Hant": "Vaccines Licensed for Use in the United States",
+          "zh-Hans": "Vaccines Licensed for Use in the United States",
+          "en": "Vaccines Licensed for Use in the United States"
         },
         "body": {
-          "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。報導寫道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。报道写道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 25 November: FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024. The report says: The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「Vaccines Licensed for Use in the United States」。報導寫道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「Vaccines Licensed for Use in the United States」。报道写道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 23 November: Vaccines Licensed for Use in the United States. The report says: The product name and trade name of vaccines licensed for use in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       },
       {
-        "id": "c5338289ec5002c0",
-        "publishedAt": "2026-11-25",
+        "id": "03c82727a0a14827",
+        "publishedAt": "2026-11-23",
         "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
+        "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
         "title": {
-          "zh-Hant": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "zh-Hans": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "en": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head"
+          "zh-Hant": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+          "zh-Hans": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+          "en": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。報導寫道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。报道写道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 November: Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal. The report says: The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "e2a5fbed8bb3e43f",
+        "publishedAt": "2026-11-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
+        "title": {
+          "zh-Hant": "Kymera eczema pill meets goals in mid-stage trial",
+          "zh-Hans": "Kymera eczema pill meets goals in mid-stage trial",
+          "en": "Kymera eczema pill meets goals in mid-stage trial"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Kymera eczema pill meets goals in mid-stage trial」。報導寫道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Kymera eczema pill meets goals in mid-stage trial」。报道写道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 November: Kymera eczema pill meets goals in mid-stage trial. The report says: The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "0734b206a8f5bb0e",
+        "publishedAt": "2026-11-22",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
+        "title": {
+          "zh-Hant": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
+          "zh-Hans": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
+          "en": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 11 月 22 日 的報導，題目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。報導寫道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 11 月 22 日 的报道，题目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。报道写道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 22 November: Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry. The report says: This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       }
     ]
   },
   "articles": [
-    {
-      "id": "cc3266fbd1af4028",
-      "publishedAt": "2026-12-01",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-        "zh-Hans": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-        "en": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。報導寫道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。报道写道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 1 December: STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA. The report says: Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
     {
       "id": "d73f4d16d42a141b",
       "publishedAt": "2026-11-30",
@@ -385,67 +369,115 @@
       }
     },
     {
-      "id": "d0bbcf59c1c84161",
+      "id": "7c3cd12f80b50210",
       "publishedAt": "2026-11-30",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
       "title": {
-        "zh-Hant": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-        "zh-Hans": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
-        "en": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs"
+        "zh-Hant": "Novartis pill posts mixed results against tough-to-treat skin disease",
+        "zh-Hans": "Novartis pill posts mixed results against tough-to-treat skin disease",
+        "en": "Novartis pill posts mixed results against tough-to-treat skin disease"
       },
       "body": {
-        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。報導寫道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。报道写道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 30 November: STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs. The report says: BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Novartis pill posts mixed results against tough-to-treat skin disease」。報導寫道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Novartis pill posts mixed results against tough-to-treat skin disease」。报道写道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 30 November: Novartis pill posts mixed results against tough-to-treat skin disease. The report says: The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     },
     {
-      "id": "85093e1ebd664099",
+      "id": "5ecf201ceb3341e9",
       "publishedAt": "2026-11-30",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-        "zh-Hans": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-        "en": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial"
+        "zh-Hant": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+        "zh-Hans": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+        "en": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks"
       },
       "body": {
-        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。報導寫道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。报道写道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 30 November: STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial. The report says: Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。報導寫道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。报道写道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 November: Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks. The report says: At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     },
     {
-      "id": "2bcc0c67fac13efc",
+      "id": "ac11217517709832",
+      "publishedAt": "2026-11-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+        "zh-Hans": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+        "en": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。報導寫道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。报道写道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "17b5e8ae90b7e446",
+      "publishedAt": "2026-11-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+        "zh-Hans": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+        "en": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。報導寫道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。报道写道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 November: Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead. The report says: “In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "1757f65583a78668",
       "publishedAt": "2026-11-27",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-        "zh-Hans": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-        "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
+        "zh-Hant": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
+        "zh-Hans": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
+        "en": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them"
       },
       "body": {
-        "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。報導寫道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。报道写道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 27 November: STAT+: FDA extends assessment of experimental Vertex kidney drug. The report says: The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。報導寫道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。报道写道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 27 November: Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them. The report says: Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     },
     {
-      "id": "b89c36c1acbe7f1e",
-      "publishedAt": "2026-11-25",
+      "id": "0e7c478a53a2ce04",
+      "publishedAt": "2026-11-27",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-        "zh-Hans": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-        "en": "STAT+: FDA approves Cogent’s drug for rare stomach cancer"
+        "zh-Hant": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
+        "zh-Hans": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
+        "en": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks"
       },
       "body": {
-        "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。報導寫道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-        "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。报道写道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-        "en": "STAT, 25 November: STAT+: FDA approves Cogent’s drug for rare stomach cancer. The report says: Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+        "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。報導寫道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。报道写道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 27 November: Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks. The report says: Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "dca691070e9acb13",
+      "publishedAt": "2026-11-26",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
+        "zh-Hans": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
+        "en": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 11 月 26 日 的報導，題目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。報導寫道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 26 日 的报道，题目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。报道写道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 26 November: In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs. The report says: Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     },
     {
@@ -465,22 +497,6 @@
       }
     },
     {
-      "id": "82693ee39f9819e3",
-      "publishedAt": "2026-11-25",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
-      "title": {
-        "zh-Hant": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-        "zh-Hans": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024",
-        "en": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。報導寫道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024」。报道写道：The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 25 November: FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024. The report says: The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
       "id": "c5338289ec5002c0",
       "publishedAt": "2026-11-25",
       "source": "BioPharma Dive",
@@ -494,6 +510,150 @@
         "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "eee6b935b46704f6",
+      "publishedAt": "2026-11-25",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
+      "title": {
+        "zh-Hant": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
+        "zh-Hans": "Medicare sets 2028 prices for 13 new drugs under Biden-era law",
+        "en": "Medicare sets 2028 prices for 13 new drugs under Biden-era law"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。報導寫道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。报道写道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 25 November: Medicare sets 2028 prices for 13 new drugs under Biden-era law. The report says: Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "0fc887a01ff2ece7",
+      "publishedAt": "2026-11-24",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
+      "title": {
+        "zh-Hant": "FDA approves BridgeBio muscular dystrophy drug",
+        "zh-Hans": "FDA approves BridgeBio muscular dystrophy drug",
+        "en": "FDA approves BridgeBio muscular dystrophy drug"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA approves BridgeBio muscular dystrophy drug」。報導寫道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+        "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA approves BridgeBio muscular dystrophy drug」。报道写道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+        "en": "BioPharma Dive, 24 November: FDA approves BridgeBio muscular dystrophy drug. The report says: Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+      }
+    },
+    {
+      "id": "9e9f16d7dd8f991b",
+      "publishedAt": "2026-11-24",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
+      "title": {
+        "zh-Hant": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
+        "zh-Hans": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
+        "en": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。報導寫道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。报道写道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 24 November: FDA clears Roche’s oral SERD as treatment in early-stage breast cancer. The report says: The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "f3bce6bac1efd8dd",
+      "publishedAt": "2026-11-23",
+      "source": "FDA",
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "title": {
+        "zh-Hant": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+        "zh-Hans": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+        "en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+      },
+      "body": {
+        "zh-Hant": "FDA 在 11 月 23 日 的報導，題目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。報導寫道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+        "zh-Hans": "FDA 在 11 月 23 日 的报道，题目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。报道写道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+        "en": "FDA, 23 November: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years. The report says: The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+      }
+    },
+    {
+      "id": "e73a5cd25bfa2c2a",
+      "publishedAt": "2026-11-23",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
+      "title": {
+        "zh-Hant": "CBER Rare Disease Program",
+        "zh-Hans": "CBER Rare Disease Program",
+        "en": "CBER Rare Disease Program"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「CBER Rare Disease Program」。報導寫道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「CBER Rare Disease Program」。报道写道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 23 November: CBER Rare Disease Program. The report says: Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "107382e4532327c4",
+      "publishedAt": "2026-11-23",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
+      "title": {
+        "zh-Hant": "Vaccines Licensed for Use in the United States",
+        "zh-Hans": "Vaccines Licensed for Use in the United States",
+        "en": "Vaccines Licensed for Use in the United States"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「Vaccines Licensed for Use in the United States」。報導寫道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「Vaccines Licensed for Use in the United States」。报道写道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 23 November: Vaccines Licensed for Use in the United States. The report says: The product name and trade name of vaccines licensed for use in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "03c82727a0a14827",
+      "publishedAt": "2026-11-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
+      "title": {
+        "zh-Hant": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+        "zh-Hans": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
+        "en": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。報導寫道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。报道写道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 November: Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal. The report says: The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "e2a5fbed8bb3e43f",
+      "publishedAt": "2026-11-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
+      "title": {
+        "zh-Hant": "Kymera eczema pill meets goals in mid-stage trial",
+        "zh-Hans": "Kymera eczema pill meets goals in mid-stage trial",
+        "en": "Kymera eczema pill meets goals in mid-stage trial"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Kymera eczema pill meets goals in mid-stage trial」。報導寫道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Kymera eczema pill meets goals in mid-stage trial」。报道写道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 November: Kymera eczema pill meets goals in mid-stage trial. The report says: The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "0734b206a8f5bb0e",
+      "publishedAt": "2026-11-22",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
+      "title": {
+        "zh-Hant": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
+        "zh-Hans": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
+        "en": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 11 月 22 日 的報導，題目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。報導寫道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 11 月 22 日 的报道，题目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。报道写道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 22 November: Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry. The report says: This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     }
   ],

@@ -16,6 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+POOL = ROOT / "data" / "biotech-pool.json"
 NEWS = ROOT / "data" / "biotech-news.json"
 OUT = ROOT / "data" / "biotech-notes.json"
 HK = timezone(timedelta(hours=8))
@@ -116,14 +117,20 @@ def hk_today() -> str:
 
 
 def load_news() -> list[dict]:
-    if not NEWS.exists():
-        return []
-    try:
-        data = json.loads(NEWS.read_text(encoding="utf-8"))
-    except Exception:
-        return []
-    items = data.get("items") or []
-    return [it for it in items if isinstance(it, dict)]
+    items: list[dict] = []
+    for path in (NEWS, POOL):
+        if not path.exists():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        items.extend(it for it in (data.get("items") or []) if isinstance(it, dict))
+    return items
+
+
+def url_key(url: str) -> str:
+    return re.sub(r"[?#].*$", "", url or "").rstrip("/").lower()
 
 
 def en_text(value) -> str:
@@ -228,33 +235,32 @@ def draft_note(item: dict) -> dict | None:
     }
 
 
-def draft_from_feed(day: str) -> list[dict]:
-    items = load_news()
+NOTE_SKIP = re.compile(r"^STAT\+|webinar|workshop|roundtable|town hall|podcast|newsletter|grand rounds|student|license application|device application|approvals$|guidance documents|primary care", re.I)
 
-    def age_from_day(item: dict) -> int | None:
-        raw = (item.get("publishedAt") or "")[:10]
+
+def draft_from_feed(day: str, used: set[str] | None = None, allow_future: bool = False) -> list[dict]:
+    """Up to NOTES_PER_DAY notes for `day`, freshest first, never reusing a URL
+    already placed on a newer day. Items published after `day` are not eligible."""
+    used = used or set()
+    today = datetime.strptime(day, "%Y-%m-%d").date()
+    ranked: list[tuple[int, dict]] = []
+    for item in load_news():
         try:
-            published = datetime.strptime(raw, "%Y-%m-%d").date()
-            today = datetime.strptime(day, "%Y-%m-%d").date()
+            published = datetime.strptime((item.get("publishedAt") or "")[:10], "%Y-%m-%d").date()
         except Exception:
-            return None
-        return (today - published).days
-
-    recent = []
-    older = []
-    for item in items:
-        delta = age_from_day(item)
-        if delta is None or delta < -1 or delta > 12:
             continue
-        if delta <= 2:
-            recent.append(item)
-        else:
-            older.append(item)
-    pool = recent if len(recent) >= NOTES_PER_DAY else recent + older
-    notes = []
-    seen = set()
-    for item in pool:
-        key = re.sub(r"[?#].*$", "", item.get("url") or "").rstrip("/").lower()
+        delta = (today - published).days
+        if delta < (-1 if allow_future else 0) or delta > 12:
+            continue
+        if NOTE_SKIP.search(en_text(item.get("title"))):
+            continue
+        penalty = 100 if "sciencedaily" in (item.get("source") or "").lower() else 0
+        ranked.append((delta + penalty, item))
+    ranked.sort(key=lambda pair: pair[0])
+    notes: list[dict] = []
+    seen = set(used)
+    for _, item in ranked:
+        key = url_key(item.get("url") or "")
         if not key or key in seen:
             continue
         note = draft_note(item)
@@ -285,46 +291,37 @@ def load_previous_days() -> dict[str, list[dict]]:
     return days
 
 
-def notes_for_day(day: str) -> tuple[list[dict], str]:
-    if day in DESK:
-        return DESK[day], "desk"
-    return draft_from_feed(day), "wire"
-
-
 def main() -> int:
-    day = hk_today()
-    articles, origin = notes_for_day(day)
-    days = load_previous_days()
+    today = datetime.strptime(hk_today(), "%Y-%m-%d").date()
+    day = today.isoformat()
+    previous = load_previous_days()
+    used: set[str] = set()
+    days: dict[str, list[dict]] = {}
+    origin = "desk" if day in DESK else "wire"
 
-    if len(articles) >= NOTES_PER_DAY:
-        days[day] = articles
-    elif day not in days:
-        if not articles:
-            # Keep whatever history we already have rather than wiping the page.
-            if days:
-                print(f"no notes for {day}; keeping previous history")
-            else:
-                return 1
+    # Newest day first, so today gets the freshest wires and older days only
+    # take what is left that was already published by then.
+    for offset in range(HISTORY_DAYS):
+        d = (today - timedelta(days=offset)).isoformat()
+        stored = [n for n in previous.get(d, []) if not NOTE_SKIP.search(en_text(n.get("title")))]
+        if d in DESK:
+            notes = DESK[d]
+        elif offset > 0 and len(stored) >= NOTES_PER_DAY and not any(url_key(n.get("url", "")) in used for n in stored):
+            notes = stored[:NOTES_PER_DAY]
         else:
-            days[day] = articles
-    else:
-        print(f"only {len(articles)} notes for {day}; keeping prior set for that day")
+            notes = draft_from_feed(d, used, allow_future=(offset == 0))
+            if len(notes) < len(stored) and not any(url_key(n.get("url", "")) in used for n in stored):
+                notes = stored[:NOTES_PER_DAY]
+        if notes:
+            days[d] = notes
+            used.update(url_key(n.get("url", "")) for n in notes)
 
-    # Backfill recent calendar days so the page has more than one desk day.
-    today = datetime.strptime(day, "%Y-%m-%d").date()
-    for offset in range(1, HISTORY_DAYS):
-        past = (today - timedelta(days=offset)).isoformat()
-        if past in days and len(days[past]) >= NOTES_PER_DAY:
-            continue
-        past_notes, _ = notes_for_day(past)
-        if past_notes:
-            days[past] = past_notes
+    if day not in days:
+        print(f"no notes for {day}; keeping previous history")
+        for d, notes in previous.items():
+            if d not in days and d >= (today - timedelta(days=HISTORY_DAYS - 1)).isoformat():
+                days[d] = notes
 
-    keep = {
-        (today - timedelta(days=offset)).isoformat()
-        for offset in range(HISTORY_DAYS)
-    }
-    days = {k: v for k, v in days.items() if k in keep and v}
     ordered_days = sorted(days.keys(), reverse=True)
     flat: list[dict] = []
     seen_ids: set[str] = set()

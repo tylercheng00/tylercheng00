@@ -23,6 +23,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "biotech-news.json"
+POOL = ROOT / "data" / "biotech-pool.json"
+POOL_MAX = 120
+POOL_KEEP_DAYS = 16
 MAX_ITEMS = 24
 # Cap how many stories one outlet can take so the list stays mixed.
 MAX_PER_SOURCE = 4
@@ -89,7 +92,7 @@ FEEDS = [
 SKIP_TITLES = re.compile(
     r"meeting announcement|data files|pharmalittle|we.?re reading about|"
     r"support team|advisory committee|drugs@fda|author correction|"
-    r"\bprea\b|in this edition|list of ",
+    r"\bprea\b|in this edition|list of |webinar|workshop|roundtable|town hall",
     re.I,
 )
 
@@ -544,6 +547,34 @@ def main() -> int:
             if any(s["id"] == oid for s in selected):
                 continue
             selected.append(old)
+
+    # Rolling pool (not shown on the page): every fresh item that passed the
+    # filters, kept for ~16 days so the daily notes still have wires to draw on
+    # after a feed rolls them off.
+    pool: dict[str, dict] = {}
+    trade_loose = [it for it in fresh_loose if "sciencedaily" not in it["source"].lower()]
+    for it in sorted(fresh_strict + trade_loose, key=lambda x: x.get("publishedAt") or "", reverse=True):
+        n = normalize(it)
+        pool[re.sub(r"[?#].*$", "", n["url"]).rstrip("/").lower()] = n
+    if POOL.exists():
+        try:
+            for old in json.loads(POOL.read_text(encoding="utf-8")).get("items", []):
+                key = re.sub(r"[?#].*$", "", old.get("url", "")).rstrip("/").lower()
+                age = age_days(old)
+                if key and key not in pool and age is not None and age <= POOL_KEEP_DAYS:
+                    pool[key] = old
+        except Exception:
+            pass
+    pool_items = sorted(pool.values(), key=lambda x: x.get("publishedAt") or "", reverse=True)[:POOL_MAX]
+    POOL.write_text(
+        json.dumps(
+            {"updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"), "items": pool_items},
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),

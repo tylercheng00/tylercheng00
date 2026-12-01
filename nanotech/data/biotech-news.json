@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:23:23.175317Z",
+  "updatedAt": "2026-12-01T04:34:07.507867Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -217,6 +217,28 @@
       }
     },
     {
+      "id": "0c9d3e7b143045be",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
+      },
+      "summary": {
+        "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81953-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "bd8f509ba1dc7618",
       "publishedAt": "2026-11-30T02:03:01Z",
       "source": "ScienceDaily",
@@ -271,28 +293,6 @@
         "en": "Probiotic Pediococcus pentosaceus GS4 biohydrogenates free fatty acids into conjugated linoleic acid and hydroxy fatty acid"
       },
       "url": "https://www.nature.com/articles/s41598-026-80271-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ef75f1110c67d89f",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection"
-      },
-      "summary": {
-        "en": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection"
-      },
-      "url": "https://www.nature.com/articles/s41565-026-02332-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
