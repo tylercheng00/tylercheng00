@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:54:43.172831Z",
+  "updatedAt": "2026-12-01T01:23:23.175317Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -13,19 +13,22 @@
     "sciencedaily-biotech",
     "pubmed-eutils"
   ],
-  "errors": [],
+  "errors": [
+    "fail fda-press: HTTP Error 404: Not Found",
+    "fail fda-biologics: HTTP Error 404: Not Found"
+  ],
   "items": [
     {
-      "id": "2bcc0c67fac13efc",
-      "publishedAt": "2026-11-27T16:00:54Z",
+      "id": "cc3266fbd1af4028",
+      "publishedAt": "2026-12-01T00:37:14Z",
       "source": "STAT",
       "title": {
-        "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
+        "en": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
       },
       "summary": {
-        "en": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns."
+        "en": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night"
       },
-      "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -38,20 +41,20 @@
       }
     },
     {
-      "id": "ba0359d661c74923",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "d73f4d16d42a141b",
+      "publishedAt": "2026-11-30T17:22:00Z",
+      "source": "BioPharma Dive",
       "title": {
-        "en": "Green synthesized zinc oxide nanoparticles combined with papaverine induce apoptosis and modulate microRNAs in breast cancer cells"
+        "en": "Summit shares rebound with frontline lung cancer data"
       },
       "summary": {
-        "en": "Green synthesized zinc oxide nanoparticles combined with papaverine induce apoptosis and modulate microRNAs in breast cancer cells"
+        "en": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question."
       },
-      "url": "https://www.nature.com/articles/s41598-026-82543-1",
+      "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -60,20 +63,20 @@
       }
     },
     {
-      "id": "1fade453da330f34",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "07daadc4cfc66ea5",
+      "publishedAt": "2026-11-30T15:40:00Z",
+      "source": "BioPharma Dive",
       "title": {
-        "en": "NSUN2-mediated m⁵C reprogramming sustains replication stress adaptation in ovarian cancer PARP inhibitor resistance"
+        "en": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal"
       },
       "summary": {
-        "en": "NSUN2-mediated m⁵C reprogramming sustains replication stress adaptation in ovarian cancer PARP inhibitor resistance"
+        "en": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends."
       },
-      "url": "https://www.nature.com/articles/s41419-026-09447-w",
+      "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -82,38 +85,16 @@
       }
     },
     {
-      "id": "726a42cf5bcb96b2",
-      "publishedAt": "2026-11-27T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "N4-acetylcytidine in synthetic mRNA: enhanced protein yield without loss of translational fidelity"
-      },
-      "summary": {
-        "en": "N4-acetylcytidine in synthetic mRNA: enhanced protein yield without loss of translational fidelity"
-      },
-      "url": "https://www.nature.com/articles/s41392-026-03101-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b89c36c1acbe7f1e",
-      "publishedAt": "2026-11-25T20:44:15Z",
+      "id": "d0bbcf59c1c84161",
+      "publishedAt": "2026-11-30T15:05:28Z",
       "source": "STAT",
       "title": {
-        "en": "STAT+: FDA approves Cogent’s drug for rare stomach cancer"
+        "en": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs"
       },
       "summary": {
-        "en": "Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent."
+        "en": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer."
       },
-      "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -126,20 +107,20 @@
       }
     },
     {
-      "id": "18352e5847c76568",
-      "publishedAt": "2026-11-25T18:42:40Z",
-      "source": "FDA biologics",
+      "id": "85093e1ebd664099",
+      "publishedAt": "2026-11-30T13:05:02Z",
+      "source": "STAT",
       "title": {
-        "en": "Rare Disease Framework"
+        "en": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial"
       },
       "summary": {
-        "en": "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ..."
+        "en": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China."
       },
-      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+      "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
       "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -148,20 +129,20 @@
       }
     },
     {
-      "id": "82693ee39f9819e3",
-      "publishedAt": "2026-11-25T17:22:13Z",
-      "source": "FDA biologics",
+      "id": "b9d3c1101d75cc54",
+      "publishedAt": "2026-11-30T09:30:00Z",
+      "source": "STAT",
       "title": {
-        "en": "FDA CBER Webinar: Human Gene Therapy Products Incorporating Human Genome Editing - 02/29/2024"
+        "en": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients"
       },
       "summary": {
-        "en": "The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, February 29 at 1:00 pm."
+        "en": "Advocates want to improve the U.S. clinical trial infrastructure. But do Americans trust the U.S. health care system enough to take part?"
       },
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-human-gene-therapy-products-incorporating-human-genome-editing-02292024",
+      "url": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
       "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -192,94 +173,6 @@
       }
     },
     {
-      "id": "ed19728092d936c5",
-      "publishedAt": "2026-11-25T16:13:37Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Phase 1 IND Guidance Documents"
-      },
-      "summary": {
-        "en": "Find FDA Guidance Documents related to Phase 1 IND submissions"
-      },
-      "url": "http://www.fda.gov/industry/phase-1-investigational-new-drug-ind-navigator/phase-1-ind-guidance-documents",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bc3d2106750edd83",
-      "publishedAt": "2026-11-25T15:02:40Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA CBER Webinar: Considerations for the Development of CAR T Cell Products - 03/07/2024"
-      },
-      "summary": {
-        "en": "The FDA Center for Biologics Evaluation and Research (CBER) Office of Therapeutic Products (OTP) is hosting a virtual public webinar on Thursday, March 7 at 1:00 p.m."
-      },
-      "url": "http://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/fda-cber-webinar-considerations-development-car-t-cell-products-03072024",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9d40b6b62a7c2a17",
-      "publishedAt": "2026-11-25T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach"
-      },
-      "summary": {
-        "en": "“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. Kinch."
-      },
-      "url": "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "84f78ecd002ea84c",
-      "publishedAt": "2026-11-25T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment"
-      },
-      "summary": {
-        "en": "New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. biomedical workforce."
-      },
-      "url": "https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "0fc887a01ff2ece7",
       "publishedAt": "2026-11-24T16:36:00Z",
       "source": "BioPharma Dive",
@@ -290,28 +183,6 @@
         "en": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better."
       },
       "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9e9f16d7dd8f991b",
-      "publishedAt": "2026-11-24T15:36:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer"
-      },
-      "summary": {
-        "en": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product."
-      },
-      "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
@@ -346,20 +217,20 @@
       }
     },
     {
-      "id": "b72cd5dbe3b8fa7f",
-      "publishedAt": "2026-11-23T18:25:08Z",
-      "source": "FDA",
+      "id": "bd8f509ba1dc7618",
+      "publishedAt": "2026-11-30T02:03:01Z",
+      "source": "ScienceDaily",
       "title": {
-        "en": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+        "en": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature"
       },
       "summary": {
-        "en": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg."
+        "en": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal…"
       },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
       "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",
@@ -368,20 +239,20 @@
       }
     },
     {
-      "id": "f3bce6bac1efd8dd",
-      "publishedAt": "2026-11-23T15:55:37Z",
-      "source": "FDA",
+      "id": "d9ce8a2a2ff72bc9",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+        "en": "Comprehensive functional and genomic characterization of Priestia aryabhattai NAU-GA-PR-3R: a root endophytic bacterium of wild cotton, Gossypium aridum"
       },
       "summary": {
-        "en": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease."
+        "en": "Comprehensive functional and genomic characterization of Priestia aryabhattai NAU-GA-PR-3R: a root endophytic bacterium of wild cotton, Gossypium aridum"
       },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "url": "https://www.nature.com/articles/s41598-026-77467-9",
       "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -390,20 +261,20 @@
       }
     },
     {
-      "id": "946c39f644df85fe",
-      "publishedAt": "2026-11-23T10:00:00Z",
-      "source": "BioPharma Dive",
+      "id": "e0402e2d80362670",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "Why today’s leading drug developers are fine-tuning open models on their own data"
+        "en": "Probiotic Pediococcus pentosaceus GS4 biohydrogenates free fatty acids into conjugated linoleic acid and hydroxy fatty acid"
       },
       "summary": {
-        "en": "Open or proprietary AI models? What drug developers should weigh before they fine-tune."
+        "en": "Probiotic Pediococcus pentosaceus GS4 biohydrogenates free fatty acids into conjugated linoleic acid and hydroxy fatty acid"
       },
-      "url": "https://www.biopharmadive.com/spons/why-todays-leading-drug-developers-are-fine-tuning-open-models-on-their-ow/875153/",
+      "url": "https://www.nature.com/articles/s41598-026-80271-0",
       "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -412,20 +283,86 @@
       }
     },
     {
-      "id": "16998746c4fb494b",
-      "publishedAt": "2026-11-18T19:13:26Z",
-      "source": "FDA",
+      "id": "ef75f1110c67d89f",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease"
+        "en": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection"
       },
       "summary": {
-        "en": "FDA today approved Infilbray (venglustat) tablets, the first treatment for the neurological symptoms of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (approximately 33 pounds)."
+        "en": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection"
       },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+      "url": "https://www.nature.com/articles/s41565-026-02332-9",
       "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cf675863745eb75d",
+      "publishedAt": "2026-11-27T01:05:56Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "These bizarre prehistoric mammals may have been misunderstood for 150 years"
+      },
+      "summary": {
+        "en": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8953e1490a73aa80",
+      "publishedAt": "2026-11-23T10:45:53Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Mysterious new viruses reveal a missing link in evolution"
+      },
+      "summary": {
+        "en": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden capabilities far beyond simply…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d4dafcb66499fa42",
+      "publishedAt": "2026-11-22T11:31:14Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "DNA’s secret sunscreen may have helped life survive on early Earth"
+      },
+      "summary": {
+        "en": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",

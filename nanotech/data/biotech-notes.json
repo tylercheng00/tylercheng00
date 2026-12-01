@@ -1,11 +1,93 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-11-30T06:54:43.220968Z",
+  "updatedAt": "2026-12-01T01:23:23.221052Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-01": [
+      {
+        "id": "cc3266fbd1af4028",
+        "publishedAt": "2026-12-01",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+          "zh-Hans": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+          "en": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。報導寫道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。报道写道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 1 December: STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA. The report says: Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "d73f4d16d42a141b",
+        "publishedAt": "2026-11-30",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+        "title": {
+          "zh-Hant": "Summit shares rebound with frontline lung cancer data",
+          "zh-Hans": "Summit shares rebound with frontline lung cancer data",
+          "en": "Summit shares rebound with frontline lung cancer data"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Summit shares rebound with frontline lung cancer data」。報導寫道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Summit shares rebound with frontline lung cancer data」。报道写道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 30 November: Summit shares rebound with frontline lung cancer data. The report says: A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "07daadc4cfc66ea5",
+        "publishedAt": "2026-11-30",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+        "title": {
+          "zh-Hant": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+          "zh-Hans": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+          "en": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。報導寫道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。报道写道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 30 November: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal. The report says: Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "d0bbcf59c1c84161",
+        "publishedAt": "2026-11-30",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+          "zh-Hans": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+          "en": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。報導寫道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。报道写道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 November: STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs. The report says: BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "85093e1ebd664099",
+        "publishedAt": "2026-11-30",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "zh-Hans": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "en": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。報導寫道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。报道写道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 November: STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial. The report says: Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      }
+    ],
     "2026-11-30": [
       {
         "id": "2bcc0c67fac13efc",
@@ -251,91 +333,89 @@
           "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       }
-    ],
-    "2026-11-27": [
-      {
-        "id": "2bcc0c67fac13efc",
-        "publishedAt": "2026-11-27",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "zh-Hans": "STAT+: FDA extends assessment of experimental Vertex kidney drug",
-          "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。報導寫道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「STAT+: FDA extends assessment of experimental Vertex kidney drug」。报道写道：The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 27 November: STAT+: FDA extends assessment of experimental Vertex kidney drug. The report says: The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "b89c36c1acbe7f1e",
-        "publishedAt": "2026-11-25",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "zh-Hans": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
-          "en": "STAT+: FDA approves Cogent’s drug for rare stomach cancer"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。報導寫道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「STAT+: FDA approves Cogent’s drug for rare stomach cancer」。报道写道：Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "STAT, 25 November: STAT+: FDA approves Cogent’s drug for rare stomach cancer. The report says: Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        }
-      },
-      {
-        "id": "c5338289ec5002c0",
-        "publishedAt": "2026-11-25",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-        "title": {
-          "zh-Hant": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "zh-Hans": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head",
-          "en": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "9d40b6b62a7c2a17",
-        "publishedAt": "2026-11-25",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach",
-          "zh-Hans": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach",
-          "en": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach」。報導寫道：“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach」。报道写道：“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 25 November: Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach. The report says: “Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "84f78ecd002ea84c",
-        "publishedAt": "2026-11-25",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment",
-          "zh-Hans": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment",
-          "en": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment」。報導寫道：New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment」。报道写道：New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 25 November: Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment. The report says: New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      }
     ]
   },
   "articles": [
+    {
+      "id": "cc3266fbd1af4028",
+      "publishedAt": "2026-12-01",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+        "zh-Hans": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+        "en": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。報導寫道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA」。报道写道：Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 1 December: STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA. The report says: Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "d73f4d16d42a141b",
+      "publishedAt": "2026-11-30",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+      "title": {
+        "zh-Hant": "Summit shares rebound with frontline lung cancer data",
+        "zh-Hans": "Summit shares rebound with frontline lung cancer data",
+        "en": "Summit shares rebound with frontline lung cancer data"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Summit shares rebound with frontline lung cancer data」。報導寫道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Summit shares rebound with frontline lung cancer data」。报道写道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 30 November: Summit shares rebound with frontline lung cancer data. The report says: A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "07daadc4cfc66ea5",
+      "publishedAt": "2026-11-30",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
+      "title": {
+        "zh-Hant": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+        "zh-Hans": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+        "en": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。報導寫道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。报道写道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 30 November: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal. The report says: Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "d0bbcf59c1c84161",
+      "publishedAt": "2026-11-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+        "zh-Hans": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+        "en": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。報導寫道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs」。报道写道：BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 November: STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs. The report says: BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "85093e1ebd664099",
+      "publishedAt": "2026-11-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+        "zh-Hans": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+        "en": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。報導寫道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial」。报道写道：Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 November: STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial. The report says: Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
     {
       "id": "2bcc0c67fac13efc",
       "publishedAt": "2026-11-27",
@@ -414,38 +494,6 @@
         "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "9d40b6b62a7c2a17",
-      "publishedAt": "2026-11-25",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/25/us-china-biotech-race-policy-data/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach",
-        "zh-Hans": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach",
-        "en": "Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach」。報導寫道：“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach」。报道写道：“Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 25 November: Opinion: Washington and Beijing are building walls around biotechnology. That’s the wrong approach. The report says: “Data show that the U.S.-China contest in biotechnology is not one race but several,” writes Michael S. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "84f78ecd002ea84c",
-      "publishedAt": "2026-11-25",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment",
-        "zh-Hans": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment",
-        "en": "Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 25 日 的報導，題目是「Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment」。報導寫道：New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 25 日 的报道，题目是「Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment」。报道写道：New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 25 November: Despite stalling in court, Trump restrictions on foreign students have had a chilling effect on enrollment. The report says: New data show a clear drop in the enrollment of international graduate students, a key piece of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     }
   ],
