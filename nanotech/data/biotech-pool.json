@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:34:29.230272Z",
+  "updatedAt": "2026-12-01T07:07:30.997206Z",
   "items": [
     {
       "id": "cc3266fbd1af4028",
@@ -34,6 +34,28 @@
         "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
       },
       "url": "https://www.nature.com/articles/s41598-026-81953-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "923e474501f9dccf",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Virus-like particles for nucleic acid delivery: a goal-directed design framework"
+      },
+      "summary": {
+        "en": "Virus-like particles for nucleic acid delivery: a goal-directed design framework"
+      },
+      "url": "https://www.nature.com/articles/s44385-026-00118-1",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

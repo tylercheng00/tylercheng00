@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:34:29.231633Z",
+  "updatedAt": "2026-12-01T07:07:30.998347Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -239,6 +239,28 @@
       }
     },
     {
+      "id": "923e474501f9dccf",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Virus-like particles for nucleic acid delivery: a goal-directed design framework"
+      },
+      "summary": {
+        "en": "Virus-like particles for nucleic acid delivery: a goal-directed design framework"
+      },
+      "url": "https://www.nature.com/articles/s44385-026-00118-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "bd8f509ba1dc7618",
       "publishedAt": "2026-11-30T02:03:01Z",
       "source": "ScienceDaily",
@@ -271,28 +293,6 @@
         "en": "Comprehensive functional and genomic characterization of Priestia aryabhattai NAU-GA-PR-3R: a root endophytic bacterium of wild cotton, Gossypium aridum"
       },
       "url": "https://www.nature.com/articles/s41598-026-77467-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e0402e2d80362670",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Probiotic Pediococcus pentosaceus GS4 biohydrogenates free fatty acids into conjugated linoleic acid and hydroxy fatty acid"
-      },
-      "summary": {
-        "en": "Probiotic Pediococcus pentosaceus GS4 biohydrogenates free fatty acids into conjugated linoleic acid and hydroxy fatty acid"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-80271-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
