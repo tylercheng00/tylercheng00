@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:23:23.175317Z",
+  "updatedAt": "2026-12-01T04:33:51.779804Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -13,10 +13,7 @@
     "sciencedaily-biotech",
     "pubmed-eutils"
   ],
-  "errors": [
-    "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "cc3266fbd1af4028",
@@ -107,6 +104,28 @@
       }
     },
     {
+      "id": "092a23c8b0de51f1",
+      "publishedAt": "2026-11-30T14:27:48Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026"
+      },
+      "summary": {
+        "en": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)"
+      },
+      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "85093e1ebd664099",
       "publishedAt": "2026-11-30T13:05:02Z",
       "source": "STAT",
@@ -151,6 +170,28 @@
       }
     },
     {
+      "id": "18352e5847c76568",
+      "publishedAt": "2026-11-25T18:42:40Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Rare Disease Framework"
+      },
+      "summary": {
+        "en": "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ..."
+      },
+      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "c5338289ec5002c0",
       "publishedAt": "2026-11-25T16:24:00Z",
       "source": "BioPharma Dive",
@@ -165,6 +206,50 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ed19728092d936c5",
+      "publishedAt": "2026-11-25T16:13:37Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Phase 1 IND Guidance Documents"
+      },
+      "summary": {
+        "en": "Find FDA Guidance Documents related to Phase 1 IND submissions"
+      },
+      "url": "http://www.fda.gov/industry/phase-1-investigational-new-drug-ind-navigator/phase-1-ind-guidance-documents",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0fcac77455047e92",
+      "publishedAt": "2026-11-25T14:52:54Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA Pharmacy Student Experiential Program"
+      },
+      "summary": {
+        "en": "The FDA Pharmacy Student Experiential Program provides an opportunity to learn about the FDA’s multidisciplinary processes for addressing public health issues involving drugs, biologics, and medical devices. Pharmacy students who participate in the FDA Pharmacy Student…"
+      },
+      "url": "http://www.fda.gov/about-fda/scientific-internships-fellowships-trainees-and-non-us-citizens/fda-pharmacy-student-experiential-program",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -209,6 +294,72 @@
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
         "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b72cd5dbe3b8fa7f",
+      "publishedAt": "2026-11-23T18:25:08Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+      },
+      "summary": {
+        "en": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f3bce6bac1efd8dd",
+      "publishedAt": "2026-11-23T15:55:37Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+      },
+      "summary": {
+        "en": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0c9d3e7b143045be",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
+      },
+      "summary": {
+        "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81953-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -271,28 +422,6 @@
         "en": "Probiotic Pediococcus pentosaceus GS4 biohydrogenates free fatty acids into conjugated linoleic acid and hydroxy fatty acid"
       },
       "url": "https://www.nature.com/articles/s41598-026-80271-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ef75f1110c67d89f",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection"
-      },
-      "summary": {
-        "en": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection"
-      },
-      "url": "https://www.nature.com/articles/s41565-026-02332-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
