@@ -314,7 +314,7 @@
     const SLATE = "#8b95a7";
     const PAL = [TEAL, BLUE, GOLD, SLATE, "#d07a6a"];
 
-    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际發現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳";
+    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳";
     const HMAP = {};
     for (let i = 0; i < PAIR.length - 1; i += 2) HMAP[PAIR[i]] = PAIR[i + 1];
 
@@ -1083,7 +1083,7 @@
       const [x0, y0] = polar(cx, cy, r, a0);
       const [x1, y1] = polar(cx, cy, r, a1);
       const large = Math.abs(a0 - a1) > 180 ? 1 : 0;
-      return `M ${x0.toFixed(2)} ${y0.toFixed(2)} A ${r} ${r} 0 ${large} 0 ${x1.toFixed(2)} ${y1.toFixed(2)}`;
+      return `M ${x0.toFixed(2)} ${y0.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}`;
     }
     function gaugeSVG(spec, value) {
       const W = 240, H = 152, cx = 120, cy = 104, r = 74;
@@ -1211,17 +1211,19 @@
 
     function barScale(values, target) {
       const m = Math.max(...values, target, 0) * 1.15;
+      if (m <= 0) return { max: 1, ticks: [0, 1] };
       if (m <= 5) {
         const max = Math.max(1, Math.ceil(m));
         const ticks = [];
         for (let i = 0; i <= max; i++) ticks.push(i);
         return { max, ticks };
       }
-      const pow = 10 ** Math.floor(Math.log10(m));
-      const cands = [1, 2, 2.5, 5, 10].map((c) => (c * pow) / 10);
+      const rough = m / 4;
+      const pow = 10 ** Math.floor(Math.log10(rough));
+      const cands = [1, 2, 2.5, 5, 10].map((c) => c * pow);
       let step = cands[cands.length - 1];
       for (const c of cands) {
-        if (c * 4 >= m) { step = c; break; }
+        if (c >= rough) { step = c; break; }
       }
       const max = step * 4;
       return { max, ticks: [0, step, step * 2, step * 3, max] };
