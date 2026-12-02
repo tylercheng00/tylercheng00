@@ -1,7 +1,7 @@
 {
   "day": "2026-12-02",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-02T01:34:49.502152Z",
+  "updatedAt": "2026-12-02T07:13:14.373450Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
@@ -21,6 +21,38 @@
           "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "2aa929658b5c0b21",
+        "publishedAt": "2026-12-01",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+        "title": {
+          "zh-Hant": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
+          "zh-Hans": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
+          "en": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。報導寫道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。报道写道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 1 December: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II). The report says: We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "fd6e1cc2f225cece",
+        "publishedAt": "2026-12-01",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+        "title": {
+          "zh-Hant": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
+          "zh-Hans": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
+          "en": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。報導寫道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。报道写道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 1 December: Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry. The report says: We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       },
       {
@@ -53,38 +85,6 @@
           "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "a9778ec258ef5299",
-        "publishedAt": "2026-12-01",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-        "title": {
-          "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-          "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-          "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "a3fa946ea44e6c51",
-        "publishedAt": "2026-12-01",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-        "title": {
-          "zh-Hant": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-          "zh-Hans": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-          "en": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。報導寫道：The deal hands Shionogi full control of a medication U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。报道写道：The deal hands Shionogi full control of a medication U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 1 December: Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug. The report says: The deal hands Shionogi full control of a medication U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
         }
       }
     ],
@@ -353,6 +353,38 @@
       }
     },
     {
+      "id": "2aa929658b5c0b21",
+      "publishedAt": "2026-12-01",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+      "title": {
+        "zh-Hant": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
+        "zh-Hans": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
+        "en": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。報導寫道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。报道写道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 1 December: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II). The report says: We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "fd6e1cc2f225cece",
+      "publishedAt": "2026-12-01",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+      "title": {
+        "zh-Hant": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
+        "zh-Hans": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
+        "en": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。報導寫道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。报道写道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 1 December: Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry. The report says: We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
       "id": "0e4581a6784e4bc9",
       "publishedAt": "2026-12-01",
       "source": "STAT",
@@ -382,38 +414,6 @@
         "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "a9778ec258ef5299",
-      "publishedAt": "2026-12-01",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-      "title": {
-        "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-        "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-        "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "a3fa946ea44e6c51",
-      "publishedAt": "2026-12-01",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-      "title": {
-        "zh-Hant": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-        "zh-Hans": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
-        "en": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。報導寫道：The deal hands Shionogi full control of a medication U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。报道写道：The deal hands Shionogi full control of a medication U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 1 December: Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug. The report says: The deal hands Shionogi full control of a medication U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     },
     {

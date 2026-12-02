@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-02T01:34:49.438345Z",
+  "updatedAt": "2026-12-02T07:13:07.575752Z",
   "items": [
+    {
+      "id": "136c8098bf146105",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Repurposing viral entry machinery for potent and selective protein degradation"
+      },
+      "summary": {
+        "en": "Repurposing viral entry machinery for potent and selective protein degradation"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-79968-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "0e4581a6784e4bc9",
       "publishedAt": "2026-12-01T23:30:00Z",
@@ -38,6 +60,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "092a23c8b0de51f1",
+      "publishedAt": "2026-12-01T21:18:38Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026"
+      },
+      "summary": {
+        "en": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)"
+      },
+      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -112,6 +156,28 @@
       }
     },
     {
+      "id": "4ab807273c9b787d",
+      "publishedAt": "2026-12-01T17:16:15Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Withdrawn Guidances (Biologics)"
+      },
+      "summary": {
+        "en": "This page displays withdrawn CBER guidance documents"
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "a3fa946ea44e6c51",
       "publishedAt": "2026-12-01T17:13:00Z",
       "source": "BioPharma Dive",
@@ -156,6 +222,28 @@
       }
     },
     {
+      "id": "2aa929658b5c0b21",
+      "publishedAt": "2026-12-01T16:00:06Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)"
+      },
+      "summary": {
+        "en": "We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II), collectively referred to as HTLV-I/II, by blood and…"
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "c5a49dba8526ce74",
       "publishedAt": "2026-12-01T15:27:42Z",
       "source": "STAT",
@@ -178,6 +266,28 @@
       }
     },
     {
+      "id": "c7d020176fc34a2e",
+      "publishedAt": "2026-12-01T14:11:26Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "What’s New for Biologics"
+      },
+      "summary": {
+        "en": "Latest news from the Center for Biologics Evaluation and Research"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "d3dc76d83e6bb1f1",
       "publishedAt": "2026-12-01T14:09:06Z",
       "source": "STAT",
@@ -192,6 +302,50 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "19618cdcd50d8ee6",
+      "publishedAt": "2026-12-01T14:06:59Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Recently Issued Biologics Guidance Documents"
+      },
+      "summary": {
+        "en": "This page lists Recently Issued CBER and Cross-Center Guidance Documents."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fd6e1cc2f225cece",
+      "publishedAt": "2026-12-01T14:04:01Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry"
+      },
+      "summary": {
+        "en": "We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively referred to as HTLV1) to reduce the risk of..."
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -808,28 +962,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "092a23c8b0de51f1",
-      "publishedAt": "2026-11-30T14:27:48Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026"
-      },
-      "summary": {
-        "en": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)"
-      },
-      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
