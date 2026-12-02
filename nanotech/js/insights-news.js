@@ -235,6 +235,9 @@
 
   function renderNews(feed, opts) {
     if (!newsList || !feed) return;
+    // Keep module feed in sync on every paint (including cache) so pager
+    // clicks work before gather() finishes and assigns the live winner.
+    newsFeed = feed;
     const lang = currentLang();
     const items = Array.isArray(feed.items) ? feed.items : [];
     const totalPages = pageCount(items.length, NEWS_PAGE_SIZE);
@@ -288,6 +291,8 @@
 
   function renderNotes(feed, opts) {
     if (!notesList || !feed) return;
+    // Same as news: cache paint must wire notesFeed before gather settles.
+    notesFeed = feed;
     const lang = currentLang();
     const articles = Array.isArray(feed.articles) ? feed.articles : [];
     const totalPages = pageCount(articles.length, NOTES_PAGE_SIZE);
