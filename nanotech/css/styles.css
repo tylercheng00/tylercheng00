@@ -1768,6 +1768,10 @@ html.js .reveal.is-visible {
   margin-top: 2rem;
 }
 
+.flow-track.cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
 .flow-step {
   position: relative;
   padding: 1.25rem 1rem 1.35rem;

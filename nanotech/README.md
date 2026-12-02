@@ -17,4 +17,4 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 ## Pages
 
-Home, About, Founder, Services, Technology transfer, BTRDCC, Case study, Patents/IP, Contact.
+Home, About, Founder, Services, Technology transfer, BTRDCC, Gene testing, Case study, Insights, Patents/IP, Contact.
