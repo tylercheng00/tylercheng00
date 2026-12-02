@@ -10,7 +10,7 @@
     "https://cdn.jsdelivr.net/gh/tylercheng00/tylercheng00@main/nanotech/data/biotech-notes.json",
   ];
   const NEWS_CACHE = "nanotech-biotech-news-v4";
-  const NOTES_CACHE = "nanotech-biotech-notes-v3";
+  const NOTES_CACHE = "nanotech-biotech-notes-v4";
   const LANGS = ["zh-Hant", "zh-Hans", "en"];
 
   const newsList = document.getElementById("news-feed");
@@ -212,18 +212,74 @@
       .join("");
   }
 
+  function notesByDay(feed) {
+    const daysMap = feed && feed.days && typeof feed.days === "object" ? feed.days : null;
+    if (daysMap) {
+      const keys = Object.keys(daysMap).sort().reverse();
+      const groups = [];
+      for (const day of keys) {
+        const list = Array.isArray(daysMap[day]) ? daysMap[day] : [];
+        if (!list.length) continue;
+        groups.push({
+          day,
+          articles: list.map((item) => ({ ...item, day: item.day || day })),
+        });
+      }
+      if (groups.length) return groups;
+    }
+    const articles = Array.isArray(feed && feed.articles) ? feed.articles : [];
+    if (!articles.length) return [];
+    const grouped = new Map();
+    for (const item of articles) {
+      const day = String(item.day || feed.day || "").trim();
+      const key = day || "_";
+      if (!grouped.has(key)) grouped.set(key, []);
+      grouped.get(key).push(item);
+    }
+    return Array.from(grouped.entries())
+      .sort((a, b) => String(b[0]).localeCompare(String(a[0])))
+      .map(([day, list]) => ({ day: day === "_" ? "" : day, articles: list }));
+  }
+
+  function renderNoteCard(item) {
+    const wireWhen = formatPub(item.publishedAt, currentLang());
+    const noteDay = String(item.day || "").trim();
+    const dayLabel = noteDay ? formatPub(noteDay, currentLang()) : "";
+    const source = escapeHtml(item.source || "");
+    const url = safeHref(item.url);
+    // Hong Kong note day is the posting day; wire publishedAt is the source date.
+    const metaPrimary = dayLabel
+      ? `<span class="zh-hant">短評日 ${escapeHtml(dayLabel)}</span><span class="zh-hans">短评日 ${escapeHtml(dayLabel)}</span><span class="en">Note day ${escapeHtml(dayLabel)}</span>`
+      : "";
+    const metaWire = wireWhen
+      ? `<span class="zh-hant">原文 ${escapeHtml(wireWhen)}</span><span class="zh-hans">原文 ${escapeHtml(wireWhen)}</span><span class="en">Wire ${escapeHtml(wireWhen)}</span>`
+      : "";
+    const metaBits = [metaPrimary, metaWire, source].filter(Boolean).join(" · ");
+    return `
+      <article class="insight-item insight-commentary is-visible">
+        <div class="insight-meta">${metaBits}</div>
+        <h3 class="zh-hant">${escapeHtml(pick(item.title, "zh-Hant"))}</h3>
+        <h3 class="zh-hans">${escapeHtml(pick(item.title, "zh-Hans"))}</h3>
+        <h3 class="en">${escapeHtml(pick(item.title, "en"))}</h3>
+        <p class="zh-hant">${escapeHtml(pick(item.body, "zh-Hant"))}</p>
+        <p class="zh-hans">${escapeHtml(pick(item.body, "zh-Hans"))}</p>
+        <p class="en">${escapeHtml(pick(item.body, "en"))}</p>
+        <a class="ext-link" href="${url}" target="_blank" rel="noopener noreferrer"><span class="zh-hant">看原文</span><span class="zh-hans">看原文</span><span class="en">Source</span></a>
+      </article>`;
+  }
+
   function renderNotes(feed) {
     if (!notesList || !feed) return;
-    const lang = currentLang();
-    const articles = Array.isArray(feed.articles) ? feed.articles : [];
+    const groups = notesByDay(feed);
+    const articles = groups.flatMap((g) => g.articles);
     if (notesMeta) {
       const day = feed.day || "";
       const n = articles.length;
-      const hist = feed.historyDays || 1;
+      const hist = feed.historyDays || groups.length || 1;
       notesMeta.innerHTML = `
-        <span class="zh-hant">${escapeHtml(day)}（香港日期）· 每日五則；顯示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 則</span>
-        <span class="zh-hans">${escapeHtml(day)}（香港日期）· 每日五则；显示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 则</span>
-        <span class="en">${escapeHtml(day)} (Hong Kong date) · five notes/day; showing ${escapeHtml(String(n))} across the last ${escapeHtml(String(hist))} days</span>
+        <span class="zh-hant">${escapeHtml(day)}（香港日期）· 每日五則；顯示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 則。卡片上的「短評日」才是當日編排；「原文」是新聞稿日期。</span>
+        <span class="zh-hans">${escapeHtml(day)}（香港日期）· 每日五则；显示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 则。卡片上的「短评日」才是当日编排；「原文」是新闻稿日期。</span>
+        <span class="en">${escapeHtml(day)} (Hong Kong date) · five notes/day; showing ${escapeHtml(String(n))} across the last ${escapeHtml(String(hist))} days. “Note day” is the posting day; “Wire” is the source date.</span>
       `;
       notesMeta.hidden = !day;
     }
@@ -236,22 +292,18 @@
         </article>`;
       return;
     }
-    notesList.innerHTML = articles
-      .map((item) => {
-        const when = formatPub(item.publishedAt, lang);
-        const meta = escapeHtml([when, item.source].filter(Boolean).join(" · "));
-        const url = safeHref(item.url);
-        return `
-          <article class="insight-item insight-commentary is-visible">
-            <div class="insight-meta">${meta}</div>
-            <h3 class="zh-hant">${escapeHtml(pick(item.title, "zh-Hant"))}</h3>
-            <h3 class="zh-hans">${escapeHtml(pick(item.title, "zh-Hans"))}</h3>
-            <h3 class="en">${escapeHtml(pick(item.title, "en"))}</h3>
-            <p class="zh-hant">${escapeHtml(pick(item.body, "zh-Hant"))}</p>
-            <p class="zh-hans">${escapeHtml(pick(item.body, "zh-Hans"))}</p>
-            <p class="en">${escapeHtml(pick(item.body, "en"))}</p>
-            <a class="ext-link" href="${url}" target="_blank" rel="noopener noreferrer"><span class="zh-hant">看原文</span><span class="zh-hans">看原文</span><span class="en">Source</span></a>
-          </article>`;
+    notesList.innerHTML = groups
+      .map((group) => {
+        const day = group.day || feed.day || "";
+        const label = day ? formatPub(day, currentLang()) : "";
+        const heading = day
+          ? `<header class="insight-day-heading">
+              <h3 class="zh-hant">${escapeHtml(label)} · 當日五則</h3>
+              <h3 class="zh-hans">${escapeHtml(label)} · 当日五则</h3>
+              <h3 class="en">${escapeHtml(label)} · five notes</h3>
+            </header>`
+          : "";
+        return heading + group.articles.map(renderNoteCard).join("");
       })
       .join("");
   }
@@ -295,14 +347,23 @@
     renderNews(best);
   }
 
+  function hasNotes(feed) {
+    if (!feed) return false;
+    if (Array.isArray(feed.articles) && feed.articles.length) return true;
+    if (feed.days && typeof feed.days === "object") {
+      return Object.values(feed.days).some((list) => Array.isArray(list) && list.length);
+    }
+    return false;
+  }
+
   async function loadNotes() {
     if (!notesList) return;
     const cached = readCache(NOTES_CACHE);
-    if (cached && cached.articles) renderNotes(cached);
+    if (hasNotes(cached)) renderNotes(cached);
     const found = await gather(NOTES_LOCAL, NOTES_REMOTES);
-    let best = cached && cached.articles ? cached : null;
+    let best = hasNotes(cached) ? cached : null;
     for (const feed of found) {
-      if (!feed.articles) continue;
+      if (!hasNotes(feed)) continue;
       best = betterNotes(best, feed);
     }
     if (!best) return;

@@ -1150,6 +1150,24 @@ html[lang="en"] .entity .entity-en {
   padding-top: 2rem;
 }
 
+.insight-day-heading {
+  margin: 2rem 0 0.35rem;
+  padding-top: 0.5rem;
+}
+
+.insight-day-heading:first-child {
+  margin-top: 0.25rem;
+}
+
+.insight-day-heading h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
 .news-updated {
   font-size: 0.82rem;
   color: var(--purple-500);
