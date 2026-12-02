@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:52:17.049010Z",
+  "updatedAt": "2026-12-02T13:59:10.388450Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -18,6 +18,94 @@
     "fail fda-biologics: HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "id": "f7f7f6eee7596671",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Alterome banks $140M in search of a better KRAS drug"
+      },
+      "summary": {
+        "en": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations."
+      },
+      "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fc17b2a4c15d54d5",
+      "publishedAt": "2026-12-02T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
+      },
+      "summary": {
+        "en": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah."
+      },
+      "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "73096c8d38eb3296",
+      "publishedAt": "2026-12-02T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?"
+      },
+      "summary": {
+        "en": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement."
+      },
+      "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a9b4590cfb2d3fc6",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
+      },
+      "summary": {
+        "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81324-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "0a538968ce18d19d",
       "publishedAt": "2026-12-01T22:31:54Z",
@@ -77,50 +165,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c5a49dba8526ce74",
-      "publishedAt": "2026-12-01T15:27:42Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: A profile of Judy Faulkner, and a new FDA leader"
-      },
-      "summary": {
-        "en": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems."
-      },
-      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d3dc76d83e6bb1f1",
-      "publishedAt": "2026-12-01T14:09:06Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: FDA sees Candel’s prostate cancer data as insufficient"
-      },
-      "summary": {
-        "en": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why."
-      },
-      "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -217,28 +261,6 @@
       }
     },
     {
-      "id": "c5338289ec5002c0",
-      "publishedAt": "2026-11-25T16:24:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head"
-      },
-      "summary": {
-        "en": "It’s the second big change to Bristol Myers’ executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks."
-      },
-      "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "93e02becb4e76988",
       "publishedAt": "2026-11-24T00:00:00Z",
       "source": "Nature Biotechnology",
@@ -253,28 +275,6 @@
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
         "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "136c8098bf146105",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Repurposing viral entry machinery for potent and selective protein degradation"
-      },
-      "summary": {
-        "en": "Repurposing viral entry machinery for potent and selective protein degradation"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79968-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",

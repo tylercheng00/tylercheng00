@@ -1,94 +1,94 @@
 {
   "day": "2026-12-02",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-02T08:52:17.113640Z",
+  "updatedAt": "2026-12-02T13:59:10.443700Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-02": [
       {
-        "id": "94dffd0456852548",
-        "publishedAt": "2026-12-01",
+        "id": "f7f7f6eee7596671",
+        "publishedAt": "2026-12-02",
         "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+        "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
         "title": {
-          "zh-Hant": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-          "zh-Hans": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-          "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
+          "zh-Hant": "Alterome banks $140M in search of a better KRAS drug",
+          "zh-Hans": "Alterome banks $140M in search of a better KRAS drug",
+          "en": "Alterome banks $140M in search of a better KRAS drug"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 12 月 2 日 的報導，題目是「Alterome banks $140M in search of a better KRAS drug」。報導寫道：The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 2 日 的报道，题目是「Alterome banks $140M in search of a better KRAS drug」。报道写道：The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 2 December: Alterome banks $140M in search of a better KRAS drug. The report says: The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-02"
       },
       {
-        "id": "0e4581a6784e4bc9",
-        "publishedAt": "2026-12-01",
+        "id": "fc17b2a4c15d54d5",
+        "publishedAt": "2026-12-02",
         "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+        "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "Dengue fever infections have jumped since 2000, new report shows",
-          "zh-Hans": "Dengue fever infections have jumped since 2000, new report shows",
-          "en": "Dengue fever infections have jumped since 2000, new report shows"
+          "zh-Hant": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+          "zh-Hans": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+          "en": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
         },
         "body": {
-          "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Dengue fever infections have jumped since 2000, new report shows」。報導寫道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Dengue fever infections have jumped since 2000, new report shows」。报道写道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 1 December: Dengue fever infections have jumped since 2000, new report shows. The report says: The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Opinion: Medical AI benchmarks are a mess. Here’s what should change」。報導寫道：“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Opinion: Medical AI benchmarks are a mess. Here’s what should change」。报道写道：“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 2 December: Opinion: Medical AI benchmarks are a mess. Here’s what should change. The report says: “In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-02"
       },
       {
-        "id": "5f9cab63c3fdba55",
-        "publishedAt": "2026-12-01",
+        "id": "73096c8d38eb3296",
+        "publishedAt": "2026-12-02",
         "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+        "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "Opinion: Our new research shows there is a path out of distrust in public health",
-          "zh-Hans": "Opinion: Our new research shows there is a path out of distrust in public health",
-          "en": "Opinion: Our new research shows there is a path out of distrust in public health"
+          "zh-Hant": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+          "zh-Hans": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+          "en": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?"
         },
         "body": {
-          "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?」。報導寫道：Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?」。报道写道：Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 2 December: Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?. The report says: Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-02"
       },
       {
-        "id": "a9778ec258ef5299",
-        "publishedAt": "2026-12-01",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+        "id": "c18e6e20a7db29cb",
+        "publishedAt": "2026-12-02",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-          "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-          "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+          "zh-Hant": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+          "zh-Hans": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+          "en": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。報導寫道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。报道写道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 2 December: Bipartisan group of lawmakers oppose Medicare pay cut for doctors. The report says: A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-02"
       },
       {
-        "id": "4ab807273c9b787d",
-        "publishedAt": "2026-12-01",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+        "id": "f4a7091970b36cbd",
+        "publishedAt": "2026-12-02",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "Withdrawn Guidances (Biologics)",
-          "zh-Hans": "Withdrawn Guidances (Biologics)",
-          "en": "Withdrawn Guidances (Biologics)"
+          "zh-Hant": "Opinion: What the White House gets right about fixing American science",
+          "zh-Hans": "Opinion: What the White House gets right about fixing American science",
+          "en": "Opinion: What the White House gets right about fixing American science"
         },
         "body": {
-          "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Withdrawn Guidances (Biologics)」。報導寫道：This page displays withdrawn CBER guidance documents 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Withdrawn Guidances (Biologics)」。报道写道：This page displays withdrawn CBER guidance documents 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 1 December: Withdrawn Guidances (Biologics). The report says: This page displays withdrawn CBER guidance documents Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Opinion: What the White House gets right about fixing American science」。報導寫道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Opinion: What the White House gets right about fixing American science」。报道写道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 2 December: Opinion: What the White House gets right about fixing American science. The report says: “Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-02"
       }
@@ -357,87 +357,87 @@
   },
   "articles": [
     {
-      "id": "94dffd0456852548",
-      "publishedAt": "2026-12-01",
+      "id": "f7f7f6eee7596671",
+      "publishedAt": "2026-12-02",
       "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+      "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
       "title": {
-        "zh-Hant": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-        "zh-Hans": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-        "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
+        "zh-Hant": "Alterome banks $140M in search of a better KRAS drug",
+        "zh-Hans": "Alterome banks $140M in search of a better KRAS drug",
+        "en": "Alterome banks $140M in search of a better KRAS drug"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "BioPharma Dive 在 12 月 2 日 的報導，題目是「Alterome banks $140M in search of a better KRAS drug」。報導寫道：The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 2 日 的报道，题目是「Alterome banks $140M in search of a better KRAS drug」。报道写道：The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 2 December: Alterome banks $140M in search of a better KRAS drug. The report says: The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-02"
     },
     {
-      "id": "0e4581a6784e4bc9",
-      "publishedAt": "2026-12-01",
+      "id": "fc17b2a4c15d54d5",
+      "publishedAt": "2026-12-02",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Dengue fever infections have jumped since 2000, new report shows",
-        "zh-Hans": "Dengue fever infections have jumped since 2000, new report shows",
-        "en": "Dengue fever infections have jumped since 2000, new report shows"
+        "zh-Hant": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+        "zh-Hans": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+        "en": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
       },
       "body": {
-        "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Dengue fever infections have jumped since 2000, new report shows」。報導寫道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Dengue fever infections have jumped since 2000, new report shows」。报道写道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 1 December: Dengue fever infections have jumped since 2000, new report shows. The report says: The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Opinion: Medical AI benchmarks are a mess. Here’s what should change」。報導寫道：“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Opinion: Medical AI benchmarks are a mess. Here’s what should change」。报道写道：“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 2 December: Opinion: Medical AI benchmarks are a mess. Here’s what should change. The report says: “In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-02"
     },
     {
-      "id": "5f9cab63c3fdba55",
-      "publishedAt": "2026-12-01",
+      "id": "73096c8d38eb3296",
+      "publishedAt": "2026-12-02",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Opinion: Our new research shows there is a path out of distrust in public health",
-        "zh-Hans": "Opinion: Our new research shows there is a path out of distrust in public health",
-        "en": "Opinion: Our new research shows there is a path out of distrust in public health"
+        "zh-Hant": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+        "zh-Hans": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+        "en": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?"
       },
       "body": {
-        "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?」。報導寫道：Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?」。报道写道：Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 2 December: Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?. The report says: Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-02"
     },
     {
-      "id": "a9778ec258ef5299",
-      "publishedAt": "2026-12-01",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "id": "c18e6e20a7db29cb",
+      "publishedAt": "2026-12-02",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-        "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
-        "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+        "zh-Hant": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+        "zh-Hans": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+        "en": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。報導寫道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。报道写道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 2 December: Bipartisan group of lawmakers oppose Medicare pay cut for doctors. The report says: A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-02"
     },
     {
-      "id": "4ab807273c9b787d",
-      "publishedAt": "2026-12-01",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+      "id": "f4a7091970b36cbd",
+      "publishedAt": "2026-12-02",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Withdrawn Guidances (Biologics)",
-        "zh-Hans": "Withdrawn Guidances (Biologics)",
-        "en": "Withdrawn Guidances (Biologics)"
+        "zh-Hant": "Opinion: What the White House gets right about fixing American science",
+        "zh-Hans": "Opinion: What the White House gets right about fixing American science",
+        "en": "Opinion: What the White House gets right about fixing American science"
       },
       "body": {
-        "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Withdrawn Guidances (Biologics)」。報導寫道：This page displays withdrawn CBER guidance documents 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Withdrawn Guidances (Biologics)」。报道写道：This page displays withdrawn CBER guidance documents 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 1 December: Withdrawn Guidances (Biologics). The report says: This page displays withdrawn CBER guidance documents Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Opinion: What the White House gets right about fixing American science」。報導寫道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Opinion: What the White House gets right about fixing American science」。报道写道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 2 December: Opinion: What the White House gets right about fixing American science. The report says: “Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-02"
     },

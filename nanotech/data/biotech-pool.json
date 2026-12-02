@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-02T08:52:17.046899Z",
+  "updatedAt": "2026-12-02T13:59:10.386586Z",
   "items": [
+    {
+      "id": "c18e6e20a7db29cb",
+      "publishedAt": "2026-12-02T12:55:43Z",
+      "source": "STAT",
+      "title": {
+        "en": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors"
+      },
+      "summary": {
+        "en": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT."
+      },
+      "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f7f7f6eee7596671",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Alterome banks $140M in search of a better KRAS drug"
+      },
+      "summary": {
+        "en": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations."
+      },
+      "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fc17b2a4c15d54d5",
+      "publishedAt": "2026-12-02T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
+      },
+      "summary": {
+        "en": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah."
+      },
+      "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "73096c8d38eb3296",
+      "publishedAt": "2026-12-02T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?"
+      },
+      "summary": {
+        "en": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement."
+      },
+      "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "33159ed2a38b608e",
+      "publishedAt": "2026-12-02T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract"
+      },
+      "summary": {
+        "en": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work."
+      },
+      "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f4a7091970b36cbd",
+      "publishedAt": "2026-12-02T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: What the White House gets right about fixing American science"
+      },
+      "summary": {
+        "en": "“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write."
+      },
+      "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "4901c0ae5718726a",
       "publishedAt": "2026-12-02T08:37:31Z",
@@ -24,6 +156,50 @@
       }
     },
     {
+      "id": "a9b4590cfb2d3fc6",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
+      },
+      "summary": {
+        "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81324-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6e1aa1aefcb1b13e",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Intramitochondrial self-assembled nanoparticles induce pyroptosis for robust antitumour immunity"
+      },
+      "summary": {
+        "en": "Intramitochondrial self-assembled nanoparticles induce pyroptosis for robust antitumour immunity"
+      },
+      "url": "https://www.nature.com/articles/s41565-026-02304-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "136c8098bf146105",
       "publishedAt": "2026-12-02T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -34,6 +210,72 @@
         "en": "Repurposing viral entry machinery for potent and selective protein degradation"
       },
       "url": "https://www.nature.com/articles/s41467-026-79968-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "49d03780537d95c5",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Solvent-dependent extraction efficiency of antioxidant compounds and multivariate profiling of wood apple (Feronia limonia (L.) Swingle) genotypes"
+      },
+      "summary": {
+        "en": "Solvent-dependent extraction efficiency of antioxidant compounds and multivariate profiling of wood apple (Feronia limonia (L.) Swingle) genotypes"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-78600-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8e51dff33b31fbc6",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Quantification of mycotoxins in alternative protein products using SelexION differential ion-mobility separation liquid chromatography mass spectrometry"
+      },
+      "summary": {
+        "en": "Quantification of mycotoxins in alternative protein products using SelexION differential ion-mobility separation liquid chromatography mass spectrometry"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82903-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9025f5ec000065d1",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "DeePEn: a depth sensitive benchmark for protein engineering"
+      },
+      "summary": {
+        "en": "DeePEn: a depth sensitive benchmark for protein engineering"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82792-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -706,28 +948,6 @@
       }
     },
     {
-      "id": "cc8ac830d5d50239",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
-      },
-      "summary": {
-        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81841-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "cd993456444a795d",
       "publishedAt": "2026-12-01T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -782,6 +1002,28 @@
         "en": "Off-the-shelf multilayer vascular grafts with damage-resistant hydrogel coatings incorporating integrin targeting"
       },
       "url": "https://www.nature.com/articles/s44385-026-00107-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cc8ac830d5d50239",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
+      },
+      "summary": {
+        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81841-y",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
