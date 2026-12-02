@@ -326,7 +326,13 @@ def main() -> int:
     flat: list[dict] = []
     seen_ids: set[str] = set()
     for d in ordered_days:
+        stamped: list[dict] = []
         for note in days[d][:NOTES_PER_DAY]:
+            item = dict(note)
+            item["day"] = d
+            stamped.append(item)
+        days[d] = stamped
+        for note in stamped:
             nid = note.get("id") or note.get("url") or ""
             if nid and nid in seen_ids:
                 continue

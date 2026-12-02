@@ -1,7 +1,7 @@
 {
   "day": "2026-12-02",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-02T07:13:14.373450Z",
+  "updatedAt": "2026-12-02T08:32:36.797995Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
@@ -21,39 +21,8 @@
           "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "2aa929658b5c0b21",
-        "publishedAt": "2026-12-01",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
-        "title": {
-          "zh-Hant": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
-          "zh-Hans": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
-          "en": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)"
         },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。報導寫道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。报道写道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 1 December: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II). The report says: We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "fd6e1cc2f225cece",
-        "publishedAt": "2026-12-01",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-        "title": {
-          "zh-Hant": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
-          "zh-Hans": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
-          "en": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。報導寫道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。报道写道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 1 December: Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry. The report says: We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        "day": "2026-12-02"
       },
       {
         "id": "0e4581a6784e4bc9",
@@ -69,7 +38,8 @@
           "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Dengue fever infections have jumped since 2000, new report shows」。報導寫道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Dengue fever infections have jumped since 2000, new report shows」。报道写道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 1 December: Dengue fever infections have jumped since 2000, new report shows. The report says: The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-02"
       },
       {
         "id": "5f9cab63c3fdba55",
@@ -85,7 +55,42 @@
           "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-02"
+      },
+      {
+        "id": "a9778ec258ef5299",
+        "publishedAt": "2026-12-01",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+        "title": {
+          "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+          "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+          "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-02"
+      },
+      {
+        "id": "4ab807273c9b787d",
+        "publishedAt": "2026-12-01",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+        "title": {
+          "zh-Hant": "Withdrawn Guidances (Biologics)",
+          "zh-Hans": "Withdrawn Guidances (Biologics)",
+          "en": "Withdrawn Guidances (Biologics)"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Withdrawn Guidances (Biologics)」。報導寫道：This page displays withdrawn CBER guidance documents 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Withdrawn Guidances (Biologics)」。报道写道：This page displays withdrawn CBER guidance documents 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 1 December: Withdrawn Guidances (Biologics). The report says: This page displays withdrawn CBER guidance documents Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-02"
       }
     ],
     "2026-12-01": [
@@ -103,7 +108,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Summit shares rebound with frontline lung cancer data」。報導寫道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Summit shares rebound with frontline lung cancer data」。报道写道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 30 November: Summit shares rebound with frontline lung cancer data. The report says: A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-01"
       },
       {
         "id": "07daadc4cfc66ea5",
@@ -119,7 +125,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。報導寫道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。报道写道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 30 November: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal. The report says: Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-01"
       },
       {
         "id": "7c3cd12f80b50210",
@@ -135,7 +142,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Novartis pill posts mixed results against tough-to-treat skin disease」。報導寫道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Novartis pill posts mixed results against tough-to-treat skin disease」。报道写道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 30 November: Novartis pill posts mixed results against tough-to-treat skin disease. The report says: The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-01"
       },
       {
         "id": "5ecf201ceb3341e9",
@@ -151,7 +159,8 @@
           "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。報導寫道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。报道写道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 November: Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks. The report says: At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-01"
       },
       {
         "id": "ac11217517709832",
@@ -167,7 +176,8 @@
           "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。報導寫道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。报道写道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-12-01"
       }
     ],
     "2026-11-30": [
@@ -185,7 +195,8 @@
           "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。報導寫道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。报道写道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 November: Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead. The report says: “In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-30"
       },
       {
         "id": "1757f65583a78668",
@@ -201,7 +212,8 @@
           "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。報導寫道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。报道写道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 27 November: Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them. The report says: Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-30"
       },
       {
         "id": "0e7c478a53a2ce04",
@@ -217,7 +229,8 @@
           "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。報導寫道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。报道写道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 27 November: Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks. The report says: Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-30"
       },
       {
         "id": "dca691070e9acb13",
@@ -233,7 +246,8 @@
           "zh-Hant": "STAT 在 11 月 26 日 的報導，題目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。報導寫道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 11 月 26 日 的报道，题目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。报道写道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 26 November: In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs. The report says: Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-30"
       },
       {
         "id": "18352e5847c76568",
@@ -249,7 +263,8 @@
           "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-30"
       }
     ],
     "2026-11-29": [
@@ -267,7 +282,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-29"
       },
       {
         "id": "eee6b935b46704f6",
@@ -283,7 +299,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。報導寫道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。报道写道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 25 November: Medicare sets 2028 prices for 13 new drugs under Biden-era law. The report says: Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-29"
       },
       {
         "id": "0fc887a01ff2ece7",
@@ -299,7 +316,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA approves BridgeBio muscular dystrophy drug」。報導寫道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
           "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA approves BridgeBio muscular dystrophy drug」。报道写道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
           "en": "BioPharma Dive, 24 November: FDA approves BridgeBio muscular dystrophy drug. The report says: Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        }
+        },
+        "day": "2026-11-29"
       },
       {
         "id": "9e9f16d7dd8f991b",
@@ -315,7 +333,8 @@
           "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。報導寫道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。报道写道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 24 November: FDA clears Roche’s oral SERD as treatment in early-stage breast cancer. The report says: The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
+        },
+        "day": "2026-11-29"
       },
       {
         "id": "f3bce6bac1efd8dd",
@@ -331,7 +350,8 @@
           "zh-Hant": "FDA 在 11 月 23 日 的報導，題目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。報導寫道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
           "zh-Hans": "FDA 在 11 月 23 日 的报道，题目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。报道写道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
           "en": "FDA, 23 November: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years. The report says: The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        }
+        },
+        "day": "2026-11-29"
       }
     ]
   },
@@ -350,39 +370,8 @@
         "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "2aa929658b5c0b21",
-      "publishedAt": "2026-12-01",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
-      "title": {
-        "zh-Hant": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
-        "zh-Hans": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)",
-        "en": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)"
       },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。報導寫道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)」。报道写道：We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 1 December: Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II). The report says: We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II),… Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "fd6e1cc2f225cece",
-      "publishedAt": "2026-12-01",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-      "title": {
-        "zh-Hant": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
-        "zh-Hans": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry",
-        "en": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。報導寫道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry」。报道写道：We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 1 December: Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry. The report says: We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively… Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      "day": "2026-12-02"
     },
     {
       "id": "0e4581a6784e4bc9",
@@ -398,7 +387,8 @@
         "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Dengue fever infections have jumped since 2000, new report shows」。報導寫道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Dengue fever infections have jumped since 2000, new report shows」。报道写道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 1 December: Dengue fever infections have jumped since 2000, new report shows. The report says: The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-02"
     },
     {
       "id": "5f9cab63c3fdba55",
@@ -414,7 +404,42 @@
         "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-02"
+    },
+    {
+      "id": "a9778ec258ef5299",
+      "publishedAt": "2026-12-01",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "title": {
+        "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+        "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+        "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-02"
+    },
+    {
+      "id": "4ab807273c9b787d",
+      "publishedAt": "2026-12-01",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
+      "title": {
+        "zh-Hant": "Withdrawn Guidances (Biologics)",
+        "zh-Hans": "Withdrawn Guidances (Biologics)",
+        "en": "Withdrawn Guidances (Biologics)"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 1 日 的報導，題目是「Withdrawn Guidances (Biologics)」。報導寫道：This page displays withdrawn CBER guidance documents 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 1 日 的报道，题目是「Withdrawn Guidances (Biologics)」。报道写道：This page displays withdrawn CBER guidance documents 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 1 December: Withdrawn Guidances (Biologics). The report says: This page displays withdrawn CBER guidance documents Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-02"
     },
     {
       "id": "d73f4d16d42a141b",
@@ -430,7 +455,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Summit shares rebound with frontline lung cancer data」。報導寫道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Summit shares rebound with frontline lung cancer data」。报道写道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 30 November: Summit shares rebound with frontline lung cancer data. The report says: A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-01"
     },
     {
       "id": "07daadc4cfc66ea5",
@@ -446,7 +472,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。報導寫道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。报道写道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 30 November: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal. The report says: Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-01"
     },
     {
       "id": "7c3cd12f80b50210",
@@ -462,7 +489,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Novartis pill posts mixed results against tough-to-treat skin disease」。報導寫道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Novartis pill posts mixed results against tough-to-treat skin disease」。报道写道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 30 November: Novartis pill posts mixed results against tough-to-treat skin disease. The report says: The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-01"
     },
     {
       "id": "5ecf201ceb3341e9",
@@ -478,7 +506,8 @@
         "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。報導寫道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。报道写道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 November: Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks. The report says: At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-01"
     },
     {
       "id": "ac11217517709832",
@@ -494,7 +523,8 @@
         "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。報導寫道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。报道写道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-12-01"
     },
     {
       "id": "17b5e8ae90b7e446",
@@ -510,7 +540,8 @@
         "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。報導寫道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。报道写道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 November: Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead. The report says: “In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-30"
     },
     {
       "id": "1757f65583a78668",
@@ -526,7 +557,8 @@
         "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。報導寫道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。报道写道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 27 November: Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them. The report says: Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-30"
     },
     {
       "id": "0e7c478a53a2ce04",
@@ -542,7 +574,8 @@
         "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。報導寫道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。报道写道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 27 November: Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks. The report says: Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-30"
     },
     {
       "id": "dca691070e9acb13",
@@ -558,7 +591,8 @@
         "zh-Hant": "STAT 在 11 月 26 日 的報導，題目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。報導寫道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 11 月 26 日 的报道，题目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。报道写道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 26 November: In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs. The report says: Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-30"
     },
     {
       "id": "18352e5847c76568",
@@ -574,7 +608,8 @@
         "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-30"
     },
     {
       "id": "c5338289ec5002c0",
@@ -590,7 +625,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。報導寫道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head」。报道写道：It’s the second big change to Bristol Myers’ executive ranks this month. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 25 November: Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head. The report says: It’s the second big change to Bristol Myers’ executive ranks this month. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-29"
     },
     {
       "id": "eee6b935b46704f6",
@@ -606,7 +642,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 25 日 的報導，題目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。報導寫道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 25 日 的报道，题目是「Medicare sets 2028 prices for 13 new drugs under Biden-era law」。报道写道：Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 25 November: Medicare sets 2028 prices for 13 new drugs under Biden-era law. The report says: Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-29"
     },
     {
       "id": "0fc887a01ff2ece7",
@@ -622,7 +659,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA approves BridgeBio muscular dystrophy drug」。報導寫道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
         "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA approves BridgeBio muscular dystrophy drug」。报道写道：Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "BioPharma Dive, 24 November: FDA approves BridgeBio muscular dystrophy drug. The report says: Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-      }
+      },
+      "day": "2026-11-29"
     },
     {
       "id": "9e9f16d7dd8f991b",
@@ -638,7 +676,8 @@
         "zh-Hant": "BioPharma Dive 在 11 月 24 日 的報導，題目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。報導寫道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 11 月 24 日 的报道，题目是「FDA clears Roche’s oral SERD as treatment in early-stage breast cancer」。报道写道：The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 24 November: FDA clears Roche’s oral SERD as treatment in early-stage breast cancer. The report says: The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
+      },
+      "day": "2026-11-29"
     },
     {
       "id": "f3bce6bac1efd8dd",
@@ -654,7 +693,8 @@
         "zh-Hant": "FDA 在 11 月 23 日 的報導，題目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。報導寫道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
         "zh-Hans": "FDA 在 11 月 23 日 的报道，题目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。报道写道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "FDA, 23 November: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years. The report says: The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-      }
+      },
+      "day": "2026-11-29"
     }
   ],
   "disclaimer": {
