@@ -1,11 +1,93 @@
 {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-01T07:07:31.051727Z",
+  "updatedAt": "2026-12-02T01:34:49.502152Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-02": [
+      {
+        "id": "94dffd0456852548",
+        "publishedAt": "2026-12-01",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+        "title": {
+          "zh-Hant": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+          "zh-Hans": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+          "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "0e4581a6784e4bc9",
+        "publishedAt": "2026-12-01",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Dengue fever infections have jumped since 2000, new report shows",
+          "zh-Hans": "Dengue fever infections have jumped since 2000, new report shows",
+          "en": "Dengue fever infections have jumped since 2000, new report shows"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Dengue fever infections have jumped since 2000, new report shows」。報導寫道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Dengue fever infections have jumped since 2000, new report shows」。报道写道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 1 December: Dengue fever infections have jumped since 2000, new report shows. The report says: The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "5f9cab63c3fdba55",
+        "publishedAt": "2026-12-01",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Our new research shows there is a path out of distrust in public health",
+          "zh-Hans": "Opinion: Our new research shows there is a path out of distrust in public health",
+          "en": "Opinion: Our new research shows there is a path out of distrust in public health"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "a9778ec258ef5299",
+        "publishedAt": "2026-12-01",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+        "title": {
+          "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+          "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+          "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      },
+      {
+        "id": "a3fa946ea44e6c51",
+        "publishedAt": "2026-12-01",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+        "title": {
+          "zh-Hant": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+          "zh-Hans": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+          "en": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。報導寫道：The deal hands Shionogi full control of a medication U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。报道写道：The deal hands Shionogi full control of a medication U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 1 December: Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug. The report says: The deal hands Shionogi full control of a medication U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+        }
+      }
+    ],
     "2026-12-01": [
       {
         "id": "d73f4d16d42a141b",
@@ -251,91 +333,89 @@
           "en": "FDA, 23 November: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years. The report says: The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
         }
       }
-    ],
-    "2026-11-28": [
-      {
-        "id": "e73a5cd25bfa2c2a",
-        "publishedAt": "2026-11-23",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
-        "title": {
-          "zh-Hant": "CBER Rare Disease Program",
-          "zh-Hans": "CBER Rare Disease Program",
-          "en": "CBER Rare Disease Program"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「CBER Rare Disease Program」。報導寫道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「CBER Rare Disease Program」。报道写道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 23 November: CBER Rare Disease Program. The report says: Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "107382e4532327c4",
-        "publishedAt": "2026-11-23",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
-        "title": {
-          "zh-Hant": "Vaccines Licensed for Use in the United States",
-          "zh-Hans": "Vaccines Licensed for Use in the United States",
-          "en": "Vaccines Licensed for Use in the United States"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「Vaccines Licensed for Use in the United States」。報導寫道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「Vaccines Licensed for Use in the United States」。报道写道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 23 November: Vaccines Licensed for Use in the United States. The report says: The product name and trade name of vaccines licensed for use in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "03c82727a0a14827",
-        "publishedAt": "2026-11-23",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
-        "title": {
-          "zh-Hant": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
-          "zh-Hans": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
-          "en": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。報導寫道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。报道写道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 23 November: Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal. The report says: The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "e2a5fbed8bb3e43f",
-        "publishedAt": "2026-11-23",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
-        "title": {
-          "zh-Hant": "Kymera eczema pill meets goals in mid-stage trial",
-          "zh-Hans": "Kymera eczema pill meets goals in mid-stage trial",
-          "en": "Kymera eczema pill meets goals in mid-stage trial"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Kymera eczema pill meets goals in mid-stage trial」。報導寫道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Kymera eczema pill meets goals in mid-stage trial」。报道写道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 23 November: Kymera eczema pill meets goals in mid-stage trial. The report says: The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      },
-      {
-        "id": "0734b206a8f5bb0e",
-        "publishedAt": "2026-11-22",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
-        "title": {
-          "zh-Hant": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
-          "zh-Hans": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
-          "en": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 22 日 的報導，題目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。報導寫道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 22 日 的报道，题目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。报道写道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 22 November: Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry. The report says: This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. Keep the date, the subject and the number. Drop the adjectives from the release."
-        }
-      }
     ]
   },
   "articles": [
+    {
+      "id": "94dffd0456852548",
+      "publishedAt": "2026-12-01",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+      "title": {
+        "zh-Hant": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+        "zh-Hans": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+        "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "0e4581a6784e4bc9",
+      "publishedAt": "2026-12-01",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Dengue fever infections have jumped since 2000, new report shows",
+        "zh-Hans": "Dengue fever infections have jumped since 2000, new report shows",
+        "en": "Dengue fever infections have jumped since 2000, new report shows"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Dengue fever infections have jumped since 2000, new report shows」。報導寫道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Dengue fever infections have jumped since 2000, new report shows」。报道写道：The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 1 December: Dengue fever infections have jumped since 2000, new report shows. The report says: The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "5f9cab63c3fdba55",
+      "publishedAt": "2026-12-01",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Our new research shows there is a path out of distrust in public health",
+        "zh-Hans": "Opinion: Our new research shows there is a path out of distrust in public health",
+        "en": "Opinion: Our new research shows there is a path out of distrust in public health"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 1 日 的報導，題目是「Opinion: Our new research shows there is a path out of distrust in public health」。報導寫道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 1 日 的报道，题目是「Opinion: Our new research shows there is a path out of distrust in public health」。报道写道：“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 1 December: Opinion: Our new research shows there is a path out of distrust in public health. The report says: “There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "a9778ec258ef5299",
+      "publishedAt": "2026-12-01",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "title": {
+        "zh-Hant": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+        "zh-Hans": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+        "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。報導寫道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal」。报道写道：Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 1 December: Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal. The report says: Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
+    {
+      "id": "a3fa946ea44e6c51",
+      "publishedAt": "2026-12-01",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+      "title": {
+        "zh-Hant": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+        "zh-Hans": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+        "en": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。報導寫道：The deal hands Shionogi full control of a medication U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug」。报道写道：The deal hands Shionogi full control of a medication U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 1 December: Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug. The report says: The deal hands Shionogi full control of a medication U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+      }
+    },
     {
       "id": "d73f4d16d42a141b",
       "publishedAt": "2026-11-30",
@@ -574,86 +654,6 @@
         "zh-Hant": "FDA 在 11 月 23 日 的報導，題目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。報導寫道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
         "zh-Hans": "FDA 在 11 月 23 日 的报道，题目是「FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years」。报道写道：The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "FDA, 23 November: FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years. The report says: The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-      }
-    },
-    {
-      "id": "e73a5cd25bfa2c2a",
-      "publishedAt": "2026-11-23",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
-      "title": {
-        "zh-Hant": "CBER Rare Disease Program",
-        "zh-Hans": "CBER Rare Disease Program",
-        "en": "CBER Rare Disease Program"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「CBER Rare Disease Program」。報導寫道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「CBER Rare Disease Program」。报道写道：Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 23 November: CBER Rare Disease Program. The report says: Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "107382e4532327c4",
-      "publishedAt": "2026-11-23",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
-      "title": {
-        "zh-Hant": "Vaccines Licensed for Use in the United States",
-        "zh-Hans": "Vaccines Licensed for Use in the United States",
-        "en": "Vaccines Licensed for Use in the United States"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 11 月 23 日 的報導，題目是「Vaccines Licensed for Use in the United States」。報導寫道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 11 月 23 日 的报道，题目是「Vaccines Licensed for Use in the United States」。报道写道：The product name and trade name of vaccines licensed for use in the United States. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 23 November: Vaccines Licensed for Use in the United States. The report says: The product name and trade name of vaccines licensed for use in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "03c82727a0a14827",
-      "publishedAt": "2026-11-23",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
-      "title": {
-        "zh-Hant": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
-        "zh-Hans": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal",
-        "en": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。報導寫道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal」。报道写道：The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 23 November: Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal. The report says: The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "e2a5fbed8bb3e43f",
-      "publishedAt": "2026-11-23",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
-      "title": {
-        "zh-Hant": "Kymera eczema pill meets goals in mid-stage trial",
-        "zh-Hans": "Kymera eczema pill meets goals in mid-stage trial",
-        "en": "Kymera eczema pill meets goals in mid-stage trial"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 11 月 23 日 的報導，題目是「Kymera eczema pill meets goals in mid-stage trial」。報導寫道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 11 月 23 日 的报道，题目是「Kymera eczema pill meets goals in mid-stage trial」。报道写道：The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 23 November: Kymera eczema pill meets goals in mid-stage trial. The report says: The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent. Keep the date, the subject and the number. Drop the adjectives from the release."
-      }
-    },
-    {
-      "id": "0734b206a8f5bb0e",
-      "publishedAt": "2026-11-22",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
-      "title": {
-        "zh-Hant": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
-        "zh-Hans": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry",
-        "en": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 11 月 22 日 的報導，題目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。報導寫道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 11 月 22 日 的报道，题目是「Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry」。报道写道：This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 22 November: Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry. The report says: This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience. Keep the date, the subject and the number. Drop the adjectives from the release."
       }
     }
   ],

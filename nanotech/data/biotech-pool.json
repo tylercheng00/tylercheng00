@@ -1,6 +1,292 @@
 {
-  "updatedAt": "2026-12-01T07:07:30.997206Z",
+  "updatedAt": "2026-12-02T01:34:49.438345Z",
   "items": [
+    {
+      "id": "0e4581a6784e4bc9",
+      "publishedAt": "2026-12-01T23:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Dengue fever infections have jumped since 2000, new report shows"
+      },
+      "summary": {
+        "en": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend."
+      },
+      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0a538968ce18d19d",
+      "publishedAt": "2026-12-01T22:31:54Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA"
+      },
+      "summary": {
+        "en": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA."
+      },
+      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5f9cab63c3fdba55",
+      "publishedAt": "2026-12-01T20:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Our new research shows there is a path out of distrust in public health"
+      },
+      "summary": {
+        "en": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison."
+      },
+      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8cb8338a85a206fa",
+      "publishedAt": "2026-12-01T19:44:05Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’"
+      },
+      "summary": {
+        "en": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago."
+      },
+      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a9778ec258ef5299",
+      "publishedAt": "2026-12-01T17:19:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
+      },
+      "summary": {
+        "en": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies."
+      },
+      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a3fa946ea44e6c51",
+      "publishedAt": "2026-12-01T17:13:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug"
+      },
+      "summary": {
+        "en": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing."
+      },
+      "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "94dffd0456852548",
+      "publishedAt": "2026-12-01T17:03:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
+      },
+      "summary": {
+        "en": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term."
+      },
+      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c5a49dba8526ce74",
+      "publishedAt": "2026-12-01T15:27:42Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: A profile of Judy Faulkner, and a new FDA leader"
+      },
+      "summary": {
+        "en": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems."
+      },
+      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d3dc76d83e6bb1f1",
+      "publishedAt": "2026-12-01T14:09:06Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: FDA sees Candel’s prostate cancer data as insufficient"
+      },
+      "summary": {
+        "en": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why."
+      },
+      "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "544e8fb34caffed7",
+      "publishedAt": "2026-12-01T11:48:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Biopharma layoffs are easing, but will it last?"
+      },
+      "summary": {
+        "en": "Funding challenges, interest rate uncertainty and rising competition from China could impact the sector’s layoff picture in the coming months."
+      },
+      "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6497dfe4b00d5ad3",
+      "publishedAt": "2026-12-01T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Doctors in training have to get out of the classroom and into the living room"
+      },
+      "summary": {
+        "en": "“‘Community-engaged medical education’ is the way to train, and forge, a new kind of 21st-century doctor,” writes medical school dean Jeffrey Boscamp."
+      },
+      "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "256c930b4cf79c1f",
+      "publishedAt": "2026-12-01T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Epic Systems is the house that Judy Faulkner built. She intends to defend it"
+      },
+      "summary": {
+        "en": "Judith Faulker, the revered longtime CEO of Epic, has shepherded the electronic health records giant to industry dominance. Read a deep dive into how her singular focus has brought plenty…"
+      },
+      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cf90bd360417b9ef",
+      "publishedAt": "2026-12-01T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure"
+      },
+      "summary": {
+        "en": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them the closure they needed."
+      },
+      "url": "https://www.statnews.com/2026/12/01/cte-study-boston-university-diagnosis-living-people/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "cc3266fbd1af4028",
       "publishedAt": "2026-12-01T00:37:14Z",
@@ -24,6 +310,160 @@
       }
     },
     {
+      "id": "aa6fdbbfcb9e3c89",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
+      },
+      "summary": {
+        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
+      },
+      "url": "https://www.nature.com/articles/s41596-026-01456-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9fcf321f305314ef",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
+      },
+      "summary": {
+        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
+      },
+      "url": "https://www.nature.com/articles/s44341-026-00060-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "953adf4dd33de906",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Top ten news stories in 2026"
+      },
+      "summary": {
+        "en": "Top ten news stories in 2026"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03404-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9a96181a45bae713",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Cells as single-molecule protein proximity networks"
+      },
+      "summary": {
+        "en": "Cells as single-molecule protein proximity networks"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03318-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b3a6edcd279bba19",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Identifying metabolic modulators of antibiotic efficacy through multi-environment genetic screening"
+      },
+      "summary": {
+        "en": "Identifying metabolic modulators of antibiotic efficacy through multi-environment genetic screening"
+      },
+      "url": "https://www.nature.com/articles/s44259-026-00304-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c6baf7fd6d406431",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Fabrication and characterization of allicin-containing PCL scaffolds via FDM-3D-printing for tissue engineering and regenerative medicine"
+      },
+      "summary": {
+        "en": "Fabrication and characterization of allicin-containing PCL scaffolds via FDM-3D-printing for tissue engineering and regenerative medicine"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82591-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a896182f1b930432",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Tracing the integrity of nucleic acids in aging seeds"
+      },
+      "summary": {
+        "en": "Tracing the integrity of nucleic acids in aging seeds"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82877-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "0c9d3e7b143045be",
       "publishedAt": "2026-12-01T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -34,6 +474,138 @@
         "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
       },
       "url": "https://www.nature.com/articles/s41598-026-81953-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c1a6447acb0b3d4c",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Decontamination efficacy and surface integrity of titanium discs simulating dental implant surfaces treated with eggshell-derived biogenic air-polishing powder: an in vitro study"
+      },
+      "summary": {
+        "en": "Decontamination efficacy and surface integrity of titanium discs simulating dental implant surfaces treated with eggshell-derived biogenic air-polishing powder: an in vitro study"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82838-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fedebc93ce1a6758",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Lyophilized canine mesenchymal stromal cell secretome exhibits antimicrobial activity and immune-related molecular signatures"
+      },
+      "summary": {
+        "en": "Lyophilized canine mesenchymal stromal cell secretome exhibits antimicrobial activity and immune-related molecular signatures"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-75100-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cc8ac830d5d50239",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
+      },
+      "summary": {
+        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81841-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cd993456444a795d",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A regenerative stem cell-derived matrix enhances nerve regeneration and vascular maturation during dermal wound repair in a preclinical diabetic model"
+      },
+      "summary": {
+        "en": "A regenerative stem cell-derived matrix enhances nerve regeneration and vascular maturation during dermal wound repair in a preclinical diabetic model"
+      },
+      "url": "https://www.nature.com/articles/s41536-026-00511-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fdf53e4d273d48bd",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Self-propelled nanoswimmers enrich extracellular vesicles from complex biospecimens"
+      },
+      "summary": {
+        "en": "Self-propelled nanoswimmers enrich extracellular vesicles from complex biospecimens"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80431-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "87a57cb9f302208b",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Off-the-shelf multilayer vascular grafts with damage-resistant hydrogel coatings incorporating integrin targeting"
+      },
+      "summary": {
+        "en": "Off-the-shelf multilayer vascular grafts with damage-resistant hydrogel coatings incorporating integrin targeting"
+      },
+      "url": "https://www.nature.com/articles/s44385-026-00107-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
