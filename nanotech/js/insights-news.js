@@ -12,14 +12,21 @@
   const NEWS_CACHE = "nanotech-biotech-news-v4";
   const NOTES_CACHE = "nanotech-biotech-notes-v3";
   const LANGS = ["zh-Hant", "zh-Hans", "en"];
+  /** Keep each page short enough to read without a long scroll. */
+  const NEWS_PAGE_SIZE = 6;
+  const NOTES_PAGE_SIZE = 5;
 
   const newsList = document.getElementById("news-feed");
   const newsMeta = document.getElementById("news-updated");
+  const newsPager = document.getElementById("news-pager");
   const notesList = document.getElementById("commentary-feed");
   const notesMeta = document.getElementById("notes-updated");
+  const notesPager = document.getElementById("commentary-pager");
 
   let newsFeed = null;
   let notesFeed = null;
+  let newsPage = 1;
+  let notesPage = 1;
 
   function currentLang() {
     const lang = document.documentElement.lang;
@@ -168,10 +175,73 @@
     return ta >= tb ? a : b;
   }
 
-  function renderNews(feed) {
+  function pageCount(total, size) {
+    return Math.max(1, Math.ceil(total / size));
+  }
+
+  function clampPage(page, totalPages) {
+    const n = Number(page) || 1;
+    return Math.min(Math.max(1, n), totalPages);
+  }
+
+  function slicePage(items, page, size) {
+    const start = (page - 1) * size;
+    return items.slice(start, start + size);
+  }
+
+  function renderPager(el, page, totalPages, onPick) {
+    if (!el) return;
+    if (totalPages <= 1) {
+      el.innerHTML = "";
+      el.hidden = true;
+      return;
+    }
+    el.hidden = false;
+    const buttons = [];
+    for (let i = 1; i <= totalPages; i += 1) {
+      const current = i === page;
+      buttons.push(
+        `<button type="button" class="insights-page-btn${current ? " is-current" : ""}" data-page="${i}" aria-label="Page ${i}"${current ? ' aria-current="page"' : ""}>${i}</button>`
+      );
+    }
+    el.innerHTML = `
+      <p class="insights-pager-status" aria-live="polite">
+        <span class="zh-hant">第 ${page} / ${totalPages} 頁</span>
+        <span class="zh-hans">第 ${page} / ${totalPages} 页</span>
+        <span class="en">Page ${page} of ${totalPages}</span>
+      </p>
+      <div class="insights-pager-pages" role="group">
+        ${buttons.join("")}
+      </div>
+    `;
+    el.querySelectorAll("[data-page]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = Number(btn.getAttribute("data-page"));
+        if (!Number.isFinite(next) || next === page) return;
+        onPick(next);
+      });
+    });
+  }
+
+  function scrollToSection(id) {
+    const target = document.getElementById(id);
+    if (!target) return;
+    try {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch {
+      target.scrollIntoView(true);
+    }
+  }
+
+  function renderNews(feed, opts) {
     if (!newsList || !feed) return;
+    // Keep module feed in sync on every paint (including cache) so pager
+    // clicks work before gather() finishes and assigns the live winner.
+    newsFeed = feed;
     const lang = currentLang();
     const items = Array.isArray(feed.items) ? feed.items : [];
+    const totalPages = pageCount(items.length, NEWS_PAGE_SIZE);
+    newsPage = clampPage(newsPage, totalPages);
     if (newsMeta) {
       const stamp = formatStamp(feed.updatedAt, lang);
       newsMeta.innerHTML = `
@@ -188,9 +258,11 @@
           <p class="zh-hans">暂时未能载入新闻。请稍后再试。</p>
           <p class="en">News could not be loaded. Please try again later.</p>
         </li>`;
+      renderPager(newsPager, 1, 1, () => {});
       return;
     }
-    newsList.innerHTML = items
+    const pageItems = slicePage(items, newsPage, NEWS_PAGE_SIZE);
+    newsList.innerHTML = pageItems
       .map((item) => {
         const title = escapeHtml(pick(item.title, lang));
         const summary = escapeHtml(pick(item.summary, lang));
@@ -210,12 +282,21 @@
           </li>`;
       })
       .join("");
+    renderPager(newsPager, newsPage, totalPages, (next) => {
+      newsPage = next;
+      renderNews(newsFeed, { scroll: true });
+    });
+    if (opts && opts.scroll) scrollToSection("news");
   }
 
-  function renderNotes(feed) {
+  function renderNotes(feed, opts) {
     if (!notesList || !feed) return;
+    // Same as news: cache paint must wire notesFeed before gather settles.
+    notesFeed = feed;
     const lang = currentLang();
     const articles = Array.isArray(feed.articles) ? feed.articles : [];
+    const totalPages = pageCount(articles.length, NOTES_PAGE_SIZE);
+    notesPage = clampPage(notesPage, totalPages);
     if (notesMeta) {
       const day = feed.day || "";
       const n = articles.length;
@@ -234,9 +315,11 @@
           <p class="zh-hans">今日的五则短评尚未写好。</p>
           <p class="en">Today's five notes are not ready yet.</p>
         </article>`;
+      renderPager(notesPager, 1, 1, () => {});
       return;
     }
-    notesList.innerHTML = articles
+    const pageItems = slicePage(articles, notesPage, NOTES_PAGE_SIZE);
+    notesList.innerHTML = pageItems
       .map((item) => {
         const when = formatPub(item.publishedAt, lang);
         const meta = escapeHtml([when, item.source].filter(Boolean).join(" · "));
@@ -254,6 +337,11 @@
           </article>`;
       })
       .join("");
+    renderPager(notesPager, notesPage, totalPages, (next) => {
+      notesPage = next;
+      renderNotes(notesFeed, { scroll: true });
+    });
+    if (opts && opts.scroll) scrollToSection("commentary");
   }
 
   async function gather(localUrl, remotes) {
@@ -288,6 +376,7 @@
           <p class="zh-hans">无法取得新闻资料。</p>
           <p class="en">Unable to load the news feed.</p>
         </li>`;
+      renderPager(newsPager, 1, 1, () => {});
       return;
     }
     newsFeed = best;
