@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("nanotech-lang");
+        if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>基因檢測 · Nanotech Innovation</title>
+  <meta name="description" content="基因檢測原理與近期發展——公眾導讀；納米科研技術提供基因檢測服務查詢" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-entities">
+        <span class="zh-hant">納米科研技術有限公司（香港）</span>
+        <span class="zh-hans">纳米科研技术有限公司（香港）</span>
+        <span class="en">Nanotech Innovation Limited (Hong Kong)</span>
+        <span class="zh-hant">康納科研技術（廣州）有限公司</span>
+        <span class="zh-hans">康纳科研技术（广州）有限公司</span>
+        <span class="en">Nanotech Innovation (Guangzhou) Limited</span>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh-Hant" aria-pressed="true">繁</button>
+        <button type="button" data-lang="zh-Hans" aria-pressed="false">简</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="assets/logo-mark.png" alt="" width="40" height="40" />
+        <span class="logo-text">
+          <strong class="zh-hant">納米科研技術有限公司</strong>
+          <strong class="zh-hans">纳米科研技术有限公司</strong>
+          <strong class="en">Nanotech Innovation Limited</strong>
+          <small class="zh-hant">香港 · 廣州</small>
+          <small class="zh-hans">香港 · 广州</small>
+          <small class="en">Hong Kong · Guangzhou</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html"><span class="zh-hant">關於我們</span><span class="zh-hans">关于我们</span><span class="en">About</span></a>
+        <a href="founder.html"><span class="zh-hant">創辦人</span><span class="zh-hans">创办人</span><span class="en">Founder</span></a>
+        <a href="services.html" aria-current="page"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a>
+        <a href="case-study.html"><span class="zh-hant">案例</span><span class="zh-hans">案例</span><span class="en">Case study</span></a>
+        <a href="insights.html"><span class="zh-hant">洞察</span><span class="zh-hans">洞察</span><span class="en">Insights</span></a>
+        <a href="patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
+        <a class="nav-cta" href="contact.html"><span class="zh-hant">聯絡我們</span><span class="zh-hans">联系我们</span><span class="en">Contact</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <!-- Photo: Unsplash biotech-lab.jpg — see assets/media/CREDITS.md -->
+    <section class="page-hero has-photo">
+      <div class="page-hero-photo" aria-hidden="true" style="background-image:url('assets/media/biotech-lab.jpg')"></div>
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html"><span class="zh-hant">首頁</span><span class="zh-hans">首页</span><span class="en">Home</span></a> / <a href="services.html"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a> / <span class="zh-hant">基因檢測</span><span class="zh-hans">基因检测</span><span class="en">Gene testing</span></div>
+        <h1 class="zh-hant">基因檢測</h1>
+        <h1 class="zh-hans">基因检测</h1>
+        <h1 class="en">Gene testing</h1>
+        <p class="zh-hant">公眾導讀：原理、近期發展，以及如何查詢我們的檢測服務。</p>
+        <p class="zh-hans">公众导读：原理、近期发展，以及如何查询我们的检测服务。</p>
+        <p class="en">A plain-language primer — principles, recent advances, and how to enquire about our testing service.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <span class="section-label"><span class="zh-hant">原理</span><span class="zh-hans">原理</span><span class="en">Principles</span></span>
+          <h2 class="section-title zh-hant">讀取 DNA／RNA 中的資訊</h2>
+          <h2 class="section-title zh-hans">读取 DNA／RNA 中的信息</h2>
+          <h2 class="section-title en">Reading information in DNA / RNA</h2>
+          <p class="section-lead zh-hant">基因檢測分析生物樣本中的遺傳物質，找出與健康、用藥反應或特定風險相關的變異。結果需由合資格專業人員解讀，不能單憑報告自行診斷。</p>
+          <p class="section-lead zh-hans">基因检测分析生物样本中的遗传物质，找出与健康、用药反应或特定风险相关的变异。结果需由合资格专业人员解读，不能单凭报告自行诊断。</p>
+          <p class="section-lead en">Gene tests analyse genetic material in a biological sample to find variants linked to health, drug response or specific risks. Results need qualified interpretation — a report alone is not a diagnosis.</p>
+        </div>
+        <div class="reveal">
+          <p class="zh-hant" style="color:var(--ink-soft);max-width:42ch">常見樣本包括口腔拭子、靜脈血、唾液，或在特定臨床場景下的腫瘤組織與血液游離核酸。檢測範圍可窄可廣——從單一基因到全基因組。</p>
+          <p class="zh-hans" style="color:var(--ink-soft);max-width:42ch">常见样本包括口腔拭子、静脉血、唾液，或在特定临床场景下的肿瘤组织与血液游离核酸。检测范围可窄可广——从单一基因到全基因组。</p>
+          <p class="en" style="color:var(--ink-soft);max-width:42ch">Common samples include buccal swabs, venous blood and saliva; in clinical settings, tumour tissue or cell-free nucleic acids in blood. Scope ranges from a single gene to the whole genome.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label"><span class="zh-hant">四步</span><span class="zh-hans">四步</span><span class="en">Four steps</span></span>
+          <h2 class="section-title zh-hant">從樣本到報告</h2>
+          <h2 class="section-title zh-hans">从样本到报告</h2>
+          <h2 class="section-title en">From sample to report</h2>
+        </div>
+        <div class="flow-track cols-4 reveal">
+          <div class="flow-step">
+            <span class="n">01</span>
+            <h3><span class="zh-hant">採樣</span><span class="zh-hans">采样</span><span class="en">Collect</span></h3>
+            <p class="zh-hant">按用途選擇合適樣本並妥善保存運送。</p>
+            <p class="zh-hans">按用途选择合适样本并妥善保存运送。</p>
+            <p class="en">Choose the right sample type and keep it stable in transit.</p>
+          </div>
+          <div class="flow-step">
+            <span class="n">02</span>
+            <h3><span class="zh-hant">測序／檢測</span><span class="zh-hans">测序／检测</span><span class="en">Sequence / assay</span></h3>
+            <p class="zh-hant">以 PCR、基因晶片或次世代測序等方法讀取目標區段。</p>
+            <p class="zh-hans">以 PCR、基因芯片或次世代测序等方法读取目标区段。</p>
+            <p class="en">Read target regions via PCR, arrays or next-generation sequencing.</p>
+          </div>
+          <div class="flow-step">
+            <span class="n">03</span>
+            <h3><span class="zh-hant">分析</span><span class="zh-hans">分析</span><span class="en">Analyse</span></h3>
+            <p class="zh-hant">比對參考基因組，標註已知或可疑變異。</p>
+            <p class="zh-hans">比对参考基因组，标注已知或可疑变异。</p>
+            <p class="en">Align to a reference genome and annotate known or candidate variants.</p>
+          </div>
+          <div class="flow-step">
+            <span class="n">04</span>
+            <h3><span class="zh-hant">解讀與諮詢</span><span class="zh-hans">解读与咨询</span><span class="en">Interpret &amp; counsel</span></h3>
+            <p class="zh-hant">結合臨床或個人背景說明意義與限制。</p>
+            <p class="zh-hans">结合临床或个人背景说明意义与限制。</p>
+            <p class="en">Explain meaning and limits in clinical or personal context.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo: Unsplash lab-microscope.jpg — see assets/media/CREDITS.md -->
+    <section class="photo-band reveal" style="background-image:url('assets/media/lab-microscope.jpg')">
+      <div class="container">
+        <p class="zh-hant">測序與分析技術持續進步——下列為公眾可留意的近期方向，非本公司產品宣稱。</p>
+        <p class="zh-hans">测序与分析技术持续进步——下列为公众可留意的近期方向，非本公司产品宣称。</p>
+        <p class="en">Sequencing and analysis keep advancing — recent themes for the public, not product claims.</p>
+        <p class="photo-credit">Photo via Unsplash · commercial licence</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label"><span class="zh-hant">近期發展</span><span class="zh-hans">近期发展</span><span class="en">Recent advances</span></span>
+          <h2 class="section-title zh-hant">實用技術正在變得更廣、更快</h2>
+          <h2 class="section-title zh-hans">实用技术正在变得更广、更快</h2>
+          <h2 class="section-title en">Practical tools are broader and faster</h2>
+          <p class="section-lead zh-hant">產業與臨床研究中常見的方向，方便理解新聞與醫療討論——詳情因地區法規與實驗室能力而異。</p>
+          <p class="section-lead zh-hans">产业与临床研究中常见的方向，方便理解新闻与医疗讨论——详情因地区法规与实验室能力而异。</p>
+          <p class="section-lead en">Common industry and research directions that help decode news and clinic talk — details vary by regulation and lab capability.</p>
+        </div>
+        <ul class="insight-list">
+          <li class="insight-item reveal">
+            <div class="insight-meta">NGS · panels · WES / WGS</div>
+            <h3 class="zh-hant">次世代測序與基因組合</h3>
+            <h3 class="zh-hans">次世代测序与基因组合</h3>
+            <h3 class="en">NGS panels and broader exome / genome tests</h3>
+            <p class="zh-hant">一次可檢測多個基因（panel），或擴大至外顯子組（WES）、全基因組（WGS）。成本與周轉時間持續下降，但解讀複雜度也隨之上升。</p>
+            <p class="zh-hans">一次可检测多个基因（panel），或扩大至外显子组（WES）、全基因组（WGS）。成本与周转时间持续下降，但解读复杂度也随之上升。</p>
+            <p class="en">One run can cover gene panels — or expand to whole-exome (WES) or whole-genome (WGS). Cost and turnaround keep falling; interpretation gets harder as scope grows.</p>
+          </li>
+          <li class="insight-item reveal">
+            <div class="insight-meta">ctDNA · liquid biopsy</div>
+            <h3 class="zh-hant">液體活檢與游離腫瘤 DNA</h3>
+            <h3 class="zh-hans">液体活检与游离肿瘤 DNA</h3>
+            <h3 class="en">Liquid biopsy and circulating tumour DNA</h3>
+            <p class="zh-hant">從血液等體液偵測腫瘤相關核酸，用於部分腫瘤場景的輔助監測與標靶用藥參考——仍須依臨床指引，不能取代所有組織檢查。</p>
+            <p class="zh-hans">从血液等体液侦测肿瘤相关核酸，用于部分肿瘤场景的辅助监测与靶向用药参考——仍须依临床指引，不能取代所有组织检查。</p>
+            <p class="en">Detect tumour-related nucleic acids in blood and other fluids for selected oncology monitoring and therapy hints — always under clinical guidance; not a full substitute for tissue testing.</p>
+          </li>
+          <li class="insight-item reveal">
+            <div class="insight-meta">PGx · pharmacogenomics</div>
+            <h3 class="zh-hant">藥物基因體學</h3>
+            <h3 class="zh-hans">药物基因组学</h3>
+            <h3 class="en">Pharmacogenomics</h3>
+            <p class="zh-hant">部分基因變異影響藥物代謝與反應；臨床可用的 PGx 指引在增加，但仍只涵蓋有限藥物，且需醫師結合其他因素用藥。</p>
+            <p class="zh-hans">部分基因变异影响药物代谢与反应；临床可用的 PGx 指引在增加，但仍只涵盖有限药物，且需医师结合其他因素用药。</p>
+            <p class="en">Some variants affect drug metabolism and response. Clinical PGx guidance is growing, but covers a limited set of medicines and still needs clinician judgement.</p>
+          </li>
+          <li class="insight-item reveal">
+            <div class="insight-meta">Long-read · AI assist</div>
+            <h3 class="zh-hant">長讀長測序與 AI 輔助解讀</h3>
+            <h3 class="zh-hans">长读长测序与 AI 辅助解读</h3>
+            <h3 class="en">Long-read sequencing and AI-assisted review</h3>
+            <p class="zh-hant">長讀長有助解析複雜結構變異；機器學習可加速變異分類，但仍需專業覆核與品質控管。</p>
+            <p class="zh-hans">长读长有助解析复杂结构变异；机器学习可加速变异分类，但仍需专业复核与品质管控。</p>
+            <p class="en">Long reads help resolve complex structural variants; machine learning can speed classification — expert review and quality systems remain essential.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="enquire">
+      <div class="container split">
+        <div class="reveal">
+          <span class="section-label"><span class="zh-hant">服務</span><span class="zh-hans">服务</span><span class="en">Service</span></span>
+          <h2 class="section-title zh-hant">納米科研技術提供基因檢測服務查詢</h2>
+          <h2 class="section-title zh-hans">纳米科研技术提供基因检测服务查询</h2>
+          <h2 class="section-title en">Nanotech offers gene testing — enquire to learn more</h2>
+          <p class="section-lead zh-hant">歡迎個人、機構與合作夥伴就檢測類型、流程與適用場景來信查詢。我們不會宣稱未經核實的認證、保證診斷結果，或替代註冊醫師的臨床判斷。</p>
+          <p class="section-lead zh-hans">欢迎个人、机构与合作伙伴就检测类型、流程与适用场景来信查询。我们不会宣称未经核实的认证、保证诊断结果，或替代注册医师的临床判断。</p>
+          <p class="section-lead en">Individuals, organisations and partners are welcome to ask about test types, process and fit. We do not invent accreditations, guarantee diagnoses, or replace a registered clinician’s judgement.</p>
+          <p style="margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:0.75rem">
+            <a class="btn btn-primary" href="contact.html"><span class="zh-hant">填寫查詢表格</span><span class="zh-hans">填写查询表格</span><span class="en">Enquiry form</span></a>
+            <a class="btn btn-ghost" href="mailto:tyler.cheng@alumni.ust.hk?subject=%5BNanotech%5D%20Gene%20testing%20enquiry"><span class="zh-hant">電郵 tyler.cheng@alumni.ust.hk</span><span class="zh-hans">电邮 tyler.cheng@alumni.ust.hk</span><span class="en">Email tyler.cheng@alumni.ust.hk</span></a>
+          </p>
+        </div>
+        <div class="reveal">
+          <p class="zh-hant" style="color:var(--purple-200);max-width:40ch;font-size:0.95rem">本頁為公眾科普與服務導引，不構成醫療、法律或投資建議。檢測是否適合您，請先與合資格醫護人員討論。</p>
+          <p class="zh-hans" style="color:var(--purple-200);max-width:40ch;font-size:0.95rem">本页为公众科普与服务导引，不构成医疗、法律或投资建议。检测是否适合您，请先与合资格医护人员讨论。</p>
+          <p class="en" style="color:var(--purple-200);max-width:40ch;font-size:0.95rem">Educational orientation and a soft service invite — not medical, legal or investment advice. Discuss suitability with a qualified healthcare professional first.</p>
+          <p style="margin-top:1rem"><a class="ext-link" href="insights.html" style="color:var(--lilac)"><span class="zh-hant">返回生物科技洞察</span><span class="zh-hans">返回生物科技洞察</span><span class="en">Back to Biotech Insights</span></a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong class="zh-hant">納米科研技術有限公司</strong>
+          <strong class="zh-hans">纳米科研技术有限公司</strong>
+          <strong class="en">Nanotech Innovation Limited</strong>
+          <p class="zh-hant">香港納米科技與知識產權平台，連同廣州附屬公司服務大灣區研發落地。</p>
+          <p class="zh-hans">香港纳米科技与知识产权平台，连同广州附属公司服务大湾区研发落地。</p>
+          <p class="en">A Hong Kong nanotech and IP platform, with our Guangzhou affiliate supporting Greater Bay Area R&amp;D.</p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hant">導覽</span><span class="zh-hans">导览</span><span class="en">Explore</span></h4>
+          <a href="about.html"><span class="zh-hant">關於我們</span><span class="zh-hans">关于我们</span><span class="en">About</span></a>
+          <a href="founder.html"><span class="zh-hant">創辦人</span><span class="zh-hans">创办人</span><span class="en">Founder</span></a>
+          <a href="services.html"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a>
+          <a href="case-study.html"><span class="zh-hant">案例</span><span class="zh-hans">案例</span><span class="en">Case study</span></a>
+          <a href="insights.html"><span class="zh-hant">生物科技洞察</span><span class="zh-hans">生物科技洞察</span><span class="en">Biotech Insights</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></h4>
+          <a href="services.html"><span class="zh-hant">業務概覽</span><span class="zh-hans">业务概览</span><span class="en">Overview</span></a>
+          <a href="technology-transfer.html"><span class="zh-hant">技術轉移</span><span class="zh-hans">技术转移</span><span class="en">Tech transfer</span></a>
+          <a href="btrdcc.html">BTRDCC</a>
+          <a href="gene-testing.html"><span class="zh-hant">基因檢測</span><span class="zh-hans">基因检测</span><span class="en">Gene testing</span></a>
+          <a class="ext-link" href="https://tyler-future-city.apps.grok.bot" target="_blank" rel="noopener noreferrer">Tyler’s Future City</a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">Contact</span></h4>
+          <a href="mailto:tyler.cheng@alumni.ust.hk">tyler.cheng@alumni.ust.hk</a>
+          <a href="contact.html"><span class="zh-hant">聯絡表格</span><span class="zh-hans">联络表格</span><span class="en">Enquiry form</span></a>
+          <a href="https://tylercheng00.github.io/" target="_blank" rel="noopener noreferrer">tylercheng00.github.io</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span>
+        <span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span>
+        <span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
+      </div>
+      <p class="disclaimer zh-hant">本網站僅作公司介紹，不包含機密技術細節、臨床數據或已獲批醫療產品聲明。</p>
+      <p class="disclaimer zh-hans">本网站仅作公司介绍，不包含机密技术细节、临床数据或已获批医疗产品声明。</p>
+      <p class="disclaimer en">For company introduction only — no confidential technical details, clinical data, or approved medical product claims.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
