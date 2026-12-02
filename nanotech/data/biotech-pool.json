@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-02T08:32:36.750639Z",
+  "updatedAt": "2026-12-02T08:52:17.046899Z",
   "items": [
+    {
+      "id": "4901c0ae5718726a",
+      "publishedAt": "2026-12-02T08:37:31Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Argenx looks to get second drug on the market after positive muscle disease study"
+      },
+      "summary": {
+        "en": "An experimental drug from Argenx hit its mark in a study in a rare muscular disease, giving the company a path to getting its second medicine approved."
+      },
+      "url": "https://www.statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "136c8098bf146105",
       "publishedAt": "2026-12-02T00:00:00Z",
