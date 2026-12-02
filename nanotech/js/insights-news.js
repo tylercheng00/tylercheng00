@@ -12,14 +12,21 @@
   const NEWS_CACHE = "nanotech-biotech-news-v4";
   const NOTES_CACHE = "nanotech-biotech-notes-v4";
   const LANGS = ["zh-Hant", "zh-Hans", "en"];
+  /** Keep each page short enough to read without a long scroll. */
+  const NEWS_PAGE_SIZE = 6;
+  const NOTES_PAGE_SIZE = 5;
 
   const newsList = document.getElementById("news-feed");
   const newsMeta = document.getElementById("news-updated");
+  const newsPager = document.getElementById("news-pager");
   const notesList = document.getElementById("commentary-feed");
   const notesMeta = document.getElementById("notes-updated");
+  const notesPager = document.getElementById("commentary-pager");
 
   let newsFeed = null;
   let notesFeed = null;
+  let newsPage = 1;
+  let notesPage = 1;
 
   function currentLang() {
     const lang = document.documentElement.lang;
@@ -168,10 +175,73 @@
     return ta >= tb ? a : b;
   }
 
-  function renderNews(feed) {
+  function pageCount(total, size) {
+    return Math.max(1, Math.ceil(total / size));
+  }
+
+  function clampPage(page, totalPages) {
+    const n = Number(page) || 1;
+    return Math.min(Math.max(1, n), totalPages);
+  }
+
+  function slicePage(items, page, size) {
+    const start = (page - 1) * size;
+    return items.slice(start, start + size);
+  }
+
+  function renderPager(el, page, totalPages, onPick) {
+    if (!el) return;
+    if (totalPages <= 1) {
+      el.innerHTML = "";
+      el.hidden = true;
+      return;
+    }
+    el.hidden = false;
+    const buttons = [];
+    for (let i = 1; i <= totalPages; i += 1) {
+      const current = i === page;
+      buttons.push(
+        `<button type="button" class="insights-page-btn${current ? " is-current" : ""}" data-page="${i}" aria-label="Page ${i}"${current ? ' aria-current="page"' : ""}>${i}</button>`
+      );
+    }
+    el.innerHTML = `
+      <p class="insights-pager-status" aria-live="polite">
+        <span class="zh-hant">第 ${page} / ${totalPages} 頁</span>
+        <span class="zh-hans">第 ${page} / ${totalPages} 页</span>
+        <span class="en">Page ${page} of ${totalPages}</span>
+      </p>
+      <div class="insights-pager-pages" role="group">
+        ${buttons.join("")}
+      </div>
+    `;
+    el.querySelectorAll("[data-page]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = Number(btn.getAttribute("data-page"));
+        if (!Number.isFinite(next) || next === page) return;
+        onPick(next);
+      });
+    });
+  }
+
+  function scrollToSection(id) {
+    const target = document.getElementById(id);
+    if (!target) return;
+    try {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch {
+      target.scrollIntoView(true);
+    }
+  }
+
+  function renderNews(feed, opts) {
     if (!newsList || !feed) return;
+    // Keep module feed in sync on every paint (including cache) so pager
+    // clicks work before gather() finishes and assigns the live winner.
+    newsFeed = feed;
     const lang = currentLang();
     const items = Array.isArray(feed.items) ? feed.items : [];
+    const totalPages = pageCount(items.length, NEWS_PAGE_SIZE);
+    newsPage = clampPage(newsPage, totalPages);
     if (newsMeta) {
       const stamp = formatStamp(feed.updatedAt, lang);
       newsMeta.innerHTML = `
@@ -188,9 +258,11 @@
           <p class="zh-hans">暂时未能载入新闻。请稍后再试。</p>
           <p class="en">News could not be loaded. Please try again later.</p>
         </li>`;
+      renderPager(newsPager, 1, 1, () => {});
       return;
     }
-    newsList.innerHTML = items
+    const pageItems = slicePage(items, newsPage, NEWS_PAGE_SIZE);
+    newsList.innerHTML = pageItems
       .map((item) => {
         const title = escapeHtml(pick(item.title, lang));
         const summary = escapeHtml(pick(item.summary, lang));
@@ -210,6 +282,11 @@
           </li>`;
       })
       .join("");
+    renderPager(newsPager, newsPage, totalPages, (next) => {
+      newsPage = next;
+      renderNews(newsFeed, { scroll: true });
+    });
+    if (opts && opts.scroll) scrollToSection("news");
   }
 
   function notesByDay(feed) {
@@ -249,7 +326,7 @@
     const url = safeHref(item.url);
     // Hong Kong note day is the posting day; wire publishedAt is the source date.
     const metaPrimary = dayLabel
-      ? `<span class="zh-hant">短評日 ${escapeHtml(dayLabel)}</span><span class="zh-hans">短评日 ${escapeHtml(dayLabel)}</span><span class="en">Note day ${escapeHtml(dayLabel)}</span>`
+      ? `<span class="zh-hant">短評日 ${escapeHtml(dayLabel)}</span><span class="zh-hans">短評日 ${escapeHtml(dayLabel)}</span><span class="en">Note day ${escapeHtml(dayLabel)}</span>`
       : "";
     const metaWire = wireWhen
       ? `<span class="zh-hant">原文 ${escapeHtml(wireWhen)}</span><span class="zh-hans">原文 ${escapeHtml(wireWhen)}</span><span class="en">Wire ${escapeHtml(wireWhen)}</span>`
@@ -268,17 +345,21 @@
       </article>`;
   }
 
-  function renderNotes(feed) {
+  function renderNotes(feed, opts) {
     if (!notesList || !feed) return;
+    // Same as news: cache paint must wire notesFeed before gather settles.
+    notesFeed = feed;
     const groups = notesByDay(feed);
     const articles = groups.flatMap((g) => g.articles);
+    const totalPages = pageCount(articles.length, NOTES_PAGE_SIZE);
+    notesPage = clampPage(notesPage, totalPages);
     if (notesMeta) {
       const day = feed.day || "";
       const n = articles.length;
       const hist = feed.historyDays || groups.length || 1;
       notesMeta.innerHTML = `
         <span class="zh-hant">${escapeHtml(day)}（香港日期）· 每日五則；顯示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 則。卡片上的「短評日」才是當日編排；「原文」是新聞稿日期。</span>
-        <span class="zh-hans">${escapeHtml(day)}（香港日期）· 每日五则；显示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 则。卡片上的「短评日」才是当日编排；「原文」是新闻稿日期。</span>
+        <span class="zh-hans">${escapeHtml(day)}（香港日期）· 每日五则；显示近 ${escapeHtml(String(hist))} 日共 ${escapeHtml(String(n))} 则。卡片上的「短評日」才是当日编排；「原文」是新闻稿日期。</span>
         <span class="en">${escapeHtml(day)} (Hong Kong date) · five notes/day; showing ${escapeHtml(String(n))} across the last ${escapeHtml(String(hist))} days. “Note day” is the posting day; “Wire” is the source date.</span>
       `;
       notesMeta.hidden = !day;
@@ -290,11 +371,21 @@
           <p class="zh-hans">今日的五则短评尚未写好。</p>
           <p class="en">Today's five notes are not ready yet.</p>
         </article>`;
+      renderPager(notesPager, 1, 1, () => {});
       return;
     }
-    notesList.innerHTML = groups
+    const pageItems = slicePage(articles, notesPage, NOTES_PAGE_SIZE);
+    // Keep day headings inside each page so pagination and HKT labels both show.
+    const pageGroups = [];
+    for (const item of pageItems) {
+      const day = String(item.day || feed.day || "").trim();
+      const last = pageGroups[pageGroups.length - 1];
+      if (!last || last.day !== day) pageGroups.push({ day, articles: [item] });
+      else last.articles.push(item);
+    }
+    notesList.innerHTML = pageGroups
       .map((group) => {
-        const day = group.day || feed.day || "";
+        const day = group.day || "";
         const label = day ? formatPub(day, currentLang()) : "";
         const heading = day
           ? `<header class="insight-day-heading">
@@ -306,6 +397,11 @@
         return heading + group.articles.map(renderNoteCard).join("");
       })
       .join("");
+    renderPager(notesPager, notesPage, totalPages, (next) => {
+      notesPage = next;
+      renderNotes(notesFeed, { scroll: true });
+    });
+    if (opts && opts.scroll) scrollToSection("commentary");
   }
 
   async function gather(localUrl, remotes) {
@@ -340,6 +436,7 @@
           <p class="zh-hans">无法取得新闻资料。</p>
           <p class="en">Unable to load the news feed.</p>
         </li>`;
+      renderPager(newsPager, 1, 1, () => {});
       return;
     }
     newsFeed = best;
