@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>健康監測台 · 納米科研技術有限公司</title>
+  <meta name="description" content="納米科研技術有限公司健康監測台：牙科、保健、醫療、護膚、頭皮。一屏樣本數據，非醫療器材。" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #1f2937;
+      --muted: #8b939f;
+      --line: #e7ebf0;
+      --teal: #128f78;
+      --blue: #4c7fe5;
+      --gold: #e2b53a;
+      --red: #dc2626;
+      --amber: #b45309;
+      --low: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #d5dae2;
+      color: var(--ink);
+      font-family: "IBM Plex Sans", "Noto Sans TC", "WenQuanYi Micro Hei", "Droid Sans Fallback", sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    button, select { font-family: inherit; color: inherit; }
+    #shell {
+      position: absolute;
+      width: 1440px;
+      height: 900px;
+      transform-origin: top left;
+      background: #e8ebf0;
+      border-radius: 16px;
+      padding: 12px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 10px 30px rgba(28, 36, 48, 0.12);
+    }
+    .top {
+      height: 44px;
+      flex: none;
+      display: grid;
+      grid-template-columns: 250px 1fr auto;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 8px; min-width: 0; text-decoration: none; color: inherit; }
+    .brand img { width: 28px; height: 28px; flex: none; }
+    .brand-text { display: flex; flex-direction: column; min-width: 0; }
+    .co { font-size: 10px; color: var(--muted); letter-spacing: 0.01em; line-height: 1.15; white-space: nowrap; }
+    .nm { font-size: 17px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.15; white-space: nowrap; }
+    .tabs { display: flex; justify-content: center; gap: 4px; }
+    .tab {
+      border: 0;
+      background: transparent;
+      color: #4b5563;
+      font-size: 13px;
+      font-weight: 550;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .tab[aria-selected="true"] { background: #1f2937; color: #fff; }
+    .tools { display: flex; align-items: center; gap: 8px; }
+    .panel-lab { font-size: 11px; color: var(--muted); }
+    select.panel {
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+      background: #fff;
+      padding: 0 8px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .chip {
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      color: #6b7280;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 999px;
+      padding: 3px 7px;
+      font-weight: 600;
+    }
+    .when { font-size: 11px; color: #6b7280; white-space: nowrap; }
+    .iconbtn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+      background: #fff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      padding: 0;
+      color: #4b5563;
+    }
+    .iconbtn:hover, .tab:hover { filter: brightness(0.97); }
+    .tab[aria-selected="true"]:hover { filter: none; }
+    .iconbtn:focus-visible, .tab:focus-visible, select:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 1px;
+    }
+    .menu {
+      position: absolute;
+      top: 58px;
+      right: 14px;
+      width: 196px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px;
+      z-index: 4;
+    }
+    .menu[hidden] { display: none; }
+    .menu-row { display: flex; gap: 4px; margin-bottom: 6px; }
+    .menu-row button {
+      flex: 1;
+      height: 26px;
+      border-radius: 7px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .menu-row button[aria-pressed="true"] { background: #1f2937; color: #fff; border-color: #1f2937; }
+    .menu a {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 12px;
+      padding: 6px 4px 4px;
+    }
+    .main {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-rows: 1.08fr 1fr 0.96fr;
+      gap: 10px;
+    }
+    .r1, .r2, .r3 { min-height: 0; display: grid; gap: 10px; }
+    .r1 { grid-template-columns: 400px 1fr 300px; }
+    .r2 { grid-template-columns: 1.22fr 0.78fr; }
+    .r3 { grid-template-columns: 1.16fr 0.74fr 1.08fr; }
+    .card, .kpis {
+      background: #fff;
+      border-radius: 10px;
+      min-width: 0;
+      min-height: 0;
+    }
+    .card { display: flex; flex-direction: column; padding: 8px 12px 8px; overflow: hidden; }
+    .kpis {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(4, 1fr);
+      overflow: hidden;
+    }
+    .kpi {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      column-gap: 8px;
+      align-content: center;
+      padding: 0 12px;
+      min-width: 0;
+    }
+    .kpi:nth-child(odd) { border-right: 1px solid #f0f2f5; }
+    .kpi:nth-child(-n + 6) { border-bottom: 1px solid #f0f2f5; }
+    .kpi-ic { grid-row: span 2; color: #8b939f; display: grid; place-items: center; }
+    .kpi-ic svg { width: 16px; height: 16px; }
+    .kpi-val { font-size: 18px; font-weight: 640; letter-spacing: -0.03em; line-height: 1.1; }
+    .kpi-val .unit { font-size: 11px; font-weight: 500; color: #6b7280; margin-left: 3px; letter-spacing: 0; }
+    .kpi-lab {
+      font-size: 11px;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; margin-left: 4px; vertical-align: 1px; }
+    .dot.watch { background: var(--gold); }
+    .dot.bad { background: #e3534a; }
+    .dot.low { background: var(--blue); }
+    .g-head { text-align: center; flex: none; }
+    .g-metric { font-size: 13px; font-weight: 640; }
+    .g-status { font-size: 12px; font-weight: 650; letter-spacing: 0.16em; margin-top: 1px; }
+    .g-names {
+      display: flex;
+      justify-content: space-around;
+      font-size: 11px;
+      color: #6b7280;
+      margin-top: 2px;
+      flex: none;
+    }
+    .pair-gauges, .big-gauge { flex: 1; min-height: 0; }
+    .pair-gauges { display: grid; grid-template-columns: 1fr 1fr; }
+    .pair-gauges svg, .big-gauge svg { width: 100%; height: 100%; display: block; }
+    .g-foot {
+      flex: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid #f0f2f5;
+      padding-top: 6px;
+      text-align: center;
+    }
+    .g-foot b { display: block; font-size: 14px; font-weight: 650; letter-spacing: -0.02em; }
+    .g-foot span { font-size: 10px; color: var(--muted); }
+    .card-h { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex: none; }
+    .card-title { font-size: 13px; font-weight: 650; letter-spacing: -0.01em; }
+    .card-sub { font-size: 11px; color: var(--muted); margin-top: 1px; }
+    .legend { display: flex; gap: 10px; align-items: center; font-size: 11px; color: #4b5563; flex-wrap: wrap; justify-content: flex-end; }
+    .legend i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; vertical-align: 0; }
+    .legend .ln { width: 14px; height: 0; border-top: 2px solid var(--gold); border-radius: 0; background: transparent; display: inline-block; margin-right: 4px; vertical-align: 3px; }
+    .plot-wrap { flex: 1; min-height: 0; }
+    .plot-wrap svg { width: 100%; height: 100%; display: block; }
+    .spark-grid {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 2px 10px;
+    }
+    .spark { min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+    .spark .top { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; }
+    .spark .lab { font-size: 10px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .spark .val { font-size: 13px; font-weight: 650; letter-spacing: -0.02em; white-space: nowrap; }
+    .spark .d { font-size: 10px; margin-left: 4px; font-weight: 600; }
+    .spark .d.up { color: #15803d; }
+    .spark .d.down { color: var(--red); }
+    .spark .d.flat { color: var(--muted); }
+    .spark svg { width: 100%; height: 32px; flex: none; display: block; }
+    .donut-body { flex: 1; min-height: 0; display: grid; grid-template-columns: 124px 1fr; align-items: center; gap: 6px; }
+    .donut-body svg { width: 124px; height: 124px; }
+    .d-leg { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    .d-leg div { display: flex; justify-content: space-between; gap: 6px; font-size: 11px; color: #374151; }
+    .d-leg i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 5px; }
+    .d-leg b { font-weight: 650; }
+    .grow { flex: 1; min-height: 0; }
+    table { width: 100%; height: 100%; border-collapse: collapse; }
+    th, td { padding: 0 5px; text-align: left; }
+    th { font-size: 10px; font-weight: 550; color: var(--muted); }
+    td { font-size: 11.5px; border-top: 1px solid #f2f4f7; }
+    th.num, td.num { text-align: right; }
+    td.bad { color: var(--red); font-weight: 700; }
+    td.watch { color: var(--amber); font-weight: 700; }
+    td.low { color: var(--low); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div id="shell">
+    <header class="top">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-mark.png" alt="" width="28" height="28" />
+        <span class="brand-text">
+          <span class="co" id="co"></span>
+          <span class="nm" id="title"></span>
+        </span>
+      </a>
+      <nav class="tabs" id="tabs" aria-label="Boards"></nav>
+      <div class="tools">
+        <span class="panel-lab" id="panelLab"></span>
+        <select class="panel" id="panel" aria-label="Panel"></select>
+        <span class="chip" id="chip"></span>
+        <span class="when" id="when"></span>
+        <button class="iconbtn" id="refresh" type="button" aria-label="Refresh"></button>
+        <button class="iconbtn" id="more" type="button" aria-label="More" aria-expanded="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="main">
+      <div class="r1">
+        <div class="kpis" id="kpis"></div>
+        <section class="card" id="pair"></section>
+        <section class="card" id="big"></section>
+      </div>
+      <div class="r2">
+        <section class="card chart" id="line"></section>
+        <section class="card chart" id="bar"></section>
+      </div>
+      <div class="r3">
+        <section class="card" id="sparks"></section>
+        <section class="card" id="donut"></section>
+        <section class="card table-card" id="table"></section>
+      </div>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <div class="menu-row" id="langs">
+        <button type="button" data-lang="zh-Hant">繁</button>
+        <button type="button" data-lang="zh-Hans">简</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="index.html" id="homeLink"></a>
+    </div>
+  </div>
+  <script>
+    const RED = "#e3534a";
+    const AMBER = "#f0c14a";
+    const GREEN = "#3cbf73";
+    const TEAL = "#128f78";
+    const BLUE = "#4c7fe5";
+    const BLUE2 = "#9bb8ef";
+    const GOLD = "#e2b53a";
+    const SLATE = "#8b95a7";
+    const PAL = [TEAL, BLUE, GOLD, SLATE, "#d07a6a"];
+
+    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际發現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳";
+    const HMAP = {};
+    for (let i = 0; i < PAIR.length - 1; i += 2) HMAP[PAIR[i]] = PAIR[i + 1];
+
+    const BOARDS = ["dental", "wellness", "medical", "skin", "scalp"];
+    const ST = {
+      ok: { tc: "正常", en: "NORMAL", c: "#9ca3af" },
+      watch: { tc: "注意", en: "WATCH", c: "#b45309" },
+      bad: { tc: "偏高", en: "HIGH", c: "#dc2626" },
+      low: { tc: "偏低", en: "LOW", c: "#1d4ed8" },
+    };
+
+    let lang = "zh-Hant";
+    try {
+      const saved = localStorage.getItem("nanotech-lang");
+      if (saved === "en" || saved === "zh-Hans" || saved === "zh-Hant") lang = saved;
+    } catch (e) { /* ignore */ }
+
+    const state = {
+      board: "dental",
+      panel: { dental: 0, wellness: 0, medical: 0, skin: 0, scalp: 0 },
+    };
+
+    function hans(s) {
+      return [...s].map((ch) => HMAP[ch] || ch).join("");
+    }
+    function t(s) {
+      if (s == null) return "";
+      if (typeof s === "string") return lang === "zh-Hans" ? hans(s) : s;
+      if (lang === "en") return s.en || s.tc;
+      return lang === "zh-Hans" ? hans(s.tc) : s.tc;
+    }
+    function L(tc, en) { return { tc, en }; }
+
+    function mulberry32(a) {
+      return function () {
+        a |= 0;
+        a = (a + 0x6d2b79f5) | 0;
+        let x = Math.imul(a ^ (a >>> 15), 1 | a);
+        x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x;
+        return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+    function wave(seed, n, end, amp, bias, digits, lo, hi) {
+      const rnd = mulberry32(seed);
+      const start = end - bias * amp;
+      const f = 10 ** digits;
+      const out = [];
+      for (let i = 0; i < n; i++) {
+        const u = n === 1 ? 1 : i / (n - 1);
+        const trend = start + (end - start) * u;
+        const noise = (rnd() - 0.5) * amp * 0.45;
+        const wobble = Math.sin(i * 1.15 + (seed % 7)) * amp * 0.18;
+        let v = trend + noise + wobble;
+        if (lo != null) v = Math.max(lo, v);
+        if (hi != null) v = Math.min(hi, v);
+        out.push(Math.round(v * f) / f);
+      }
+      let last = end;
+      if (lo != null) last = Math.max(lo, last);
+      if (hi != null) last = Math.min(hi, last);
+      out[n - 1] = Math.round(last * f) / f;
+      return out;
+    }
+    function fmt(n, dp, group) {
+      if (group) return Math.round(n).toLocaleString("en-US");
+      if (dp == null) return String(n);
+      return Number(n).toFixed(dp);
+    }
+
+    const LINE_X = ["11/18","11/19","11/20","11/21","11/22","11/23","11/24","11/25","11/26","11/27","11/28","11/29","11/30","12/01","12/02"];
+    const BAR_X = ["11/26","11/27","11/28","11/29","11/30","12/01","12/02"];
+
+    function z(from, to, color) { return { from, to, color }; }
+
+    const DATA = {
+      dental: {
+        title: L("牙科監測台", "Dental Monitor"),
+        kpis: [
+          { icon: "tooth", label: L("菌斑指數", "Plaque PI"), unit: "", dp: 1 },
+          { icon: "heart", label: L("牙齦指數", "Gingival GI"), unit: "", dp: 1 },
+          { icon: "drop", label: L("探診出血", "BOP"), unit: "%", dp: 0 },
+          { icon: "grid", label: L("≥4 mm 位點", "Sites ≥4 mm"), unit: "", dp: 0 },
+          { icon: "flask", label: L("唾液酸鹼", "Saliva pH"), unit: "", dp: 1 },
+          { icon: "wind", label: L("唾液流速", "Flow"), unit: "mL/min", dp: 2 },
+          { icon: "alert", label: L("揮發硫化物", "VSC"), unit: "ppb", dp: 0 },
+          { icon: "pulse", label: L("敏感評分", "Sensitivity"), unit: "", dp: 1 },
+        ],
+        pair: {
+          title: L("平均牙周", "Mean perio"),
+          left: L("探診深度", "PPD"),
+          right: L("附著喪失", "CAL"),
+          unit: "mm",
+          lMin: 0, lMax: 8, lDp: 1, lTicks: [0, 2, 4, 6, 8],
+          lZones: [z(0, 3, GREEN), z(3, 5, AMBER), z(5, 8, RED)],
+          rMin: 0, rMax: 8, rDp: 1, rTicks: [0, 2, 4, 6, 8],
+          rZones: [z(0, 2, GREEN), z(2, 4, AMBER), z(4, 8, RED)],
+        },
+        big: {
+          title: L("口腔指數", "Oral index"),
+          unit: "",
+          min: 0, max: 100, dp: 0, ticks: [0, 25, 50, 75, 100],
+          zones: [z(0, 40, RED), z(40, 70, AMBER), z(70, 100, GREEN)],
+          foot: [L("出血位點", "Bleed sites"), L("鬆動牙", "Mobile"), L("菌斑牙", "Plaque teeth")],
+          fdp: [0, 0, 0],
+        },
+        line: {
+          title: L("菌斑與牙齦 · 15日", "Plaque & gingival · 15d"),
+          yMin: 0, yMax: 3, yDp: 0,
+          series: [
+            { name: L("菌斑 PI", "Plaque"), color: BLUE, amp: 0.55, bias: 0.7, lo: 0.2, hi: 3, dp: 1, seed: 11 },
+            { name: L("牙齦 GI", "Gingival"), color: BLUE2, amp: 0.4, bias: 0.65, lo: 0, hi: 3, dp: 1, seed: 12 },
+          ],
+        },
+        bar: {
+          title: L("刷牙時長 · 7日", "Brushing · 7d"),
+          name: L("刷牙", "Brushed"),
+          targetName: L("目標 2 分", "Target 2 min"),
+          target: 2,
+          dp: 1,
+        },
+        sparks: {
+          title: L("14日口腔", "Oral · 14d"),
+          items: [
+            { label: L("菌斑", "PI"), dp: 1, amp: 0.5, bias: 0.6, good: "down", lo: 0, hi: 3, seed: 21 },
+            { label: L("牙齦", "GI"), dp: 1, amp: 0.35, bias: 0.5, good: "down", lo: 0, hi: 3, seed: 22 },
+            { label: L("出血", "BOP"), unit: "%", dp: 0, amp: 8, bias: 0.4, good: "down", lo: 0, hi: 80, seed: 23 },
+            { label: L("酸鹼", "pH"), dp: 1, amp: 0.35, bias: 0, good: "flat", lo: 5.5, hi: 7.6, seed: 24 },
+            { label: L("流速", "Flow"), dp: 2, amp: 0.12, bias: 0.3, good: "up", lo: 0.05, hi: 1, seed: 25 },
+            { label: L("硫化物", "VSC"), dp: 0, amp: 30, bias: 0.4, good: "down", lo: 10, hi: 400, seed: 26 },
+          ],
+        },
+        donut: {
+          title: L("出血位點", "Bleeding sites"),
+          unit: L("位", "sites"),
+          mode: "sum",
+          dp: 0,
+          slices: [L("上後牙", "Upper post."), L("前牙", "Anterior"), L("下後牙", "Lower post."), L("舌側", "Lingual")],
+          colors: PAL,
+        },
+        table: {
+          title: L("六分區", "Sextants"),
+          cols: [L("分區", "Zone"), "PPD", "CAL", "BOP%", "PI"],
+          nums: [0, 1, 1, 1, 1],
+        },
+        subjects: [
+          {
+            id: "D-0142",
+            kpis: [1.4, 0.8, 18, 6, 6.8, 0.42, 86, 1.6],
+            flags: ["", "", "watch", "watch", "", "", "", ""],
+            left: 2.4, right: 1.1, pairStatus: "ok", big: 78, bigStatus: "ok",
+            foot: [11, 0, 9],
+            lineEnd: [1.4, 0.8],
+            bars: [1.6, 2.1, 1.8, 2.0, 2.4, 1.9, 2.2],
+            sparkEnd: [1.4, 0.8, 18, 6.8, 0.42, 86],
+            donut: [6, 2, 7, 3],
+            table: [
+              ["右上", "2.8", "1.2", { v: "22", f: "watch" }, "1.6"],
+              ["上前", "2.0", "0.5", "8", "1.0"],
+              ["左上", "2.6", "1.1", "16", "1.4"],
+              ["左下", "2.4", "1.0", "14", "1.3"],
+              ["下前", "1.8", "0.4", "6", "0.8"],
+              ["右下", { v: "3.1", f: "watch" }, "1.6", { v: "28", f: "watch" }, "1.8"],
+            ],
+          },
+          {
+            id: "D-0288",
+            kpis: [2.6, 1.9, 46, 22, 6.3, 0.28, 210, 4.2],
+            flags: ["bad", "watch", "bad", "bad", "", "low", "bad", "bad"],
+            left: 4.8, right: 3.6, pairStatus: "bad", big: 41, bigStatus: "bad",
+            foot: [28, 3, 18],
+            lineEnd: [2.6, 1.9], lineBias: [-0.45, -0.4],
+            bars: [0.8, 1.1, 0.6, 1.4, 0.9, 1.2, 0.7],
+            sparkEnd: [2.6, 1.9, 46, 6.3, 0.28, 210],
+            donut: [14, 8, 16, 9],
+            table: [
+              ["右上", { v: "5.4", f: "bad" }, { v: "3.8", f: "bad" }, { v: "62", f: "bad" }, { v: "2.8", f: "bad" }],
+              ["上前", { v: "3.2", f: "watch" }, "1.6", { v: "28", f: "watch" }, "1.8"],
+              ["左上", { v: "4.8", f: "watch" }, { v: "3.2", f: "bad" }, { v: "54", f: "bad" }, { v: "2.6", f: "bad" }],
+              ["左下", { v: "5.1", f: "bad" }, { v: "3.6", f: "bad" }, { v: "58", f: "bad" }, { v: "2.7", f: "bad" }],
+              ["下前", { v: "3.4", f: "watch" }, "1.8", { v: "32", f: "watch" }, { v: "2.0", f: "watch" }],
+              ["右下", { v: "5.6", f: "bad" }, { v: "4.0", f: "bad" }, { v: "66", f: "bad" }, { v: "2.9", f: "bad" }],
+            ],
+          },
+          {
+            id: "D-0061",
+            kpis: [0.6, 0.3, 6, 0, 7.0, 0.55, 42, 0.4],
+            flags: ["", "", "", "", "", "", "", ""],
+            left: 1.8, right: 0.4, pairStatus: "ok", big: 91, bigStatus: "ok",
+            foot: [3, 0, 4],
+            lineEnd: [0.6, 0.3],
+            bars: [2.0, 2.2, 2.1, 2.3, 2.0, 2.4, 2.2],
+            sparkEnd: [0.6, 0.3, 6, 7.0, 0.55, 42],
+            donut: [1, 0, 2, 0],
+            table: [
+              ["右上", "2.1", "0.5", "8", "0.7"],
+              ["上前", "1.4", "0.2", "2", "0.4"],
+              ["左上", "1.9", "0.4", "6", "0.6"],
+              ["左下", "1.8", "0.3", "4", "0.5"],
+              ["下前", "1.2", "0.2", "0", "0.3"],
+              ["右下", "2.2", "0.6", "10", "0.8"],
+            ],
+          },
+        ],
+      },
+      wellness: {
+        title: L("保健監測台", "Wellness Monitor"),
+        kpis: [
+          { icon: "heart", label: L("靜息心率", "Rest HR"), unit: "bpm", dp: 0 },
+          { icon: "pulse", label: L("心率變異", "HRV"), unit: "ms", dp: 0 },
+          { icon: "moon", label: L("睡眠", "Sleep"), unit: "h", dp: 1 },
+          { icon: "moon", label: L("深睡", "Deep"), unit: "h", dp: 1 },
+          { icon: "steps", label: L("步數", "Steps"), unit: "", dp: 0, group: true },
+          { icon: "flame", label: L("活動熱量", "Active"), unit: "kcal", dp: 0 },
+          { icon: "scale", label: L("體重", "Weight"), unit: "kg", dp: 1 },
+          { icon: "layers", label: L("體脂", "Body fat"), unit: "%", dp: 1 },
+        ],
+        pair: {
+          title: L("自主神經", "Autonomic"),
+          left: L("靜息心率", "Rest HR"),
+          right: L("心率變異", "HRV"),
+          unit: "bpm · ms",
+          lMin: 40, lMax: 120, lDp: 0, lTicks: [40, 60, 80, 100, 120],
+          lZones: [z(40, 50, RED), z(50, 58, AMBER), z(58, 85, GREEN), z(85, 100, AMBER), z(100, 120, RED)],
+          rMin: 10, rMax: 90, rDp: 0, rTicks: [10, 30, 50, 70, 90],
+          rZones: [z(10, 25, RED), z(25, 40, AMBER), z(40, 90, GREEN)],
+          lUnit: "bpm", rUnit: "ms",
+        },
+        big: {
+          title: L("準備度", "Readiness"),
+          unit: "",
+          min: 0, max: 100, dp: 0, ticks: [0, 25, 50, 75, 100],
+          zones: [z(0, 40, RED), z(40, 70, AMBER), z(70, 100, GREEN)],
+          foot: [L("負荷", "Strain"), L("恢復", "Recovery"), L("睡眠債 h", "Debt h")],
+          fdp: [0, 0, 1],
+        },
+        line: {
+          title: L("睡眠與深睡 · 15日", "Sleep & deep · 15d"),
+          yMin: 0, yMax: 10, yDp: 0,
+          series: [
+            { name: L("睡眠 h", "Sleep h"), color: BLUE, amp: 1.1, bias: 0.15, lo: 3, hi: 10, dp: 1, seed: 31 },
+            { name: L("深睡 h", "Deep h"), color: TEAL, amp: 0.55, bias: 0.2, lo: 0.2, hi: 3, dp: 1, seed: 32, axis: 2 },
+          ],
+        },
+        bar: {
+          title: L("步數 · 7日", "Steps · 7d"),
+          name: L("步數", "Steps"),
+          targetName: L("目標 10,000", "Target 10,000"),
+          target: 10000,
+          dp: 0,
+          k: true,
+        },
+        sparks: {
+          title: L("14日體徵", "Vitals · 14d"),
+          items: [
+            { label: L("心率", "HR"), dp: 0, amp: 6, bias: 0, good: "flat", lo: 40, hi: 110, seed: 41 },
+            { label: L("HRV", "HRV"), dp: 0, amp: 10, bias: 0.35, good: "up", lo: 8, hi: 90, seed: 42 },
+            { label: L("睡眠", "Sleep"), dp: 1, amp: 1, bias: 0.1, good: "up", lo: 3, hi: 10, seed: 43 },
+            { label: L("深睡", "Deep"), dp: 1, amp: 0.4, bias: 0.2, good: "up", lo: 0.2, hi: 3, seed: 44 },
+            { label: L("步數", "Steps"), dp: 0, amp: 1800, bias: 0.35, good: "up", lo: 800, hi: 20000, seed: 45 },
+            { label: L("壓力", "Strain"), dp: 0, amp: 12, bias: -0.2, good: "down", lo: 5, hi: 90, seed: 46 },
+          ],
+        },
+        donut: {
+          title: L("昨夜睡眠", "Last night"),
+          unit: "h",
+          mode: "sum",
+          dp: 1,
+          slices: [L("深睡", "Deep"), L("淺睡", "Light"), L("REM", "REM"), L("清醒", "Awake")],
+          colors: [TEAL, "#9bb6e4", BLUE, GOLD],
+        },
+        table: {
+          title: L("7日晨間", "Mornings · 7d"),
+          cols: [L("日期", "Date"), L("睡眠", "Sleep"), L("深睡", "Deep"), "HRV", L("壓力", "Strain"), L("體重", "kg")],
+          nums: [0, 1, 1, 1, 1, 1],
+        },
+        subjects: [
+          {
+            id: "H-2208",
+            kpis: [62, 48, 7.2, 1.5, 10482, 486, 64.2, 18.6],
+            flags: ["", "", "", "", "", "", "", ""],
+            left: 62, right: 48, pairStatus: "ok", big: 78, bigStatus: "ok",
+            foot: [32, 81, 0.4],
+            lineEnd: [7.2, 1.5],
+            bars: [8356, 10210, 9804, 11012, 12140, 12515, 10482],
+            sparkEnd: [62, 48, 7.2, 1.5, 10482, 32],
+            donut: [1.5, 3.8, 1.6, 0.3],
+            table: [
+              ["11/26", "6.8", "1.2", "44", "38", "64.6"],
+              ["11/27", "7.4", "1.6", "51", "28", "64.5"],
+              ["11/28", { v: "6.4", f: "watch" }, "1.1", "40", "42", "64.4"],
+              ["11/29", "7.8", "1.8", "56", "22", "64.4"],
+              ["11/30", "7.1", "1.4", "47", "31", "64.3"],
+              ["12/01", "6.9", "1.3", "45", "35", "64.3"],
+              ["12/02", "7.2", "1.5", "48", "32", "64.2"],
+            ],
+          },
+          {
+            id: "H-1840",
+            kpis: [78, 22, 5.1, 0.6, 4210, 210, 71.4, 27.2],
+            flags: ["", "bad", "bad", "bad", "watch", "", "", "watch"],
+            left: 78, right: 22, pairStatus: "bad", big: 46, bigStatus: "bad",
+            foot: [71, 40, 2.1],
+            lineEnd: [5.1, 0.6], lineBias: [-0.5, -0.6],
+            bars: [2104, 3400, 1800, 4200, 2600, 5100, 4210],
+            sparkEnd: [78, 22, 5.1, 0.6, 4210, 71],
+            donut: [0.6, 3.2, 0.8, 0.5],
+            table: [
+              ["11/26", { v: "5.4", f: "bad" }, { v: "0.7", f: "bad" }, { v: "24", f: "bad" }, { v: "64", f: "bad" }, "71.8"],
+              ["11/27", { v: "4.8", f: "bad" }, { v: "0.5", f: "bad" }, { v: "19", f: "bad" }, { v: "70", f: "bad" }, "71.7"],
+              ["11/28", { v: "6.1", f: "watch" }, { v: "0.9", f: "watch" }, { v: "28", f: "watch" }, { v: "55", f: "bad" }, "71.6"],
+              ["11/29", { v: "5.2", f: "bad" }, { v: "0.6", f: "bad" }, { v: "21", f: "bad" }, { v: "68", f: "bad" }, "71.6"],
+              ["11/30", { v: "4.6", f: "bad" }, { v: "0.4", f: "bad" }, { v: "18", f: "bad" }, { v: "74", f: "bad" }, "71.5"],
+              ["12/01", { v: "5.6", f: "bad" }, { v: "0.7", f: "bad" }, { v: "23", f: "bad" }, { v: "66", f: "bad" }, "71.5"],
+              ["12/02", { v: "5.1", f: "bad" }, { v: "0.6", f: "bad" }, { v: "22", f: "bad" }, { v: "71", f: "bad" }, "71.4"],
+            ],
+          },
+          {
+            id: "H-0917",
+            kpis: [51, 72, 8.1, 1.9, 15220, 890, 68.0, 12.4],
+            flags: ["low", "", "", "", "", "", "", ""],
+            left: 51, right: 72, pairStatus: "ok", big: 88, bigStatus: "ok",
+            foot: [28, 90, 0],
+            lineEnd: [8.1, 1.9],
+            bars: [14220, 13800, 16110, 15440, 14890, 17020, 15220],
+            sparkEnd: [51, 72, 8.1, 1.9, 15220, 28],
+            donut: [1.9, 4.0, 1.8, 0.4],
+            table: [
+              ["11/26", "7.9", "1.8", "68", "24", "68.2"],
+              ["11/27", "8.2", "2.0", "74", "18", "68.2"],
+              ["11/28", "7.6", "1.7", "66", "30", "68.1"],
+              ["11/29", "8.4", "2.1", "77", "16", "68.1"],
+              ["11/30", "8.0", "1.8", "70", "22", "68.0"],
+              ["12/01", "7.8", "1.7", "69", "26", "68.0"],
+              ["12/02", "8.1", "1.9", "72", "20", "68.0"],
+            ],
+          },
+        ],
+      },
+      medical: {
+        title: L("醫療監測台", "Medical Monitor"),
+        kpis: [
+          { icon: "thermo", label: L("體溫", "Temp"), unit: "°C", dp: 1 },
+          { icon: "flask", label: L("總膽固醇", "Cholesterol"), unit: "mmol/L", dp: 2 },
+          { icon: "heart", label: L("心率", "Heart rate"), unit: "bpm", dp: 0 },
+          { icon: "wind", label: L("呼吸", "Resp."), unit: "/min", dp: 0 },
+          { icon: "drop", label: L("空腹血糖", "Glucose"), unit: "mmol/L", dp: 1 },
+          { icon: "alert", label: L("再入院風險", "Readmit"), unit: "%", dp: 1 },
+          { icon: "pulse", label: L("血氧", "SpO2"), unit: "%", dp: 1 },
+          { icon: "scale", label: L("體重指數", "BMI"), unit: "", dp: 1 },
+        ],
+        pair: {
+          title: L("平均血壓", "Blood pressure"),
+          left: L("收縮壓", "Systolic"),
+          right: L("舒張壓", "Diastolic"),
+          unit: "mmHg",
+          lMin: 70, lMax: 190, lDp: 0, lTicks: [70, 100, 130, 160, 190],
+          lZones: [z(70, 90, RED), z(90, 100, AMBER), z(100, 130, GREEN), z(130, 150, AMBER), z(150, 190, RED)],
+          rMin: 40, rMax: 120, rDp: 0, rTicks: [40, 60, 80, 100, 120],
+          rZones: [z(40, 60, AMBER), z(60, 85, GREEN), z(85, 95, AMBER), z(95, 120, RED)],
+        },
+        big: {
+          title: L("脈搏", "Pulse"),
+          unit: "bpm",
+          min: 40, max: 160, dp: 0, ticks: [40, 70, 100, 130, 160],
+          zones: [z(40, 50, RED), z(50, 60, AMBER), z(60, 100, GREEN), z(100, 120, AMBER), z(120, 160, RED)],
+          foot: [L("脈壓", "Pulse P."), L("平均動脈壓", "MAP"), L("休克指數", "Shock idx")],
+          fdp: [0, 0, 2],
+        },
+        line: {
+          title: L("血壓 · 15日", "Blood pressure · 15d"),
+          yMin: 50, yMax: 180, yDp: 0,
+          series: [
+            { name: L("收縮壓", "Systolic"), color: BLUE, amp: 10, bias: 0.1, lo: 80, hi: 180, dp: 0, seed: 51 },
+            { name: L("舒張壓", "Diastolic"), color: TEAL, amp: 6, bias: 0.05, lo: 50, hi: 120, dp: 0, seed: 52 },
+          ],
+        },
+        bar: {
+          title: L("空腹血糖 · 7日", "Fasting glucose · 7d"),
+          name: L("血糖", "Glucose"),
+          targetName: L("目標 5.6", "Target 5.6"),
+          target: 5.6,
+          dp: 1,
+        },
+        sparks: {
+          title: L("14日生命徵象", "Vitals · 14d"),
+          items: [
+            { label: L("體溫", "Temp"), dp: 1, amp: 0.3, bias: 0, good: "flat", lo: 35.5, hi: 39, seed: 61 },
+            { label: L("血氧", "SpO2"), dp: 1, amp: 1.2, bias: 0.2, good: "up", lo: 88, hi: 100, seed: 62 },
+            { label: L("心率", "HR"), dp: 0, amp: 6, bias: 0, good: "flat", lo: 45, hi: 130, seed: 63 },
+            { label: L("呼吸", "Resp."), dp: 0, amp: 2, bias: 0, good: "flat", lo: 10, hi: 28, seed: 64 },
+            { label: L("血糖", "Glucose"), dp: 1, amp: 0.6, bias: -0.1, good: "down", lo: 3.5, hi: 12, seed: 65 },
+            { label: L("體重", "Weight"), dp: 1, amp: 0.4, bias: 0, good: "flat", lo: 45, hi: 120, seed: 66 },
+          ],
+        },
+        donut: {
+          title: L("白血球分類", "WBC diff."),
+          unit: "×10⁹/L",
+          mode: "value",
+          dp: 0,
+          slices: [L("嗜中性", "Neut"), L("淋巴", "Lymph"), L("單核", "Mono"), L("嗜酸", "Eos"), L("嗜鹼", "Baso")],
+          colors: PAL,
+        },
+        table: {
+          title: L("近期化驗", "Recent labs"),
+          cols: [L("項目", "Item"), L("結果", "Result"), L("單位", "Unit"), L("參考", "Ref"), L("標記", "Flag")],
+          nums: [0, 1, 0, 0, 0],
+        },
+        subjects: [
+          {
+            id: "M-0881",
+            kpis: [36.6, 4.92, 78, 15, 5.2, 6.4, 98.2, 22.4],
+            flags: ["", "", "", "", "", "", "", ""],
+            left: 118, right: 78, pairStatus: "ok", big: 78, bigStatus: "ok",
+            foot: [40, 91, 0.66],
+            lineEnd: [118, 78],
+            bars: [5.1, 5.4, 4.9, 5.6, 5.2, 5.0, 5.2],
+            sparkEnd: [36.6, 98.2, 78, 15, 5.2, 64.8],
+            donut: [61, 29, 6, 3, 1],
+            center: "6.4",
+            table: [
+              ["HbA1c", "5.4", "%", "<5.7", "正常"],
+              ["LDL-C", "2.4", "mmol/L", "<3.4", "正常"],
+              ["HDL-C", "1.6", "mmol/L", ">1.0", "正常"],
+              ["TG", "1.1", "mmol/L", "<1.7", "正常"],
+              ["eGFR", "98", "mL/min", ">90", "正常"],
+              ["ALT", "21", "U/L", "<40", "正常"],
+              ["hs-CRP", "0.8", "mg/L", "<3", "正常"],
+              ["TSH", "1.8", "mIU/L", "0.4–4.0", "正常"],
+            ],
+          },
+          {
+            id: "M-1144",
+            kpis: [37.4, 6.40, 92, 18, 7.8, 18.6, 94.2, 29.1],
+            flags: ["watch", "bad", "watch", "", "bad", "bad", "watch", "watch"],
+            left: 152, right: 94, pairStatus: "bad", big: 92, bigStatus: "ok",
+            foot: [58, 113, 0.61],
+            lineEnd: [152, 94], lineBias: [-0.7, -0.55],
+            bars: [7.4, 8.1, 6.9, 9.2, 7.8, 8.4, 7.6],
+            sparkEnd: [37.4, 94.2, 92, 18, 7.8, 82.4],
+            donut: [74, 18, 5, 2, 1],
+            center: "11.2",
+            table: [
+              ["HbA1c", { v: "6.8", f: "bad" }, "%", "<5.7", { v: "偏高", f: "bad" }],
+              ["LDL-C", { v: "4.2", f: "bad" }, "mmol/L", "<3.4", { v: "偏高", f: "bad" }],
+              ["HDL-C", { v: "0.9", f: "low" }, "mmol/L", ">1.0", { v: "偏低", f: "low" }],
+              ["TG", { v: "2.6", f: "bad" }, "mmol/L", "<1.7", { v: "偏高", f: "bad" }],
+              ["eGFR", { v: "74", f: "watch" }, "mL/min", ">90", { v: "偏低", f: "watch" }],
+              ["ALT", { v: "58", f: "bad" }, "U/L", "<40", { v: "偏高", f: "bad" }],
+              ["hs-CRP", { v: "4.6", f: "bad" }, "mg/L", "<3", { v: "偏高", f: "bad" }],
+              ["TSH", "2.4", "mIU/L", "0.4–4.0", "正常"],
+            ],
+          },
+          {
+            id: "M-0520",
+            kpis: [36.4, 4.10, 54, 14, 4.6, 3.2, 99.0, 20.8],
+            flags: ["", "", "low", "", "", "", "", ""],
+            left: 104, right: 64, pairStatus: "ok", big: 54, bigStatus: "low",
+            foot: [40, 77, 0.52],
+            lineEnd: [104, 64],
+            bars: [4.4, 4.6, 4.2, 4.8, 4.5, 4.3, 4.6],
+            sparkEnd: [36.4, 99.0, 54, 14, 4.6, 58.2],
+            donut: [55, 34, 7, 3, 1],
+            center: "5.1",
+            table: [
+              ["HbA1c", "5.1", "%", "<5.7", "正常"],
+              ["LDL-C", "1.8", "mmol/L", "<3.4", "正常"],
+              ["HDL-C", "1.9", "mmol/L", ">1.0", "正常"],
+              ["TG", "0.7", "mmol/L", "<1.7", "正常"],
+              ["eGFR", "108", "mL/min", ">90", "正常"],
+              ["ALT", "16", "U/L", "<40", "正常"],
+              ["hs-CRP", "0.3", "mg/L", "<3", "正常"],
+              ["TSH", "1.1", "mIU/L", "0.4–4.0", "正常"],
+            ],
+          },
+        ],
+      },
+      skin: {
+        title: L("護膚監測台", "Skin Monitor"),
+        kpis: [
+          { icon: "wind", label: L("經皮失水", "TEWL"), unit: "g/m²h", dp: 1 },
+          { icon: "drop", label: L("角質含水", "Hydration"), unit: "%", dp: 0 },
+          { icon: "layers", label: L("皮脂", "Sebum"), unit: "µg/cm²", dp: 0 },
+          { icon: "flask", label: L("皮膚酸鹼", "Skin pH"), unit: "", dp: 1 },
+          { icon: "sun", label: L("紅斑指數", "Erythema"), unit: "", dp: 0 },
+          { icon: "sun", label: L("黑色素", "Melanin"), unit: "", dp: 0 },
+          { icon: "shield", label: L("彈性 R2", "Elasticity"), unit: "", dp: 2 },
+          { icon: "grid", label: L("粗糙度", "Roughness"), unit: "µm", dp: 1 },
+        ],
+        pair: {
+          title: L("屏障", "Barrier"),
+          left: L("經皮失水", "TEWL"),
+          right: L("角質含水", "Hydration"),
+          unit: "g · %",
+          lMin: 0, lMax: 40, lDp: 1, lTicks: [0, 10, 20, 30, 40],
+          lZones: [z(0, 15, GREEN), z(15, 25, AMBER), z(25, 40, RED)],
+          rMin: 20, rMax: 70, rDp: 0, rTicks: [20, 32, 45, 58, 70],
+          rZones: [z(20, 35, RED), z(35, 45, AMBER), z(45, 70, GREEN)],
+          lUnit: "g/m²h", rUnit: "%",
+        },
+        big: {
+          title: L("膚況指數", "Skin index"),
+          unit: "",
+          min: 0, max: 100, dp: 0, ticks: [0, 25, 50, 75, 100],
+          zones: [z(0, 40, RED), z(40, 70, AMBER), z(70, 100, GREEN)],
+          foot: [L("光澤", "Glow"), L("毛孔", "Pores"), L("色差 ΔE", "ΔE")],
+          fdp: [0, 0, 1],
+        },
+        line: {
+          title: L("失水與含水 · 15日", "TEWL & hydration · 15d"),
+          yMin: 0, yMax: 40, yDp: 0, yName: "g/m²h",
+          y2: { min: 20, max: 70, dp: 0, name: "%" },
+          series: [
+            { name: L("經皮失水", "TEWL"), color: BLUE, amp: 4, bias: -0.55, lo: 4, hi: 36, dp: 1, seed: 71 },
+            { name: L("含水", "Hydration"), color: TEAL, amp: 8, bias: 0.45, lo: 24, hi: 68, dp: 0, seed: 72, axis: 2 },
+          ],
+        },
+        bar: {
+          title: L("保養次數 · 7日", "Routine · 7d"),
+          name: L("完成", "Done"),
+          targetName: L("目標 2 次", "Target 2"),
+          target: 2,
+          dp: 0,
+        },
+        sparks: {
+          title: L("14日膚況", "Skin · 14d"),
+          items: [
+            { label: L("失水", "TEWL"), dp: 1, amp: 3, bias: -0.4, good: "down", lo: 4, hi: 36, seed: 81 },
+            { label: L("含水", "Water"), dp: 0, amp: 6, bias: 0.4, good: "up", lo: 20, hi: 70, seed: 82 },
+            { label: L("皮脂", "Sebum"), dp: 0, amp: 20, bias: 0, good: "flat", lo: 20, hi: 260, seed: 83 },
+            { label: L("酸鹼", "pH"), dp: 1, amp: 0.25, bias: 0, good: "flat", lo: 4.2, hi: 6.5, seed: 84 },
+            { label: L("紅斑", "Red"), dp: 0, amp: 16, bias: -0.2, good: "down", lo: 80, hi: 280, seed: 85 },
+            { label: L("彈性", "R2"), dp: 2, amp: 0.06, bias: 0.3, good: "up", lo: 0.3, hi: 0.9, seed: 86 },
+          ],
+        },
+        donut: {
+          title: L("膚況構成", "Skin mix"),
+          unit: L("分", "pt"),
+          mode: "value",
+          dp: 0,
+          slices: [L("屏障", "Barrier"), L("水合", "Water"), L("均勻", "Even"), L("彈性", "Elastic")],
+          colors: [TEAL, BLUE, GOLD, SLATE],
+        },
+        table: {
+          title: L("五部位", "Five sites"),
+          cols: [L("部位", "Site"), "TEWL", L("含水", "Hydr."), L("皮脂", "Sebum"), L("紅斑", "Red"), "pH"],
+          nums: [0, 1, 1, 1, 1, 1],
+        },
+        subjects: [
+          {
+            id: "S-3310",
+            kpis: [11.8, 46, 88, 5.1, 146, 168, 0.64, 16.2],
+            flags: ["", "", "", "", "", "", "", ""],
+            left: 11.8, right: 46, pairStatus: "ok", big: 74, bigStatus: "ok",
+            foot: [62, 28, 2.4],
+            lineEnd: [11.8, 46],
+            bars: [2, 2, 1, 2, 2, 1, 2],
+            sparkEnd: [11.8, 46, 88, 5.1, 146, 0.64],
+            donut: [74, 68, 71, 66],
+            center: "74",
+            table: [
+              ["額", "14.2", "42", "128", "160", "5.2"],
+              ["左頰", "10.4", "48", "72", "140", "5.1"],
+              ["右頰", "10.8", "47", "76", "142", "5.1"],
+              ["下頜", "12.1", "44", "96", "150", "5.3"],
+              ["眼周", { v: "16.4", f: "watch" }, "38", "40", "168", "5.4"],
+            ],
+          },
+          {
+            id: "S-2704",
+            kpis: [24.6, 31, 54, 5.8, 214, 152, 0.41, 24.8],
+            flags: ["bad", "bad", "", "watch", "bad", "", "low", "watch"],
+            left: 24.6, right: 31, pairStatus: "bad", big: 46, bigStatus: "bad",
+            foot: [38, 46, 5.8],
+            lineEnd: [24.6, 31], lineBias: [-0.7, -0.65],
+            bars: [1, 0, 1, 0, 1, 1, 0],
+            sparkEnd: [24.6, 31, 54, 5.8, 214, 0.41],
+            donut: [48, 40, 55, 52],
+            center: "46",
+            table: [
+              ["額", { v: "26.4", f: "bad" }, { v: "30", f: "bad" }, "62", { v: "220", f: "bad" }, { v: "5.9", f: "watch" }],
+              ["左頰", { v: "22.8", f: "bad" }, { v: "33", f: "bad" }, "48", { v: "208", f: "bad" }, "5.7"],
+              ["右頰", { v: "23.4", f: "bad" }, { v: "32", f: "bad" }, "51", { v: "212", f: "bad" }, "5.8"],
+              ["下頜", { v: "21.2", f: "watch" }, { v: "34", f: "watch" }, "58", { v: "198", f: "watch" }, "5.6"],
+              ["眼周", { v: "29.5", f: "bad" }, { v: "26", f: "bad" }, "28", { v: "236", f: "bad" }, { v: "6.0", f: "watch" }],
+            ],
+          },
+          {
+            id: "S-4102",
+            kpis: [13.2, 44, 186, 5.0, 158, 142, 0.58, 18.4],
+            flags: ["", "", "bad", "", "", "", "", ""],
+            left: 13.2, right: 44, pairStatus: "watch", big: 64, bigStatus: "watch",
+            foot: [48, 36, 3.1],
+            lineEnd: [13.2, 44],
+            bars: [2, 1, 2, 2, 1, 2, 2],
+            sparkEnd: [13.2, 44, 186, 5.0, 158, 0.58],
+            donut: [70, 62, 58, 72],
+            center: "64",
+            table: [
+              ["額", "15.1", "40", { v: "248", f: "bad" }, "172", "5.0"],
+              ["左頰", "12.4", "46", { v: "164", f: "watch" }, "150", "5.1"],
+              ["右頰", "12.8", "45", { v: "172", f: "watch" }, "154", "5.0"],
+              ["下頜", "13.6", "42", { v: "198", f: "bad" }, "166", "5.2"],
+              ["眼周", "14.8", "39", "70", "148", "5.3"],
+            ],
+          },
+        ],
+      },
+      scalp: {
+        title: L("頭皮監測台", "Scalp Monitor"),
+        kpis: [
+          { icon: "layers", label: L("頭屑評分", "Flake"), unit: "/4", dp: 1 },
+          { icon: "drop", label: L("皮脂", "Sebum"), unit: "µg/cm²", dp: 0 },
+          { icon: "wind", label: L("經皮失水", "TEWL"), unit: "g/m²h", dp: 1 },
+          { icon: "alert", label: L("搔癢", "Itch"), unit: "VAS", dp: 1 },
+          { icon: "grid", label: L("掉髮", "Shed"), unit: "/洗", dp: 0 },
+          { icon: "gauge", label: L("毛囊密度", "Density"), unit: "/cm²", dp: 0 },
+          { icon: "flask", label: L("頭皮酸鹼", "pH"), unit: "", dp: 1 },
+          { icon: "sun", label: L("紅斑", "Erythema"), unit: "/4", dp: 1 },
+        ],
+        pair: {
+          title: L("屑與油", "Flake & oil"),
+          left: L("頭屑評分", "Flake"),
+          right: L("皮脂", "Sebum"),
+          unit: "分 · µg",
+          lMin: 0, lMax: 4, lDp: 1, lTicks: [0, 1, 2, 3, 4],
+          lZones: [z(0, 1.5, GREEN), z(1.5, 2.5, AMBER), z(2.5, 4, RED)],
+          rMin: 40, rMax: 240, rDp: 0, rTicks: [40, 90, 140, 190, 240],
+          rZones: [z(40, 130, GREEN), z(130, 180, AMBER), z(180, 240, RED)],
+          lUnit: "/4", rUnit: "µg",
+        },
+        big: {
+          title: L("頭皮指數", "Scalp index"),
+          unit: "",
+          min: 0, max: 100, dp: 0, ticks: [0, 25, 50, 75, 100],
+          zones: [z(0, 40, RED), z(40, 70, AMBER), z(70, 100, GREEN)],
+          foot: [L("油區", "Oil zone"), L("屑覆蓋", "Flake cov."), L("屏障分", "Barrier")],
+          fdp: [0, 0, 0],
+        },
+        line: {
+          title: L("掉髮與搔癢 · 15日", "Shed & itch · 15d"),
+          yMin: 0, yMax: 140, yDp: 0, yName: "/洗",
+          y2: { min: 0, max: 8, dp: 0, name: "VAS" },
+          series: [
+            { name: L("掉髮", "Shed"), color: BLUE, amp: 18, bias: 0.35, lo: 20, hi: 140, dp: 0, seed: 91 },
+            { name: L("搔癢", "Itch"), color: TEAL, amp: 1.2, bias: -0.3, lo: 0, hi: 8, dp: 1, seed: 92, axis: 2 },
+          ],
+        },
+        bar: {
+          title: L("頭屑評分 · 7日", "Flake score · 7d"),
+          name: L("頭屑", "Flake"),
+          targetName: L("目標 1.5", "Target 1.5"),
+          target: 1.5,
+          dp: 1,
+        },
+        sparks: {
+          title: L("14日頭皮", "Scalp · 14d"),
+          items: [
+            { label: L("頭屑", "Flake"), dp: 1, amp: 0.5, bias: -0.35, good: "down", lo: 0, hi: 4, seed: 101 },
+            { label: L("皮脂", "Sebum"), dp: 0, amp: 24, bias: 0, good: "flat", lo: 30, hi: 260, seed: 102 },
+            { label: L("失水", "TEWL"), dp: 1, amp: 3, bias: -0.2, good: "down", lo: 8, hi: 36, seed: 103 },
+            { label: L("搔癢", "Itch"), dp: 1, amp: 0.8, bias: -0.3, good: "down", lo: 0, hi: 8, seed: 104 },
+            { label: L("掉髮", "Shed"), dp: 0, amp: 16, bias: 0.25, good: "down", lo: 20, hi: 160, seed: 105 },
+            { label: L("密度", "Density"), dp: 0, amp: 6, bias: 0, good: "flat", lo: 80, hi: 220, seed: 106 },
+          ],
+        },
+        donut: {
+          title: L("屑型分佈", "Flake type"),
+          unit: "%",
+          mode: "sum",
+          dp: 0,
+          slices: [L("乾屑", "Dry"), L("油屑", "Oily"), L("混合", "Mixed"), L("無明顯", "Clear")],
+          colors: [GOLD, TEAL, BLUE, SLATE],
+        },
+        table: {
+          title: L("五分區", "Five zones"),
+          cols: [L("分區", "Zone"), L("皮脂", "Sebum"), "TEWL", L("屑", "Flake"), L("紅斑", "Red"), L("搔癢", "Itch")],
+          nums: [0, 1, 1, 1, 1, 1],
+        },
+        subjects: [
+          {
+            id: "C-1055",
+            kpis: [1.2, 118, 15.4, 1.6, 62, 172, 5.3, 1.0],
+            flags: ["", "", "", "", "", "", "", ""],
+            left: 1.2, right: 118, pairStatus: "ok", big: 77, bigStatus: "ok",
+            foot: [22, 14, 74],
+            lineEnd: [62, 1.6],
+            bars: [1.8, 1.6, 1.4, 1.5, 1.2, 1.3, 1.2],
+            sparkEnd: [1.2, 118, 15.4, 1.6, 62, 172],
+            donut: [18, 24, 14, 44],
+            table: [
+              ["頂", "126", "16.2", "1.4", "1.1", "1.6"],
+              ["前緣", "142", "17.4", { v: "1.8", f: "watch" }, "1.3", "1.8"],
+              ["左側", "108", "14.6", "1.0", "0.8", "1.2"],
+              ["右側", "112", "14.8", "1.1", "0.9", "1.3"],
+              ["枕", "96", "13.2", "0.8", "0.7", "1.0"],
+            ],
+          },
+          {
+            id: "C-0880",
+            kpis: [3.0, 214, 19.8, 4.6, 96, 148, 5.8, 2.4],
+            flags: ["bad", "bad", "watch", "bad", "watch", "", "watch", "bad"],
+            left: 3.0, right: 214, pairStatus: "bad", big: 42, bigStatus: "bad",
+            foot: [68, 46, 48],
+            lineEnd: [96, 4.6], lineBias: [-0.6, -0.7],
+            bars: [3.2, 2.8, 3.4, 3.0, 2.9, 3.1, 3.0],
+            sparkEnd: [3.0, 214, 19.8, 4.6, 96, 148],
+            donut: [8, 62, 22, 8],
+            table: [
+              ["頂", { v: "236", f: "bad" }, { v: "21.4", f: "watch" }, { v: "3.2", f: "bad" }, { v: "2.6", f: "bad" }, { v: "4.8", f: "bad" }],
+              ["前緣", { v: "248", f: "bad" }, { v: "22.6", f: "watch" }, { v: "3.4", f: "bad" }, { v: "2.8", f: "bad" }, { v: "5.2", f: "bad" }],
+              ["左側", { v: "188", f: "bad" }, "18.2", { v: "2.6", f: "bad" }, { v: "2.1", f: "watch" }, { v: "4.1", f: "bad" }],
+              ["右側", { v: "196", f: "bad" }, "18.8", { v: "2.8", f: "bad" }, { v: "2.2", f: "bad" }, { v: "4.4", f: "bad" }],
+              ["枕", { v: "154", f: "watch" }, "16.4", { v: "2.2", f: "watch" }, "1.6", { v: "3.2", f: "watch" }],
+            ],
+          },
+          {
+            id: "C-2219",
+            kpis: [1.8, 72, 22.4, 2.2, 48, 160, 5.6, 1.3],
+            flags: ["watch", "", "watch", "", "", "", "", ""],
+            left: 1.8, right: 72, pairStatus: "watch", big: 66, bigStatus: "watch",
+            foot: [12, 28, 58],
+            lineEnd: [48, 2.2],
+            bars: [2.4, 2.2, 2.0, 1.8, 2.1, 1.6, 1.5],
+            sparkEnd: [1.8, 72, 22.4, 2.2, 48, 160],
+            donut: [58, 10, 20, 12],
+            table: [
+              ["頂", "68", { v: "24.2", f: "bad" }, { v: "2.2", f: "watch" }, "1.4", "2.4"],
+              ["前緣", "84", { v: "21.6", f: "watch" }, { v: "1.8", f: "watch" }, "1.2", "2.0"],
+              ["左側", "64", { v: "22.8", f: "watch" }, "1.6", "1.1", "1.8"],
+              ["右側", "70", { v: "23.1", f: "watch" }, "1.7", "1.2", "1.9"],
+              ["枕", "58", { v: "19.4", f: "watch" }, "1.2", "0.9", "1.4"],
+            ],
+          },
+        ],
+      },
+    };
+
+    function ic(name) {
+      const paths = {
+        thermo: '<path d="M10 14.2V4.8a2 2 0 1 1 4 0v9.4a3.2 3.2 0 1 1-4 0z"/>',
+        heart: '<path d="M12 19s-6.2-3.8-6.2-8A3.4 3.4 0 0 1 12 8.6 3.4 3.4 0 0 1 18.2 11C18.2 15.2 12 19 12 19z"/>',
+        drop: '<path d="M12 3.5s5.2 6 5.2 9.2a5.2 5.2 0 0 1-10.4 0C6.8 9.5 12 3.5 12 3.5z"/>',
+        pulse: '<path d="M3 12h4l2.2-5.2L12 17l2.4-6H21"/>',
+        wind: '<path d="M4 8h9a2.2 2.2 0 1 0-1.6-3.6"/><path d="M4 12h13a2.2 2.2 0 1 1-1.6 3.6"/><path d="M4 16h8"/>',
+        flask: '<path d="M9 3h6"/><path d="M10 3v6.2L5.6 18a2 2 0 0 0 1.7 3h9.4a2 2 0 0 0 1.7-3L14 9.2V3"/>',
+        moon: '<path d="M16.2 14.2A6.2 6.2 0 1 1 10 5.2a4.7 4.7 0 0 0 6.2 9z"/>',
+        steps: '<path d="M4 17l4.2-4.2 3 3L19 7"/><path d="M14 7h5v5"/>',
+        flame: '<path d="M12 3s4.2 3.6 4.2 7.6A4.2 4.2 0 0 1 7.8 10.6c0-1.4.8-2.5 1.5-3.3.6 1.6 2.7 2.6 2.7 2.6S12 6.2 12 3z"/>',
+        shield: '<path d="M12 3.2 19 6.2v5.4c0 4.1-2.9 6.8-7 8.6-4.1-1.8-7-4.5-7-8.6V6.2z"/>',
+        layers: '<path d="m12 4-8 4 8 4 8-4-8-4z"/><path d="m4 12 8 4 8-4"/><path d="m4 16 8 4 8-4"/>',
+        gauge: '<path d="M5 16.5a7 7 0 1 1 14 0"/><path d="M12 16.5 16.2 11"/>',
+        scale: '<path d="M12 4v15"/><path d="M6 8h12"/><path d="M8 8 6.2 13a2.6 2.6 0 0 0 5 0z"/><path d="M16 8l-1.8 5a2.6 2.6 0 0 0 5 0z"/>',
+        grid: '<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>',
+        alert: '<path d="m12 4-8.2 15h16.4z"/><path d="M12 10v4"/><path d="M12 16.6h.01"/>',
+        tooth: '<path d="M8.2 8.2c.4-2.3 1.9-3.7 3.8-3.7s3.4 1.4 3.8 3.7c.6 2.5.2 4.6-.4 6.4-.4 1.2-.3 2.4.2 3.3.4.8-.2 1.6-1.1 1.6-.8 0-1.1-.7-1.4-1.7-.4-1.2-.8-1.5-1.1-1.5s-.7.3-1.1 1.5c-.3 1-.6 1.7-1.4 1.7-.9 0-1.5-.8-1.1-1.6.5-.9.6-2.1.2-3.3-.6-1.8-1-3.9-.4-6.4z"/>',
+        sun: '<circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2M6.4 6.4l1.4 1.4M16.2 16.2l1.4 1.4M17.6 6.4l-1.4 1.4M7.8 16.2 6.4 17.6"/>',
+      };
+      return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${paths[name] || paths.grid}</svg>`;
+    }
+
+    function polar(cx, cy, r, deg) {
+      const rad = (deg * Math.PI) / 180;
+      return [cx + r * Math.cos(rad), cy - r * Math.sin(rad)];
+    }
+    function arcPath(cx, cy, r, a0, a1) {
+      const [x0, y0] = polar(cx, cy, r, a0);
+      const [x1, y1] = polar(cx, cy, r, a1);
+      const large = Math.abs(a0 - a1) > 180 ? 1 : 0;
+      return `M ${x0.toFixed(2)} ${y0.toFixed(2)} A ${r} ${r} 0 ${large} 0 ${x1.toFixed(2)} ${y1.toFixed(2)}`;
+    }
+    function gaugeSVG(spec, value) {
+      const W = 240, H = 152, cx = 120, cy = 104, r = 74;
+      const min = spec.min, max = spec.max;
+      const ang = (v) => 180 - ((Math.min(max, Math.max(min, v)) - min) / (max - min)) * 180;
+      const arcs = spec.zones.map((zn) => {
+        const a0 = ang(zn.from) - 0.8;
+        const a1 = ang(zn.to) + 0.8;
+        if (a0 <= a1) return "";
+        return `<path d="${arcPath(cx, cy, r, a0, a1)}" stroke="${zn.color}" stroke-width="13" fill="none" stroke-linecap="butt"/>`;
+      }).join("");
+      const ticks = spec.ticks.map((tv) => {
+        const a = ang(tv);
+        const [x1, y1] = polar(cx, cy, r - 16, a);
+        const [x2, y2] = polar(cx, cy, r - 24, a);
+        const [lx, ly] = polar(cx, cy, r - 42, a);
+        return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#fff" stroke-width="1.4"/>` +
+          `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="#8b939f">${tv}</text>`;
+      }).join("");
+      const a = ang(value);
+      const rad = (a * Math.PI) / 180;
+      const len = r - 36;
+      const x = cx + len * Math.cos(rad);
+      const y = cy - len * Math.sin(rad);
+      const px = Math.sin(rad);
+      const py = Math.cos(rad);
+      const bx = cx + 10 * Math.cos(rad);
+      const by = cy - 10 * Math.sin(rad);
+      const w = 3.4;
+      const needle = `<path d="M ${x.toFixed(2)} ${y.toFixed(2)} L ${(bx + px * w).toFixed(2)} ${(by + py * w).toFixed(2)} L ${(bx - px * w).toFixed(2)} ${(by - py * w).toFixed(2)} Z" fill="#1f2937"/>`;
+      const unit = spec.unit ? ` ${spec.unit}` : "";
+      const label = `${fmt(value, spec.dp)}${unit}`;
+      return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax meet">
+        ${arcs}${ticks}${needle}
+        <circle cx="${cx}" cy="${cy}" r="5" fill="#1f2937"/>
+        <circle cx="${cx}" cy="${cy}" r="2.2" fill="#fff"/>
+        <text x="${cx}" y="${cy + 24}" text-anchor="middle" font-size="14" font-weight="650" fill="#1f2937">${label}</text>
+      </svg>`;
+    }
+
+    function yOf(v, min, max, T, ih) {
+      const span = max - min || 1;
+      const u = (v - min) / span;
+      return T + ih - Math.min(1, Math.max(0, u)) * ih;
+    }
+    function niceBounds(lo, hi) {
+      if (!(hi > lo)) { lo -= 1; hi += 1; }
+      const span = hi - lo;
+      const pow = 10 ** Math.floor(Math.log10(span / 4));
+      const cands = [1, 2, 2.5, 5, 10].map((c) => c * pow);
+      let step = cands[cands.length - 1];
+      for (const c of cands) {
+        if (span / c <= 5) { step = c; break; }
+      }
+      const min = Math.floor(lo / step) * step;
+      const max = Math.ceil(hi / step) * step;
+      const n = Math.max(1, Math.round((max - min) / step));
+      const ticks = [];
+      for (let i = 0; i <= n; i++) ticks.push(Number((min + i * step).toFixed(4)));
+      const dp = step >= 1 ? 0 : step >= 0.1 ? 1 : 2;
+      return { min: ticks[0], max: ticks[ticks.length - 1], ticks, dp };
+    }
+    function axisFrom(arrs) {
+      const vals = arrs.flat();
+      let lo = Math.min(...vals);
+      let hi = Math.max(...vals);
+      const pad = (hi - lo) * 0.3 || Math.abs(hi) * 0.05 || 1;
+      return niceBounds(lo - pad, hi + pad);
+    }
+    function lineSVG(board, subject, si) {
+      const W = 720, H = 200;
+      const meta = board.line.series;
+      const dual = meta.some((s) => s.axis === 2);
+      const L = 42, R = dual ? 44 : 16, T = 12, B = 24;
+      const iw = W - L - R, ih = H - T - B;
+      const built = meta.map((s, j) => wave(
+        s.seed + si * 13,
+        15,
+        subject.lineEnd[j],
+        s.amp,
+        (subject.lineBias && subject.lineBias[j] != null) ? subject.lineBias[j] : s.bias,
+        s.dp,
+        s.lo,
+        s.hi
+      ));
+      const leftArrs = [];
+      const rightArrs = [];
+      built.forEach((arr, j) => (meta[j].axis === 2 ? rightArrs : leftArrs).push(arr));
+      const leftAx = axisFrom(leftArrs);
+      const rightAx = rightArrs.length ? axisFrom(rightArrs) : null;
+      let grid = "";
+      leftAx.ticks.forEach((v) => {
+        const y = yOf(v, leftAx.min, leftAx.max, T, ih);
+        grid += `<line x1="${L}" y1="${y.toFixed(1)}" x2="${W - R}" y2="${y.toFixed(1)}" stroke="#eef1f4" stroke-width="1"/>`;
+        grid += `<text x="${L - 6}" y="${y.toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="10" fill="#94a3b8">${fmt(v, leftAx.dp)}</text>`;
+      });
+      if (rightAx) {
+        rightAx.ticks.forEach((v) => {
+          const y = yOf(v, rightAx.min, rightAx.max, T, ih);
+          grid += `<text x="${W - R + 6}" y="${y.toFixed(1)}" text-anchor="start" dominant-baseline="middle" font-size="10" fill="#94a3b8">${fmt(v, rightAx.dp)}</text>`;
+        });
+      }
+      const n = 15;
+      const xAt = (i) => L + (i / (n - 1)) * iw;
+      let marks = "";
+      LINE_X.forEach((lab, i) => {
+        if (i % 2 && i !== n - 1) return;
+        marks += `<text x="${xAt(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10" fill="#94a3b8">${lab}</text>`;
+      });
+      const lines = built.map((arr, j) => {
+        const ax = meta[j].axis === 2 && rightAx ? rightAx : leftAx;
+        const pts = arr.map((v, i) => `${xAt(i).toFixed(1)},${yOf(v, ax.min, ax.max, T, ih).toFixed(1)}`).join(" ");
+        const last = arr[arr.length - 1];
+        const lx = xAt(n - 1);
+        const ly = yOf(last, ax.min, ax.max, T, ih);
+        return `<polyline points="${pts}" fill="none" stroke="${meta[j].color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` +
+          `<circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.6" fill="${meta[j].color}"/>`;
+      }).join("");
+      const legend = meta.map((s, j) => `<span><i style="background:${s.color}"></i>${t(s.name)} ${fmt(subject.lineEnd[j], s.dp)}</span>`).join("");
+      return {
+        legend,
+        svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${lines}${marks}</svg>`,
+      };
+    }
+
+    function barScale(values, target) {
+      const m = Math.max(...values, target, 0) * 1.15;
+      if (m <= 5) {
+        const max = Math.max(1, Math.ceil(m));
+        const ticks = [];
+        for (let i = 0; i <= max; i++) ticks.push(i);
+        return { max, ticks };
+      }
+      const pow = 10 ** Math.floor(Math.log10(m));
+      const cands = [1, 2, 2.5, 5, 10].map((c) => (c * pow) / 10);
+      let step = cands[cands.length - 1];
+      for (const c of cands) {
+        if (c * 4 >= m) { step = c; break; }
+      }
+      const max = step * 4;
+      return { max, ticks: [0, step, step * 2, step * 3, max] };
+    }
+    function barSVG(board, subject) {
+      const W = 520, H = 200;
+      const L = 40, R = 10, T = 14, B = 26;
+      const iw = W - L - R, ih = H - T - B;
+      const values = subject.bars;
+      const scale = barScale(values, board.bar.target);
+      const n = values.length;
+      const gap = 14;
+      const bw = (iw - gap * (n + 1)) / n;
+      const y = (v) => T + ih - (Math.min(v, scale.max) / scale.max) * ih;
+      const base = T + ih;
+      let grid = "";
+      scale.ticks.forEach((tv) => {
+        const yy = y(tv);
+        const label = board.bar.k ? (tv === 0 ? "0" : `${tv / 1000}k`) : fmt(tv, scale.max <= 5 && !Number.isInteger(board.bar.target) ? 1 : (tv >= 100 ? 0 : board.bar.dp));
+        grid += `<line x1="${L}" y1="${yy.toFixed(1)}" x2="${W - R}" y2="${yy.toFixed(1)}" stroke="#eef1f4"/>`;
+        grid += `<text x="${L - 6}" y="${yy.toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="10" fill="#94a3b8">${label}</text>`;
+      });
+      let bars = "";
+      const ty = y(board.bar.target);
+      values.forEach((v, i) => {
+        const x = L + gap + i * (bw + gap);
+        const yy = y(v);
+        const h = Math.max(0, base - yy);
+        const cx = x + bw / 2;
+        const label = board.bar.k ? (v >= 1000 ? `${(v / 1000).toFixed(1)}k` : String(Math.round(v))) : fmt(v, board.bar.dp);
+        bars += `<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${TEAL}"/>`;
+        if (h >= 18) {
+          bars += `<text x="${cx.toFixed(1)}" y="${(yy + 12).toFixed(1)}" text-anchor="middle" font-size="9" font-weight="600" fill="#fff">${label}</text>`;
+        } else if (yy > T + 10) {
+          bars += `<text x="${cx.toFixed(1)}" y="${(yy - 3).toFixed(1)}" text-anchor="middle" font-size="9" fill="#64748b">${label}</text>`;
+        }
+        bars += `<text x="${cx.toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#94a3b8">${BAR_X[i]}</text>`;
+      });
+      let dots = "";
+      values.forEach((v, i) => {
+        const x = L + gap + i * (bw + gap) + bw / 2;
+        dots += `<circle cx="${x.toFixed(1)}" cy="${ty.toFixed(1)}" r="3.2" fill="${GOLD}"/>`;
+      });
+      const targetLine = `<line x1="${L}" y1="${ty.toFixed(1)}" x2="${W - R}" y2="${ty.toFixed(1)}" stroke="${GOLD}" stroke-width="1.6"/>${dots}`;
+      const legend = `<span><i style="background:${TEAL}"></i>${t(board.bar.name)}</span><span><i class="ln"></i>${t(board.bar.targetName)}</span>`;
+      return { legend, svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${bars}${targetLine}</svg>` };
+    }
+
+    function sparkSVG(arr) {
+      const W = 120, H = 32;
+      const min = Math.min(...arr), max = Math.max(...arr);
+      const span = max - min || 1;
+      const pts = arr.map((v, i) => {
+        const x = (i / (arr.length - 1)) * (W - 2) + 1;
+        const y = H - 3 - ((v - min) / span) * (H - 6);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
+      return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${BLUE}" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+    }
+
+    function donutSVG(slices, center, unit) {
+      const cx = 60, cy = 60, r = 40;
+      const total = slices.reduce((s, x) => s + x.v, 0) || 1;
+      let ang = -90;
+      const arcs = slices.map((s) => {
+        if (s.v <= 0) return "";
+        const sweep = (s.v / total) * 360;
+        const pad = sweep > 6 ? 1.6 : 0;
+        const a0 = ang + pad;
+        const a1 = ang + sweep - pad;
+        ang += sweep;
+        if (a1 - a0 < 0.4) return "";
+        const rad = (d) => (d * Math.PI) / 180;
+        const x0 = cx + r * Math.cos(rad(a0));
+        const y0 = cy + r * Math.sin(rad(a0));
+        const x1 = cx + r * Math.cos(rad(a1));
+        const y1 = cy + r * Math.sin(rad(a1));
+        const large = a1 - a0 > 180 ? 1 : 0;
+        return `<path d="M ${x0.toFixed(2)} ${y0.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}" fill="none" stroke="${s.color}" stroke-width="13"/>`;
+      }).join("");
+      return `<svg viewBox="0 0 120 120">${arcs}<text x="60" y="57" text-anchor="middle" font-size="16" font-weight="650" fill="#1f2937">${center}</text><text x="60" y="72" text-anchor="middle" font-size="9" fill="#8b939f">${unit}</text></svg>`;
+    }
+
+    const ROW_EN = {
+      "右上": "UR", "上前": "Upper ant.", "左上": "UL", "左下": "LL", "下前": "Lower ant.", "右下": "LR",
+      "額": "Forehead", "左頰": "L cheek", "右頰": "R cheek", "下頜": "Jaw", "眼周": "Eye",
+      "頂": "Vertex", "前緣": "Front", "左側": "Left", "右側": "Right", "枕": "Occiput",
+      "正常": "OK", "偏高": "High", "偏低": "Low",
+    };
+    function showCell(text) {
+      if (typeof text !== "string") return text;
+      if (lang === "en" && ROW_EN[text]) return ROW_EN[text];
+      if (lang === "zh-Hans") return hans(text);
+      return text;
+    }
+    function cellHTML(cell, numeric) {
+      if (cell && typeof cell === "object") {
+        return `<td class="${numeric ? "num" : ""} ${cell.f || ""}">${showCell(cell.v)}</td>`;
+      }
+      return `<td class="${numeric ? "num" : ""}">${showCell(cell)}</td>`;
+    }
+
+    function stamp() {
+      const parts = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Asia/Hong_Kong",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(new Date());
+      const get = (type) => parts.find((p) => p.type === type).value;
+      const formatted = `${get("year")}-${get("month")}-${get("day")} ${get("hour")}:${get("minute")}`;
+      const prefix = lang === "en" ? "Updated" : "更新";
+      return `${prefix} ${formatted}`;
+    }
+
+    function render() {
+      const key = state.board;
+      const board = DATA[key];
+      const si = state.panel[key];
+      const subject = board.subjects[si];
+      document.documentElement.lang = lang === "en" ? "en" : lang;
+      document.getElementById("co").textContent = t(L("納米科研技術有限公司", "Nanotech Innovation"));
+      document.getElementById("title").textContent = t(board.title);
+      document.title = `${t(board.title)} · ${t(L("納米科研技術有限公司", "Nanotech Innovation"))}`;
+      document.getElementById("panelLab").textContent = t(L("面板", "Panel"));
+      document.getElementById("chip").textContent = t(L("樣本", "SAMPLE"));
+      document.getElementById("when").textContent = stamp();
+      document.getElementById("homeLink").textContent = t(L("返回官網", "Back to site"));
+      document.getElementById("refresh").setAttribute("aria-label", t(L("更新時間", "Refresh time")));
+      document.getElementById("refresh").innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4.5V9h-4.5"/></svg>';
+
+      document.getElementById("tabs").innerHTML = BOARDS.map((id) => {
+        const on = id === key;
+        return `<button class="tab" type="button" data-board="${id}" aria-selected="${on}">${t(DATA[id].nav || DATA[id].short || shortName(id))}</button>`;
+      }).join("");
+
+      const sel = document.getElementById("panel");
+      sel.innerHTML = board.subjects.map((s, i) => `<option value="${i}"${i === si ? " selected" : ""}>${s.id}</option>`).join("");
+
+      document.querySelectorAll("#langs button").forEach((btn) => {
+        btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
+      });
+
+      document.getElementById("kpis").innerHTML = board.kpis.map((k, i) => {
+        const flag = subject.flags[i];
+        const dot = flag ? `<i class="dot ${flag}"></i>` : "";
+        return `<div class="kpi"><div class="kpi-ic">${ic(k.icon)}</div><div class="kpi-val">${fmt(subject.kpis[i], k.dp, k.group)}${k.unit ? `<span class="unit">${k.unit}</span>` : ""}</div><div class="kpi-lab">${t(k.label)}${dot}</div></div>`;
+      }).join("");
+
+      const pst = ST[subject.pairStatus];
+      const leftSpec = {
+        min: board.pair.lMin, max: board.pair.lMax, dp: board.pair.lDp,
+        ticks: board.pair.lTicks, zones: board.pair.lZones, unit: board.pair.lUnit || board.pair.unit,
+      };
+      const rightSpec = {
+        min: board.pair.rMin, max: board.pair.rMax, dp: board.pair.rDp,
+        ticks: board.pair.rTicks, zones: board.pair.rZones, unit: board.pair.rUnit || board.pair.unit,
+      };
+      const headlineUnit = board.pair.lUnit ? "" : board.pair.unit;
+      document.getElementById("pair").innerHTML =
+        `<div class="g-head"><div class="g-metric">${t(board.pair.title)} ${fmt(subject.left, board.pair.lDp)}/${fmt(subject.right, board.pair.rDp)}${headlineUnit ? " " + headlineUnit : ""}</div><div class="g-status" style="color:${pst.c}">${t(pst)}</div></div>` +
+        `<div class="g-names"><span>${t(board.pair.left)}</span><span>${t(board.pair.right)}</span></div>` +
+        `<div class="pair-gauges">${gaugeSVG(leftSpec, subject.left)}${gaugeSVG(rightSpec, subject.right)}</div>`;
+
+      const bst = ST[subject.bigStatus];
+      const bigSpec = {
+        min: board.big.min, max: board.big.max, dp: board.big.dp,
+        ticks: board.big.ticks, zones: board.big.zones, unit: board.big.unit,
+      };
+      document.getElementById("big").innerHTML =
+        `<div class="g-head"><div class="g-metric">${t(board.big.title)}</div><div class="g-status" style="color:${bst.c}">${t(bst)}</div></div>` +
+        `<div class="big-gauge">${gaugeSVG(bigSpec, subject.big)}</div>` +
+        `<div class="g-foot">${board.big.foot.map((lab, i) => `<div><b>${fmt(subject.foot[i], board.big.fdp[i])}</b><span>${t(lab)}</span></div>`).join("")}</div>`;
+
+      const line = lineSVG(board, subject, si);
+      document.getElementById("line").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.line.title)}</div><div class="card-sub">${subject.id}</div></div><div class="legend">${line.legend}</div></div>` +
+        `<div class="plot-wrap">${line.svg}</div>`;
+
+      const bar = barSVG(board, subject);
+      document.getElementById("bar").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.bar.title)}</div><div class="card-sub">${subject.id}</div></div><div class="legend">${bar.legend}</div></div>` +
+        `<div class="plot-wrap">${bar.svg}</div>`;
+
+      const sparks = board.sparks.items.map((sp, i) => {
+        const arr = wave(sp.seed + si * 13, 14, subject.sparkEnd[i], sp.amp, sp.bias, sp.dp, sp.lo, sp.hi);
+        const d = arr[arr.length - 1] - arr[arr.length - 2];
+        const eps = sp.dp === 0 ? 0.5 : 0.05;
+        let cls = "flat";
+        let shown = fmt(0, sp.dp);
+        if (Math.abs(d) >= eps) {
+          const improved = sp.good === "down" ? d < 0 : sp.good === "up" ? d > 0 : false;
+          cls = sp.good === "flat" ? "flat" : improved ? "up" : "down";
+          shown = (d > 0 ? "+" : "−") + fmt(Math.abs(d), sp.dp);
+        }
+        return `<div class="spark"><div class="top"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(subject.sparkEnd[i], sp.dp, sp.dp === 0 && subject.sparkEnd[i] >= 1000)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
+      }).join("");
+      document.getElementById("sparks").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.sparks.title)}</div><div class="card-sub">${subject.id}</div></div></div><div class="spark-grid">${sparks}</div>`;
+
+      const slices = board.donut.slices.map((name, i) => ({ name, v: subject.donut[i], color: board.donut.colors[i] }));
+      const sum = slices.reduce((s, x) => s + x.v, 0);
+      const center = board.donut.mode === "sum" ? fmt(sum, board.donut.dp) : subject.center;
+      const unit = t(board.donut.unit);
+      document.getElementById("donut").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.donut.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
+        `<div class="donut-body">${donutSVG(slices, center, unit)}<div class="d-leg">${slices.map((s) => `<div><span><i style="background:${s.color}"></i>${t(s.name)}</span><b>${fmt(s.v, board.donut.dp)}</b></div>`).join("")}</div></div>`;
+
+      const head = board.table.cols.map((c, i) => `<th class="${board.table.nums[i] ? "num" : ""}">${t(c)}</th>`).join("");
+      const rows = subject.table.map((row) => `<tr>${row.map((c, i) => cellHTML(c, board.table.nums[i])).join("")}</tr>`).join("");
+      document.getElementById("table").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.table.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
+        `<div class="grow"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
+
+      const hash = `#${key}/${subject.id}`;
+      if (location.hash !== hash) history.replaceState(null, "", hash);
+      audit();
+    }
+
+    function shortName(id) {
+      return {
+        dental: L("牙科", "Dental"),
+        wellness: L("保健", "Wellness"),
+        medical: L("醫療", "Medical"),
+        skin: L("護膚", "Skin"),
+        scalp: L("頭皮", "Scalp"),
+      }[id];
+    }
+
+    function audit() {
+      let clipped = 0;
+      document.querySelectorAll(".card, .kpis").forEach((el) => {
+        if (el.scrollHeight - el.clientHeight > 2) clipped += 1;
+      });
+      const shell = document.getElementById("shell");
+      const shellClip = shell.scrollHeight - shell.clientHeight > 2;
+      document.documentElement.dataset.clipped = String(clipped);
+      document.documentElement.dataset.overflow = shellClip ? "1" : "0";
+    }
+
+    function readRoute() {
+      const params = new URLSearchParams(location.search);
+      const qlang = params.get("lang");
+      if (qlang === "en" || qlang === "zh-Hans" || qlang === "zh-Hant") lang = qlang;
+      const hash = location.hash.replace("#", "");
+      const [hBoard, hId] = hash.split("/");
+      let board = params.get("board") || hBoard || "dental";
+      if (!DATA[board]) board = "dental";
+      state.board = board;
+      const wanted = params.get("panel");
+      if (wanted != null && wanted !== "") {
+        const n = Number(wanted);
+        if (n >= 0 && n < DATA[board].subjects.length) state.panel[board] = n;
+      } else if (hId) {
+        const idx = DATA[board].subjects.findIndex((s) => s.id === hId);
+        if (idx >= 0) state.panel[board] = idx;
+      }
+    }
+
+    function fit() {
+      const el = document.getElementById("shell");
+      const s = Math.min(window.innerWidth / 1440, window.innerHeight / 900);
+      el.style.transform = `scale(${s})`;
+      el.style.left = `${(window.innerWidth - 1440 * s) / 2}px`;
+      el.style.top = `${(window.innerHeight - 900 * s) / 2}px`;
+    }
+
+    document.getElementById("tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-board]");
+      if (!btn) return;
+      state.board = btn.dataset.board;
+      render();
+    });
+    document.getElementById("panel").addEventListener("change", (e) => {
+      state.panel[state.board] = Number(e.target.value);
+      render();
+    });
+    document.getElementById("refresh").addEventListener("click", () => {
+      document.getElementById("when").textContent = stamp();
+    });
+    const menu = document.getElementById("menu");
+    document.getElementById("more").addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = menu.hasAttribute("hidden");
+      menu.hidden = !open;
+      document.getElementById("more").setAttribute("aria-expanded", String(open));
+    });
+    document.addEventListener("click", () => {
+      menu.hidden = true;
+      document.getElementById("more").setAttribute("aria-expanded", "false");
+    });
+    menu.addEventListener("click", (e) => e.stopPropagation());
+    document.getElementById("langs").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-lang]");
+      if (!btn) return;
+      lang = btn.dataset.lang;
+      try { localStorage.setItem("nanotech-lang", lang); } catch (err) { /* ignore */ }
+      render();
+    });
+    window.addEventListener("resize", fit);
+    window.addEventListener("hashchange", () => { readRoute(); render(); });
+
+    readRoute();
+    fit();
+    render();
+  </script>
+</body>
+</html>
