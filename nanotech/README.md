@@ -1,12 +1,34 @@
 # Nanotech Innovation Limited · 納米科研技術有限公司
 
-Official bilingual/trilingual site (繁 / 简 / EN) for:
+Official site (繁 / 简 / EN) with **five regional desks**:
 
-- Nanotech Innovation Limited / 納米科研技術有限公司 (Hong Kong)
-- Nanotech Innovation (Guangzhou) Limited / 康納科研技術（廣州）有限公司
+| Code | Region | Entry |
+| --- | --- | --- |
+| `us` | United States | [us/index.html](us/index.html) |
+| `hk` | Hong Kong | [hk/index.html](hk/index.html) |
+| `cn` | Mainland China | [cn/index.html](cn/index.html) |
+| `au` | Australia | [au/index.html](au/index.html) |
+| `sea` | Southeast Asia | [sea/index.html](sea/index.html) |
 
-Live: https://nanotech-innovation.apps.grok.bot  
-BTRDCC project page: https://tylercheng00.github.io/biotech-medtech/#btrdcc
+Root [index.html](index.html) is the region gateway. Language toggle is separate from region.
+
+## Page map
+
+**Per region (`us/` `hk/` `cn/` `au/` `sea/`):**
+
+- `index.html` — regional home  
+- `about.html` — desk focus + group structure  
+- `services.html` — concrete workstreams  
+- `stem.html` — events, projects, career pathways (no school names)  
+- `contact.html` — region-tagged enquiry  
+- `founder.html` — founder  
+
+**Shared (site root):**
+
+- `insights.html`, `patents.html`, `gene-testing.html`, `monitor.html`, `case-study.html`, `technology-transfer.html`, `btrdcc.html`  
+- Legacy `stem-education*.html` redirect into the gateway / regional STEM pages  
+
+Live app (when published): https://nanotech-innovation.apps.grok.bot  
 
 ## Local preview
 
@@ -15,6 +37,10 @@ cd nanotech
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-## Pages
+Open http://127.0.0.1:8080/
 
-Home, About, Founder, Services, Technology transfer, BTRDCC, Gene testing, STEM education (hub + Hong Kong / mainland China / United States / Australia), Health monitor, Case study, Insights, Patents/IP, Contact.
+## Regenerate regional HTML
+
+```bash
+python3 nanotech/scripts/build_regions.py
+```
