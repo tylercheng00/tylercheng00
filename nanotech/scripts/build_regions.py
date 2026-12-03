@@ -77,7 +77,7 @@ def page_shell(*, region: str | None, title: str, description: str, location: st
         return f'<a href="{href}"{cur}>{T(r, hant, hans, en)}</a>'
 
     if location == "region":
-        # Primary nav: NO STEM (secondary via footer / services)
+        # Primary nav: NO STEM (education via footer / services)
         links = "\n        ".join(
             [
                 nav_item("about.html", "關於我們", "关于我们", "About", "about"),
@@ -114,7 +114,7 @@ def page_shell(*, region: str | None, title: str, description: str, location: st
     )
     stem_footer = ""
     if location == "region":
-        stem_footer = f'<a href="stem.html">{T(region, "教育合作（次要）", "教育合作（次要）", "Education (secondary)")}</a>'
+        stem_footer = f'<a href="stem.html">{T(region, "教育合作", "教育合作", "Education")}</a>'
 
     return f'''<!DOCTYPE html>
 <html lang="{lang}"{data_region}>
@@ -335,7 +335,7 @@ def home_cn() -> str:
       <div class="container">
         {region_bar("cn", location="region")}
         <h1 class="zh-hans">纳米科研技术有限公司</h1>
-        <p class="zh-hans">内地工作台：技术转让、共同研发与广州附属公司协同；课标探究与创客合作见教育页（次要入口）。</p>
+        <p class="zh-hans">内地工作台：技术转让、共同研发与广州附属公司协同；课标探究与创客合作见教育页。</p>
       </div>
     </section>
     <section class="section">
@@ -568,13 +568,13 @@ def build_services(region: str) -> str:
             hans = {"技術轉移": "技术转移", "專利申請協助": "专利申请协助", "共同研發": "共同研发", "基因檢測導讀": "基因检测导读"}.get(title, title)
             body_hans = body.replace("評估", "评估").replace("選項", "选项").replace("交底整理與司法管轄區清單", "交底整理与辖区清单").replace("權屬寫清楚", "权属写清楚").replace("公眾科普頁，供合作方參考", "公众科普页，供合作方参考")
             arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2>{T("hk", title, hans, title)}</h2><p>{T("hk", body, body_hans, body)}</p></div></article>')
-    # light secondary link to stem at bottom of services only
+    # light link to stem at bottom of services only
     stem_note = {
-        "us": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School education programmes are a secondary offer — see <a href="stem.html">Education</a>.</p>',
-        "hk": f'<p style="margin-top:2rem;color:var(--ink-soft)">{T("hk", "學校教育合作為次要業務，詳見", "学校教育合作为次要业务，详见", "School education is secondary — see")} <a href="stem.html">{T("hk", "教育合作", "教育合作", "Education")}</a>。</p>',
-        "cn": '<p class="zh-hans" style="margin-top:2rem;color:var(--ink-soft)">学校教育合作为次要业务，详见 <a href="stem.html">教育合作</a>。</p>',
-        "au": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School programmes are secondary — <a href="stem.html">Education</a>.</p>',
-        "sea": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School intensives are secondary — <a href="stem.html">Education</a>.</p>',
+        "us": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School education programmes — see <a href="stem.html">Education</a>.</p>',
+        "hk": f'<p style="margin-top:2rem;color:var(--ink-soft)">{T("hk", "學校教育合作詳見", "学校教育合作详见", "School education — see")} <a href="stem.html">{T("hk", "教育合作", "教育合作", "Education")}</a>。</p>',
+        "cn": '<p class="zh-hans" style="margin-top:2rem;color:var(--ink-soft)">学校教育合作详见 <a href="stem.html">教育合作</a>。</p>',
+        "au": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School programmes — <a href="stem.html">Education</a>.</p>',
+        "sea": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School intensives — <a href="stem.html">Education</a>.</p>',
     }[region]
     main = f'''  <main>
     <section class="page-hero has-photo">
@@ -598,7 +598,7 @@ def build_services(region: str) -> str:
 
 
 def build_stem(region: str) -> str:
-    """Secondary education page — natural Chinese, no disclaimer buzzwords, no school names."""
+    """Education page — natural Chinese, no disclaimer buzzwords, no school names."""
     events = {
         "us": [
             ("Spring · 1 day", "STEM Night station set", "Four timed stations: scale cards, filter build, materials choice, claim-vs-evidence wall."),
@@ -642,9 +642,9 @@ def build_stem(region: str) -> str:
             ev.append(f'<li class="insight-item reveal"><div class="insight-meta">{meta}</div><h3>{T("hk", title, title.replace("週", "周").replace("餵", "喂"), title)}</h3><p>{T("hk", body, body.replace("教學", "教学").replace("紙上", "纸上").replace("報告", "报告").replace("採集", "采集").replace("個", "个").replace("資料", "资料").replace("學", "学").replace("日誌", "日志").replace("與", "与").replace("家長", "家长").replace("展演", "展演").replace("題目", "题目").replace("對照", "对照").replace("海報", "海报").replace("練", "练").replace("職涯", "生涯").replace("實", "实").replace("驗", "验").replace("溝", "沟").replace("通", "通").replace("銜", "衔").replace("接", "接").replace("參", "参").replace("觀", "观").replace("禮", "礼").replace("儀", "仪").replace("帶", "带").replace("進", "进").replace("路", "路").replace("表", "表"), body)}</p></li>')
 
     head_hant = "教育合作"
-    head_lead_hant = "本頁介紹可預訂的活動、專題與職涯規劃，屬次要業務。不點名學校。"
-    head_lead_hans = "本页介绍可预订的活动、专题与生涯规划，属次要业务。不点名学校。"
-    head_lead_en = "Secondary offer: bookable events, projects, and career pathways. We do not name schools."
+    head_lead_hant = "本頁介紹可預訂的活動、專題與職涯規劃。不點名學校。"
+    head_lead_hans = "本页介绍可预订的活动、专题与生涯规划。不点名学校。"
+    head_lead_en = "Bookable events, projects, and career pathways. We do not name schools."
     title_h2_hant = "活動與專題怎麼安排"
     title_h2_hans = "活动与专题怎么安排"
     title_h2_en = "How events and projects are arranged"
