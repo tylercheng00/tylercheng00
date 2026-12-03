@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:33:24.642603Z",
+  "updatedAt": "2026-12-03T18:20:21.538457Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -15,9 +15,120 @@
   ],
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found"
+    "fail fda-biologics: HTTP Error 404: Not Found",
+    "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "539896eba2bd8eae",
+      "publishedAt": "2026-12-03T16:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing"
+      },
+      "summary": {
+        "en": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm."
+      },
+      "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bc944c574a583a3d",
+      "publishedAt": "2026-12-03T15:39:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "5 pharma policy fights to watch in the next Congress"
+      },
+      "summary": {
+        "en": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here’s what’s ahead for the new majority’s legislative efforts."
+      },
+      "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d9419982ffc7a138",
+      "publishedAt": "2026-12-03T13:15:43Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: GSK tests Shingrix in heart attack, stroke trial"
+      },
+      "summary": {
+        "en": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke."
+      },
+      "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6e7784fe9ec169e1",
+      "publishedAt": "2026-12-03T11:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: The fragility of ImmunityBio’s brain tumor survival data"
+      },
+      "summary": {
+        "en": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions."
+      },
+      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e677851c40a07339",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
+      },
+      "summary": {
+        "en": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write."
+      },
+      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "6b27912c2c9b36ac",
       "publishedAt": "2026-12-03T00:00:00Z",
@@ -85,50 +196,6 @@
       }
     },
     {
-      "id": "fc17b2a4c15d54d5",
-      "publishedAt": "2026-12-02T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
-      },
-      "summary": {
-        "en": "“In lieu of clarity, medical AI has a sprawling, incoherent patchwork of scores,” write Simar Bajaj and Nigam Shah."
-      },
-      "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "73096c8d38eb3296",
-      "publishedAt": "2026-12-02T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?"
-      },
-      "summary": {
-        "en": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement."
-      },
-      "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "957bd85276099d7b",
       "publishedAt": "2026-12-02T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -173,50 +240,6 @@
       }
     },
     {
-      "id": "0a538968ce18d19d",
-      "publishedAt": "2026-12-01T22:31:54Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA"
-      },
-      "summary": {
-        "en": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA."
-      },
-      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8cb8338a85a206fa",
-      "publishedAt": "2026-12-01T19:44:05Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’"
-      },
-      "summary": {
-        "en": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago."
-      },
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "94dffd0456852548",
       "publishedAt": "2026-12-01T17:03:00Z",
       "source": "BioPharma Dive",
@@ -227,28 +250,6 @@
         "en": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term."
       },
       "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d73f4d16d42a141b",
-      "publishedAt": "2026-11-30T17:22:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Summit shares rebound with frontline lung cancer data"
-      },
-      "summary": {
-        "en": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question."
-      },
-      "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
@@ -275,6 +276,28 @@
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
         "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "eabe07a9422eb7a8",
+      "publishedAt": "2026-12-03T08:18:01Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Lab-grown human embryo models have a surprising problem"
+      },
+      "summary": {
+        "en": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",
@@ -337,28 +360,6 @@
         "en": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden capabilities far beyond simply…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d4dafcb66499fa42",
-      "publishedAt": "2026-11-22T11:31:14Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "DNA’s secret sunscreen may have helped life survive on early Earth"
-      },
-      "summary": {
-        "en": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",

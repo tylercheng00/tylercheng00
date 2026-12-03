@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-03T06:33:24.697718Z",
+  "updatedAt": "2026-12-03T18:20:21.585674Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-04": [
+      {
+        "id": "bc944c574a583a3d",
+        "publishedAt": "2026-12-03",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+        "title": {
+          "zh-Hant": "5 pharma policy fights to watch in the next Congress",
+          "zh-Hans": "5 pharma policy fights to watch in the next Congress",
+          "en": "5 pharma policy fights to watch in the next Congress"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「5 pharma policy fights to watch in the next Congress」。報導寫道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「5 pharma policy fights to watch in the next Congress」。报道写道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 3 December: 5 pharma policy fights to watch in the next Congress. The report says: Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      },
+      {
+        "id": "e677851c40a07339",
+        "publishedAt": "2026-12-03",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+          "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+          "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      },
+      {
+        "id": "78a758a69bb0acab",
+        "publishedAt": "2026-12-03",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+        "title": {
+          "zh-Hant": "Arrowhead details updated data for RNAi obesity drug",
+          "zh-Hans": "Arrowhead details updated data for RNAi obesity drug",
+          "en": "Arrowhead details updated data for RNAi obesity drug"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Arrowhead details updated data for RNAi obesity drug」。報導寫道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Arrowhead details updated data for RNAi obesity drug」。报道写道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 3 December: Arrowhead details updated data for RNAi obesity drug. The report says: The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      },
+      {
+        "id": "7074c3204588cb04",
+        "publishedAt": "2026-12-03",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+        "title": {
+          "zh-Hant": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+          "zh-Hans": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+          "en": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。報導寫道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。报道写道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 3 December: Biogen’s closely watched lupus drug delivers mixed results in late-stage trials. The report says: The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      },
+      {
+        "id": "2fe1e576593f47f9",
+        "publishedAt": "2026-12-03",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Rising health care costs are not affecting states equally",
+          "zh-Hans": "Rising health care costs are not affecting states equally",
+          "en": "Rising health care costs are not affecting states equally"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Rising health care costs are not affecting states equally」。報導寫道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Rising health care costs are not affecting states equally」。报道写道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      }
+    ],
     "2026-12-03": [
       {
         "id": "ccbaa9f1fda9e329",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-01"
       }
-    ],
-    "2026-11-30": [
-      {
-        "id": "17b5e8ae90b7e446",
-        "publishedAt": "2026-11-30",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
-          "zh-Hans": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
-          "en": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。報導寫道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。报道写道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 30 November: Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead. The report says: “In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-11-30"
-      },
-      {
-        "id": "1757f65583a78668",
-        "publishedAt": "2026-11-27",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
-          "zh-Hans": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
-          "en": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。報導寫道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。报道写道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 27 November: Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them. The report says: Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-11-30"
-      },
-      {
-        "id": "0e7c478a53a2ce04",
-        "publishedAt": "2026-11-27",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
-          "zh-Hans": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
-          "en": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。報導寫道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。报道写道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 27 November: Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks. The report says: Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-11-30"
-      },
-      {
-        "id": "dca691070e9acb13",
-        "publishedAt": "2026-11-26",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
-          "zh-Hans": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
-          "en": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 26 日 的報導，題目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。報導寫道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 26 日 的报道，题目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。报道写道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 26 November: In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs. The report says: Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-11-30"
-      },
-      {
-        "id": "18352e5847c76568",
-        "publishedAt": "2026-11-25",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
-        "title": {
-          "zh-Hant": "Rare Disease Framework",
-          "zh-Hans": "Rare Disease Framework",
-          "en": "Rare Disease Framework"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-11-30"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "bc944c574a583a3d",
+      "publishedAt": "2026-12-03",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+      "title": {
+        "zh-Hant": "5 pharma policy fights to watch in the next Congress",
+        "zh-Hans": "5 pharma policy fights to watch in the next Congress",
+        "en": "5 pharma policy fights to watch in the next Congress"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「5 pharma policy fights to watch in the next Congress」。報導寫道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「5 pharma policy fights to watch in the next Congress」。报道写道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 3 December: 5 pharma policy fights to watch in the next Congress. The report says: Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
+    {
+      "id": "e677851c40a07339",
+      "publishedAt": "2026-12-03",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+        "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
+    {
+      "id": "78a758a69bb0acab",
+      "publishedAt": "2026-12-03",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+      "title": {
+        "zh-Hant": "Arrowhead details updated data for RNAi obesity drug",
+        "zh-Hans": "Arrowhead details updated data for RNAi obesity drug",
+        "en": "Arrowhead details updated data for RNAi obesity drug"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Arrowhead details updated data for RNAi obesity drug」。報導寫道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Arrowhead details updated data for RNAi obesity drug」。报道写道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 3 December: Arrowhead details updated data for RNAi obesity drug. The report says: The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
+    {
+      "id": "7074c3204588cb04",
+      "publishedAt": "2026-12-03",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "title": {
+        "zh-Hant": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+        "zh-Hans": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+        "en": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。報導寫道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。报道写道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 3 December: Biogen’s closely watched lupus drug delivers mixed results in late-stage trials. The report says: The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
+    {
+      "id": "2fe1e576593f47f9",
+      "publishedAt": "2026-12-03",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Rising health care costs are not affecting states equally",
+        "zh-Hans": "Rising health care costs are not affecting states equally",
+        "en": "Rising health care costs are not affecting states equally"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Rising health care costs are not affecting states equally」。報導寫道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Rising health care costs are not affecting states equally」。报道写道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
     {
       "id": "ccbaa9f1fda9e329",
       "publishedAt": "2026-12-02",
@@ -610,91 +695,6 @@
         "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-01"
-    },
-    {
-      "id": "17b5e8ae90b7e446",
-      "publishedAt": "2026-11-30",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
-        "zh-Hans": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
-        "en": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。報導寫道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead」。报道写道：“In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 30 November: Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead. The report says: “In many ways, California is better placed to run the clinical AI experiment than any state in the country,” writes Alon Bergman. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-11-30"
-    },
-    {
-      "id": "1757f65583a78668",
-      "publishedAt": "2026-11-27",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
-        "zh-Hans": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them",
-        "en": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。報導寫道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them」。报道写道：Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 27 November: Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them. The report says: Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-11-30"
-    },
-    {
-      "id": "0e7c478a53a2ce04",
-      "publishedAt": "2026-11-27",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
-        "zh-Hans": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks",
-        "en": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 27 日 的報導，題目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。報導寫道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 27 日 的报道，题目是「Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks」。报道写道：Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 27 November: Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks. The report says: Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-11-30"
-    },
-    {
-      "id": "dca691070e9acb13",
-      "publishedAt": "2026-11-26",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
-        "zh-Hans": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
-        "en": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 26 日 的報導，題目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。報導寫道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 26 日 的报道，题目是「In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs」。报道写道：Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 26 November: In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs. The report says: Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-11-30"
-    },
-    {
-      "id": "18352e5847c76568",
-      "publishedAt": "2026-11-25",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
-      "title": {
-        "zh-Hant": "Rare Disease Framework",
-        "zh-Hans": "Rare Disease Framework",
-        "en": "Rare Disease Framework"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 11 月 25 日 的報導，題目是「Rare Disease Framework」。報導寫道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 11 月 25 日 的报道，题目是「Rare Disease Framework」。报道写道：Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 25 November: Rare Disease Framework. The report says: Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ... Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-11-30"
     }
   ],
   "disclaimer": {

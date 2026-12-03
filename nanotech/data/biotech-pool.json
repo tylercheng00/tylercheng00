@@ -1,6 +1,336 @@
 {
-  "updatedAt": "2026-12-03T06:33:24.640416Z",
+  "updatedAt": "2026-12-03T18:20:21.536622Z",
   "items": [
+    {
+      "id": "78a758a69bb0acab",
+      "publishedAt": "2026-12-03T16:16:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Arrowhead details updated data for RNAi obesity drug"
+      },
+      "summary": {
+        "en": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss."
+      },
+      "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "539896eba2bd8eae",
+      "publishedAt": "2026-12-03T16:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing"
+      },
+      "summary": {
+        "en": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm."
+      },
+      "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7074c3204588cb04",
+      "publishedAt": "2026-12-03T15:57:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials"
+      },
+      "summary": {
+        "en": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market."
+      },
+      "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bc944c574a583a3d",
+      "publishedAt": "2026-12-03T15:39:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "5 pharma policy fights to watch in the next Congress"
+      },
+      "summary": {
+        "en": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here’s what’s ahead for the new majority’s legislative efforts."
+      },
+      "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9955f4aa2844d03d",
+      "publishedAt": "2026-12-03T15:37:17Z",
+      "source": "STAT",
+      "title": {
+        "en": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds"
+      },
+      "summary": {
+        "en": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the…"
+      },
+      "url": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "241fb213d1a7c049",
+      "publishedAt": "2026-12-03T15:35:51Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Will states delay enforcement of Medicaid work requirements?"
+      },
+      "summary": {
+        "en": "States are struggling with new Medicaid rules, and how to curb the measles crisis."
+      },
+      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d9419982ffc7a138",
+      "publishedAt": "2026-12-03T13:15:43Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: GSK tests Shingrix in heart attack, stroke trial"
+      },
+      "summary": {
+        "en": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke."
+      },
+      "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2fe1e576593f47f9",
+      "publishedAt": "2026-12-03T13:05:02Z",
+      "source": "STAT",
+      "title": {
+        "en": "Rising health care costs are not affecting states equally"
+      },
+      "summary": {
+        "en": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies."
+      },
+      "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "478b954494151e5a",
+      "publishedAt": "2026-12-03T11:55:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Biogen reports mixed outcomes from trials of lupus drug"
+      },
+      "summary": {
+        "en": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an experimental immunology drug seen as an important growth driver."
+      },
+      "url": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6e7784fe9ec169e1",
+      "publishedAt": "2026-12-03T11:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: The fragility of ImmunityBio’s brain tumor survival data"
+      },
+      "summary": {
+        "en": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions."
+      },
+      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e677851c40a07339",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
+      },
+      "summary": {
+        "en": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write."
+      },
+      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fd05b6d97041bcee",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Medical schools must build climate change into the curriculum"
+      },
+      "summary": {
+        "en": "“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor."
+      },
+      "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "40ed93b61394ad5a",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed"
+      },
+      "summary": {
+        "en": "Less than a month before new Medicaid work requirements are supposed to take effect, many states are still struggling with how to implement them."
+      },
+      "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8e84bf2aaee04709",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Men popularized longevity. Women may be the first to benefit"
+      },
+      "summary": {
+        "en": "Postponing menopause is a promising frontier of longevity research that experts say may be within reach in 10 years."
+      },
+      "url": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "512c8797124219c2",
+      "publishedAt": "2026-12-03T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Required training in pain and addiction treatment is being dropped for medical residents"
+      },
+      "summary": {
+        "en": "A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back."
+      },
+      "url": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "6b27912c2c9b36ac",
       "publishedAt": "2026-12-03T00:00:00Z",
@@ -12,6 +342,182 @@
         "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
       },
       "url": "https://www.nature.com/articles/s41598-026-76705-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ead964c2a129f203",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Assessing novel acoustic freezing methods for bivalve seafood: Impacts on nutrient and tissue integrity in Mytilus edulis"
+      },
+      "summary": {
+        "en": "Assessing novel acoustic freezing methods for bivalve seafood: Impacts on nutrient and tissue integrity in Mytilus edulis"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01095-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "66bc50b99354a665",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Mixture-design optimization of a ternary eucalyptol–β-pinene–α-terpinene blend with enhanced in vitro antibacterial activity against four bacterial pathogens"
+      },
+      "summary": {
+        "en": "Mixture-design optimization of a ternary eucalyptol–β-pinene–α-terpinene blend with enhanced in vitro antibacterial activity against four bacterial pathogens"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-78257-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "601dae46a8b77bc3",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Hippophae rhamnoides Rhizospheric Streptomyces as biocontrol and plant growth promoting agents"
+      },
+      "summary": {
+        "en": "Hippophae rhamnoides Rhizospheric Streptomyces as biocontrol and plant growth promoting agents"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77996-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a35ccd29759b35ba",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "An AAV-based toolset for microglia-specific genetic manipulation"
+      },
+      "summary": {
+        "en": "An AAV-based toolset for microglia-specific genetic manipulation"
+      },
+      "url": "https://www.nature.com/articles/s41583-026-01120-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "587d568233e00e5e",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Comparative optimization of levansucrase production by fig fruit-derived Meyerozyma guilliermondii PZ136767.1 F3 using RSM and ANN"
+      },
+      "summary": {
+        "en": "Comparative optimization of levansucrase production by fig fruit-derived Meyerozyma guilliermondii PZ136767.1 F3 using RSM and ANN"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76955-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3c566aa6021510bc",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Durable field performance of PHYA1 RNAi cotton cultivars after long-term commercial cultivation"
+      },
+      "summary": {
+        "en": "Durable field performance of PHYA1 RNAi cotton cultivars after long-term commercial cultivation"
+      },
+      "url": "https://www.nature.com/articles/s44383-026-00046-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fed8d29ed8e3dcd3",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Droplet microfluidics: remodeling diagnostic paradigms through miniaturization and digitization for ultrasensitive clinical detection"
+      },
+      "summary": {
+        "en": "Droplet microfluidics: remodeling diagnostic paradigms through miniaturization and digitization for ultrasensitive clinical detection"
+      },
+      "url": "https://www.nature.com/articles/s44328-026-00121-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cd86c9cafb76390c",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Enzyme-loaded conductive bioink for controlled degradation of 3D bioprinted muscle constructs"
+      },
+      "summary": {
+        "en": "Enzyme-loaded conductive bioink for controlled degradation of 3D bioprinted muscle constructs"
+      },
+      "url": "https://www.nature.com/articles/s41528-026-00674-x",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2128,512 +2634,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0437cba6f60f1109",
-      "publishedAt": "2026-11-29T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Metabolomics-inspired LC-HRMS strategy reveals the diversity of nucleobase-diketopiperazine adducts synthesised by a highly promiscuous cytochrome P450, SfxB"
-      },
-      "summary": {
-        "en": "Metabolomics-inspired LC-HRMS strategy reveals the diversity of nucleobase-diketopiperazine adducts synthesised by a highly promiscuous cytochrome P450, SfxB"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-80531-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "507a33849c20dd7b",
-      "publishedAt": "2026-11-29T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Optimisation of a field-deployable portable qPCR workflow for the detection of Aedes aegypti in Kenya"
-      },
-      "summary": {
-        "en": "Optimisation of a field-deployable portable qPCR workflow for the detection of Aedes aegypti in Kenya"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81489-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b627e7a20c095717",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Hepatic extracellular vesicles govern bone endothelial cell function and prevent bone loss in cholestatic liver fibrosis"
-      },
-      "summary": {
-        "en": "Hepatic extracellular vesicles govern bone endothelial cell function and prevent bone loss in cholestatic liver fibrosis"
-      },
-      "url": "https://www.nature.com/articles/s41420-026-03473-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a5accb0084202d74",
-      "publishedAt": "2026-11-28T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "GC–MS and UPLC-MS of marine Vibrio sp. metabolites for synthesis of biofunctional ZnO/CuO nanocomposites with enhanced antioxidant and apoptotic effects on MCF-7 cells"
-      },
-      "summary": {
-        "en": "GC–MS and UPLC-MS of marine Vibrio sp. metabolites for synthesis of biofunctional ZnO/CuO nanocomposites with enhanced antioxidant and apoptotic effects on MCF-7 cells"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-80836-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2bcc0c67fac13efc",
-      "publishedAt": "2026-11-27T16:00:54Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
-      },
-      "summary": {
-        "en": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns."
-      },
-      "url": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1757f65583a78668",
-      "publishedAt": "2026-11-27T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Pregnancy is the ‘perfect storm’ for eating disorders, but doctors keep missing them"
-      },
-      "summary": {
-        "en": "Many women struggle with eating disorders before and after childbirth, but they often slip through the cracks of the U.S. health care system."
-      },
-      "url": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0e7c478a53a2ce04",
-      "publishedAt": "2026-11-27T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Montana’s ‘right to try’ law makes patients responsible for bearing costs — and risks"
-      },
-      "summary": {
-        "en": "Montana has become the first state to have its own ‘right to try’ law, but important questions remain, researchers write."
-      },
-      "url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "dca691070e9acb13",
-      "publishedAt": "2026-11-26T19:00:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs"
-      },
-      "summary": {
-        "en": "Researchers engineered a protein system capable of restoring normal chromosome connections in aging mouse eggs, raising hopes of one day improving IVF outcomes"
-      },
-      "url": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3663a7a8088f6473",
-      "publishedAt": "2026-11-26T12:00:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: The grueling struggle to find a primary care doctor in the ‘medical capital’ of America"
-      },
-      "summary": {
-        "en": "Boston is supposed to be the medical capital of America. Yet many don’t have primary care access, hurting their ability to get treatments, screenings, and medical advice."
-      },
-      "url": "https://www.statnews.com/2026/11/26/primary-care-appointment-times-doctor-shortage/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "18352e5847c76568",
-      "publishedAt": "2026-11-25T18:42:40Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Rare Disease Framework"
-      },
-      "summary": {
-        "en": "Through the Rare Disease Framework Initiative, FDA will develop a framework for rare disease drug development and review where advice and decision-making are consistently tailored to what evidence is reasonably attainable ..."
-      },
-      "url": "http://www.fda.gov/industry/fda-rare-disease-innovation-hub/rare-disease-framework",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "eee6b935b46704f6",
-      "publishedAt": "2026-11-25T16:26:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Medicare sets 2028 prices for 13 new drugs under Biden-era law"
-      },
-      "summary": {
-        "en": "Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls."
-      },
-      "url": "https://www.biopharmadive.com/news/inflation-reduction-act-2028-final-medicare-drug-price/875717/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c5338289ec5002c0",
-      "publishedAt": "2026-11-25T16:24:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head"
-      },
-      "summary": {
-        "en": "It’s the second big change to Bristol Myers’ executive ranks this month. Elsewhere, Cogent secured a cancer drug approval while Arcus Biosciences and Belite Bio hit setbacks."
-      },
-      "url": "https://www.biopharmadive.com/news/arcus-quemliclustat-belite-amgen-opdivo-biosimilar/875512/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ed19728092d936c5",
-      "publishedAt": "2026-11-25T16:13:37Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Phase 1 IND Guidance Documents"
-      },
-      "summary": {
-        "en": "Find FDA Guidance Documents related to Phase 1 IND submissions"
-      },
-      "url": "http://www.fda.gov/industry/phase-1-investigational-new-drug-ind-navigator/phase-1-ind-guidance-documents",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0fcac77455047e92",
-      "publishedAt": "2026-11-25T14:52:54Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA Pharmacy Student Experiential Program"
-      },
-      "summary": {
-        "en": "The FDA Pharmacy Student Experiential Program provides an opportunity to learn about the FDA’s multidisciplinary processes for addressing public health issues involving drugs, biologics, and medical devices. Pharmacy students who participate in the FDA Pharmacy Student…"
-      },
-      "url": "http://www.fda.gov/about-fda/scientific-internships-fellowships-trainees-and-non-us-citizens/fda-pharmacy-student-experiential-program",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0fc887a01ff2ece7",
-      "publishedAt": "2026-11-24T16:36:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "FDA approves BridgeBio muscular dystrophy drug"
-      },
-      "summary": {
-        "en": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better."
-      },
-      "url": "https://www.biopharmadive.com/news/fda-bridgebio-welgemda-limb-girdle-muscle-disorder-approval/875610/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9e9f16d7dd8f991b",
-      "publishedAt": "2026-11-24T15:36:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer"
-      },
-      "summary": {
-        "en": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product."
-      },
-      "url": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "93e02becb4e76988",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
-      },
-      "summary": {
-        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03351-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e73a5cd25bfa2c2a",
-      "publishedAt": "2026-11-23T19:44:36Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "CBER Rare Disease Program"
-      },
-      "summary": {
-        "en": "Description of CBER's Rare Disease Program, including a description of the program, selected activities, examples of collaborations internal and external to CBER, and frequently asked questions."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b72cd5dbe3b8fa7f",
-      "publishedAt": "2026-11-23T18:25:08Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
-      },
-      "summary": {
-        "en": "The U.S. Food and Drug Administration today approved the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "107382e4532327c4",
-      "publishedAt": "2026-11-23T16:17:15Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Vaccines Licensed for Use in the United States"
-      },
-      "summary": {
-        "en": "The product name and trade name of vaccines licensed for use in the United States."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/vaccines-licensed-use-united-states",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "03c82727a0a14827",
-      "publishedAt": "2026-11-23T16:17:09Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Lilly buys Huntington’s drug developer LoQus23 in potentially $725M deal"
-      },
-      "summary": {
-        "en": "The acquisition hands Lilly what could become a first-of-its-kind treatment designed to inhibit a protein, “MSH3,” that can exacerbate the genetic abnormalities underlying diseases like Huntington's."
-      },
-      "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9ae8d067192a5fc3",
-      "publishedAt": "2026-11-23T16:08:31Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "CBER-Regulated Products with Supporting Documents"
-      },
-      "summary": {
-        "en": "CBER-Regulated Products with Supporting Documents"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/cber-regulated-products-supporting-documents",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f3bce6bac1efd8dd",
-      "publishedAt": "2026-11-23T15:55:37Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
-      },
-      "summary": {
-        "en": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype of the disease."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
