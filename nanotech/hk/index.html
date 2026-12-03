@@ -6,13 +6,16 @@
     (function () {
       try {
         var lang = localStorage.getItem("nanotech-lang");
-        if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+        var region = document.documentElement.getAttribute("data-region");
+        var lock = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
+        if (region && lock[region]) document.documentElement.lang = lock[region];
+        else if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
       } catch (e) {}
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>納米科研技術有限公司 · 香港</title>
-  <meta name="description" content="香港站：技術轉移、STEM 教育、知識產權——納米科研技術有限公司" />
+  <meta name="description" content="納米科研技術有限公司香港站" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -23,9 +26,7 @@
   <div class="topbar">
     <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;min-height:36px">
       <div class="topbar-entities">
-        <span class="zh-hant">納米科研技術有限公司</span>
-        <span class="zh-hans">纳米科研技术有限公司</span>
-        <span class="en">Nanotech Innovation Limited</span>
+        <span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span>
       </div>
       <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
         <nav class="region-bar" aria-label="Region">
@@ -48,12 +49,8 @@
       <a class="logo" href="index.html">
         <img class="logo-mark" src="../assets/logo-mark.png" alt="" width="40" height="40" />
         <span class="logo-text">
-          <strong class="zh-hant">納米科研技術有限公司</strong>
-          <strong class="zh-hans">纳米科研技术有限公司</strong>
-          <strong class="en">Nanotech Innovation Limited</strong>
-          <small class="zh-hant">香港 · 廣州</small>
-          <small class="zh-hans">香港 · 广州</small>
-          <small class="en">Hong Kong · Guangzhou</small>
+          <strong><span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span></strong>
+          <small><span class="zh-hant">香港 · 廣州</span><span class="zh-hans">香港 · 广州</span><span class="en">Hong Kong · Guangzhou</span></small>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
@@ -65,16 +62,16 @@
         <a href="../insights.html"><span class="zh-hant">洞察</span><span class="zh-hans">洞察</span><span class="en">Insights</span></a>
         <a href="../patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
         <a href="../monitor.html"><span class="zh-hant">監測</span><span class="zh-hans">监测</span><span class="en">Monitor</span></a>
-        <a href="stem.html"><span class="zh-hant">STEM</span><span class="zh-hans">STEM</span><span class="en">STEM</span></a>
         <a class="nav-cta" href="contact.html"><span class="zh-hant">聯絡我們</span><span class="zh-hans">联系我们</span><span class="en">Contact</span></a>
       </nav>
     </div>
   </header>
-  <main>
+  <main class="layout-hk">
     <section class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-photo" aria-hidden="true" style="background-image:url('../assets/media/city-skyline.jpg')"></div>
+      <div class="hero-photo" aria-hidden="true" style="background-image:url('../assets/media/lab-glassware.jpg')"></div>
       <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-orb" aria-hidden="true"></div>
       <div class="container hero-content">
         <nav class="region-bar" aria-label="Region">
         <a href="../us/index.html" data-region-link="us"><span class="zh-hant">美國</span><span class="zh-hans">美国</span><span class="en">United States</span></a>
@@ -83,78 +80,52 @@
         <a href="../au/index.html" data-region-link="au"><span class="zh-hant">澳洲</span><span class="zh-hans">澳洲</span><span class="en">Australia</span></a>
         <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
         </nav>
-        <h1 class="hero-brand zh-hant">納米科研技術有限公司</h1>
-        <h1 class="hero-brand zh-hans">纳米科研技术有限公司</h1>
-        <h1 class="hero-brand en">Nanotech Innovation Limited</h1>
-        <p class="hero-headline zh-hant">香港工作台：本地與國際學校課程、大灣區技術轉移與知識產權支援。</p>
-        <p class="hero-headline zh-hans">香港工作台：本地与国际学校课程、大湾区技术转移与知识产权支援。</p>
-        <p class="hero-headline en">Hong Kong desk — local and international school programmes, GBA tech transfer, and IP support.</p>
-        <p class="hero-lead zh-hant">按金鐘、OLE／社團時段與科學週排程；可繁中或英語交付。</p>
-        <p class="hero-lead zh-hans">按金钟、OLE／社团时段与科学周排程；可繁中或英语交付。</p>
-        <p class="hero-lead en">We schedule around double periods, OLE/club slots, and Science Week — with Traditional Chinese or English delivery.</p>
+        <h1 class="hero-brand"><span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span></h1>
+        <p class="hero-headline"><span class="zh-hant">以納米科技與知識產權，推動科研成果落地。</span><span class="zh-hans">以纳米科技与知识产权，推动科研成果落地。</span><span class="en">Advancing research into real-world technology through nanotech and IP.</span></p>
+        <p class="hero-lead"><span class="zh-hant">技術轉移 · BTRDCC · 專利佈局 · 共同研發 · 基因檢測——服務香港與大灣區夥伴。</span><span class="zh-hans">技术转移 · BTRDCC · 专利布局 · 共同研发 · 基因检测——服务香港与大湾区伙伴。</span><span class="en">Technology transfer, BTRDCC, patent strategy, co-development and gene testing for Hong Kong and Greater Bay Area partners.</span></p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="services.html"><span class="zh-hant">業務範圍</span><span class="zh-hans">业务范围</span><span class="en">Services</span></a>
-          <a class="btn btn-ghost" href="stem.html"><span class="zh-hant">STEM 教育</span><span class="zh-hans">STEM 教育</span><span class="en">STEM education</span></a>
-          <a class="btn btn-ghost" href="contact.html"><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">Contact</span></a>
+          <a class="btn btn-primary" href="services.html"><span class="zh-hant">了解業務</span><span class="zh-hans">了解业务</span><span class="en">Our services</span></a>
+          <a class="btn btn-ghost" href="../case-study.html"><span class="zh-hant">查看案例</span><span class="zh-hans">查看案例</span><span class="en">Case study</span></a>
+          <a class="btn btn-ghost" href="../monitor.html"><span class="zh-hant">健康監測台</span><span class="zh-hans">健康监测台</span><span class="en">Health monitor</span></a>
         </div>
-        <div class="fact-strip reveal">
-<article><strong>香港實體</strong><p>納米科研技術有限公司（市場與合約）</p></article>
-<article><strong>廣州研發</strong><p>康納科研技術（廣州）有限公司</p></article>
-<article><strong>公開電郵</strong><p>tyler.cheng@alumni.ust.hk</p></article>
-</div>
       </div>
     </section>
     <section class="section section-dark">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-label"><span class="zh-hant">本站地圖</span><span class="zh-hans">本站地图</span><span class="en">On this regional site</span></span>
-          <h2 class="section-title zh-hant">先選你要辦的事</h2>
-          <h2 class="section-title zh-hans">先选你要办的事</h2>
-          <h2 class="section-title en">Start with the work you need</h2>
+          <span class="section-label"><span class="zh-hant">探索</span><span class="zh-hans">探索</span><span class="en">Explore</span></span>
+          <h2 class="section-title"><span class="zh-hant">核心方向</span><span class="zh-hans">核心方向</span><span class="en">Core directions</span></h2>
         </div>
         <div class="home-grid reveal">
-          <a class="home-tile" href="services.html">
-            <div class="tile-num">01</div>
-            <h3><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">業務</span></h3>
-            <p class="en">技術轉移評估、專利協助、基因檢測教育導讀。</p>
-            <p class="zh-hant">技術轉移評估、專利協助、基因檢測教育導讀。</p>
-            <p class="zh-hans">技術轉移評估、專利協助、基因檢測教育導讀。</p>
-          </a>
-          <a class="home-tile" href="stem.html">
-            <div class="tile-num">02</div>
-            <h3><span class="zh-hant">STEM 教育</span><span class="zh-hans">STEM 教育</span><span class="en">STEM 教育</span></h3>
-            <p class="en">科學週攤位、社團季程、職涯規劃工作坊。</p>
-            <p class="zh-hant">科學週攤位、社團季程、職涯規劃工作坊。</p>
-            <p class="zh-hans">科學週攤位、社團季程、職涯規劃工作坊。</p>
-          </a>
-          <a class="home-tile" href="../insights.html">
-            <div class="tile-num">03</div>
-            <h3><span class="zh-hant">洞察</span><span class="zh-hans">洞察</span><span class="en">洞察</span></h3>
-            <p class="en">跨地區共用的產業動態與導讀。</p>
-            <p class="zh-hant">跨地區共用的產業動態與導讀。</p>
-            <p class="zh-hans">跨地區共用的產業動態與導讀。</p>
-          </a>
-          <a class="home-tile" href="contact.html">
-            <div class="tile-num">04</div>
-            <h3><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">聯絡</span></h3>
-            <p class="en">tyler.cheng@alumni.ust.hk｜主旨註明香港。</p>
-            <p class="zh-hant">tyler.cheng@alumni.ust.hk｜主旨註明香港。</p>
-            <p class="zh-hans">tyler.cheng@alumni.ust.hk｜主旨註明香港。</p>
-          </a>
+          <a class="home-tile" href="../technology-transfer.html"><div class="tile-num">01</div><h3><span class="zh-hant">技術轉移</span><span class="zh-hans">技术转移</span><span class="en">Technology transfer</span></h3><p><span class="zh-hant">從評估到授權的完整轉化流程。</span><span class="zh-hans">从评估到授权的完整转化流程。</span><span class="en">From assessment to licensing.</span></p></a>
+          <a class="home-tile" href="../btrdcc.html"><div class="tile-num">02</div><h3>BTRDCC</h3><p><span class="zh-hant">AI × 生物科技 · 納米標靶研發諮詢。</span><span class="zh-hans">AI × 生物科技 · 纳米靶向研发咨询。</span><span class="en">AI × biotech · nano-targeting consultation.</span></p></a>
+          <a class="home-tile" href="../patents.html"><div class="tile-num">03</div><h3><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">Intellectual property</span></h3><p><span class="zh-hant">專利組合與申請協助。</span><span class="zh-hans">专利组合与申请协助。</span><span class="en">Portfolio and filing support.</span></p></a>
+          <a class="home-tile" href="../case-study.html"><div class="tile-num">04</div><h3><span class="zh-hant">前沿案例</span><span class="zh-hans">前沿案例</span><span class="en">Frontier case</span></h3><p><span class="zh-hant">生物科技與 AI 結合的研究方向。</span><span class="zh-hans">生物科技与 AI 结合的研究方向。</span><span class="en">Where biotech meets AI.</span></p></a>
         </div>
       </div>
     </section>
+    <section class="photo-band reveal" style="background-image:url('../assets/media/lab-microscope.jpg')" aria-hidden="true"></section>
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <span class="section-label"><span class="zh-hant">創辦人</span><span class="zh-hans">创办人</span><span class="en">Founder</span></span>
+          <h2 class="section-title">鄭迪珉 Tyler Tik Man Cheng</h2>
+          <p class="section-lead"><span class="zh-hant">聯合創辦人兼營運總監。跨生物科技、知識產權與技術商業化，推動科研成果落地。</span><span class="zh-hans">联合创办人兼运营总监。跨生物科技、知识产权与技术商业化，推动科研成果落地。</span><span class="en">Co-founder &amp; COO. Working across biotech, IP and technology commercialisation.</span></p>
+          <a class="btn btn-dark" href="founder.html"><span class="zh-hant">認識創辦人</span><span class="zh-hans">认识创办人</span><span class="en">Meet the founder</span></a>
+        </div>
+        <div class="split-visual has-photo reveal">
+          <img src="../assets/media/tyler-portrait.jpg" alt="鄭迪珉 Tyler Tik Man Cheng" style="object-position:center top" />
+        </div>
+      </div>
+    </section>
+    <section class="photo-band reveal" style="background-image:url('../assets/media/city-skyline.jpg')" aria-hidden="true"></section>
   </main>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <strong class="zh-hant">納米科研技術有限公司</strong>
-          <strong class="zh-hans">纳米科研技术有限公司</strong>
-          <strong class="en">Nanotech Innovation Limited</strong>
-          <p class="zh-hant">香港註冊公司；廣州附屬公司支援研發。公開聯絡：tyler.cheng@alumni.ust.hk</p>
-          <p class="zh-hans">香港注册公司；广州附属公司支援研发。公开联络：tyler.cheng@alumni.ust.hk</p>
-          <p class="en">Hong Kong company; Guangzhou affiliate for R&amp;D. Public contact: tyler.cheng@alumni.ust.hk</p>
+          <strong><span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span></strong>
+          <p><span class="zh-hant">香港註冊公司；廣州附屬公司支援研發。聯絡：tyler.cheng@alumni.ust.hk</span><span class="zh-hans">香港注册公司；广州附属公司支援研发。联络：tyler.cheng@alumni.ust.hk</span><span class="en">Hong Kong company; Guangzhou affiliate for R&amp;D. Contact: tyler.cheng@alumni.ust.hk</span></p>
         </div>
         <div class="footer-col">
           <h4><span class="zh-hant">地區站</span><span class="zh-hans">地区站</span><span class="en">Regional sites</span></h4>
@@ -165,11 +136,12 @@
           <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
         </div>
         <div class="footer-col">
-          <h4><span class="zh-hant">共用工具</span><span class="zh-hans">共用工具</span><span class="en">Shared tools</span></h4>
+          <h4><span class="zh-hant">業務與工具</span><span class="zh-hans">业务与工具</span><span class="en">Work &amp; tools</span></h4>
           <a href="../insights.html"><span class="zh-hant">生物科技洞察</span><span class="zh-hans">生物科技洞察</span><span class="en">Biotech Insights</span></a>
           <a href="../gene-testing.html"><span class="zh-hant">基因檢測導讀</span><span class="zh-hans">基因检测导读</span><span class="en">Gene testing primer</span></a>
           <a href="../monitor.html"><span class="zh-hant">健康監測台</span><span class="zh-hans">健康监测台</span><span class="en">Health monitor</span></a>
           <a href="../patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
+          <a href="stem.html"><span class="zh-hant">教育合作（次要）</span><span class="zh-hans">教育合作（次要）</span><span class="en">Education (secondary)</span></a>
         </div>
         <div class="footer-col">
           <h4><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">Contact</span></h4>
@@ -178,13 +150,9 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span>
-        <span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span>
-        <span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
+        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span><span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span><span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
       </div>
-      <p class="disclaimer zh-hant">本網站僅作公司介紹與教育合作說明，不含機密技術細節、臨床數據或已獲批醫療產品聲明。</p>
-      <p class="disclaimer zh-hans">本网站仅作公司介绍与教育合作说明，不含机密技术细节、临床数据或已获批医疗产品声明。</p>
-      <p class="disclaimer en">Company introduction and education programmes only — no confidential technical details, clinical data, or approved medical product claims.</p>
+      <p class="disclaimer"><span class="zh-hant">本網站僅作公司介紹，不含機密技術細節、臨床數據或已獲批醫療產品聲明。</span><span class="zh-hans">本网站仅作公司介绍，不含机密技术细节、临床数据或已获批医疗产品声明。</span><span class="en">Company introduction only — no confidential technical details, clinical data, or approved medical product claims.</span></p>
     </div>
   </footer>
   <script src="../js/region.js"></script>

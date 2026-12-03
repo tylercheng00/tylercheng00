@@ -6,13 +6,16 @@
     (function () {
       try {
         var lang = localStorage.getItem("nanotech-lang");
-        if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+        var region = document.documentElement.getAttribute("data-region");
+        var lock = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
+        if (region && lock[region]) document.documentElement.lang = lock[region];
+        else if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
       } catch (e) {}
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Founder · Nanotech Innovation</title>
-  <meta name="description" content="Founder — Tyler Tik Man Cheng" />
+  <meta name="description" content="Founder" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -23,21 +26,17 @@
   <div class="topbar">
     <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;min-height:36px">
       <div class="topbar-entities">
-        <span class="zh-hant">納米科研技術有限公司</span>
-        <span class="zh-hans">纳米科研技术有限公司</span>
         <span class="en">Nanotech Innovation Limited</span>
       </div>
       <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
         <nav class="region-bar" aria-label="Region">
-        <a href="../us/index.html" data-region-link="us"><span class="zh-hant">美國</span><span class="zh-hans">美国</span><span class="en">United States</span></a>
-        <a href="../hk/index.html" data-region-link="hk"><span class="zh-hant">香港</span><span class="zh-hans">香港</span><span class="en">Hong Kong</span></a>
-        <a href="../cn/index.html" data-region-link="cn"><span class="zh-hant">中國（內地）</span><span class="zh-hans">中国（内地）</span><span class="en">Mainland China</span></a>
-        <a href="../au/index.html" data-region-link="au" aria-current="page"><span class="zh-hant">澳洲</span><span class="zh-hans">澳洲</span><span class="en">Australia</span></a>
-        <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
+        <a href="../us/index.html" data-region-link="us"><span class="en">United States</span></a>
+        <a href="../hk/index.html" data-region-link="hk"><span class="en">Hong Kong</span></a>
+        <a href="../cn/index.html" data-region-link="cn"><span class="en">Mainland China</span></a>
+        <a href="../au/index.html" data-region-link="au" aria-current="page"><span class="en">Australia</span></a>
+        <a href="../sea/index.html" data-region-link="sea"><span class="en">Southeast Asia</span></a>
         </nav>
         <div class="lang-toggle" role="group" aria-label="Language">
-          <button type="button" data-lang="zh-Hant" aria-pressed="false">繁</button>
-          <button type="button" data-lang="zh-Hans" aria-pressed="false">简</button>
           <button type="button" data-lang="en" aria-pressed="true">EN</button>
         </div>
       </div>
@@ -48,99 +47,79 @@
       <a class="logo" href="index.html">
         <img class="logo-mark" src="../assets/logo-mark.png" alt="" width="40" height="40" />
         <span class="logo-text">
-          <strong class="zh-hant">納米科研技術有限公司</strong>
-          <strong class="zh-hans">纳米科研技术有限公司</strong>
-          <strong class="en">Nanotech Innovation Limited</strong>
-          <small class="zh-hant">香港 · 廣州</small>
-          <small class="zh-hans">香港 · 广州</small>
-          <small class="en">Hong Kong · Guangzhou</small>
+          <strong><span class="en">Nanotech Innovation Limited</span></strong>
+          <small><span class="en">Hong Kong · Guangzhou</span></small>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
       <nav class="nav-links" aria-label="Primary">
-        <a href="about.html"><span class="zh-hant">關於我們</span><span class="zh-hans">关于我们</span><span class="en">About</span></a>
-        <a href="founder.html" aria-current="page"><span class="zh-hant">創辦人</span><span class="zh-hans">创办人</span><span class="en">Founder</span></a>
-        <a href="services.html"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a>
-        <a href="../case-study.html"><span class="zh-hant">案例</span><span class="zh-hans">案例</span><span class="en">Case study</span></a>
-        <a href="../insights.html"><span class="zh-hant">洞察</span><span class="zh-hans">洞察</span><span class="en">Insights</span></a>
-        <a href="../patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
-        <a href="../monitor.html"><span class="zh-hant">監測</span><span class="zh-hans">监测</span><span class="en">Monitor</span></a>
-        <a href="stem.html"><span class="zh-hant">STEM</span><span class="zh-hans">STEM</span><span class="en">STEM</span></a>
-        <a class="nav-cta" href="contact.html"><span class="zh-hant">聯絡我們</span><span class="zh-hans">联系我们</span><span class="en">Contact</span></a>
+        <a href="about.html"><span class="en">About</span></a>
+        <a href="founder.html" aria-current="page"><span class="en">Founder</span></a>
+        <a href="services.html"><span class="en">Services</span></a>
+        <a href="../case-study.html"><span class="en">Case study</span></a>
+        <a href="../insights.html"><span class="en">Insights</span></a>
+        <a href="../patents.html"><span class="en">IP</span></a>
+        <a href="../monitor.html"><span class="en">Monitor</span></a>
+        <a class="nav-cta" href="contact.html"><span class="en">Contact</span></a>
       </nav>
     </div>
   </header>
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <nav class="region-bar" aria-label="Region">
-        <a href="../us/index.html" data-region-link="us"><span class="zh-hant">美國</span><span class="zh-hans">美国</span><span class="en">United States</span></a>
-        <a href="../hk/index.html" data-region-link="hk"><span class="zh-hant">香港</span><span class="zh-hans">香港</span><span class="en">Hong Kong</span></a>
-        <a href="../cn/index.html" data-region-link="cn"><span class="zh-hant">中國（內地）</span><span class="zh-hans">中国（内地）</span><span class="en">Mainland China</span></a>
-        <a href="../au/index.html" data-region-link="au" aria-current="page"><span class="zh-hant">澳洲</span><span class="zh-hans">澳洲</span><span class="en">Australia</span></a>
-        <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
-        </nav>
-        <h1 class="zh-hant">創辦人</h1>
-        <h1 class="zh-hans">创办人</h1>
-        <h1 class="en">Founder</h1>
-      </div>
-    </section>
+    <section class="page-hero"><div class="container"><nav class="region-bar" aria-label="Region">
+        <a href="../us/index.html" data-region-link="us"><span class="en">United States</span></a>
+        <a href="../hk/index.html" data-region-link="hk"><span class="en">Hong Kong</span></a>
+        <a href="../cn/index.html" data-region-link="cn"><span class="en">Mainland China</span></a>
+        <a href="../au/index.html" data-region-link="au" aria-current="page"><span class="en">Australia</span></a>
+        <a href="../sea/index.html" data-region-link="sea"><span class="en">Southeast Asia</span></a>
+        </nav><h1><span class="en">Founder</span></h1></div></section>
     <section class="section">
       <div class="container">
         <div class="founder-card reveal">
           <img class="founder-photo" src="../assets/media/tyler-portrait.jpg" alt="鄭迪珉 Tyler Tik Man Cheng" />
           <div>
             <h2>鄭迪珉 Tyler Tik Man Cheng</h2>
-            <p class="founder-role"><span class="zh-hant">聯合創辦人兼營運總監</span><span class="zh-hans">联合创办人兼运营总监</span><span class="en">Co-founder &amp; COO</span></p>
-            <p class="zh-hant">跨生物科技、知識產權與技術商業化；公開聯絡 tyler.cheng@alumni.ust.hk。</p>
-            <p class="zh-hans">跨生物科技、知识产权与技术商业化；公开联络 tyler.cheng@alumni.ust.hk。</p>
-            <p class="en">Works across biotech, IP and commercialisation. Public contact: tyler.cheng@alumni.ust.hk.</p>
-            <p class="founder-links"><a class="btn btn-dark" href="contact.html">Contact</a></p>
+            <p class="founder-role"><span class="en">Co-founder &amp; COO</span></p>
+            <p><span class="en">Biotech, IP and commercialisation. Contact tyler.cheng@alumni.ust.hk.</span></p>
+            <p class="founder-links"><a class="btn btn-dark" href="contact.html"><span class="en">Contact</span></a></p>
           </div>
         </div>
       </div>
     </section>
+    <section class="photo-band reveal" style="background-image:url('../assets/media/lab-workspace.jpg')" aria-hidden="true"></section>
   </main>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <strong class="zh-hant">納米科研技術有限公司</strong>
-          <strong class="zh-hans">纳米科研技术有限公司</strong>
-          <strong class="en">Nanotech Innovation Limited</strong>
-          <p class="zh-hant">香港註冊公司；廣州附屬公司支援研發。公開聯絡：tyler.cheng@alumni.ust.hk</p>
-          <p class="zh-hans">香港注册公司；广州附属公司支援研发。公开联络：tyler.cheng@alumni.ust.hk</p>
-          <p class="en">Hong Kong company; Guangzhou affiliate for R&amp;D. Public contact: tyler.cheng@alumni.ust.hk</p>
+          <strong><span class="en">Nanotech Innovation Limited</span></strong>
+          <p><span class="en">Hong Kong company; Guangzhou affiliate for R&amp;D. Contact: tyler.cheng@alumni.ust.hk</span></p>
         </div>
         <div class="footer-col">
-          <h4><span class="zh-hant">地區站</span><span class="zh-hans">地区站</span><span class="en">Regional sites</span></h4>
-          <a href="../us/index.html" data-region-link="us"><span class="zh-hant">美國</span><span class="zh-hans">美国</span><span class="en">United States</span></a>
-          <a href="../hk/index.html" data-region-link="hk"><span class="zh-hant">香港</span><span class="zh-hans">香港</span><span class="en">Hong Kong</span></a>
-          <a href="../cn/index.html" data-region-link="cn"><span class="zh-hant">中國（內地）</span><span class="zh-hans">中国（内地）</span><span class="en">Mainland China</span></a>
-          <a href="../au/index.html" data-region-link="au"><span class="zh-hant">澳洲</span><span class="zh-hans">澳洲</span><span class="en">Australia</span></a>
-          <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
+          <h4><span class="en">Regional sites</span></h4>
+          <a href="../us/index.html" data-region-link="us"><span class="en">United States</span></a>
+          <a href="../hk/index.html" data-region-link="hk"><span class="en">Hong Kong</span></a>
+          <a href="../cn/index.html" data-region-link="cn"><span class="en">Mainland China</span></a>
+          <a href="../au/index.html" data-region-link="au"><span class="en">Australia</span></a>
+          <a href="../sea/index.html" data-region-link="sea"><span class="en">Southeast Asia</span></a>
         </div>
         <div class="footer-col">
-          <h4><span class="zh-hant">共用工具</span><span class="zh-hans">共用工具</span><span class="en">Shared tools</span></h4>
-          <a href="../insights.html"><span class="zh-hant">生物科技洞察</span><span class="zh-hans">生物科技洞察</span><span class="en">Biotech Insights</span></a>
-          <a href="../gene-testing.html"><span class="zh-hant">基因檢測導讀</span><span class="zh-hans">基因检测导读</span><span class="en">Gene testing primer</span></a>
-          <a href="../monitor.html"><span class="zh-hant">健康監測台</span><span class="zh-hans">健康监测台</span><span class="en">Health monitor</span></a>
-          <a href="../patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
+          <h4><span class="en">Work &amp; tools</span></h4>
+          <a href="../insights.html"><span class="en">Biotech Insights</span></a>
+          <a href="../gene-testing.html"><span class="en">Gene testing primer</span></a>
+          <a href="../monitor.html"><span class="en">Health monitor</span></a>
+          <a href="../patents.html"><span class="en">IP</span></a>
+          <a href="stem.html"><span class="en">Education (secondary)</span></a>
         </div>
         <div class="footer-col">
-          <h4><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">Contact</span></h4>
+          <h4><span class="en">Contact</span></h4>
           <a href="mailto:tyler.cheng@alumni.ust.hk">tyler.cheng@alumni.ust.hk</a>
-          <a href="contact.html"><span class="zh-hant">聯絡表格</span><span class="zh-hans">联络表格</span><span class="en">Enquiry form</span></a>
+          <a href="contact.html"><span class="en">Enquiry form</span></a>
         </div>
       </div>
       <div class="footer-bottom">
-        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span>
-        <span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span>
         <span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
       </div>
-      <p class="disclaimer zh-hant">本網站僅作公司介紹與教育合作說明，不含機密技術細節、臨床數據或已獲批醫療產品聲明。</p>
-      <p class="disclaimer zh-hans">本网站仅作公司介绍与教育合作说明，不含机密技术细节、临床数据或已获批医疗产品声明。</p>
-      <p class="disclaimer en">Company introduction and education programmes only — no confidential technical details, clinical data, or approved medical product claims.</p>
+      <p class="disclaimer"><span class="en">Company introduction only — no confidential technical details, clinical data, or approved medical product claims.</span></p>
     </div>
   </footer>
   <script src="../js/region.js"></script>

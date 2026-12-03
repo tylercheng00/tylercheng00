@@ -1,6 +1,6 @@
 # Monitor sample images
 
-These stills are educational samples. They are not photographs of Nanotech Innovation Limited patients, and the dashboard codes are fictional.
+These stills are educational samples. They are not photographs of Nanotech Innovation Limited patients, and the dashboard codes are sample placeholders.
 
 | File | Commons file | License |
 | --- | --- | --- |

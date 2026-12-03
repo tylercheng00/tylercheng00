@@ -2,6 +2,7 @@
   const root = document.documentElement;
   const STORAGE_KEY = "nanotech-lang";
   const LANGS = ["zh-Hant", "zh-Hans", "en"];
+  const REGION_LANG_LOCK = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
 
   root.classList.add("js");
 
@@ -21,19 +22,37 @@
     }
   }
 
-  function setLang(lang) {
-    const next = LANGS.includes(lang) ? lang : "zh-Hant";
+  function deskRegionFromPath() {
+    const m = location.pathname.match(/\/(us|hk|cn|au|sea)(?:\/|$)/);
+    return m ? m[1] : null;
+  }
+
+  function regionLockLang() {
+    /* Lock only on desk paths — never from a stored data-region on shared pages. */
+    const region = deskRegionFromPath();
+    return region && REGION_LANG_LOCK[region] ? REGION_LANG_LOCK[region] : null;
+  }
+
+  function setLang(lang, { persist = true } = {}) {
+    const lock = regionLockLang();
+    const next = lock || (LANGS.includes(lang) ? lang : "zh-Hant");
     root.lang = next;
-    writeStoredLang(next);
+    /* Desk locks must not overwrite the user's free-language preference. */
+    if (persist && !lock) writeStoredLang(next);
     document.querySelectorAll(".lang-toggle button").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === next));
     });
   }
 
-  setLang(readStoredLang() || root.lang || "zh-Hant");
+  const lock = regionLockLang();
+  if (lock) setLang(lock, { persist: false });
+  else setLang(readStoredLang() || root.lang || "zh-Hant");
 
   document.querySelectorAll(".lang-toggle button").forEach((btn) => {
-    btn.addEventListener("click", () => setLang(btn.dataset.lang));
+    btn.addEventListener("click", () => {
+      if (regionLockLang()) return;
+      setLang(btn.dataset.lang);
+    });
   });
 
   /* Sitewide region persistence also handled in region.js */

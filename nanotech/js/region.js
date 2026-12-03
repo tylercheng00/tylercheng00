@@ -28,13 +28,16 @@
     if (REGIONS.includes(region)) root.setAttribute("data-region", region);
   }
 
+  /* Only stamp data-region on real desk paths so shared/gateway pages
+     keep full 繁／简／EN UI (locale CSS locks key off data-region). */
   const pathRegion = currentFromPath();
   const stored = readRegion();
-  const active = pathRegion || (REGIONS.includes(stored) ? stored : null);
-  if (active) {
-    setRegionAttr(active);
-    if (pathRegion) writeRegion(pathRegion);
+  if (pathRegion) {
+    setRegionAttr(pathRegion);
+    writeRegion(pathRegion);
   }
+
+  const preferred = pathRegion || (REGIONS.includes(stored) ? stored : null);
 
   document.querySelectorAll("[data-region-link]").forEach((el) => {
     el.addEventListener("click", () => {
@@ -55,12 +58,8 @@
   }
 
   /* Shared root pages: rewrite regional nav targets when possible */
-  const prefix = pathRegion ? ".." : ".";
   document.querySelectorAll("[data-region-home]").forEach((el) => {
-    const r = root.getAttribute("data-region");
-    if (r && REGIONS.includes(r)) {
-      el.setAttribute("href", `${prefix === ".." ? "../" : ""}${r}/index.html`.replace(/^\.\//, ""));
-      if (!pathRegion) el.setAttribute("href", `${r}/index.html`);
-    }
+    if (!preferred || !REGIONS.includes(preferred)) return;
+    if (!pathRegion) el.setAttribute("href", `${preferred}/index.html`);
   });
 })();
