@@ -22,22 +22,31 @@
     }
   }
 
+  function deskRegionFromPath() {
+    const m = location.pathname.match(/\/(us|hk|cn|au|sea)(?:\/|$)/);
+    return m ? m[1] : null;
+  }
+
   function regionLockLang() {
-    const region = root.getAttribute("data-region");
+    /* Lock only on desk paths — never from a stored data-region on shared pages. */
+    const region = deskRegionFromPath();
     return region && REGION_LANG_LOCK[region] ? REGION_LANG_LOCK[region] : null;
   }
 
-  function setLang(lang) {
+  function setLang(lang, { persist = true } = {}) {
     const lock = regionLockLang();
     const next = lock || (LANGS.includes(lang) ? lang : "zh-Hant");
     root.lang = next;
-    writeStoredLang(next);
+    /* Desk locks must not overwrite the user's free-language preference. */
+    if (persist && !lock) writeStoredLang(next);
     document.querySelectorAll(".lang-toggle button").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === next));
     });
   }
 
-  setLang(regionLockLang() || readStoredLang() || root.lang || "zh-Hant");
+  const lock = regionLockLang();
+  if (lock) setLang(lock, { persist: false });
+  else setLang(readStoredLang() || root.lang || "zh-Hant");
 
   document.querySelectorAll(".lang-toggle button").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -55,11 +64,6 @@
       if (!REGIONS.includes(region)) return;
       try {
         localStorage.setItem(REGION_KEY, region);
-        if (REGION_LANG_LOCK[region]) {
-          localStorage.setItem(STORAGE_KEY, REGION_LANG_LOCK[region]);
-        } else if (region === "hk") {
-          localStorage.setItem(STORAGE_KEY, "zh-Hant");
-        }
       } catch {
         /* ignore */
       }

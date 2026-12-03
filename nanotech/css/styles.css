@@ -122,10 +122,12 @@ html[data-region="us"] .layout-us .service-block {
   border-left: 3px solid var(--purple-600);
   padding-left: 1rem;
 }
-html[data-region="hk"] .layout-hk .hero-orb {
+html[data-region="hk"] .layout-hk .hero-orb,
+.layout-hk .hero-orb {
   opacity: 0.85;
 }
-html[data-region="hk"] .layout-hk .home-tile {
+html[data-region="hk"] .layout-hk .home-tile,
+.layout-hk .home-tile {
   min-height: 11rem;
 }
 html[data-region="cn"] .layout-cn .timeline {

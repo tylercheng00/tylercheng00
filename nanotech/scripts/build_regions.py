@@ -216,8 +216,8 @@ def photo(src: str, root: bool = False) -> str:
 def home_hk() -> str:
     """Classic pre-redesign Nanotech home: hero + orbs, explore grid, photo, founder split."""
     r = "hk"
-    main = f'''  <main>
-    <section class="hero layout-hk">
+    main = f'''  <main class="layout-hk">
+    <section class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-photo" aria-hidden="true" style="background-image:url('../assets/media/lab-glassware.jpg')"></div>
       <div class="hero-pattern" aria-hidden="true"></div>
