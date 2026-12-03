@@ -17,4 +17,4 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 ## Pages
 
-Home, About, Founder, Services, Technology transfer, BTRDCC, Gene testing, Health monitor, Case study, Insights, Patents/IP, Contact.
+Home, About, Founder, Services, Technology transfer, BTRDCC, Gene testing, STEM education (hub + Hong Kong / mainland China / United States / Australia), Health monitor, Case study, Insights, Patents/IP, Contact.
