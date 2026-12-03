@@ -1531,20 +1531,6 @@
       return `${prefix} ${formatted}`;
     }
 
-    function ampOf(base, dp, span) {
-      const unit = (dp === 0 ? 1 : 10 ** -dp) * 1.6;
-      const rel = Math.abs(base) * 0.012;
-      const wide = span ? span * 0.012 : 0;
-      return Math.max(unit, rel, wide);
-    }
-    function walkToward(cur, base, amp) {
-      let n = cur + (base - cur) * 0.35 + (Math.random() - 0.5) * amp;
-      const lo = base - amp * 1.35;
-      const hi = base + amp * 1.35;
-      if (n < lo) n = lo;
-      if (n > hi) n = hi;
-      return n;
-    }
     function zoneHit(value, zones) {
       let hit = zones[0];
       for (const zn of zones) if (value >= zn.from && value <= zn.to) hit = zn;
@@ -1566,14 +1552,6 @@
       if (c === RED) return redIsLow(value, zones) ? "low" : "bad";
       if (c === AMBER) return "watch";
       return "ok";
-    }
-    function atLeastZero(n, base) {
-      return base >= 0 ? Math.max(0, n) : n;
-    }
-    function clampRange(n, lo, hi) {
-      if (n < lo) return lo;
-      if (n > hi) return hi;
-      return n;
     }
     function recordHTML(id) {
       const c = CHARTS[id];
@@ -1625,58 +1603,69 @@
       };
     }
 
+    function nearBase(cur, base, step, band) {
+      const scale = Math.round(1 / step);
+      const c = Math.round(cur * scale);
+      const b = Math.round(base * scale);
+      if (Math.random() > 0.42) return c / scale;
+      let n = c + (Math.random() < 0.5 ? -1 : 1);
+      if (n < b - band || n > b + band) n = c + Math.sign(b - c);
+      n = Math.min(b + band, Math.max(b - band, n));
+      return n / scale;
+    }
+    function creepUp(cur, step, p) {
+      if (Math.random() > p) return cur;
+      return cur + step;
+    }
+    function tickWellness(subject) {
+      session.kpis[0] = nearBase(session.kpis[0], subject.kpis[0], 1, 1);
+      session.kpis[1] = nearBase(session.kpis[1], subject.kpis[1], 1, 1);
+      session.kpis[4] = creepUp(session.kpis[4], 1, 0.4);
+      session.kpis[5] = creepUp(session.kpis[5], 1, 0.08);
+      session.left = session.kpis[0];
+      session.right = session.kpis[1];
+      session.bars[session.bars.length - 1] = session.kpis[4];
+    }
+    function tickMedical(subject) {
+      session.kpis[0] = nearBase(session.kpis[0], subject.kpis[0], 0.1, 1);
+      session.kpis[2] = nearBase(session.kpis[2], subject.kpis[2], 1, 1);
+      session.kpis[3] = nearBase(session.kpis[3], subject.kpis[3], 1, 1);
+      session.kpis[6] = Math.min(100, nearBase(session.kpis[6], subject.kpis[6], 0.1, 1));
+      session.left = nearBase(session.left, subject.left, 1, 1);
+      session.right = nearBase(session.right, subject.right, 1, 1);
+      if (session.right > session.left - 20) session.right = subject.right;
+      session.big = session.kpis[2];
+      const pp = session.left - session.right;
+      session.foot[0] = pp;
+      session.foot[1] = Math.round(session.right + pp / 3);
+      session.foot[2] = Math.round((session.kpis[2] / session.left) * 100) / 100;
+    }
+    function noteSnap() {
+      const s = [
+        session.kpis.join(","),
+        session.left,
+        session.right,
+        session.big,
+        session.foot.join(","),
+        session.lineEnd.join(","),
+        session.bars.join(","),
+        session.sparkEnd.join(","),
+        session.donut.join(","),
+      ].join(";");
+      const prev = document.documentElement.dataset.numLog || "";
+      if (prev.endsWith(s)) return;
+      document.documentElement.dataset.numLog = (prev ? `${prev}||` : "") + s;
+    }
+
     function tickLive() {
       const board = DATA[state.board];
       const si = state.panel[state.board];
       const subject = board.subjects[si];
       const key = `${state.board}:${si}:${lang}`;
       if (!session || session.key !== key) arm();
-      board.kpis.forEach((k, i) => {
-        const n = walkToward(session.kpis[i], subject.kpis[i], ampOf(subject.kpis[i], k.dp));
-        session.kpis[i] = atLeastZero(n, subject.kpis[i]);
-      });
-      session.left = clampRange(walkToward(session.left, subject.left, ampOf(subject.left, board.pair.lDp, board.pair.lMax - board.pair.lMin)), board.pair.lMin, board.pair.lMax);
-      session.right = clampRange(walkToward(session.right, subject.right, ampOf(subject.right, board.pair.rDp, board.pair.rMax - board.pair.rMin)), board.pair.rMin, board.pair.rMax);
-      session.big = clampRange(walkToward(session.big, subject.big, ampOf(subject.big, board.big.dp, board.big.max - board.big.min)), board.big.min, board.big.max);
-      board.big.fdp.forEach((dp, i) => {
-        const n = walkToward(session.foot[i], subject.foot[i], ampOf(subject.foot[i], dp));
-        session.foot[i] = atLeastZero(n, subject.foot[i]);
-      });
-      board.line.series.forEach((s, i) => {
-        let n = walkToward(session.lineEnd[i], subject.lineEnd[i], ampOf(subject.lineEnd[i], s.dp, s.amp));
-        if (s.lo != null) n = Math.max(s.lo, n);
-        if (s.hi != null) n = Math.min(s.hi, n);
-        session.lineEnd[i] = n;
-      });
-      subject.bars.forEach((b, i) => {
-        const amp = Math.min(ampOf(b, board.bar.dp), Math.max(Math.abs(b) * 0.45, board.bar.dp === 0 ? 0.8 : 10 ** -board.bar.dp));
-        const floor = board.bar.dp === 0 && b >= 1 ? 0.5 : 0;
-        session.bars[i] = Math.max(floor, walkToward(session.bars[i], b, amp));
-      });
-      board.sparks.items.forEach((sp, i) => {
-        let n = walkToward(session.sparkEnd[i], subject.sparkEnd[i], ampOf(subject.sparkEnd[i], sp.dp));
-        if (sp.lo != null) n = Math.max(sp.lo, n);
-        if (sp.hi != null) n = Math.min(sp.hi, n);
-        session.sparkEnd[i] = n;
-      });
-      subject.donut.forEach((d, i) => {
-        session.donut[i] = Math.max(0, walkToward(session.donut[i], d, ampOf(d, board.donut.dp)));
-      });
-      if (session.center != null && !Number.isNaN(session.center) && subject.center != null) {
-        const base = Number(subject.center);
-        if (!Number.isNaN(base)) session.center = atLeastZero(walkToward(session.center, base, ampOf(base, 1)), base);
-      }
-      session.nudge.forEach((row, r) => row.forEach((_, c) => {
-        if (!board.table.nums[c]) return;
-        const cell = subject.table[r][c];
-        const raw = cell && typeof cell === "object" ? String(cell.v) : String(cell);
-        if (!/^-?\d+(\.\d+)?$/.test(raw)) return;
-        const step = raw.includes(".") ? 10 ** -raw.split(".")[1].length : 1;
-        let nudge = walkToward(session.nudge[r][c], 0, step);
-        const base = Number(raw);
-        if (base >= 0 && base + nudge < 0) nudge = -base;
-        session.nudge[r][c] = nudge;
-      }));
+      if (state.board === "wellness") tickWellness(subject);
+      else if (state.board === "medical") tickMedical(subject);
+      noteSnap();
       paint();
     }
 
