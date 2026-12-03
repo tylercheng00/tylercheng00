@@ -170,11 +170,11 @@
       flex: 1;
       min-height: 0;
       display: grid;
-      grid-template-rows: 1.08fr 1fr 0.96fr;
+      grid-template-rows: 1.72fr 0.78fr 0.86fr;
       gap: 8px;
     }
     .r1, .r2, .r3 { min-height: 0; display: grid; gap: 8px; }
-    .r1 { grid-template-columns: minmax(260px, 0.92fr) minmax(420px, 1.28fr) minmax(360px, 1.12fr); }
+    .r1 { grid-template-columns: minmax(200px, 0.62fr) minmax(300px, 0.82fr) minmax(640px, 2.15fr); }
     .r2 { grid-template-columns: 1.22fr 0.78fr; }
     .r3 { grid-template-columns: 1.16fr 0.74fr 1.08fr; }
     .card, .kpis {
@@ -243,11 +243,14 @@
     .card-h > div:first-child { min-width: 0; flex: 1; }
     .card-title { font-size: 13px; font-weight: 650; letter-spacing: -0.01em; }
     .card-sub { font-size: 11px; color: var(--muted); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    #big { padding: 6px 8px 6px; }
+    #big .g-head { display: flex; justify-content: space-between; align-items: baseline; text-align: left; gap: 8px; }
+    #big .g-status { margin-top: 0; letter-spacing: 0.08em; }
     .study {
       flex: 1;
       min-height: 0;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 4.6fr 0.48fr;
       gap: 8px;
     }
     .cine {
@@ -257,9 +260,15 @@
       overflow: hidden;
       background: #0e141b;
     }
-    .cine img { width: 100%; height: 100%; display: block; }
-    .cine img.contain { object-fit: contain; }
-    .cine img.cover { object-fit: cover; }
+    .cine img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
     .cine .scan {
       position: absolute;
       left: 0;
@@ -285,6 +294,10 @@
     .cine-cap b { background: rgba(0, 0, 0, 0.55); border-radius: 4px; padding: 1px 5px; }
     .mini-side { min-height: 0; display: flex; flex-direction: column; }
     .mini-side .big-gauge { flex: 1; }
+    #big .g-foot { grid-template-columns: 1fr; gap: 1px; padding-top: 4px; }
+    #big .g-foot div { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; }
+    #big .g-foot b { font-size: 13px; }
+    #big .g-foot span { font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .legend { display: flex; gap: 10px; align-items: center; font-size: 11px; color: #4b5563; flex-wrap: wrap; justify-content: flex-end; }
     .legend i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; vertical-align: 0; }
     .legend .ln { width: 14px; height: 0; border-top: 2px solid var(--gold); border-radius: 0; background: transparent; display: inline-block; margin-right: 4px; vertical-align: 3px; }
@@ -315,9 +328,10 @@
     .d-leg b { font-weight: 650; }
     .grow { flex: 1; min-height: 0; }
     table { width: 100%; height: 100%; border-collapse: collapse; }
-    th, td { padding: 0 5px; text-align: left; }
+    th, td { padding: 0 5px; text-align: left; line-height: 1.05; }
     th { font-size: 10px; font-weight: 550; color: var(--muted); }
-    td { font-size: 11.5px; border-top: 1px solid #f2f4f7; }
+    td { font-size: 11px; border-top: 1px solid #f2f4f7; }
+    #table { padding: 6px 10px 4px; }
     th.num, td.num { text-align: right; }
     td.bad { color: var(--red); font-weight: 700; }
     td.watch { color: var(--amber); font-weight: 700; }
@@ -486,8 +500,6 @@
         shot("assets/monitor/iopa-38.jpg", "IOPA", "牙片", "Dental film"),
       ],
     };
-    const LEAD = { dental: 3, wellness: 4, medical: 6, skin: 3, scalp: 3 };
-
     function mulberry32(a) {
       return function () {
         a |= 0;
@@ -1597,7 +1609,6 @@
       const board = DATA[state.board];
       const si = state.panel[state.board];
       const subject = board.subjects[si];
-      const lead = LEAD[state.board] || 1;
       session = {
         key: `${state.board}:${si}:${lang}`,
         kpis: subject.kpis.slice(),
@@ -1611,7 +1622,6 @@
         donut: subject.donut.slice(),
         center: subject.center != null ? Number(subject.center) : null,
         nudge: subject.table.map((row) => row.map(() => 0)),
-        frame: si % lead,
       };
     }
 
@@ -1667,31 +1677,40 @@
         if (base >= 0 && base + nudge < 0) nudge = -base;
         session.nudge[r][c] = nudge;
       }));
-      session.frame += 1;
       paint();
     }
 
+    function cineIndex(n) {
+      return Math.floor(Date.now() / 1000) % n;
+    }
     function paintStudy(subject) {
       const reel = STUDIES[state.board];
-      const idx = session.frame % reel.length;
+      const idx = cineIndex(reel.length);
       const shot = reel[idx];
       if (!document.getElementById("cineImg")) {
         document.getElementById("big").innerHTML =
           `<div class="g-head"><div class="g-metric" id="bigMetric"></div><div class="g-status" id="bigStatus"></div></div>` +
           `<div class="study"><div class="cine"><img id="cineImg" alt=""><div class="scan"></div><div class="cine-cap"><b id="cineMod"></b><span id="cineNote"></span><span id="cineN"></span></div></div>` +
-          `<div class="mini-side"><div class="big-gauge" id="bigGauge"></div></div></div>` +
-          `<div class="g-foot" id="bigFoot"></div>`;
+          `<div class="mini-side"><div class="big-gauge" id="bigGauge"></div><div class="g-foot" id="bigFoot"></div></div></div>`;
       }
       document.getElementById("bigMetric").textContent = t(DATA[state.board].big.title);
       const img = document.getElementById("cineImg");
-      if (img.getAttribute("src") !== shot.src) {
+      if (img.getAttribute("data-slot") !== String(idx)) {
         img.src = shot.src;
-        img.className = shot.fit;
+        img.setAttribute("data-slot", String(idx));
         img.alt = `${shot.mod} ${t(L("樣本影像", "Sample image"))}`;
       }
       document.getElementById("cineMod").textContent = shot.mod;
       document.getElementById("cineNote").textContent = `${subject.id} · ${t(shot.note)}`;
       document.getElementById("cineN").textContent = `${idx + 1}/${reel.length} · ${t(L("樣本", "SAMPLE"))}`;
+      document.documentElement.dataset.cineN = String(idx);
+      const sec = Math.floor(Date.now() / 1000);
+      document.documentElement.dataset.cineSec = String(sec);
+      const mark = `${sec}:${idx}`;
+      const prev = document.documentElement.dataset.cineLog || "";
+      if (!prev.endsWith(mark)) {
+        document.documentElement.dataset.cineLog = (prev ? `${prev},${mark}` : mark).split(",").slice(-8).join(",");
+      }
     }
 
     function paint() {
@@ -1829,14 +1848,29 @@
     }
 
     function audit() {
-      let clipped = 0;
+      const clippedEls = [];
       document.querySelectorAll(".card, .kpis").forEach((el) => {
-        if (el.scrollHeight - el.clientHeight > 2) clipped += 1;
+        if (el.scrollHeight - el.clientHeight > 2) clippedEls.push(el.id || el.className);
       });
       const shell = document.getElementById("shell");
       const shellClip = shell.scrollHeight - shell.clientHeight > 2;
-      document.documentElement.dataset.clipped = String(clipped);
+      document.documentElement.dataset.clipped = String(clippedEls.length);
+      document.documentElement.dataset.clipWhere = clippedEls.join("|");
       document.documentElement.dataset.overflow = shellClip ? "1" : "0";
+      const cine = document.querySelector(".cine");
+      const img = document.getElementById("cineImg");
+      if (cine) {
+        const r = cine.getBoundingClientRect();
+        document.documentElement.dataset.cineW = String(Math.round(r.width));
+        document.documentElement.dataset.cineH = String(Math.round(r.height));
+      }
+      if (img) {
+        const ir = img.getBoundingClientRect();
+        const cs = getComputedStyle(img);
+        document.documentElement.dataset.cineFit = cs.objectFit;
+        document.documentElement.dataset.imgW = String(Math.round(ir.width));
+        document.documentElement.dataset.imgH = String(Math.round(ir.height));
+      }
     }
 
     function readRoute() {
@@ -1894,9 +1928,23 @@
     window.addEventListener("resize", audit);
     window.addEventListener("hashchange", () => { readRoute(); render(); });
 
+    let cineTimer = null;
+    function armCine() {
+      if (cineTimer) clearTimeout(cineTimer);
+      const step = () => {
+        const board = DATA[state.board];
+        const subject = board.subjects[state.panel[state.board]];
+        if (document.getElementById("cineImg")) paintStudy(subject);
+        const wait = 1000 - (Date.now() % 1000);
+        cineTimer = setTimeout(step, wait > 0 ? wait : 1000);
+      };
+      step();
+    }
+
     readRoute();
     render();
     liveTimer = setInterval(tickLive, 1000);
+    armCine();
   </script>
 </body>
 </html>
