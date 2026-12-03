@@ -26,24 +26,21 @@
       margin: 0;
       height: 100%;
       overflow: hidden;
-      background: #d5dae2;
+      background: #e8ebf0;
       color: var(--ink);
       font-family: "IBM Plex Sans", "Noto Sans TC", "WenQuanYi Micro Hei", "Droid Sans Fallback", sans-serif;
       font-variant-numeric: tabular-nums;
     }
     button, select { font-family: inherit; color: inherit; }
     #shell {
-      position: absolute;
-      width: 1440px;
-      height: 900px;
-      transform-origin: top left;
+      position: fixed;
+      inset: 0;
       background: #e8ebf0;
-      border-radius: 16px;
-      padding: 12px 14px 14px;
+      border-radius: 0;
+      padding: 8px 10px 8px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      box-shadow: 0 10px 30px rgba(28, 36, 48, 0.12);
+      gap: 8px;
     }
     .top {
       height: 44px;
@@ -112,7 +109,7 @@
     }
     .menu {
       position: absolute;
-      top: 58px;
+      top: 86px;
       right: 14px;
       width: 196px;
       background: #fff;
@@ -141,15 +138,43 @@
       font-size: 12px;
       padding: 6px 4px 4px;
     }
+    .record {
+      height: 28px;
+      flex: none;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 0 12px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 12px;
+      color: #3d4b5c;
+    }
+    .record b { color: #14202b; font-weight: 650; }
+    .record .k { color: #7b8794; margin-right: 4px; font-weight: 500; }
+    .chip.live { display: inline-flex; align-items: center; gap: 5px; color: #166534; border-color: #bbf7d0; background: #f0fdf4; }
+    .pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #16a34a;
+      box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55);
+      animation: pulse 1.4s ease-out infinite;
+    }
+    @keyframes pulse {
+      70% { box-shadow: 0 0 0 6px rgba(22, 163, 74, 0); }
+    }
     .main {
       flex: 1;
       min-height: 0;
       display: grid;
       grid-template-rows: 1.08fr 1fr 0.96fr;
-      gap: 10px;
+      gap: 8px;
     }
-    .r1, .r2, .r3 { min-height: 0; display: grid; gap: 10px; }
-    .r1 { grid-template-columns: 400px 1fr 300px; }
+    .r1, .r2, .r3 { min-height: 0; display: grid; gap: 8px; }
+    .r1 { grid-template-columns: minmax(260px, 0.92fr) minmax(420px, 1.28fr) minmax(360px, 1.12fr); }
     .r2 { grid-template-columns: 1.22fr 0.78fr; }
     .r3 { grid-template-columns: 1.16fr 0.74fr 1.08fr; }
     .card, .kpis {
@@ -215,8 +240,51 @@
     .g-foot b { display: block; font-size: 14px; font-weight: 650; letter-spacing: -0.02em; }
     .g-foot span { font-size: 10px; color: var(--muted); }
     .card-h { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex: none; }
+    .card-h > div:first-child { min-width: 0; flex: 1; }
     .card-title { font-size: 13px; font-weight: 650; letter-spacing: -0.01em; }
-    .card-sub { font-size: 11px; color: var(--muted); margin-top: 1px; }
+    .card-sub { font-size: 11px; color: var(--muted); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .study {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 8px;
+    }
+    .cine {
+      position: relative;
+      min-height: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #0e141b;
+    }
+    .cine img { width: 100%; height: 100%; display: block; }
+    .cine img.contain { object-fit: contain; }
+    .cine img.cover { object-fit: cover; }
+    .cine .scan {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 18%;
+      background: linear-gradient(180deg, transparent, rgba(125, 255, 196, 0.28), transparent);
+      animation: scan 2.2s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes scan { from { top: -18%; } to { top: 100%; } }
+    .cine-cap {
+      position: absolute;
+      left: 6px;
+      right: 6px;
+      bottom: 6px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      color: #fff;
+      font-size: 10px;
+      text-shadow: 0 1px 2px #000;
+    }
+    .cine-cap b { background: rgba(0, 0, 0, 0.55); border-radius: 4px; padding: 1px 5px; }
+    .mini-side { min-height: 0; display: flex; flex-direction: column; }
+    .mini-side .big-gauge { flex: 1; }
     .legend { display: flex; gap: 10px; align-items: center; font-size: 11px; color: #4b5563; flex-wrap: wrap; justify-content: flex-end; }
     .legend i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 4px; vertical-align: 0; }
     .legend .ln { width: 14px; height: 0; border-top: 2px solid var(--gold); border-radius: 0; background: transparent; display: inline-block; margin-right: 4px; vertical-align: 3px; }
@@ -278,6 +346,7 @@
         </button>
       </div>
     </header>
+    <div class="record" id="record"></div>
     <div class="main">
       <div class="r1">
         <div class="kpis" id="kpis"></div>
@@ -314,7 +383,7 @@
     const SLATE = "#8b95a7";
     const PAL = [TEAL, BLUE, GOLD, SLATE, "#d07a6a"];
 
-    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳";
+    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳歷历歲岁訴诉斷断藥药檢检黴霉竇窦菸烟碼码設设複复謝谢劑剂醯酰";
     const HMAP = {};
     for (let i = 0; i < PAIR.length - 1; i += 2) HMAP[PAIR[i]] = PAIR[i + 1];
 
@@ -347,6 +416,77 @@
       return lang === "zh-Hans" ? hans(s.tc) : s.tc;
     }
     function L(tc, en) { return { tc, en }; }
+
+    const CHARTS = {
+      "D-0142": { mrn: "MR-20418", sex: L("男", "M"), age: 54, visit: L("複診", "Review"), cc: L("右下後牙咬合不適", "Right molar bite"), dx: L("慢性牙周炎", "Chronic periodontitis"), icd: "K05.31", allergy: "NKDA", meds: L("無", "None"), last: "2026-11-18" },
+      "D-0288": { mrn: "MR-19802", sex: L("女", "F"), age: 47, visit: L("複診", "Review"), cc: L("刷牙出血", "Bleeding on brushing"), dx: L("牙周炎伴附著喪失", "Periodontitis with attachment loss"), icd: "K05.32", allergy: L("青黴素", "Penicillin"), meds: L("氯己定漱口水", "Chlorhexidine rinse"), last: "2026-11-12" },
+      "D-0061": { mrn: "MR-22190", sex: L("男", "M"), age: 29, visit: L("初檢", "New"), cc: L("半年檢查", "6-month check"), dx: L("牙周健康", "Periodontal health"), icd: "Z01.20", allergy: "NKDA", meds: L("無", "None"), last: "2026-11-02" },
+      "H-2208": { mrn: "MR-31044", sex: L("女", "F"), age: 36, visit: L("保健", "Wellness"), cc: L("睡眠追蹤", "Sleep follow-up"), dx: L("作息穩定", "Stable routine"), icd: "Z00.0", allergy: "NKDA", meds: L("無", "None"), last: "2026-12-02" },
+      "H-1840": { mrn: "MR-28771", sex: L("男", "M"), age: 51, visit: L("保健", "Wellness"), cc: L("睡眠不足、步數低", "Short sleep, low steps"), dx: L("活動量不足", "Low activity"), icd: "Z72.3", allergy: L("無", "None"), meds: L("無", "None"), last: "2026-12-01" },
+      "H-0917": { mrn: "MR-33408", sex: L("女", "F"), age: 33, visit: L("保健", "Wellness"), cc: L("體重管理", "Weight review"), dx: L("體能良好", "Fit"), icd: "Z00.0", allergy: "NKDA", meds: L("維生素 D", "Vitamin D"), last: "2026-11-28" },
+      "M-0881": { mrn: "MR-44120", sex: L("男", "M"), age: 58, visit: L("複診", "Review"), cc: L("年度化驗", "Annual labs"), dx: L("代謝指標穩定", "Stable metabolic panel"), icd: "Z00.0", allergy: "NKDA", meds: L("無", "None"), last: "2026-11-20" },
+      "M-1144": { mrn: "MR-40886", sex: L("男", "M"), age: 63, visit: L("複診", "Review"), cc: L("血壓與血糖偏高", "High BP and glucose"), dx: L("高血壓、血糖偏高", "Hypertension, high glucose"), icd: "I10", allergy: L("阿司匹林", "Aspirin"), meds: L("氨氯地平 5 mg", "Amlodipine 5 mg"), last: "2026-11-25" },
+      "M-0520": { mrn: "MR-45203", sex: L("女", "F"), age: 41, visit: L("複診", "Review"), cc: L("心悸求評", "Palpitation review"), dx: L("竇性心律", "Sinus rhythm"), icd: "R00.2", allergy: "NKDA", meds: L("無", "None"), last: "2026-11-15" },
+      "S-3310": { mrn: "MR-55012", sex: L("女", "F"), age: 28, visit: L("護膚", "Skin"), cc: L("眼周乾燥", "Dry eye area"), dx: L("屏障大致完整", "Barrier mostly intact"), icd: "L85.3", allergy: L("無", "None"), meds: L("神經醯胺乳液", "Ceramide lotion"), last: "2026-11-30" },
+      "S-2704": { mrn: "MR-53770", sex: L("男", "M"), age: 39, visit: L("護膚", "Skin"), cc: L("面頰泛紅", "Cheek redness"), dx: L("屏障受損", "Barrier damage"), icd: "L30.9", allergy: L("香料", "Fragrance"), meds: L("無類固醇", "No steroid"), last: "2026-11-22" },
+      "S-4102": { mrn: "MR-56118", sex: L("女", "F"), age: 24, visit: L("護膚", "Skin"), cc: L("出油與毛孔", "Oil and pores"), dx: L("皮脂偏高", "High sebum"), icd: "L70.0", allergy: "NKDA", meds: L("菸鹼醯胺", "Niacinamide"), last: "2026-12-01" },
+      "C-1055": { mrn: "MR-67021", sex: L("男", "M"), age: 34, visit: L("頭皮", "Scalp"), cc: L("前緣輕微出屑", "Mild frontal flake"), dx: L("頭皮穩定", "Stable scalp"), icd: "L21.0", allergy: "NKDA", meds: L("酮康唑洗劑", "Ketoconazole wash"), last: "2026-11-19" },
+      "C-0880": { mrn: "MR-64880", sex: L("男", "M"), age: 45, visit: L("頭皮", "Scalp"), cc: L("油屑與搔癢", "Oily flake and itch"), dx: L("脂漏性頭皮炎", "Seborrheic dermatitis"), icd: "L21.0", allergy: L("無", "None"), meds: L("酮康唑洗劑", "Ketoconazole wash"), last: "2026-11-27" },
+      "C-2219": { mrn: "MR-69014", sex: L("女", "F"), age: 31, visit: L("頭皮", "Scalp"), cc: L("髮量追蹤", "Density follow-up"), dx: L("密度穩定", "Stable density"), icd: "L65.9", allergy: "NKDA", meds: L("無", "None"), last: "2026-11-08" },
+    };
+
+    function shot(src, mod, tc, en, fit) {
+      return { src, mod, note: L(tc, en), fit: fit || "contain" };
+    }
+    const STUDIES = {
+      dental: [
+        shot("assets/monitor/opg-basic.jpg", "OPG", "全景片", "Panoramic"),
+        shot("assets/monitor/opg-crowd.jpg", "OPG", "牙列", "Dentition"),
+        shot("assets/monitor/iopa-38.jpg", "IOPA", "根尖片", "Periapical"),
+        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
+        shot("assets/monitor/ct-lung.jpg", "CT", "胸部軸位", "Chest axial"),
+        shot("assets/monitor/endo-hh.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
+      ],
+      wellness: [
+        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
+        shot("assets/monitor/ct-lung.jpg", "CT", "胸部軸位", "Chest axial"),
+        shot("assets/monitor/ct-18.jpg", "CT", "頭部軸位", "Head axial"),
+        shot("assets/monitor/ct-26.jpg", "CT", "頭部軸位", "Head axial"),
+        shot("assets/monitor/endo-eso.jpg", "EGD", "食道鏡", "Esophagus", "cover"),
+        shot("assets/monitor/opg-basic.jpg", "OPG", "全景片", "Panoramic"),
+      ],
+      medical: [
+        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
+        shot("assets/monitor/ct-lung.jpg", "CT", "胸部軸位", "Chest axial"),
+        shot("assets/monitor/ct-01.jpg", "CT", "頭部 1", "Head 1"),
+        shot("assets/monitor/ct-18.jpg", "CT", "頭部 18", "Head 18"),
+        shot("assets/monitor/ct-26.jpg", "CT", "頭部 26", "Head 26"),
+        shot("assets/monitor/ct-38.jpg", "CT", "頭部 38", "Head 38"),
+        shot("assets/monitor/endo-hh.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
+        shot("assets/monitor/endo-eso.jpg", "EGD", "食道", "Esophagus", "cover"),
+        shot("assets/monitor/endo-biopsy.jpg", "EGD", "活檢位", "Biopsy sites", "cover"),
+        shot("assets/monitor/iopa-38.jpg", "IOPA", "根尖片", "Periapical"),
+      ],
+      skin: [
+        shot("assets/monitor/derm-nevus.jpg", "DERM", "痣", "Nevus", "cover"),
+        shot("assets/monitor/derm-angioma.jpg", "DERM", "血管瘤", "Angioma", "cover"),
+        shot("assets/monitor/derm-sebk.jpg", "DERM", "脂漏角化", "SebK", "cover"),
+        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
+        shot("assets/monitor/ct-18.jpg", "CT", "頭部軸位", "Head axial"),
+        shot("assets/monitor/endo-biopsy.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
+        shot("assets/monitor/opg-crowd.jpg", "OPG", "牙片", "Dental film"),
+      ],
+      scalp: [
+        shot("assets/monitor/tricho-a.jpg", "TRICHO", "頭皮鏡", "Trichoscopy", "cover"),
+        shot("assets/monitor/tricho-b.jpg", "TRICHO", "頭皮鏡", "Trichoscopy", "cover"),
+        shot("assets/monitor/tricho-c.jpg", "TRICHO", "頭皮鏡", "Trichoscopy", "cover"),
+        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
+        shot("assets/monitor/ct-38.jpg", "CT", "頭部軸位", "Head axial"),
+        shot("assets/monitor/endo-hh.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
+        shot("assets/monitor/iopa-38.jpg", "IOPA", "牙片", "Dental film"),
+      ],
+    };
+    const LEAD = { dental: 3, wellness: 4, medical: 6, skin: 3, scalp: 3 };
 
     function mulberry32(a) {
       return function () {
@@ -696,6 +836,7 @@
           name: L("血糖", "Glucose"),
           targetName: L("目標 5.6", "Target 5.6"),
           target: 5.6,
+          better: "down",
           dp: 1,
         },
         sparks: {
@@ -967,6 +1108,7 @@
           name: L("頭屑", "Flake"),
           targetName: L("目標 1.5", "Target 1.5"),
           target: 1.5,
+          better: "down",
           dp: 1,
         },
         sparks: {
@@ -1153,16 +1295,38 @@
       const pad = (hi - lo) * 0.3 || Math.abs(hi) * 0.05 || 1;
       return niceBounds(lo - pad, hi + pad);
     }
-    function lineSVG(board, subject, si) {
+    function seriesStat(arr) {
+      const n = arr.length || 1;
+      let sum = 0;
+      for (const v of arr) sum += v;
+      const mean = sum / n;
+      let varr = 0;
+      for (const v of arr) varr += (v - mean) ** 2;
+      const sd = Math.sqrt(varr / n);
+      let sx = 0, sy = 0, sxx = 0, sxy = 0;
+      arr.forEach((y, i) => { sx += i; sy += y; sxx += i * i; sxy += i * y; });
+      const den = n * sxx - sx * sx || 1;
+      const slope = (n * sxy - sx * sy) / den;
+      return { mean, sd, slope, mn: Math.min(...arr), mx: Math.max(...arr), n: arr.length };
+    }
+    function formatStat(s, dp, per) {
+      const sign = s.slope >= 0 ? "+" : "−";
+      const slope = `${sign}${fmt(Math.abs(s.slope), Math.min(dp + 1, 3))}`;
+      const range = `${fmt(s.mn, dp)}–${fmt(s.mx, dp)}`;
+      if (lang === "en") return `n ${s.n} · mean ${fmt(s.mean, dp)} · SD ${fmt(s.sd, dp)} · slope ${slope}/${per} · ${range}`;
+      return `n ${s.n} · μ ${fmt(s.mean, dp)} · σ ${fmt(s.sd, dp)} · 斜率 ${slope}/${per} · ${range}`;
+    }
+    function lineSVG(board, subject, si, lineEnd) {
       const W = 720, H = 200;
       const meta = board.line.series;
       const dual = meta.some((s) => s.axis === 2);
       const L = 42, R = dual ? 44 : 16, T = 12, B = 24;
       const iw = W - L - R, ih = H - T - B;
+      const ends = lineEnd || subject.lineEnd;
       const built = meta.map((s, j) => wave(
         s.seed + si * 13,
         15,
-        subject.lineEnd[j],
+        ends[j],
         s.amp,
         (subject.lineBias && subject.lineBias[j] != null) ? subject.lineBias[j] : s.bias,
         s.dp,
@@ -1202,9 +1366,11 @@
         return `<polyline points="${pts}" fill="none" stroke="${meta[j].color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` +
           `<circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.6" fill="${meta[j].color}"/>`;
       }).join("");
-      const legend = meta.map((s, j) => `<span><i style="background:${s.color}"></i>${t(s.name)} ${fmt(subject.lineEnd[j], s.dp)}</span>`).join("");
+      const legend = meta.map((s, j) => `<span><i style="background:${s.color}"></i>${t(s.name)} ${fmt(ends[j], s.dp)}</span>`).join("");
+      const per = lang === "en" ? "d" : "日";
       return {
         legend,
+        stat: formatStat(seriesStat(built[0]), meta[0].dp, per),
         svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${lines}${marks}</svg>`,
       };
     }
@@ -1228,11 +1394,11 @@
       const max = step * 4;
       return { max, ticks: [0, step, step * 2, step * 3, max] };
     }
-    function barSVG(board, subject) {
+    function barSVG(board, subject, liveValues) {
       const W = 520, H = 200;
       const L = 40, R = 10, T = 14, B = 26;
       const iw = W - L - R, ih = H - T - B;
-      const values = subject.bars;
+      const values = liveValues || subject.bars;
       const scale = barScale(values, board.bar.target);
       const n = values.length;
       const gap = 14;
@@ -1269,7 +1435,17 @@
       });
       const targetLine = `<line x1="${L}" y1="${ty.toFixed(1)}" x2="${W - R}" y2="${ty.toFixed(1)}" stroke="${GOLD}" stroke-width="1.6"/>${dots}`;
       const legend = `<span><i style="background:${TEAL}"></i>${t(board.bar.name)}</span><span><i class="ln"></i>${t(board.bar.targetName)}</span>`;
-      return { legend, svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${bars}${targetLine}</svg>` };
+      const st = seriesStat(values);
+      const lower = board.bar.better === "down";
+      const over = values.filter((v) => (lower ? v <= board.bar.target : v >= board.bar.target)).length;
+      const per = lang === "en" ? "d" : "日";
+      const mark = lower ? "≤" : "≥";
+      const hit = lang === "en" ? `${mark} target ${over}/${values.length}` : `${mark}目標 ${over}/${values.length}`;
+      return {
+        legend,
+        stat: `${formatStat(st, board.bar.dp, per)} · ${hit}`,
+        svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${bars}${targetLine}</svg>`,
+      };
     }
 
     function sparkSVG(arr) {
@@ -1334,12 +1510,276 @@
         day: "2-digit",
         hour: "2-digit",
         minute: "2-digit",
+        second: "2-digit",
         hour12: false,
       }).formatToParts(new Date());
       const get = (type) => parts.find((p) => p.type === type).value;
-      const formatted = `${get("year")}-${get("month")}-${get("day")} ${get("hour")}:${get("minute")}`;
+      const formatted = `${get("year")}-${get("month")}-${get("day")} ${get("hour")}:${get("minute")}:${get("second")}`;
       const prefix = lang === "en" ? "Updated" : "更新";
       return `${prefix} ${formatted}`;
+    }
+
+    function ampOf(base, dp, span) {
+      const unit = (dp === 0 ? 1 : 10 ** -dp) * 1.6;
+      const rel = Math.abs(base) * 0.012;
+      const wide = span ? span * 0.012 : 0;
+      return Math.max(unit, rel, wide);
+    }
+    function walkToward(cur, base, amp) {
+      let n = cur + (base - cur) * 0.35 + (Math.random() - 0.5) * amp;
+      const lo = base - amp * 1.35;
+      const hi = base + amp * 1.35;
+      if (n < lo) n = lo;
+      if (n > hi) n = hi;
+      return n;
+    }
+    function zoneHit(value, zones) {
+      let hit = zones[0];
+      for (const zn of zones) if (value >= zn.from && value <= zn.to) hit = zn;
+      return hit;
+    }
+    function zoneColor(value, zones) {
+      return zoneHit(value, zones).color;
+    }
+    function redIsLow(value, zones) {
+      const hit = zoneHit(value, zones);
+      const greens = zones.filter((zn) => zn.color === GREEN);
+      if (hit.color !== RED || !greens.length) return false;
+      const greenLo = Math.min(...greens.map((zn) => zn.from));
+      return hit.to <= greenLo;
+    }
+    function liveStatus(baseStatus, baseValue, value, zones) {
+      if (zoneColor(value, zones) === zoneColor(baseValue, zones)) return baseStatus;
+      const c = zoneColor(value, zones);
+      if (c === RED) return redIsLow(value, zones) ? "low" : "bad";
+      if (c === AMBER) return "watch";
+      return "ok";
+    }
+    function atLeastZero(n, base) {
+      return base >= 0 ? Math.max(0, n) : n;
+    }
+    function clampRange(n, lo, hi) {
+      if (n < lo) return lo;
+      if (n > hi) return hi;
+      return n;
+    }
+    function recordHTML(id) {
+      const c = CHARTS[id];
+      if (!c) return "";
+      const age = lang === "en" ? `${t(c.sex)} ${c.age}` : `${t(c.sex)} ${c.age}${t("歲")}`;
+      const bits = [
+        [L("代碼", "Code"), id],
+        [L("病歷", "MRN"), c.mrn],
+        [L("病人", "Patient"), age],
+        [L("就診", "Visit"), c.visit],
+        [L("主訴", "Complaint"), c.cc],
+        [L("診斷", "Dx"), `${t(c.dx)} ${c.icd}`],
+        [L("過敏", "Allergy"), c.allergy],
+        [L("用藥", "Rx"), c.meds],
+        [L("上次", "Last"), c.last],
+      ];
+      return bits.map(([k, v]) => `<span><span class="k">${t(k)}</span><b>${typeof v === "string" ? v : t(v)}</b></span>`).join("");
+    }
+    function nudgedCell(cell, numeric, nudge) {
+      if (!numeric || !nudge) return cellHTML(cell, numeric);
+      const raw = cell && typeof cell === "object" ? String(cell.v) : String(cell);
+      if (!/^-?\d+(\.\d+)?$/.test(raw)) return cellHTML(cell, numeric);
+      const dp = raw.includes(".") ? raw.split(".")[1].length : 0;
+      const shown = fmt(Number(raw) + nudge, dp);
+      if (cell && typeof cell === "object") return cellHTML({ v: shown, f: cell.f }, numeric);
+      return cellHTML(shown, numeric);
+    }
+
+    let session = null;
+    let liveTimer = null;
+
+    function arm() {
+      const board = DATA[state.board];
+      const si = state.panel[state.board];
+      const subject = board.subjects[si];
+      const lead = LEAD[state.board] || 1;
+      session = {
+        key: `${state.board}:${si}:${lang}`,
+        kpis: subject.kpis.slice(),
+        left: subject.left,
+        right: subject.right,
+        big: subject.big,
+        foot: subject.foot.slice(),
+        lineEnd: subject.lineEnd.slice(),
+        bars: subject.bars.slice(),
+        sparkEnd: subject.sparkEnd.slice(),
+        donut: subject.donut.slice(),
+        center: subject.center != null ? Number(subject.center) : null,
+        nudge: subject.table.map((row) => row.map(() => 0)),
+        frame: si % lead,
+      };
+    }
+
+    function tickLive() {
+      const board = DATA[state.board];
+      const si = state.panel[state.board];
+      const subject = board.subjects[si];
+      const key = `${state.board}:${si}:${lang}`;
+      if (!session || session.key !== key) arm();
+      board.kpis.forEach((k, i) => {
+        const n = walkToward(session.kpis[i], subject.kpis[i], ampOf(subject.kpis[i], k.dp));
+        session.kpis[i] = atLeastZero(n, subject.kpis[i]);
+      });
+      session.left = clampRange(walkToward(session.left, subject.left, ampOf(subject.left, board.pair.lDp, board.pair.lMax - board.pair.lMin)), board.pair.lMin, board.pair.lMax);
+      session.right = clampRange(walkToward(session.right, subject.right, ampOf(subject.right, board.pair.rDp, board.pair.rMax - board.pair.rMin)), board.pair.rMin, board.pair.rMax);
+      session.big = clampRange(walkToward(session.big, subject.big, ampOf(subject.big, board.big.dp, board.big.max - board.big.min)), board.big.min, board.big.max);
+      board.big.fdp.forEach((dp, i) => {
+        const n = walkToward(session.foot[i], subject.foot[i], ampOf(subject.foot[i], dp));
+        session.foot[i] = atLeastZero(n, subject.foot[i]);
+      });
+      board.line.series.forEach((s, i) => {
+        let n = walkToward(session.lineEnd[i], subject.lineEnd[i], ampOf(subject.lineEnd[i], s.dp, s.amp));
+        if (s.lo != null) n = Math.max(s.lo, n);
+        if (s.hi != null) n = Math.min(s.hi, n);
+        session.lineEnd[i] = n;
+      });
+      subject.bars.forEach((b, i) => {
+        const amp = Math.min(ampOf(b, board.bar.dp), Math.max(Math.abs(b) * 0.45, board.bar.dp === 0 ? 0.8 : 10 ** -board.bar.dp));
+        const floor = board.bar.dp === 0 && b >= 1 ? 0.5 : 0;
+        session.bars[i] = Math.max(floor, walkToward(session.bars[i], b, amp));
+      });
+      board.sparks.items.forEach((sp, i) => {
+        let n = walkToward(session.sparkEnd[i], subject.sparkEnd[i], ampOf(subject.sparkEnd[i], sp.dp));
+        if (sp.lo != null) n = Math.max(sp.lo, n);
+        if (sp.hi != null) n = Math.min(sp.hi, n);
+        session.sparkEnd[i] = n;
+      });
+      subject.donut.forEach((d, i) => {
+        session.donut[i] = Math.max(0, walkToward(session.donut[i], d, ampOf(d, board.donut.dp)));
+      });
+      if (session.center != null && !Number.isNaN(session.center) && subject.center != null) {
+        const base = Number(subject.center);
+        if (!Number.isNaN(base)) session.center = atLeastZero(walkToward(session.center, base, ampOf(base, 1)), base);
+      }
+      session.nudge.forEach((row, r) => row.forEach((_, c) => {
+        if (!board.table.nums[c]) return;
+        const cell = subject.table[r][c];
+        const raw = cell && typeof cell === "object" ? String(cell.v) : String(cell);
+        if (!/^-?\d+(\.\d+)?$/.test(raw)) return;
+        const step = raw.includes(".") ? 10 ** -raw.split(".")[1].length : 1;
+        let nudge = walkToward(session.nudge[r][c], 0, step);
+        const base = Number(raw);
+        if (base >= 0 && base + nudge < 0) nudge = -base;
+        session.nudge[r][c] = nudge;
+      }));
+      session.frame += 1;
+      paint();
+    }
+
+    function paintStudy(subject) {
+      const reel = STUDIES[state.board];
+      const idx = session.frame % reel.length;
+      const shot = reel[idx];
+      if (!document.getElementById("cineImg")) {
+        document.getElementById("big").innerHTML =
+          `<div class="g-head"><div class="g-metric" id="bigMetric"></div><div class="g-status" id="bigStatus"></div></div>` +
+          `<div class="study"><div class="cine"><img id="cineImg" alt=""><div class="scan"></div><div class="cine-cap"><b id="cineMod"></b><span id="cineNote"></span><span id="cineN"></span></div></div>` +
+          `<div class="mini-side"><div class="big-gauge" id="bigGauge"></div></div></div>` +
+          `<div class="g-foot" id="bigFoot"></div>`;
+      }
+      document.getElementById("bigMetric").textContent = t(DATA[state.board].big.title);
+      const img = document.getElementById("cineImg");
+      if (img.getAttribute("src") !== shot.src) {
+        img.src = shot.src;
+        img.className = shot.fit;
+        img.alt = `${shot.mod} ${t(L("樣本影像", "Sample image"))}`;
+      }
+      document.getElementById("cineMod").textContent = shot.mod;
+      document.getElementById("cineNote").textContent = `${subject.id} · ${t(shot.note)}`;
+      document.getElementById("cineN").textContent = `${idx + 1}/${reel.length} · ${t(L("樣本", "SAMPLE"))}`;
+    }
+
+    function paint() {
+      const board = DATA[state.board];
+      const si = state.panel[state.board];
+      const subject = board.subjects[si];
+      document.getElementById("when").textContent = stamp();
+      document.getElementById("record").innerHTML = recordHTML(subject.id);
+
+      document.getElementById("kpis").innerHTML = board.kpis.map((k, i) => {
+        const flag = subject.flags[i];
+        const dot = flag ? `<i class="dot ${flag}"></i>` : "";
+        return `<div class="kpi"><div class="kpi-ic">${ic(k.icon)}</div><div class="kpi-val">${fmt(session.kpis[i], k.dp, k.group)}${k.unit ? `<span class="unit">${k.unit}</span>` : ""}</div><div class="kpi-lab">${t(k.label)}${dot}</div></div>`;
+      }).join("");
+
+      const pst = ST[liveStatus(subject.pairStatus, subject.left, session.left, board.pair.lZones)];
+      const leftSpec = {
+        min: board.pair.lMin, max: board.pair.lMax, dp: board.pair.lDp,
+        ticks: board.pair.lTicks, zones: board.pair.lZones, unit: board.pair.lUnit || board.pair.unit,
+      };
+      const rightSpec = {
+        min: board.pair.rMin, max: board.pair.rMax, dp: board.pair.rDp,
+        ticks: board.pair.rTicks, zones: board.pair.rZones, unit: board.pair.rUnit || board.pair.unit,
+      };
+      const headlineUnit = board.pair.lUnit ? "" : board.pair.unit;
+      document.getElementById("pair").innerHTML =
+        `<div class="g-head"><div class="g-metric">${t(board.pair.title)} ${fmt(session.left, board.pair.lDp)}/${fmt(session.right, board.pair.rDp)}${headlineUnit ? " " + headlineUnit : ""}</div><div class="g-status" style="color:${pst.c}">${t(pst)}</div></div>` +
+        `<div class="g-names"><span>${t(board.pair.left)}</span><span>${t(board.pair.right)}</span></div>` +
+        `<div class="pair-gauges">${gaugeSVG(leftSpec, session.left)}${gaugeSVG(rightSpec, session.right)}</div>`;
+
+      const bigSpec = {
+        min: board.big.min, max: board.big.max, dp: board.big.dp,
+        ticks: board.big.ticks, zones: board.big.zones, unit: board.big.unit,
+      };
+      const bst = ST[liveStatus(subject.bigStatus, subject.big, session.big, board.big.zones)];
+      paintStudy(subject);
+      document.getElementById("bigStatus").textContent = t(bst);
+      document.getElementById("bigStatus").style.color = bst.c;
+      document.getElementById("bigGauge").innerHTML = gaugeSVG(bigSpec, session.big);
+      document.getElementById("bigFoot").innerHTML = board.big.foot.map((lab, i) => `<div><b>${fmt(session.foot[i], board.big.fdp[i])}</b><span>${t(lab)}</span></div>`).join("");
+
+      const line = lineSVG(board, subject, si, session.lineEnd);
+      document.getElementById("line").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.line.title)}</div><div class="card-sub">${line.stat}</div></div><div class="legend">${line.legend}</div></div>` +
+        `<div class="plot-wrap">${line.svg}</div>`;
+
+      const bar = barSVG(board, subject, session.bars);
+      document.getElementById("bar").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.bar.title)}</div><div class="card-sub">${bar.stat}</div></div><div class="legend">${bar.legend}</div></div>` +
+        `<div class="plot-wrap">${bar.svg}</div>`;
+
+      const sparks = board.sparks.items.map((sp, i) => {
+        const arr = wave(sp.seed + si * 13, 14, session.sparkEnd[i], sp.amp, sp.bias, sp.dp, sp.lo, sp.hi);
+        const d = arr[arr.length - 1] - arr[arr.length - 2];
+        const eps = sp.dp === 0 ? 0.5 : 0.05;
+        let cls = "flat";
+        let shown = fmt(0, sp.dp);
+        if (Math.abs(d) >= eps) {
+          const improved = sp.good === "down" ? d < 0 : sp.good === "up" ? d > 0 : false;
+          cls = sp.good === "flat" ? "flat" : improved ? "up" : "down";
+          shown = (d > 0 ? "+" : "−") + fmt(Math.abs(d), sp.dp);
+        }
+        const grouped = sp.dp === 0 && session.sparkEnd[i] >= 1000;
+        return `<div class="spark"><div class="hd"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(session.sparkEnd[i], sp.dp, grouped)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
+      }).join("");
+      document.getElementById("sparks").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.sparks.title)}</div><div class="card-sub">${subject.id}</div></div></div><div class="spark-grid">${sparks}</div>`;
+
+      const slices = board.donut.slices.map((name, i) => ({ name, v: session.donut[i], color: board.donut.colors[i] }));
+      const sum = slices.reduce((s, x) => s + x.v, 0);
+      let center;
+      if (board.donut.mode === "sum") center = fmt(sum, board.donut.dp);
+      else if (session.center != null && !Number.isNaN(session.center)) {
+        const raw = String(subject.center);
+        const dp = raw.includes(".") ? raw.split(".")[1].length : board.donut.dp;
+        center = fmt(session.center, dp);
+      } else center = subject.center;
+      const unit = t(board.donut.unit);
+      document.getElementById("donut").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.donut.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
+        `<div class="donut-body">${donutSVG(slices, center, unit)}<div class="d-leg">${slices.map((s) => `<div><span><i style="background:${s.color}"></i>${t(s.name)}</span><b>${fmt(s.v, board.donut.dp)}</b></div>`).join("")}</div></div>`;
+
+      const head = board.table.cols.map((c, i) => `<th class="${board.table.nums[i] ? "num" : ""}">${t(c)}</th>`).join("");
+      const rows = subject.table.map((row, r) => `<tr>${row.map((c, i) => nudgedCell(c, board.table.nums[i], session.nudge[r][i])).join("")}</tr>`).join("");
+      document.getElementById("table").innerHTML =
+        `<div class="card-h"><div><div class="card-title">${t(board.table.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
+        `<div class="grow"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
+      audit();
     }
 
     function render() {
@@ -1347,15 +1787,17 @@
       const board = DATA[key];
       const si = state.panel[key];
       const subject = board.subjects[si];
+      document.getElementById("big").innerHTML = "";
       document.documentElement.lang = lang === "en" ? "en" : lang;
       document.getElementById("co").textContent = t(L("納米科研技術有限公司", "Nanotech Innovation"));
       document.getElementById("title").textContent = t(board.title);
       document.title = `${t(board.title)} · ${t(L("納米科研技術有限公司", "Nanotech Innovation"))}`;
-      document.getElementById("panelLab").textContent = t(L("面板", "Panel"));
-      document.getElementById("chip").textContent = t(L("樣本", "SAMPLE"));
-      document.getElementById("when").textContent = stamp();
+      document.getElementById("panelLab").textContent = t(L("病人", "Patient"));
+      const chip = document.getElementById("chip");
+      chip.classList.add("live");
+      chip.innerHTML = `<i class="pulse"></i>LIVE · ${t(L("樣本", "SAMPLE"))}`;
       document.getElementById("homeLink").textContent = t(L("返回官網", "Back to site"));
-      document.getElementById("refresh").setAttribute("aria-label", t(L("更新時間", "Refresh time")));
+      document.getElementById("refresh").setAttribute("aria-label", t(L("重設樣本", "Reset sample")));
       document.getElementById("refresh").innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4.5V9h-4.5"/></svg>';
 
       document.getElementById("tabs").innerHTML = BOARDS.map((id) => {
@@ -1370,80 +1812,10 @@
         btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
       });
 
-      document.getElementById("kpis").innerHTML = board.kpis.map((k, i) => {
-        const flag = subject.flags[i];
-        const dot = flag ? `<i class="dot ${flag}"></i>` : "";
-        return `<div class="kpi"><div class="kpi-ic">${ic(k.icon)}</div><div class="kpi-val">${fmt(subject.kpis[i], k.dp, k.group)}${k.unit ? `<span class="unit">${k.unit}</span>` : ""}</div><div class="kpi-lab">${t(k.label)}${dot}</div></div>`;
-      }).join("");
-
-      const pst = ST[subject.pairStatus];
-      const leftSpec = {
-        min: board.pair.lMin, max: board.pair.lMax, dp: board.pair.lDp,
-        ticks: board.pair.lTicks, zones: board.pair.lZones, unit: board.pair.lUnit || board.pair.unit,
-      };
-      const rightSpec = {
-        min: board.pair.rMin, max: board.pair.rMax, dp: board.pair.rDp,
-        ticks: board.pair.rTicks, zones: board.pair.rZones, unit: board.pair.rUnit || board.pair.unit,
-      };
-      const headlineUnit = board.pair.lUnit ? "" : board.pair.unit;
-      document.getElementById("pair").innerHTML =
-        `<div class="g-head"><div class="g-metric">${t(board.pair.title)} ${fmt(subject.left, board.pair.lDp)}/${fmt(subject.right, board.pair.rDp)}${headlineUnit ? " " + headlineUnit : ""}</div><div class="g-status" style="color:${pst.c}">${t(pst)}</div></div>` +
-        `<div class="g-names"><span>${t(board.pair.left)}</span><span>${t(board.pair.right)}</span></div>` +
-        `<div class="pair-gauges">${gaugeSVG(leftSpec, subject.left)}${gaugeSVG(rightSpec, subject.right)}</div>`;
-
-      const bst = ST[subject.bigStatus];
-      const bigSpec = {
-        min: board.big.min, max: board.big.max, dp: board.big.dp,
-        ticks: board.big.ticks, zones: board.big.zones, unit: board.big.unit,
-      };
-      document.getElementById("big").innerHTML =
-        `<div class="g-head"><div class="g-metric">${t(board.big.title)}</div><div class="g-status" style="color:${bst.c}">${t(bst)}</div></div>` +
-        `<div class="big-gauge">${gaugeSVG(bigSpec, subject.big)}</div>` +
-        `<div class="g-foot">${board.big.foot.map((lab, i) => `<div><b>${fmt(subject.foot[i], board.big.fdp[i])}</b><span>${t(lab)}</span></div>`).join("")}</div>`;
-
-      const line = lineSVG(board, subject, si);
-      document.getElementById("line").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.line.title)}</div><div class="card-sub">${subject.id}</div></div><div class="legend">${line.legend}</div></div>` +
-        `<div class="plot-wrap">${line.svg}</div>`;
-
-      const bar = barSVG(board, subject);
-      document.getElementById("bar").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.bar.title)}</div><div class="card-sub">${subject.id}</div></div><div class="legend">${bar.legend}</div></div>` +
-        `<div class="plot-wrap">${bar.svg}</div>`;
-
-      const sparks = board.sparks.items.map((sp, i) => {
-        const arr = wave(sp.seed + si * 13, 14, subject.sparkEnd[i], sp.amp, sp.bias, sp.dp, sp.lo, sp.hi);
-        const d = arr[arr.length - 1] - arr[arr.length - 2];
-        const eps = sp.dp === 0 ? 0.5 : 0.05;
-        let cls = "flat";
-        let shown = fmt(0, sp.dp);
-        if (Math.abs(d) >= eps) {
-          const improved = sp.good === "down" ? d < 0 : sp.good === "up" ? d > 0 : false;
-          cls = sp.good === "flat" ? "flat" : improved ? "up" : "down";
-          shown = (d > 0 ? "+" : "−") + fmt(Math.abs(d), sp.dp);
-        }
-        return `<div class="spark"><div class="hd"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(subject.sparkEnd[i], sp.dp, sp.dp === 0 && subject.sparkEnd[i] >= 1000)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
-      }).join("");
-      document.getElementById("sparks").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.sparks.title)}</div><div class="card-sub">${subject.id}</div></div></div><div class="spark-grid">${sparks}</div>`;
-
-      const slices = board.donut.slices.map((name, i) => ({ name, v: subject.donut[i], color: board.donut.colors[i] }));
-      const sum = slices.reduce((s, x) => s + x.v, 0);
-      const center = board.donut.mode === "sum" ? fmt(sum, board.donut.dp) : subject.center;
-      const unit = t(board.donut.unit);
-      document.getElementById("donut").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.donut.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
-        `<div class="donut-body">${donutSVG(slices, center, unit)}<div class="d-leg">${slices.map((s) => `<div><span><i style="background:${s.color}"></i>${t(s.name)}</span><b>${fmt(s.v, board.donut.dp)}</b></div>`).join("")}</div></div>`;
-
-      const head = board.table.cols.map((c, i) => `<th class="${board.table.nums[i] ? "num" : ""}">${t(c)}</th>`).join("");
-      const rows = subject.table.map((row) => `<tr>${row.map((c, i) => cellHTML(c, board.table.nums[i])).join("")}</tr>`).join("");
-      document.getElementById("table").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.table.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
-        `<div class="grow"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
-
+      arm();
+      paint();
       const hash = `#${key}/${subject.id}`;
       if (location.hash !== hash) history.replaceState(null, "", hash);
-      audit();
     }
 
     function shortName(id) {
@@ -1486,14 +1858,6 @@
       }
     }
 
-    function fit() {
-      const el = document.getElementById("shell");
-      const s = Math.min(window.innerWidth / 1440, window.innerHeight / 900);
-      el.style.transform = `scale(${s})`;
-      el.style.left = `${(window.innerWidth - 1440 * s) / 2}px`;
-      el.style.top = `${(window.innerHeight - 900 * s) / 2}px`;
-    }
-
     document.getElementById("tabs").addEventListener("click", (e) => {
       const btn = e.target.closest("[data-board]");
       if (!btn) return;
@@ -1505,7 +1869,8 @@
       render();
     });
     document.getElementById("refresh").addEventListener("click", () => {
-      document.getElementById("when").textContent = stamp();
+      arm();
+      paint();
     });
     const menu = document.getElementById("menu");
     document.getElementById("more").addEventListener("click", (e) => {
@@ -1526,12 +1891,12 @@
       try { localStorage.setItem("nanotech-lang", lang); } catch (err) { /* ignore */ }
       render();
     });
-    window.addEventListener("resize", fit);
+    window.addEventListener("resize", audit);
     window.addEventListener("hashchange", () => { readRoute(); render(); });
 
     readRoute();
-    fit();
     render();
+    liveTimer = setInterval(tickLive, 1000);
   </script>
 </body>
 </html>
