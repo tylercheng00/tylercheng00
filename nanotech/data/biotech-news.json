@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:59:10.388450Z",
+  "updatedAt": "2026-12-03T06:33:24.642603Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -18,6 +18,50 @@
     "fail fda-biologics: HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "id": "6b27912c2c9b36ac",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
+      },
+      "summary": {
+        "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76705-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ccbaa9f1fda9e329",
+      "publishedAt": "2026-12-02T14:14:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Cancer specialist CatalYm reloads with $153M"
+      },
+      "summary": {
+        "en": "CatalYm is betting that its lead drug visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
+      },
+      "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "f7f7f6eee7596671",
       "publishedAt": "2026-12-02T12:00:00Z",
@@ -77,6 +121,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "957bd85276099d7b",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
+      },
+      "summary": {
+        "en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
+      },
+      "url": "https://www.nature.com/articles/s41586-026-11360-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -173,50 +239,6 @@
       }
     },
     {
-      "id": "aa6fdbbfcb9e3c89",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
-      },
-      "summary": {
-        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
-      },
-      "url": "https://www.nature.com/articles/s41596-026-01456-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9fcf321f305314ef",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
-      },
-      "summary": {
-        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
-      },
-      "url": "https://www.nature.com/articles/s44341-026-00060-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "d73f4d16d42a141b",
       "publishedAt": "2026-11-30T17:22:00Z",
       "source": "BioPharma Dive",
@@ -227,28 +249,6 @@
         "en": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question."
       },
       "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "07daadc4cfc66ea5",
-      "publishedAt": "2026-11-30T15:40:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal"
-      },
-      "summary": {
-        "en": "Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Elsewhere, a J&J buyout paid dividends."
-      },
-      "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",

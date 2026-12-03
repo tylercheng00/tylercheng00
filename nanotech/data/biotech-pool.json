@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-02T13:59:10.386586Z",
+  "updatedAt": "2026-12-03T06:33:24.640416Z",
   "items": [
+    {
+      "id": "6b27912c2c9b36ac",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
+      },
+      "summary": {
+        "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76705-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9533dccc612e1135",
+      "publishedAt": "2026-12-02T22:59:42Z",
+      "source": "STAT",
+      "title": {
+        "en": "CDC director says agency will release plan to regain U.S. measles elimination status"
+      },
+      "summary": {
+        "en": "The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States."
+      },
+      "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6721448b0215321d",
+      "publishedAt": "2026-12-02T22:08:36Z",
+      "source": "STAT",
+      "title": {
+        "en": "Kennedy’s definition of ultra-processed foods is here at last"
+      },
+      "summary": {
+        "en": "After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods."
+      },
+      "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8ac130132b57594d",
+      "publishedAt": "2026-12-02T18:00:34Z",
+      "source": "STAT",
+      "title": {
+        "en": "How STAT got inside Epic Systems"
+      },
+      "summary": {
+        "en": "STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Here's how they did it."
+      },
+      "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ccbaa9f1fda9e329",
+      "publishedAt": "2026-12-02T14:14:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Cancer specialist CatalYm reloads with $153M"
+      },
+      "summary": {
+        "en": "CatalYm is betting that its lead drug visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
+      },
+      "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "c18e6e20a7db29cb",
       "publishedAt": "2026-12-02T12:55:43Z",
@@ -156,6 +266,28 @@
       }
     },
     {
+      "id": "957bd85276099d7b",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
+      },
+      "summary": {
+        "en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
+      },
+      "url": "https://www.nature.com/articles/s41586-026-11360-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "a9b4590cfb2d3fc6",
       "publishedAt": "2026-12-02T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -166,6 +298,28 @@
         "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
       },
       "url": "https://www.nature.com/articles/s41598-026-81324-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "992818a735590ae0",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Evidence of micropeptides translated from small open reading frames in Puccinia triticina"
+      },
+      "summary": {
+        "en": "Evidence of micropeptides translated from small open reading frames in Puccinia triticina"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-75212-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -200,6 +354,28 @@
       }
     },
     {
+      "id": "2fb23708d16d47f4",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A novel analytical method for the characterization of ancient wine biomarkers in archaeological pottery"
+      },
+      "summary": {
+        "en": "A novel analytical method for the characterization of ancient wine biomarkers in archaeological pottery"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81478-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "136c8098bf146105",
       "publishedAt": "2026-12-02T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -210,6 +386,50 @@
         "en": "Repurposing viral entry machinery for potent and selective protein degradation"
       },
       "url": "https://www.nature.com/articles/s41467-026-79968-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2bf32898881cf98b",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Lactate-primed mesenchymal stem cell secretome promotes endothelial angiogenic responses"
+      },
+      "summary": {
+        "en": "Lactate-primed mesenchymal stem cell secretome promotes endothelial angiogenic responses"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83301-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3a394300022ec6af",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Chromosome-level assembly reveals Zhuxiang chicken’s gene architecture and adaptive evolution"
+      },
+      "summary": {
+        "en": "Chromosome-level assembly reveals Zhuxiang chicken’s gene architecture and adaptive evolution"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-78004-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -254,6 +474,28 @@
         "en": "Quantification of mycotoxins in alternative protein products using SelexION differential ion-mobility separation liquid chromatography mass spectrometry"
       },
       "url": "https://www.nature.com/articles/s41598-026-82903-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bfc7c9ef7a0bfa3a",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Towards large-scale genome editing"
+      },
+      "summary": {
+        "en": "Towards large-scale genome editing"
+      },
+      "url": "https://www.nature.com/articles/s41586-026-11306-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -728,50 +970,6 @@
       }
     },
     {
-      "id": "aa6fdbbfcb9e3c89",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
-      },
-      "summary": {
-        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
-      },
-      "url": "https://www.nature.com/articles/s41596-026-01456-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9fcf321f305314ef",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
-      },
-      "summary": {
-        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
-      },
-      "url": "https://www.nature.com/articles/s44341-026-00060-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "953adf4dd33de906",
       "publishedAt": "2026-12-01T00:00:00Z",
       "source": "Nature Biotechnology",
@@ -1024,6 +1222,50 @@
         "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
       },
       "url": "https://www.nature.com/articles/s41598-026-81841-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "aa6fdbbfcb9e3c89",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
+      },
+      "summary": {
+        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
+      },
+      "url": "https://www.nature.com/articles/s41596-026-01456-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9fcf321f305314ef",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
+      },
+      "summary": {
+        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
+      },
+      "url": "https://www.nature.com/articles/s44341-026-00060-8",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2392,72 +2634,6 @@
         "en": "Read on FDA",
         "zh-Hant": "前往 FDA",
         "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e2a5fbed8bb3e43f",
-      "publishedAt": "2026-11-23T14:53:55Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Kymera eczema pill meets goals in mid-stage trial"
-      },
-      "summary": {
-        "en": "The protein degrader drug showed \"biologic-like efficacy,\" according to Wall Street analysts who argued it could challenge Sanofi and Regeneron’s market leader Dupixent."
-      },
-      "url": "https://www.biopharmadive.com/news/kymera-eczema-pill-phase2-data-protein-degrader-dupixent-ebglyss/875462/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ce8c129db7b6f63d",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "A unified framework for scalable differential testing for spatial omics"
-      },
-      "summary": {
-        "en": "A unified framework for scalable differential testing for spatial omics"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03284-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0734b206a8f5bb0e",
-      "publishedAt": "2026-11-22T21:05:15Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Early-Phase IND Protocol Recommendations for Solid Tumors | Draft Guidance for Industry"
-      },
-      "summary": {
-        "en": "This document is intended to provide recommendations to sponsors and clinical investigators developing early-phase trials, which include FIH protocols or protocols for drugs and biologic products with limited human experience."
-      },
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
