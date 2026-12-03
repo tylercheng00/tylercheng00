@@ -6,13 +6,16 @@
     (function () {
       try {
         var lang = localStorage.getItem("nanotech-lang");
-        if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+        var region = document.documentElement.getAttribute("data-region");
+        var lock = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
+        if (region && lock[region]) document.documentElement.lang = lock[region];
+        else if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
       } catch (e) {}
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About · HK · Nanotech Innovation</title>
-  <meta name="description" content="香港站：技術轉移、STEM 教育、知識產權——納米科研技術有限公司" />
+  <title>關於我們 · 香港</title>
+  <meta name="description" content="香港站與集團結構" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -23,9 +26,7 @@
   <div class="topbar">
     <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;min-height:36px">
       <div class="topbar-entities">
-        <span class="zh-hant">納米科研技術有限公司</span>
-        <span class="zh-hans">纳米科研技术有限公司</span>
-        <span class="en">Nanotech Innovation Limited</span>
+        <span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span>
       </div>
       <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
         <nav class="region-bar" aria-label="Region">
@@ -48,12 +49,8 @@
       <a class="logo" href="index.html">
         <img class="logo-mark" src="../assets/logo-mark.png" alt="" width="40" height="40" />
         <span class="logo-text">
-          <strong class="zh-hant">納米科研技術有限公司</strong>
-          <strong class="zh-hans">纳米科研技术有限公司</strong>
-          <strong class="en">Nanotech Innovation Limited</strong>
-          <small class="zh-hant">香港 · 廣州</small>
-          <small class="zh-hans">香港 · 广州</small>
-          <small class="en">Hong Kong · Guangzhou</small>
+          <strong><span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span></strong>
+          <small><span class="zh-hant">香港 · 廣州</span><span class="zh-hans">香港 · 广州</span><span class="en">Hong Kong · Guangzhou</span></small>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
@@ -65,7 +62,6 @@
         <a href="../insights.html"><span class="zh-hant">洞察</span><span class="zh-hans">洞察</span><span class="en">Insights</span></a>
         <a href="../patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
         <a href="../monitor.html"><span class="zh-hant">監測</span><span class="zh-hans">监测</span><span class="en">Monitor</span></a>
-        <a href="stem.html"><span class="zh-hant">STEM</span><span class="zh-hans">STEM</span><span class="en">STEM</span></a>
         <a class="nav-cta" href="contact.html"><span class="zh-hant">聯絡我們</span><span class="zh-hans">联系我们</span><span class="en">Contact</span></a>
       </nav>
     </div>
@@ -74,7 +70,6 @@
     <section class="page-hero has-photo">
       <div class="page-hero-photo" aria-hidden="true" style="background-image:url('../assets/media/city-skyline.jpg')"></div>
       <div class="container">
-        <div class="breadcrumb"><a href="index.html"><span class="zh-hant">首頁</span><span class="zh-hans">首页</span><span class="en">Home</span></a> / <span class="zh-hant">關於</span><span class="zh-hans">关于</span><span class="en">About</span></div>
         <nav class="region-bar" aria-label="Region">
         <a href="../us/index.html" data-region-link="us"><span class="zh-hant">美國</span><span class="zh-hans">美国</span><span class="en">United States</span></a>
         <a href="../hk/index.html" data-region-link="hk" aria-current="page"><span class="zh-hant">香港</span><span class="zh-hans">香港</span><span class="en">Hong Kong</span></a>
@@ -82,49 +77,34 @@
         <a href="../au/index.html" data-region-link="au"><span class="zh-hant">澳洲</span><span class="zh-hans">澳洲</span><span class="en">Australia</span></a>
         <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
         </nav>
-        <h1 class="zh-hant">關於我們</h1>
-        <h1 class="zh-hans">关于我们</h1>
-        <h1 class="en">About</h1>
-        <p class="zh-hant">納米科研技術有限公司（香港）與康納科研技術（廣州）有限公司；公開電郵 tyler.cheng@alumni.ust.hk。</p>
-        <p class="zh-hans">纳米科研技术有限公司（香港）与康纳科研技术（广州）有限公司；公开电邮 tyler.cheng@alumni.ust.hk。</p>
-        <p class="en">Nanotech Innovation Limited (Hong Kong) and Nanotech Innovation (Guangzhou) Limited. Public email: tyler.cheng@alumni.ust.hk.</p>
+        <h1><span class="zh-hant">關於我們</span><span class="zh-hans">关于我们</span><span class="en">About</span></h1>
+        <p><span class="zh-hant">納米科研技術有限公司（香港）與康納科研技術（廣州）有限公司。電郵 tyler.cheng@alumni.ust.hk。</span><span class="zh-hans">纳米科研技术有限公司（香港）与康纳科研技术（广州）有限公司。电邮 tyler.cheng@alumni.ust.hk。</span><span class="en">Nanotech Innovation Limited (Hong Kong) and Nanotech Innovation (Guangzhou) Limited. Email tyler.cheng@alumni.ust.hk.</span></p>
       </div>
     </section>
     <section class="section">
       <div class="container split">
         <div class="reveal">
-          <span class="section-label"><span class="zh-hant">本區重點</span><span class="zh-hans">本区重点</span><span class="en">This desk</span></span>
-          <h2 class="section-title zh-hant">地區工作台怎麼運作</h2>
-          <h2 class="section-title zh-hans">地区工作台怎么运作</h2>
-          <h2 class="section-title en">How this regional desk works</h2>
-          <p class="section-lead en">Hong Kong is our contracting and market window; Guangzhou handles R&D support.</p>
-          <p class="section-lead zh-hant">Hong Kong is our contracting and market window; Guangzhou handles R&D support.</p>
-          <p class="section-lead zh-hans">Hong Kong is our contracting and market window; Guangzhou handles R&D support.</p>
+          <span class="section-label"><span class="zh-hant">本區</span><span class="zh-hans">本区</span><span class="en">This desk</span></span>
+          <h2 class="section-title"><span class="zh-hant">地區工作台如何運作</span><span class="zh-hans">地区工作台如何运作</span><span class="en">How this desk works</span></h2>
+          <p class="section-lead"><span class="zh-hant">香港是合約與市場窗口；廣州附屬公司負責研發支援。</span><span class="zh-hans">香港是合约与市场窗口；广州附属公司负责研发支援。</span><span class="en">Hong Kong is the contracting and market window; Guangzhou supports R&amp;D.</span></p>
         </div>
-        <div class="reveal">
-          <div class="fact-strip reveal">
-<article><strong>香港實體</strong><p>納米科研技術有限公司（市場與合約）</p></article>
-<article><strong>廣州研發</strong><p>康納科研技術（廣州）有限公司</p></article>
-<article><strong>公開電郵</strong><p>tyler.cheng@alumni.ust.hk</p></article>
-</div>
-        </div>
+        <div class="split-visual has-photo reveal"><img src="../assets/media/city-skyline.jpg" alt="" /></div>
       </div>
     </section>
+    <section class="photo-band reveal" style="background-image:url('../assets/media/lab-glassware.jpg')" aria-hidden="true"></section>
     <section class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label"><span class="zh-hant">集團</span><span class="zh-hans">集团</span><span class="en">Group</span></span>
-          <h2 class="section-title zh-hant">Tyler, Inc 高層次結構</h2>
-          <h2 class="section-title zh-hans">Tyler, Inc 高层次结构</h2>
-          <h2 class="section-title en">Tyler, Inc — high-level structure</h2>
+          <h2 class="section-title"><span class="zh-hant">Tyler, Inc 概覽</span><span class="zh-hans">Tyler, Inc 概览</span><span class="en">Tyler, Inc overview</span></h2>
         </div>
         <div class="org-chart reveal">
           <div class="org-parent"><span class="org-name">Tyler, Inc</span></div>
           <ul class="org-children">
-            <li><span class="org-name">Nanotech Innovation Limited</span><span class="org-meta">Hong Kong · Market</span></li>
-            <li><span class="org-name">Nanotech Innovation (Guangzhou) Limited</span><span class="org-meta">Guangzhou · R&amp;D</span></li>
-            <li><span class="org-name">BTRDCC</span><span class="org-meta">Indonesia · Nusantara</span></li>
-            <li><span class="org-name">Cosmaire, Inc</span><span class="org-meta">United States · Space</span></li>
+            <li><span class="org-name">Nanotech Innovation Limited</span><span class="org-meta">Hong Kong</span></li>
+            <li><span class="org-name">Nanotech Innovation (Guangzhou) Limited</span><span class="org-meta">Guangzhou</span></li>
+            <li><span class="org-name">BTRDCC</span><span class="org-meta">Nusantara</span></li>
+            <li><span class="org-name">Cosmaire, Inc</span><span class="org-meta">United States</span></li>
           </ul>
         </div>
       </div>
@@ -134,12 +114,8 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <strong class="zh-hant">納米科研技術有限公司</strong>
-          <strong class="zh-hans">纳米科研技术有限公司</strong>
-          <strong class="en">Nanotech Innovation Limited</strong>
-          <p class="zh-hant">香港註冊公司；廣州附屬公司支援研發。公開聯絡：tyler.cheng@alumni.ust.hk</p>
-          <p class="zh-hans">香港注册公司；广州附属公司支援研发。公开联络：tyler.cheng@alumni.ust.hk</p>
-          <p class="en">Hong Kong company; Guangzhou affiliate for R&amp;D. Public contact: tyler.cheng@alumni.ust.hk</p>
+          <strong><span class="zh-hant">納米科研技術有限公司</span><span class="zh-hans">纳米科研技术有限公司</span><span class="en">Nanotech Innovation Limited</span></strong>
+          <p><span class="zh-hant">香港註冊公司；廣州附屬公司支援研發。聯絡：tyler.cheng@alumni.ust.hk</span><span class="zh-hans">香港注册公司；广州附属公司支援研发。联络：tyler.cheng@alumni.ust.hk</span><span class="en">Hong Kong company; Guangzhou affiliate for R&amp;D. Contact: tyler.cheng@alumni.ust.hk</span></p>
         </div>
         <div class="footer-col">
           <h4><span class="zh-hant">地區站</span><span class="zh-hans">地区站</span><span class="en">Regional sites</span></h4>
@@ -150,11 +126,12 @@
           <a href="../sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">Southeast Asia</span></a>
         </div>
         <div class="footer-col">
-          <h4><span class="zh-hant">共用工具</span><span class="zh-hans">共用工具</span><span class="en">Shared tools</span></h4>
+          <h4><span class="zh-hant">業務與工具</span><span class="zh-hans">业务与工具</span><span class="en">Work &amp; tools</span></h4>
           <a href="../insights.html"><span class="zh-hant">生物科技洞察</span><span class="zh-hans">生物科技洞察</span><span class="en">Biotech Insights</span></a>
           <a href="../gene-testing.html"><span class="zh-hant">基因檢測導讀</span><span class="zh-hans">基因检测导读</span><span class="en">Gene testing primer</span></a>
           <a href="../monitor.html"><span class="zh-hant">健康監測台</span><span class="zh-hans">健康监测台</span><span class="en">Health monitor</span></a>
           <a href="../patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
+          <a href="stem.html"><span class="zh-hant">教育合作（次要）</span><span class="zh-hans">教育合作（次要）</span><span class="en">Education (secondary)</span></a>
         </div>
         <div class="footer-col">
           <h4><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">Contact</span></h4>
@@ -163,13 +140,9 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span>
-        <span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span>
-        <span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
+        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span><span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span><span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
       </div>
-      <p class="disclaimer zh-hant">本網站僅作公司介紹與教育合作說明，不含機密技術細節、臨床數據或已獲批醫療產品聲明。</p>
-      <p class="disclaimer zh-hans">本网站仅作公司介绍与教育合作说明，不含机密技术细节、临床数据或已获批医疗产品声明。</p>
-      <p class="disclaimer en">Company introduction and education programmes only — no confidential technical details, clinical data, or approved medical product claims.</p>
+      <p class="disclaimer"><span class="zh-hant">本網站僅作公司介紹，不含機密技術細節、臨床數據或已獲批醫療產品聲明。</span><span class="zh-hans">本网站仅作公司介绍，不含机密技术细节、临床数据或已获批医疗产品声明。</span><span class="en">Company introduction only — no confidential technical details, clinical data, or approved medical product claims.</span></p>
     </div>
   </footer>
   <script src="../js/region.js"></script>

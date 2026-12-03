@@ -93,6 +93,61 @@ html[lang="en"] .zh:not(.zh-hans):not(.zh-hant) {
   display: none !important;
 }
 
+/* Hard locale locks by regional desk */
+html[data-region="us"] .zh-hant,
+html[data-region="us"] .zh-hans,
+html[data-region="au"] .zh-hant,
+html[data-region="au"] .zh-hans,
+html[data-region="sea"] .zh-hant,
+html[data-region="sea"] .zh-hans {
+  display: none !important;
+}
+html[data-region="cn"] .zh-hant,
+html[data-region="cn"] .en {
+  display: none !important;
+}
+html[data-region="us"] .lang-toggle button:not([data-lang="en"]),
+html[data-region="au"] .lang-toggle button:not([data-lang="en"]),
+html[data-region="sea"] .lang-toggle button:not([data-lang="en"]),
+html[data-region="cn"] .lang-toggle button:not([data-lang="zh-Hans"]) {
+  display: none !important;
+}
+
+/* Layout taste by region — structural feel, not just copy swap */
+html[data-region="us"] .layout-us .page-hero h1 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  letter-spacing: -0.03em;
+}
+html[data-region="us"] .layout-us .service-block {
+  border-left: 3px solid var(--purple-600);
+  padding-left: 1rem;
+}
+html[data-region="hk"] .layout-hk .hero-orb {
+  opacity: 0.85;
+}
+html[data-region="hk"] .layout-hk .home-tile {
+  min-height: 11rem;
+}
+html[data-region="cn"] .layout-cn .timeline {
+  margin-top: 0.5rem;
+  border-left-width: 3px;
+}
+html[data-region="cn"] .layout-cn .service-blocks {
+  gap: 1.75rem;
+}
+html[data-region="au"] .layout-au .insight-item h3 {
+  font-size: 1.35rem;
+}
+html[data-region="au"] .layout-au .insight-item {
+  padding-block: 1.35rem;
+}
+html[data-region="sea"] .layout-sea .region-grid {
+  margin-top: 0.5rem;
+}
+html[data-region="sea"] .layout-sea .region-card {
+  border-top: 3px solid var(--purple-500);
+}
+
 /* —— Top bar —— */
 .topbar {
   background: var(--purple-950);

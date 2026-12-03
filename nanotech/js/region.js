@@ -1,6 +1,8 @@
 (() => {
   const REGION_KEY = "nanotech-region";
+  const LANG_KEY = "nanotech-lang";
   const REGIONS = ["us", "hk", "cn", "au", "sea"];
+  const REGION_LANG_LOCK = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
   const root = document.documentElement;
 
   function readRegion() {
@@ -39,7 +41,17 @@
   document.querySelectorAll("[data-region-link]").forEach((el) => {
     el.addEventListener("click", () => {
       const region = el.getAttribute("data-region-link");
-      if (REGIONS.includes(region)) writeRegion(region);
+      if (!REGIONS.includes(region)) return;
+      writeRegion(region);
+      try {
+        if (REGION_LANG_LOCK[region]) {
+          localStorage.setItem(LANG_KEY, REGION_LANG_LOCK[region]);
+        } else if (region === "hk") {
+          localStorage.setItem(LANG_KEY, "zh-Hant");
+        }
+      } catch {
+        /* ignore */
+      }
     });
   });
 
