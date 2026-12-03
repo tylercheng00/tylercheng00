@@ -243,6 +243,17 @@
     .card-h > div:first-child { min-width: 0; flex: 1; }
     .card-title { font-size: 13px; font-weight: 650; letter-spacing: -0.01em; }
     .card-sub { font-size: 11px; color: var(--muted); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chart-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex: none; }
+    .chart-stat {
+      flex: none;
+      margin-top: 2px;
+      font-size: 12px;
+      line-height: 1.35;
+      letter-spacing: 0;
+      font-stretch: normal;
+      color: var(--muted);
+      white-space: normal;
+    }
     #big { padding: 6px 8px 6px; }
     #big .g-head { display: flex; justify-content: space-between; align-items: baseline; text-align: left; gap: 8px; }
     #big .g-status { margin-top: 0; letter-spacing: 0.08em; }
@@ -303,6 +314,11 @@
     .legend .ln { width: 14px; height: 0; border-top: 2px solid var(--gold); border-radius: 0; background: transparent; display: inline-block; margin-right: 4px; vertical-align: 3px; }
     .plot-wrap { flex: 1; min-height: 0; }
     .plot-wrap svg { width: 100%; height: 100%; display: block; }
+    .plot-wrap svg text {
+      font-family: "IBM Plex Sans", "Noto Sans TC", "WenQuanYi Micro Hei", sans-serif;
+      font-stretch: normal;
+      letter-spacing: 0;
+    }
     .spark-grid {
       flex: 1;
       min-height: 0;
@@ -1328,11 +1344,12 @@
       if (lang === "en") return `n ${s.n} · mean ${fmt(s.mean, dp)} · SD ${fmt(s.sd, dp)} · slope ${slope}/${per} · ${range}`;
       return `n ${s.n} · μ ${fmt(s.mean, dp)} · σ ${fmt(s.sd, dp)} · 斜率 ${slope}/${per} · ${range}`;
     }
-    function lineSVG(board, subject, si, lineEnd) {
-      const W = 720, H = 200;
+    function lineSVG(board, subject, si, lineEnd, boxW, boxH) {
+      const W = Math.max(180, Math.round(boxW));
+      const H = Math.max(64, Math.round(boxH));
       const meta = board.line.series;
       const dual = meta.some((s) => s.axis === 2);
-      const L = 42, R = dual ? 44 : 16, T = 12, B = 24;
+      const L = 46, R = dual ? 46 : 14, T = 8, B = 20;
       const iw = W - L - R, ih = H - T - B;
       const ends = lineEnd || subject.lineEnd;
       const built = meta.map((s, j) => wave(
@@ -1354,12 +1371,12 @@
       leftAx.ticks.forEach((v) => {
         const y = yOf(v, leftAx.min, leftAx.max, T, ih);
         grid += `<line x1="${L}" y1="${y.toFixed(1)}" x2="${W - R}" y2="${y.toFixed(1)}" stroke="#eef1f4" stroke-width="1"/>`;
-        grid += `<text x="${L - 6}" y="${y.toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="10" fill="#94a3b8">${fmt(v, leftAx.dp)}</text>`;
+        grid += `<text x="${L - 6}" y="${y.toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#94a3b8">${fmt(v, leftAx.dp)}</text>`;
       });
       if (rightAx) {
         rightAx.ticks.forEach((v) => {
           const y = yOf(v, rightAx.min, rightAx.max, T, ih);
-          grid += `<text x="${W - R + 6}" y="${y.toFixed(1)}" text-anchor="start" dominant-baseline="middle" font-size="10" fill="#94a3b8">${fmt(v, rightAx.dp)}</text>`;
+          grid += `<text x="${W - R + 6}" y="${y.toFixed(1)}" text-anchor="start" dominant-baseline="middle" font-size="12" fill="#94a3b8">${fmt(v, rightAx.dp)}</text>`;
         });
       }
       const n = 15;
@@ -1367,7 +1384,7 @@
       let marks = "";
       LINE_X.forEach((lab, i) => {
         if (i % 2 && i !== n - 1) return;
-        marks += `<text x="${xAt(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10" fill="#94a3b8">${lab}</text>`;
+        marks += `<text x="${xAt(i).toFixed(1)}" y="${H - 5}" text-anchor="middle" font-size="12" fill="#94a3b8">${lab}</text>`;
       });
       const lines = built.map((arr, j) => {
         const ax = meta[j].axis === 2 && rightAx ? rightAx : leftAx;
@@ -1383,7 +1400,7 @@
       return {
         legend,
         stat: formatStat(seriesStat(built[0]), meta[0].dp, per),
-        svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${lines}${marks}</svg>`,
+        svg: `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet">${grid}${lines}${marks}</svg>`,
       };
     }
 
@@ -1406,14 +1423,15 @@
       const max = step * 4;
       return { max, ticks: [0, step, step * 2, step * 3, max] };
     }
-    function barSVG(board, subject, liveValues) {
-      const W = 520, H = 200;
-      const L = 40, R = 10, T = 14, B = 26;
+    function barSVG(board, subject, liveValues, boxW, boxH) {
+      const W = Math.max(180, Math.round(boxW));
+      const H = Math.max(64, Math.round(boxH));
+      const L = 46, R = 8, T = 10, B = 22;
       const iw = W - L - R, ih = H - T - B;
       const values = liveValues || subject.bars;
       const scale = barScale(values, board.bar.target);
       const n = values.length;
-      const gap = 14;
+      const gap = Math.max(8, Math.min(16, iw / (n * 6)));
       const bw = (iw - gap * (n + 1)) / n;
       const y = (v) => T + ih - (Math.min(v, scale.max) / scale.max) * ih;
       const base = T + ih;
@@ -1422,7 +1440,7 @@
         const yy = y(tv);
         const label = board.bar.k ? (tv === 0 ? "0" : `${tv / 1000}k`) : fmt(tv, scale.max <= 5 && !Number.isInteger(board.bar.target) ? 1 : (tv >= 100 ? 0 : board.bar.dp));
         grid += `<line x1="${L}" y1="${yy.toFixed(1)}" x2="${W - R}" y2="${yy.toFixed(1)}" stroke="#eef1f4"/>`;
-        grid += `<text x="${L - 6}" y="${yy.toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="10" fill="#94a3b8">${label}</text>`;
+        grid += `<text x="${L - 6}" y="${yy.toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="12" fill="#94a3b8">${label}</text>`;
       });
       let bars = "";
       const ty = y(board.bar.target);
@@ -1433,12 +1451,13 @@
         const cx = x + bw / 2;
         const label = board.bar.k ? (v >= 1000 ? `${(v / 1000).toFixed(1)}k` : String(Math.round(v))) : fmt(v, board.bar.dp);
         bars += `<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${TEAL}"/>`;
-        if (h >= 18) {
-          bars += `<text x="${cx.toFixed(1)}" y="${(yy + 12).toFixed(1)}" text-anchor="middle" font-size="9" font-weight="600" fill="#fff">${label}</text>`;
-        } else if (yy > T + 10) {
-          bars += `<text x="${cx.toFixed(1)}" y="${(yy - 3).toFixed(1)}" text-anchor="middle" font-size="9" fill="#64748b">${label}</text>`;
+        const labelW = label.length * 7.2;
+        if (bw >= labelW && h >= 16) {
+          bars += `<text x="${cx.toFixed(1)}" y="${(yy + 14).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">${label}</text>`;
+        } else if (yy > T + 14) {
+          bars += `<text x="${cx.toFixed(1)}" y="${(yy - 4).toFixed(1)}" text-anchor="middle" font-size="12" fill="#64748b">${label}</text>`;
         }
-        bars += `<text x="${cx.toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#94a3b8">${BAR_X[i]}</text>`;
+        bars += `<text x="${cx.toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="12" fill="#94a3b8">${BAR_X[i]}</text>`;
       });
       let dots = "";
       values.forEach((v, i) => {
@@ -1456,7 +1475,7 @@
       return {
         legend,
         stat: `${formatStat(st, board.bar.dp, per)} · ${hit}`,
-        svg: `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${bars}${targetLine}</svg>`,
+        svg: `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet">${grid}${bars}${targetLine}</svg>`,
       };
     }
 
@@ -1702,6 +1721,19 @@
       }
     }
 
+    function mountPlot(id, title, draw) {
+      const card = document.getElementById(id);
+      card.innerHTML =
+        `<div class="chart-top"><div class="card-title">${title}</div><div class="legend"></div></div>` +
+        `<div class="chart-stat"></div><div class="plot-wrap"></div>`;
+      const plot = card.querySelector(".plot-wrap");
+      const r = plot.getBoundingClientRect();
+      const drawn = draw(r.width, r.height);
+      card.querySelector(".legend").innerHTML = drawn.legend;
+      card.querySelector(".chart-stat").textContent = drawn.stat;
+      plot.innerHTML = drawn.svg;
+    }
+
     function paint() {
       const board = DATA[state.board];
       const si = state.panel[state.board];
@@ -1741,15 +1773,8 @@
       document.getElementById("bigGauge").innerHTML = gaugeSVG(bigSpec, session.big);
       document.getElementById("bigFoot").innerHTML = board.big.foot.map((lab, i) => `<div><b>${fmt(session.foot[i], board.big.fdp[i])}</b><span>${t(lab)}</span></div>`).join("");
 
-      const line = lineSVG(board, subject, si, session.lineEnd);
-      document.getElementById("line").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.line.title)}</div><div class="card-sub">${line.stat}</div></div><div class="legend">${line.legend}</div></div>` +
-        `<div class="plot-wrap">${line.svg}</div>`;
-
-      const bar = barSVG(board, subject, session.bars);
-      document.getElementById("bar").innerHTML =
-        `<div class="card-h"><div><div class="card-title">${t(board.bar.title)}</div><div class="card-sub">${bar.stat}</div></div><div class="legend">${bar.legend}</div></div>` +
-        `<div class="plot-wrap">${bar.svg}</div>`;
+      mountPlot("line", t(board.line.title), (w, h) => lineSVG(board, subject, si, session.lineEnd, w, h));
+      mountPlot("bar", t(board.bar.title), (w, h) => barSVG(board, subject, session.bars, w, h));
 
       const sparks = board.sparks.items.map((sp, i) => {
         const arr = wave(sp.seed + si * 13, 14, session.sparkEnd[i], sp.amp, sp.bias, sp.dp, sp.lo, sp.hi);
