@@ -36,6 +36,34 @@
     btn.addEventListener("click", () => setLang(btn.dataset.lang));
   });
 
+  const STEM_REGION_KEY = "nanotech-stem-region";
+  const STEM_REGIONS = ["hk", "cn", "us", "au"];
+  document.querySelectorAll(".stem-region-bar a[data-stem-region], .stem-region-card[data-stem-region]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const region = el.dataset.stemRegion;
+      if (!STEM_REGIONS.includes(region)) return;
+      try {
+        localStorage.setItem(STEM_REGION_KEY, region);
+      } catch {
+        /* ignore */
+      }
+    });
+  });
+  const stemResume = document.querySelector("[data-stem-resume]");
+  if (stemResume) {
+    let stored = null;
+    try {
+      stored = localStorage.getItem(STEM_REGION_KEY);
+    } catch {
+      stored = null;
+    }
+    if (stored && STEM_REGIONS.includes(stored)) {
+      stemResume.hidden = false;
+      const link = stemResume.querySelector("a");
+      if (link) link.href = `stem-education-${stored}.html`;
+    }
+  }
+
   const header = document.querySelector(".site-header");
   if (header) {
     const onScroll = () => {

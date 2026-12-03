@@ -1037,6 +1037,11 @@ html[lang="en"] .entity .entity-en {
   padding-top: 4rem;
 }
 
+.photo-band:not(:has(.container)) {
+  /* Image-only band (no overlay caption) */
+  min-height: clamp(12rem, 32vh, 20rem);
+}
+
 .photo-band p {
   max-width: 36ch;
   font-size: 1.05rem;
@@ -1092,6 +1097,119 @@ html[lang="en"] .entity .entity-en {
 .insights-jump a:hover {
   color: var(--purple-800);
   border-bottom-color: var(--purple-400);
+}
+
+/* —— STEM region switcher & hub —— */
+.stem-region-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 1rem 0 0;
+  margin-bottom: -0.25rem;
+}
+
+.stem-region-bar a {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid rgba(58, 31, 92, 0.18);
+  color: var(--purple-700);
+  background: var(--paper);
+  transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.stem-region-bar a:hover {
+  border-color: var(--purple-400);
+  color: var(--purple-900);
+}
+
+.stem-region-bar a[aria-current="page"] {
+  background: var(--purple-900);
+  border-color: var(--purple-900);
+  color: var(--mist);
+}
+
+.stem-region-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: rgba(58, 31, 92, 0.12);
+  border: 1px solid rgba(58, 31, 92, 0.12);
+}
+
+.stem-region-card {
+  background: var(--paper);
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-height: 220px;
+  transition: background 0.3s var(--ease);
+}
+
+.stem-region-card:hover {
+  background: var(--mist);
+}
+
+.stem-region-card .region-code {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--purple-500);
+}
+
+.stem-region-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.stem-region-card p {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  max-width: 36ch;
+  flex: 1;
+}
+
+.stem-region-card .region-cta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--purple-700);
+  letter-spacing: 0.04em;
+}
+
+.stem-region-card:hover .region-cta {
+  color: var(--purple-500);
+}
+
+.page-hero .stem-region-bar {
+  margin-top: 1.25rem;
+}
+
+.page-hero .stem-region-bar a {
+  background: rgba(12, 6, 20, 0.35);
+  border-color: rgba(201, 179, 232, 0.35);
+  color: var(--purple-200);
+}
+
+.page-hero .stem-region-bar a:hover {
+  border-color: var(--lilac);
+  color: var(--mist);
+}
+
+.page-hero .stem-region-bar a[aria-current="page"] {
+  background: var(--mist);
+  border-color: var(--mist);
+  color: var(--purple-900);
+}
+
+@media (max-width: 720px) {
+  .stem-region-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .insight-list {
