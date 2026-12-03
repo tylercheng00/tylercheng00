@@ -383,7 +383,7 @@
     const SLATE = "#8b95a7";
     const PAL = [TEAL, BLUE, GOLD, SLATE, "#d07a6a"];
 
-    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳歷历歲岁訴诉斷断藥药號号檢检黴霉竇窦菸烟";
+    const PAIR = "測测醫医護护膚肤頭头齒齿齦龈週周時时長长鐘钟壓压縮缩張张脈脉標标準准膽胆體体溫温復复診诊區区數数據据樣样門门選选項项結结參参緣缘異异紅红彈弹癢痒髮发發发從从熱热飲饮備备淺浅濾滤腎肾狀状應应評评頰颊額额頜颌頂顶顳颞後后側侧動动靜静變变經经質质況况揮挥臨临著着喪丧範范邊边圍围術术網网紀纪錄录養养風风險险點点過过無无顯显構构殘残鹼碱乾干適适儀仪臺台裡里這这為为與与並并個个條条僅仅實实際际現现來来對对將将會会還还麼么嗎吗開开關关讀读鹽盐鬆松緊紧髒脏須须國国驗验記记類类單单間间監监療疗債债澤泽蓋盖優优穩稳歷历歲岁訴诉斷断藥药檢检黴霉竇窦菸烟碼码設设複复謝谢劑剂醯酰";
     const HMAP = {};
     for (let i = 0; i < PAIR.length - 1; i += 2) HMAP[PAIR[i]] = PAIR[i + 1];
 
@@ -836,6 +836,7 @@
           name: L("血糖", "Glucose"),
           targetName: L("目標 5.6", "Target 5.6"),
           target: 5.6,
+          better: "down",
           dp: 1,
         },
         sparks: {
@@ -1107,6 +1108,7 @@
           name: L("頭屑", "Flake"),
           targetName: L("目標 1.5", "Target 1.5"),
           target: 1.5,
+          better: "down",
           dp: 1,
         },
         sparks: {
@@ -1434,9 +1436,11 @@
       const targetLine = `<line x1="${L}" y1="${ty.toFixed(1)}" x2="${W - R}" y2="${ty.toFixed(1)}" stroke="${GOLD}" stroke-width="1.6"/>${dots}`;
       const legend = `<span><i style="background:${TEAL}"></i>${t(board.bar.name)}</span><span><i class="ln"></i>${t(board.bar.targetName)}</span>`;
       const st = seriesStat(values);
-      const over = values.filter((v) => v >= board.bar.target).length;
+      const lower = board.bar.better === "down";
+      const over = values.filter((v) => (lower ? v <= board.bar.target : v >= board.bar.target)).length;
       const per = lang === "en" ? "d" : "日";
-      const hit = lang === "en" ? `≥ target ${over}/${values.length}` : `≥目標 ${over}/${values.length}`;
+      const mark = lower ? "≤" : "≥";
+      const hit = lang === "en" ? `${mark} target ${over}/${values.length}` : `${mark}目標 ${over}/${values.length}`;
       return {
         legend,
         stat: `${formatStat(st, board.bar.dp, per)} · ${hit}`,
@@ -1529,17 +1533,35 @@
       if (n > hi) n = hi;
       return n;
     }
-    function zoneColor(value, zones) {
+    function zoneHit(value, zones) {
       let hit = zones[0];
       for (const zn of zones) if (value >= zn.from && value <= zn.to) hit = zn;
-      return hit.color;
+      return hit;
+    }
+    function zoneColor(value, zones) {
+      return zoneHit(value, zones).color;
+    }
+    function redIsLow(value, zones) {
+      const hit = zoneHit(value, zones);
+      const greens = zones.filter((zn) => zn.color === GREEN);
+      if (hit.color !== RED || !greens.length) return false;
+      const greenLo = Math.min(...greens.map((zn) => zn.from));
+      return hit.to <= greenLo;
     }
     function liveStatus(baseStatus, baseValue, value, zones) {
       if (zoneColor(value, zones) === zoneColor(baseValue, zones)) return baseStatus;
       const c = zoneColor(value, zones);
-      if (c === RED) return "bad";
+      if (c === RED) return redIsLow(value, zones) ? "low" : "bad";
       if (c === AMBER) return "watch";
       return "ok";
+    }
+    function atLeastZero(n, base) {
+      return base >= 0 ? Math.max(0, n) : n;
+    }
+    function clampRange(n, lo, hi) {
+      if (n < lo) return lo;
+      if (n > hi) return hi;
+      return n;
     }
     function recordHTML(id) {
       const c = CHARTS[id];
@@ -1600,13 +1622,15 @@
       const key = `${state.board}:${si}:${lang}`;
       if (!session || session.key !== key) arm();
       board.kpis.forEach((k, i) => {
-        session.kpis[i] = walkToward(session.kpis[i], subject.kpis[i], ampOf(subject.kpis[i], k.dp));
+        const n = walkToward(session.kpis[i], subject.kpis[i], ampOf(subject.kpis[i], k.dp));
+        session.kpis[i] = atLeastZero(n, subject.kpis[i]);
       });
-      session.left = walkToward(session.left, subject.left, ampOf(subject.left, board.pair.lDp, board.pair.lMax - board.pair.lMin));
-      session.right = walkToward(session.right, subject.right, ampOf(subject.right, board.pair.rDp, board.pair.rMax - board.pair.rMin));
-      session.big = walkToward(session.big, subject.big, ampOf(subject.big, board.big.dp, board.big.max - board.big.min));
+      session.left = clampRange(walkToward(session.left, subject.left, ampOf(subject.left, board.pair.lDp, board.pair.lMax - board.pair.lMin)), board.pair.lMin, board.pair.lMax);
+      session.right = clampRange(walkToward(session.right, subject.right, ampOf(subject.right, board.pair.rDp, board.pair.rMax - board.pair.rMin)), board.pair.rMin, board.pair.rMax);
+      session.big = clampRange(walkToward(session.big, subject.big, ampOf(subject.big, board.big.dp, board.big.max - board.big.min)), board.big.min, board.big.max);
       board.big.fdp.forEach((dp, i) => {
-        session.foot[i] = walkToward(session.foot[i], subject.foot[i], ampOf(subject.foot[i], dp));
+        const n = walkToward(session.foot[i], subject.foot[i], ampOf(subject.foot[i], dp));
+        session.foot[i] = atLeastZero(n, subject.foot[i]);
       });
       board.line.series.forEach((s, i) => {
         let n = walkToward(session.lineEnd[i], subject.lineEnd[i], ampOf(subject.lineEnd[i], s.dp, s.amp));
@@ -1630,7 +1654,7 @@
       });
       if (session.center != null && !Number.isNaN(session.center) && subject.center != null) {
         const base = Number(subject.center);
-        if (!Number.isNaN(base)) session.center = walkToward(session.center, base, ampOf(base, 1));
+        if (!Number.isNaN(base)) session.center = atLeastZero(walkToward(session.center, base, ampOf(base, 1)), base);
       }
       session.nudge.forEach((row, r) => row.forEach((_, c) => {
         if (!board.table.nums[c]) return;
@@ -1638,7 +1662,10 @@
         const raw = cell && typeof cell === "object" ? String(cell.v) : String(cell);
         if (!/^-?\d+(\.\d+)?$/.test(raw)) return;
         const step = raw.includes(".") ? 10 ** -raw.split(".")[1].length : 1;
-        session.nudge[r][c] = walkToward(session.nudge[r][c], 0, step);
+        let nudge = walkToward(session.nudge[r][c], 0, step);
+        const base = Number(raw);
+        if (base >= 0 && base + nudge < 0) nudge = -base;
+        session.nudge[r][c] = nudge;
       }));
       session.frame += 1;
       paint();
