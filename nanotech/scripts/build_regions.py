@@ -246,7 +246,7 @@ def home_hk() -> str:
           <a class="home-tile" href="about.html"><div class="tile-num">01</div><h3>{T(r, "通路與合規張力", "通路与合规张力", "Access &amp; compliance tension")}</h3><p>{T(r, "同一配方或裝置，在港、內地與海外的標示、聲稱與進場門檻並不相同。", "同一配方或装置，在港、内地与海外的标示、声称与进场门槛并不相同。", "The same formula or device faces different labelling, claims and entry bars in HK, the mainland and overseas.")}</p></a>
           <a class="home-tile" href="services.html"><div class="tile-num">02</div><h3>{T(r, "產品怎麼說清楚", "产品怎么说清楚", "Making the product clear")}</h3><p>{T(r, "把技術優勢收斂成買家與合資方聽得懂的範圍、交付與邊界。", "把技术优势收敛成买家与合资方听得懂的范围、交付与边界。", "Condense technical strength into scope, deliverables and boundaries buyers and JV partners can act on.")}</p></a>
           <a class="home-tile" href="../patents.html"><div class="tile-num">03</div><h3>{T(r, "知識產權護航", "知识产权护航", "IP as market armour")}</h3><p>{T(r, "交底整理與申請節奏，與專利代理人協同——不作授權結果承諾。", "交底整理与申请节奏，与专利代理人协同——不作授权结果承诺。", "Disclosure organising and filing cadence with counsel — no grant promises.")}</p></a>
-          <a class="home-tile" href="../gene-testing.html"><div class="tile-num">04</div><h3>{T(r, "檢測與化學服務", "检测与化学服务", "Testing services")}</h3><p>{T(r, "基因檢測與化學檢測查詢，供合作方對齊適用場景與合規邊界。", "基因检测与化学检测查询，供合作方对齐适用场景与合规边界。", "Gene and chemical testing enquiries — align use-cases and compliance boundaries.")}</p></a>
+          <a class="home-tile" href="services.html"><div class="tile-num">04</div><h3>{T(r, "檢測與化學服務", "检测与化学服务", "Testing services")}</h3><p>{T(r, "基因檢測與化學檢測專頁見業務範圍，供合作方對齊適用場景與合規邊界。", "基因检测与化学检测专页见业务范围，供合作方对齐适用场景与合规边界。", "Gene and chemical testing pages are listed under Services — align use-cases and compliance boundaries.")}</p></a>
         </div>
       </div>
     </section>
@@ -627,7 +627,7 @@ def build_about(region: str) -> str:
           <div class="org-parent"><span class="org-name">Tyler, Inc</span></div>
           <ul class="org-children">
             <li><span class="org-name">Nanotech Innovation Limited</span><span class="org-meta">Hong Kong</span></li>
-            <li><span class="org-name">Nanotech Innovation (Guangzhou) Limited</span><span class="org-meta">Guangzhou · 康納科研技術（廣州）有限公司</span></li>
+            <li><span class="org-name">Nanotech Innovation (Guangzhou) Limited</span><span class="org-meta">{T(region, "廣州 · 康納科研技術（廣州）有限公司", "广州 · 康纳科研技术（广州）有限公司", "Guangzhou · Nanotech Innovation (Guangzhou) Limited")}</span></li>
             <li><span class="org-name">BTRDCC</span><span class="org-meta">Nusantara</span></li>
             <li><span class="org-name">Cosmaire, Inc</span><span class="org-meta">United States</span></li>
           </ul>
@@ -642,7 +642,7 @@ def build_services(region: str) -> str:
     # (num, title_hant, title_hans, title_en, body_hant, body_hans, body_en, href_or_None)
     blocks = {
         "us": [
-            ("01", "", "", "Collaborative R&D", "", "", "Prototype and process discussions with Asia co-development notes — ownership and safety duties in writing.", "../case-study.html"),
+            ("01", "", "", "Collaborative R&D", "", "", "Prototype and process discussions with Asia co-development notes — ownership and safety duties in writing.", None),
             ("02", "", "", "Patent application support", "", "", "Disclosure organising and jurisdiction cadence with counsel — no grant promises; FTO deferred to counsel.", "../patents.html"),
             ("03", "", "", "Chemical testing", "", "", "Method and specification pathways for materials and process QC — scope confirmed before samples move.", "../chemical-testing.html"),
             ("04", "", "", "Gene testing services", "", "", "Educational, consumer and partner framing with non-diagnostic / not-medical-advice boundaries where appropriate.", "../gene-testing.html"),
@@ -666,13 +666,15 @@ def build_services(region: str) -> str:
             ("01", "", "", "Asia market packaging", "", "", "Written briefs that translate Australian strength into Hong Kong / GBA / ASEAN conversations.", None),
             ("02", "", "", "Technology transfer pack", "", "", "Assessment outline and partner questions before travel.", "../technology-transfer.html"),
             ("03", "", "", "Patent application support", "", "", "Filing checklist support coordinated with counsel — no grant promises.", "../patents.html"),
-            ("04", "", "", "Chemical &amp; gene testing", "", "", "Enquiry pathways so evidence can sit beside market talks; compliance boundaries stated.", "../chemical-testing.html"),
+            ("04", "", "", "Chemical testing", "", "", "Enquiry pathways so evidence can sit beside market talks; compliance boundaries stated.", "../chemical-testing.html"),
+            ("05", "", "", "Gene testing services", "", "", "Education, consumer and partner framing — non-diagnostic / not medical advice where appropriate.", "../gene-testing.html"),
         ],
         "sea": [
             ("01", "", "", "Market &amp; partner intro", "", "", "Country-aware commercial brief; travel and materials listed up front.", None),
             ("02", "", "", "Optional BTRDCC bridge", "", "", "Nusantara consultation link when R&amp;D questions sit beside the market path.", "../btrdcc.html"),
             ("03", "", "", "Patent application support", "", "", "Jurisdiction checklist with counsel coordination — no grant promises.", "../patents.html"),
-            ("04", "", "", "Chemical &amp; gene testing", "", "", "Fit assessment for testing services with clear compliance boundaries.", "../gene-testing.html"),
+            ("04", "", "", "Chemical testing", "", "", "Fit assessment for chemical testing with clear compliance boundaries.", "../chemical-testing.html"),
+            ("05", "", "", "Gene testing services", "", "", "Fit assessment for gene testing — non-diagnostic / not medical advice where appropriate.", "../gene-testing.html"),
         ],
     }[region]
     arts = []
@@ -892,7 +894,7 @@ def build_gateway() -> str:
     blurbs = {
         "us": ("R&amp;D, genetics, QC &amp; IP", "研發、遺傳、品控與知識產權", "研发、遗传、品控与知识产权"),
         "hk": ("Market &amp; product for the GBA", "大灣區市場與產品落地", "大湾区市场与产品落地"),
-        "cn": ("R&amp;D plus market pathways", "研发落地与市场路径", "研发落地与市场路径"),
+        "cn": ("R&amp;D plus market pathways", "研發落地與市場路徑", "研发落地与市场路径"),
         "au": ("Asia market pathways", "對接亞洲市場路徑", "对接亚洲市场路径"),
         "sea": ("ASEAN market access", "東盟市場進入", "东盟市场进入"),
     }
