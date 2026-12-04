@@ -1728,8 +1728,85 @@
         baseLeft: left,
         baseRight: right,
       };
-      if (state.board === "wellness") session.bars[session.bars.length - 1] = session.kpis[4];
-      if (state.board === "medical") syncMedicalDerived();
+      linkReport();
+    }
+    function roundDp(n, dp) {
+      const f = 10 ** (dp || 0);
+      return Math.round(n * f) / f;
+    }
+    function scaleToSum(parts, target, dp) {
+      const src = parts.map((v) => Math.max(0, Number(v) || 0));
+      const goal = roundDp(target, dp);
+      if (goal <= 0) return src.map(() => 0);
+      const sum = src.reduce((a, b) => a + b, 0);
+      if (sum <= 0) {
+        const out = src.map(() => 0);
+        out[0] = goal;
+        return out;
+      }
+      const out = src.map((v) => roundDp((v * goal) / sum, dp));
+      const drift = roundDp(goal - out.reduce((a, b) => a + b, 0), dp);
+      if (drift) {
+        let i = 0;
+        out.forEach((v, j) => { if (v >= out[i]) i = j; });
+        out[i] = Math.max(0, roundDp(out[i] + drift, dp));
+      }
+      return out;
+    }
+    function linkReport() {
+      const b = state.board;
+      if (b === "wellness") {
+        session.left = session.kpis[0];
+        session.right = session.kpis[1];
+        session.lineEnd[0] = session.kpis[2];
+        session.lineEnd[1] = session.kpis[3];
+        session.bars[session.bars.length - 1] = session.kpis[4];
+        session.sparkEnd[0] = session.kpis[0];
+        session.sparkEnd[1] = session.kpis[1];
+        session.sparkEnd[2] = session.kpis[2];
+        session.sparkEnd[3] = session.kpis[3];
+        session.sparkEnd[4] = session.kpis[4];
+        session.sparkEnd[5] = session.foot[0];
+        const sleep = session.kpis[2];
+        const deep = roundDp(Math.min(Math.max(0, session.kpis[3]), sleep), 1);
+        const rest = scaleToSum(session.donut.slice(1), roundDp(sleep - deep, 1), 1);
+        session.donut = [deep, ...rest];
+      } else if (b === "medical") {
+        session.sparkEnd[0] = session.kpis[0];
+        session.sparkEnd[1] = session.kpis[6];
+        session.sparkEnd[2] = session.kpis[2];
+        session.sparkEnd[3] = session.kpis[3];
+        session.sparkEnd[4] = session.kpis[4];
+        session.bars[session.bars.length - 1] = session.kpis[4];
+        session.lineEnd[0] = session.left;
+        session.lineEnd[1] = session.right;
+        session.donut = scaleToSum(session.donut, 100, 0);
+        syncMedicalDerived();
+      } else if (b === "skin") {
+        session.left = session.kpis[0];
+        session.right = session.kpis[1];
+        session.lineEnd[0] = session.kpis[0];
+        session.lineEnd[1] = session.kpis[1];
+        session.sparkEnd[0] = session.kpis[0];
+        session.sparkEnd[1] = session.kpis[1];
+        session.sparkEnd[2] = session.kpis[2];
+        session.sparkEnd[3] = session.kpis[3];
+        session.sparkEnd[4] = session.kpis[4];
+        session.sparkEnd[5] = session.kpis[6];
+        session.center = session.big;
+      } else if (b === "scalp") {
+        session.left = session.kpis[0];
+        session.right = session.kpis[1];
+        session.lineEnd[0] = session.kpis[4];
+        session.lineEnd[1] = session.kpis[3];
+        session.bars[session.bars.length - 1] = session.kpis[0];
+        for (let i = 0; i < 6; i++) session.sparkEnd[i] = session.kpis[i];
+        session.donut = scaleToSum(session.donut, 100, 0);
+      } else if (b === "dental") {
+        session.lineEnd[0] = session.kpis[0];
+        session.lineEnd[1] = session.kpis[1];
+        [0, 1, 2, 4, 5, 6].forEach((k, i) => { session.sparkEnd[i] = session.kpis[k]; });
+      }
     }
     function syncMedicalDerived() {
       const pp = session.left - session.right;
@@ -1760,6 +1837,9 @@
       session.left = session.kpis[0];
       session.right = session.kpis[1];
       session.bars[session.bars.length - 1] = session.kpis[4];
+      session.sparkEnd[0] = session.kpis[0];
+      session.sparkEnd[1] = session.kpis[1];
+      session.sparkEnd[4] = session.kpis[4];
     }
     function tickMedical() {
       session.kpis[0] = nearBase(session.kpis[0], session.baseKpis[0], 0.1, 1);
@@ -1770,6 +1850,12 @@
       session.right = nearBase(session.right, session.baseRight, 1, 1);
       if (session.right > session.left - 20) session.right = session.baseRight;
       syncMedicalDerived();
+      session.sparkEnd[0] = session.kpis[0];
+      session.sparkEnd[1] = session.kpis[6];
+      session.sparkEnd[2] = session.kpis[2];
+      session.sparkEnd[3] = session.kpis[3];
+      session.lineEnd[0] = session.left;
+      session.lineEnd[1] = session.right;
     }
     function noteSnap() {
       const s = [session.kpis.join(","), session.left, session.right, session.big, session.foot.join(",")].join(";");
@@ -1827,7 +1913,7 @@
       const box = document.getElementById("cineBox");
       document.documentElement.dataset.reel = reel.map((s) => s.src.split("/").pop()).join(",");
       if (!reel.length) {
-        box.innerHTML = `<div id="cineEmpty" class="cine-empty">${t(L("此保健樣本沒有影像檢查。牙科、內鏡、皮膚鏡和頭皮鏡留在各自的板。", "No imaging study is filed on this wellness sample. Dental, endoscopic, dermatoscopic, and trichoscopic stills stay on their own boards."))}</div>`;
+        box.innerHTML = `<div id="cineEmpty" class="cine-empty">${t(L("此保健樣本沒有影像檢查。牙科片、胸片與電腦斷層、皮膚鏡和頭皮鏡留在各自的板。", "No imaging study is filed on this wellness sample. Dental films, chest radiographs and CT, dermatoscopy, and trichoscopy stay on their own boards."))}</div>`;
         document.documentElement.dataset.cineN = "none";
         document.documentElement.dataset.cineMod = "none";
         return;
@@ -1865,34 +1951,34 @@
       "Sites ≥4 mm": { about: "The count is the number of probed sites at least 4 mm deep on this sample chart. Depth of 4 mm is a conventional threshold for a pocket that needs a site-level look.", mid: "A small count means only a few sites reach that threshold.", high: "A larger count means pocketing is no longer confined to an isolated site. The sextant table is the place to see where those sites sit.", low: "A count of none, or a count that stays at the floor of this panel, means the examination did not record a 4 mm site." },
       "Saliva pH": { about: "Salivary pH on a resting or stimulated sample is a property of the oral fluid, not a diagnosis of caries.", mid: "A value near neutral is the usual range cited for resting saliva.", high: "A shift well above neutral is uncommon on a resting sample and would be rechecked before it was interpreted.", low: "A more acidic sample is one of several findings discussed with dry mouth and with dietary acid. It does not, by itself, diagnose erosion." },
       "dental:pH": null,
-      "Flow": { about: "Salivary flow is the measured volume over time, often in mL/min. Hyposalivation is a clinical finding, not a number taken from a single unstandardized spot check.", mid: "A flow near 0.3–0.5 mL/min on a stimulated sample is commonly treated as adequate, depending on the method.", high: "A higher flow is not a disease finding on this panel.", low: "A clearly low flow, especially under 0.1 mL/min unstimulated, is the pattern described as hyposalivation and is worth confirming with a timed collection." },
+      "Flow": { adverse: "low", about: "Salivary flow is the measured volume over time, often in mL/min. Hyposalivation is a clinical finding, not a number taken from a single unstandardized spot check.", mid: "A flow near 0.3–0.5 mL/min on a stimulated sample is commonly treated as adequate, depending on the method.", high: "A clearly low flow, especially under 0.1 mL/min unstimulated, is the pattern described as hyposalivation and is worth confirming with a timed collection.", low: "A higher flow is not a disease finding on this panel." },
       "VSC": { about: "Volatile sulphur compounds are gases associated with oral malodour. The reading depends on the meter and on whether the mouth was closed beforehand.", mid: "A reading in the lower part of the meter range is the pattern usually described as not clinically obvious.", high: "A high reading supports a malodour finding at the time of sampling. Tongue coating, gingival inflammation, and the timing of the last meal all change the result.", low: "A very low reading does not exclude malodour at another time of day." },
       "Sensitivity": { about: "The sensitivity score summarizes reported dentinal hypersensitivity. It is a symptom score, not a measure of pulp vitality.", mid: "A low score fits occasional, localized sensitivity.", high: "A higher score means the symptom is frequent or widespread enough to review recession, diet, and occlusion rather than to treat the score itself.", low: "A score near the floor of the scale fits little reported sensitivity at this visit." },
       "PPD": { about: "Probing pocket depth is the distance from the gingival margin to the probeable base, in millimetres. It is technique-sensitive.", mid: "A mean under about 3 mm is the pattern usually called a shallow sulcus on this panel.", high: "A mean in the amber or red band means deeper sites are contributing. The sextant table shows whether that is generalized.", low: "A very shallow mean does not rule out recession, because depth does not include the cement–enamel junction." },
       "CAL": { about: "Clinical attachment level estimates the position of the probeable attachment relative to a fixed landmark, usually the cement–enamel junction.", mid: "A small mean is compatible with limited attachment loss on the sampled sites.", high: "A higher mean means attachment loss is part of the sample, which is a structural finding and not the same as inflammation on the day.", low: "A mean near zero fits little recorded attachment loss. Recession can still be present if the landmark was hard to see." },
-      "Oral index": { about: "The oral index is a 0–100 summary constructed for this panel. It is not a published periodontal classification.", mid: "A score in the green band means the sample’s plaque, bleeding, and depth inputs are mostly quiet.", high: "A score below the green band means one or more of those inputs is unfavorable. The index should be unpacked into those inputs before any conclusion.", low: "On this panel a low score is the unfavorable direction, because the scale treats 100 as the quieter pattern." },
+      "Oral index": { adverse: "low", about: "The oral index is a 0–100 summary constructed for this panel. It is not a published periodontal classification.", mid: "A score in the green band means the sample’s plaque, bleeding, and depth inputs are mostly quiet.", high: "A score below the green band means one or more of those inputs is unfavorable. The index should be unpacked into those inputs before any conclusion.", low: "On this panel a low score is the unfavorable direction, because the scale treats 100 as the quieter pattern." },
       "Bleed sites": { about: "This is a count of sites recorded as bleeding, not a percentage.", mid: "A modest count matches localized bleeding.", high: "A high count means bleeding was recorded at many sites and should be read with the bleeding percentage.", low: "A count at or near zero matches an examination with little bleeding." },
       "Mobile": { about: "The count is teeth recorded with mobility. Mobility is a clinical sign of reduced support or of occlusal load, and the grade is not shown on this summary.", mid: "A zero or very small count means mobility was not a feature of this sample.", high: "Any counted mobile tooth is a structural finding and is not explained by the plaque index alone.", low: "A zero count is the expected recording when no mobility was found." },
       "Plaque teeth": { about: "The count is teeth with visible plaque at the examination, a coarser figure than the plaque index.", mid: "A limited count means plaque was not on most of the dentition.", high: "A high count means plaque control is not reaching most teeth.", low: "A very low count fits a dentition that was clean at this visit." },
       "Brushing": { about: "Brushing duration is the recorded minutes of toothbrushing on each of seven sample days. The panel target is 2 minutes.", mid: "Days at or above 2 minutes meet the target drawn on this chart.", high: "A series that sits under the target on most days is a hygiene-behavior finding, not a measure of gingival health by itself.", low: "Durations well under the target are the unfavorable direction on this chart." },
       "Rest HR": { about: "Resting heart rate is the pulse in beats per minute when the person is still. On the wellness board it is a sample of that resting value; on the medical board the same physiology is shown as heart rate and as pulse.", mid: "A rate in the green band of this gauge, roughly the 60s to the 80s for the wellness scale, is the ordinary resting pattern for many adults.", high: "A rate in the upper amber or red band is fast for rest. Fever, pain, anemia, dehydration, and poor fitness are among the reasons a clinician would consider; the number does not choose among them.", low: "A rate in the lower red or amber band is slow for rest. Athlete conditioning and conduction disease are both in the differential, and the sample does not distinguish them." },
-      "HRV": { about: "Heart-rate variability here is a millisecond summary, often related to beat-to-beat variation. Higher is not automatically healthier, and the metric depends on the device and the recording length.", mid: "A value in the green band of this gauge is the pattern the panel treats as adequate variation.", high: "The wellness gauge treats low variation as the unfavorable direction. A low value can be seen with strain, poor sleep, or illness, and it is not a diagnosis.", low: "A higher value stays in the favorable direction on this gauge." },
-      "Sleep": { about: "Sleep duration is the hours recorded for the night, not a polysomnogram.", mid: "About 7–8 hours is the range many adult guidelines discuss. The sample’s own target is the shape of the chart, not a prescription.", high: "A short night, especially under about 6 hours on this panel, is the pattern associated with next-day strain and with a lower readiness score.", low: "A long recorded night is not by itself a disorder. It should be read with the deep-sleep fraction." },
-      "Deep": { about: "Deep sleep is the hours staged as deep on the sample tracker. Consumer staging is an estimate.", mid: "Around 1–2 hours is a common estimate for an adult night, with wide person-to-person variation.", high: "A very small deep-sleep estimate is a tracker finding. It is not a diagnosis of a sleep disorder.", low: "A larger deep-sleep estimate is the favorable direction on this panel." },
-      "Steps": { about: "Steps are the day’s counted steps. The chart target is 10,000, which is a common public target and not a clinical threshold.", mid: "A count near the target meets the goal drawn on this board.", high: "A count far under the target is the low-activity pattern on this sample.", low: "The step count is not expected to fall during the day. The minute update only adds steps." },
-      "Active": { about: "Active calories are the estimated energy above rest. The estimate depends on the device.", mid: "The figure moves only with the minute update, and only upward, because a day’s activity total does not decrease.", high: "A low total fits a low-activity day when it is read with the step count.", low: "A higher total is the more active direction on this panel." },
+      "HRV": { adverse: "low", about: "Heart-rate variability here is a millisecond summary, often related to beat-to-beat variation. Higher is not automatically healthier, and the metric depends on the device and the recording length.", mid: "A value in the green band of this gauge is the pattern the panel treats as adequate variation.", high: "The wellness gauge treats low variation as the unfavorable direction. A low value can be seen with strain, poor sleep, or illness, and it is not a diagnosis.", low: "A higher value stays in the favorable direction on this gauge." },
+      "Sleep": { adverse: "low", about: "Sleep duration is the hours recorded for the night, not a polysomnogram.", mid: "About 7–8 hours is the range many adult guidelines discuss. The sample’s own target is the shape of the chart, not a prescription.", high: "A short night, especially under about 6 hours on this panel, is the pattern associated with next-day strain and with a lower readiness score.", low: "A long recorded night is not by itself a disorder. It should be read with the deep-sleep fraction." },
+      "Deep": { adverse: "low", about: "Deep sleep is the hours staged as deep on the sample tracker. Consumer staging is an estimate.", mid: "Around 1–2 hours is a common estimate for an adult night, with wide person-to-person variation.", high: "A very small deep-sleep estimate is a tracker finding. It is not a diagnosis of a sleep disorder.", low: "A larger deep-sleep estimate is the favorable direction on this panel." },
+      "Steps": { adverse: "low", about: "Steps are the day’s counted steps. The chart target is 10,000, which is a common public target and not a clinical threshold.", mid: "A count near the target meets the goal drawn on this board.", high: "A count far under the target is the low-activity pattern on this sample.", low: "The step count is not expected to fall during the day. The minute update only adds steps." },
+      "Active": { adverse: "low", about: "Active calories are the estimated energy above rest. The estimate depends on the device.", mid: "The figure moves only with the minute update, and only upward, because a day’s activity total does not decrease.", high: "A low total fits a low-activity day when it is read with the step count.", low: "A higher total is the more active direction on this panel." },
       "Weight": { about: "Weight is the sample body mass in kilograms. It is not expected to change from minute to minute, so it stays on the daily report.", mid: "Day-to-day movement of a tenth of a kilogram is within ordinary scale and fluid variation.", high: "A larger change across daily reports is still a sample shift, not a measured fluid loss.", low: "Interpretation of weight needs height, which this panel carries as BMI on the medical board rather than here." },
       "Body fat": { about: "Body-fat percentage on a consumer device is a model output, usually from bioimpedance.", mid: "The figure is read as a trend across days, not as a laboratory body-composition study.", high: "A higher percentage is the direction this panel marks for review beside weight and activity.", low: "A lower percentage is not, by itself, a fitness assessment." },
-      "Readiness": { about: "Readiness is a 0–100 summary built for this wellness panel from sleep, heart rate, and activity. It is not a validated clinical score.", mid: "A score in the green band means those inputs are mostly favorable on the daily report.", high: "A score under the green band means sleep, heart rate, or activity is unfavorable. The score should be opened into those inputs.", low: "On this scale a low score is the unfavorable direction." },
+      "Readiness": { adverse: "low", about: "Readiness is a 0–100 summary built for this wellness panel from sleep, heart rate, and activity. It is not a validated clinical score.", mid: "A score in the green band means those inputs are mostly favorable on the daily report.", high: "A score under the green band means sleep, heart rate, or activity is unfavorable. The score should be opened into those inputs.", low: "On this scale a low score is the unfavorable direction." },
       "Strain": { about: "Strain is a unitless load score for the day. Higher is more load on this panel.", mid: "A mid-range score is ordinary daily load.", high: "A high score is the direction associated with shorter sleep and lower heart-rate variability on this sample.", low: "A low score fits a lighter day, not a medical clearance." },
-      "Recovery": { about: "Recovery is a 0–100 sample score for how completely the prior load appears to have settled.", mid: "A high score is the favorable direction on this panel.", high: "A low score means the sample still shows load, usually beside a short night or a high strain figure.", low: "A high recovery score does not mean the person is fit for a particular effort." },
+      "Recovery": { adverse: "low", about: "Recovery is a 0–100 sample score for how completely the prior load appears to have settled.", mid: "A high score is the favorable direction on this panel.", high: "A low score means the sample still shows load, usually beside a short night or a high strain figure.", low: "A high recovery score does not mean the person is fit for a particular effort." },
       "Sleep debt": { about: "Sleep debt is the sample’s estimated hours short of its own sleep need. It is a tracker construct.", mid: "A debt near zero means the recorded week is close to that need.", high: "A debt of about 2 hours or more is the pattern this panel treats as accumulated short sleep.", low: "A zero debt is the favorable recording." },
       "Temp": { about: "Temperature is in degrees Celsius. A single reading depends on the site (oral, tympanic, or axillary), which this summary does not specify.", mid: "About 36.5–37.2 °C is the ordinary band for many oral readings.", high: "A reading at or above about 37.5 °C is the pattern called fever until the site and a repeat reading are known.", low: "A low reading can be measurement site or a true low temperature. The sample does not separate those." },
       "Cholesterol": { about: "Total cholesterol is a laboratory concentration in mmol/L. It is not a minute-to-minute vital sign, so it stays on the daily report.", mid: "Many laboratories treat a total under about 5.2 mmol/L as the desirable side, but treatment decisions use LDL, HDL, and risk, not the total alone.", high: "A total in the mid-6 mmol/L range, as on one of these samples, sits above that desirable band and is read with the LDL row.", low: "A low total is not automatically favorable if HDL is also low." },
       "Respiratory rate": { about: "Respiratory rate is breaths per minute at rest. The count is easy to disturb by talking or by awareness of being counted.", mid: "About 12–20 breaths per minute is the usual adult resting band.", high: "A rate above that band is tachypnea. Pain, anxiety, fever, and lung or metabolic disease are all possible, and the rate does not choose.", low: "A rate under about 12 is slow for a resting adult and is interpreted with the mental state and with drugs, which this sample does not list unless they appear in the record line." },
       "Glucose": { about: "Fasting glucose is a laboratory result in mmol/L. It does not move every minute; the chart is a seven-day sample of fasting values.", mid: "A fasting value under about 5.6 mmol/L is the band this panel marks as meeting the target.", high: "A fasting value in the 7 mmol/L range is above the usual diagnostic threshold for diabetes if it were confirmed, and a single sample panel is not that confirmation.", low: "A low fasting value, especially under about 4 mmol/L with symptoms, is the hypoglycemia pattern. This sample does not record symptoms." },
       "Readmit": { about: "Readmission risk is a percentage constructed for this panel. It is not a validated hospital model and it is not a probability for a real person.", mid: "A single-digit percentage is the quieter pattern on this display.", high: "A percentage near 20 is the high pattern on this display. It should not be quoted as an individual risk.", low: "A low percentage is still not a clearance for discharge or for a procedure." },
-      "SpO2": { about: "Oxygen saturation is the pulse-oximeter estimate. It is a vital sign and may move by a tenth of a percent at the minute update.", mid: "At or above 95% is the band usually treated as acceptable on room air for a person without chronic lung disease.", high: "The unfavorable direction is downward. A value in the low 90s is the hypoxemia pattern and would be repeated, with the probe site checked, before it was acted on.", low: "A value of 99–100% is at the top of the scale. It does not measure ventilation." },
+      "SpO2": { adverse: "low", about: "Oxygen saturation is the pulse-oximeter estimate. It is a vital sign and may move by a tenth of a percent at the minute update.", mid: "At or above 95% is the band usually treated as acceptable on room air for a person without chronic lung disease.", high: "The unfavorable direction is downward. A value in the low 90s is the hypoxemia pattern and would be repeated, with the probe site checked, before it was acted on.", low: "A value of 99–100% is at the top of the scale. It does not measure ventilation." },
       "BMI": { about: "Body-mass index is weight in kilograms divided by height in metres squared. It is a screening ratio, not a measure of fat or of fitness.", mid: "About 18.5–24.9 is the usual adult screening band.", high: "A BMI near 29 is in the range many guidelines call overweight to obese. The ratio does not describe where the weight is carried.", low: "A BMI under about 18.5 is the underweight screening range." },
       "Systolic": { about: "Systolic pressure is the peak arterial pressure during the cardiac cycle, in mmHg, from the sample cuff reading.", mid: "On this gauge the green band is about 100–130 mmHg.", high: "A systolic pressure in the 150s is in the hypertensive range used by most office classifications. One reading does not make the diagnosis.", low: "A systolic pressure under about 90–100 mmHg is low for many adults and is read with symptoms and with the diastolic value." },
       "Diastolic": { about: "Diastolic pressure is the pressure at the end of diastole, in mmHg.", mid: "On this gauge the green band is about 60–85 mmHg.", high: "A diastolic pressure in the mid-90s is high on standard office bands. It is interpreted with the systolic value, not alone.", low: "A diastolic pressure under about 60 mmHg widens the pulse pressure when systolic is preserved, and it is low if both numbers are low." },
@@ -1900,31 +1986,31 @@
       "Mean arterial pressure": { about: "Mean arterial pressure is estimated here as diastolic pressure plus one third of the pulse pressure. It is a calculated summary of the two cuff numbers.", mid: "A mean near 70–100 mmHg is the ordinary calculated range when both cuff numbers are in band.", high: "A mean above about 110 mmHg follows from high systolic and diastolic readings.", low: "A mean under about 65 mmHg is the range often discussed as low perfusion pressure. The formula is an estimate, not an arterial-line measurement." },
       "Shock index": { about: "Shock index is heart rate divided by systolic pressure. It is calculated from the two displayed numbers.", mid: "A ratio near 0.5–0.7 is the usual resting range.", high: "A ratio approaching 1 is the pattern associated with disproportionate tachycardia or a falling systolic pressure. It is a prompt to look at both inputs, not a diagnosis of shock.", low: "A low ratio follows from a slow rate or a high systolic pressure." },
       "TEWL": { about: "Transepidermal water loss is the evaporative water flux through the stratum corneum, here in g/m²h. The probe, the site, and the room humidity all change it.", mid: "A value under about 15 g/m²h is the quieter barrier pattern on this panel.", high: "A value in the mid-20s means the barrier is letting more water out. That is a biophysical finding, often beside low hydration, and it is not a diagnosis of a named dermatitis by itself.", low: "A low value fits a competent barrier at the site that was measured." },
-      "Hydration": { about: "Hydration is the capacitance or conductance estimate of water in the outer epidermis, shown here as a percentage of the device scale.", mid: "A value in the mid-40s or higher is the better-hydrated side of this panel.", high: "The unfavorable direction is downward. A value near 30 fits a dry outer epidermis and is read with water loss.", low: "A higher percentage is the favorable direction on this scale." },
+      "Hydration": { adverse: "low", about: "Hydration is the capacitance or conductance estimate of water in the outer epidermis, shown here as a percentage of the device scale.", mid: "A value in the mid-40s or higher is the better-hydrated side of this panel.", high: "The unfavorable direction is downward. A value near 30 fits a dry outer epidermis and is read with water loss.", low: "A higher percentage is the favorable direction on this scale." },
       "Sebum": { about: "Sebum is the lipid amount on the skin or scalp surface, in µg/cm², from a device tape or probe.", mid: "A mid-range value is ordinary sebum for the site.", high: "A high value is the oily pattern. On the face it clusters with the pore and acne findings; on the scalp it clusters with oily scale.", low: "A low value fits a dry surface and is not, by itself, a barrier defect." },
       "Skin pH": { about: "Skin surface pH is normally mildly acidic. The reading is site-specific and is changed by washing and by products.", mid: "About 4.5–5.5 is the acidic range usually described for healthy skin surface.", high: "A pH approaching 6 is less acidic than that range and is discussed with barrier stress. It is not a diagnosis.", low: "A more acidic reading stays on the ordinary side of this panel." },
       "Erythema": { about: "The erythema index is a device measure of redness. It is not a clinical grade of a rash unless a clinician has looked at the site.", mid: "A mid-range index fits background skin color plus a little redness.", high: "A high index means the probe saw more redness. Inflammation, recent washing, and the site itself can all raise it.", low: "A lower index fits less redness at the probed site." },
       "Melanin": { about: "The melanin index is an optical estimate of pigment. It varies with skin type and with the site, and it is not a melanoma score.", mid: "The number describes pigment at the probe site on this device’s scale.", high: "A higher index means more pigment signal. It does not classify a lesion.", low: "A lower index means less pigment signal at that site." },
-      "Elasticity": { about: "R2 is a cutometer-style ratio of elastic recovery. Higher means more of the deformation came back.", mid: "A ratio around 0.6 is a mid-range recovery on this panel.", high: "The unfavorable direction is a lower ratio. Around 0.4 means less elastic return, which is a biophysical finding of the site, not a diagnosis of aging.", low: "A higher ratio is the better recovery direction on this scale." },
+      "Elasticity": { adverse: "low", about: "R2 is a cutometer-style ratio of elastic recovery. Higher means more of the deformation came back.", mid: "A ratio around 0.6 is a mid-range recovery on this panel.", high: "The unfavorable direction is a lower ratio. Around 0.4 means less elastic return, which is a biophysical finding of the site, not a diagnosis of aging.", low: "A higher ratio is the better recovery direction on this scale." },
       "Roughness": { about: "Roughness is a surface-texture measure in micrometres. Method and site determine the number.", mid: "A mid-range value is ordinary texture for the site.", high: "A higher value means a rougher surface on this scale and is read with dryness.", low: "A lower value means a smoother traced surface." },
-      "Skin index": { about: "The skin index is a 0–100 summary of this panel’s barrier, redness, and oil inputs. It is not a published dermatology score.", mid: "A score in the green band means those inputs are mostly favorable.", high: "A score under the green band should be opened into water loss, hydration, and redness rather than quoted alone.", low: "On this scale a low score is the unfavorable direction." },
+      "Skin index": { adverse: "low", about: "The skin index is a 0–100 summary of this panel’s barrier, redness, and oil inputs. It is not a published dermatology score.", mid: "A score in the green band means those inputs are mostly favorable.", high: "A score under the green band should be opened into water loss, hydration, and redness rather than quoted alone.", low: "On this scale a low score is the unfavorable direction." },
       "Flake": { about: "The flake score grades visible scale from 0 to 4. It is a clinical impression, not a weight of scale.", mid: "A score under about 1.5 meets the target drawn on the scalp chart.", high: "A score of 2.5 or more is obvious scale and, with oil and itch, is the pattern this sample labels seborrheic.", low: "A low score means little visible scale at the examination." },
       "Itch": { about: "Itch is a 0–10 visual analogue score reported by the sample subject. It is a symptom, not a sign.", mid: "A score under about 2 is mild on this panel.", high: "A score above about 4 is moderate or worse and is read with scale and erythema.", low: "A score near zero means little reported itch." },
       "Shed": { about: "Shed is the counted hairs per wash. Wash method and hair length change the count, so the series matters more than one day.", mid: "A count around 50–80 per wash is a common range cited for a full head of hair, with a wide spread.", high: "A count near 100 per wash is high for that casual range and is a reason to look at density over months, not at one wash.", low: "A lower count is the quieter direction on this panel." },
-      "Density": { about: "Follicular density is hairs per square centimetre at the photographed site. Trichoscopy density depends on the site and on whether only terminal hairs were counted.", mid: "Around 160–180 terminal hairs per cm² is a mid-range figure often quoted for a non-balding scalp site.", high: "The unfavorable direction on a density follow-up is downward. A count in the 140s is thinner than the mid-range quote and is interpreted only with the same site repeated.", low: "A higher density is the fuller direction on this panel." },
-      "Scalp index": { about: "The scalp index is a 0–100 summary of flake, oil, itch, and density on this panel. It is not a scarring-alopecia score.", mid: "A score in the green band means those inputs are mostly quiet.", high: "A score under the green band should be opened into flake, sebum, and itch.", low: "On this scale a low score is the unfavorable direction." },
+      "Density": { adverse: "low", about: "Follicular density is hairs per square centimetre at the photographed site. Trichoscopy density depends on the site and on whether only terminal hairs were counted.", mid: "Around 160–180 terminal hairs per cm² is a mid-range figure often quoted for a non-balding scalp site.", high: "The unfavorable direction on a density follow-up is downward. A count in the 140s is thinner than the mid-range quote and is interpreted only with the same site repeated.", low: "A higher density is the fuller direction on this panel." },
+      "Scalp index": { adverse: "low", about: "The scalp index is a 0–100 summary of flake, oil, itch, and density on this panel. It is not a scarring-alopecia score.", mid: "A score in the green band means those inputs are mostly quiet.", high: "A score under the green band should be opened into flake, sebum, and itch.", low: "On this scale a low score is the unfavorable direction." },
       "scalp:pH": { about: "Scalp surface pH is normally mildly acidic, in the same general region as facial skin, and it is changed by washing and by medicaments.", mid: "About 4.5–5.5 is the acidic range usually described for an untreated scalp surface.", high: "A pH near 6 is less acidic and is discussed with barrier irritation. The ketoconazole wash listed on some of these samples can itself change the reading.", low: "A more acidic reading stays on the ordinary side of this panel." },
       "skin:pH": { about: "Skin surface pH is normally mildly acidic. The reading is site-specific and is changed by washing and by leave-on products.", mid: "About 4.5–5.5 is the acidic range usually described for healthy facial skin.", high: "A pH approaching 6 is less acidic than that range and is discussed with barrier stress.", low: "A more acidic reading stays on the ordinary side of this panel." },
       "HbA1c": { about: "HbA1c is the percentage of hemoglobin that is glycated. It summarizes average glucose over about three months. It is not changed by a single meal.", mid: "Under 5.7% is the usual non-diabetic laboratory band.", high: "A value of 6.5% or more is the laboratory range used, with confirmation, in the diagnosis of diabetes. A value of 5.7–6.4% is the prediabetes range. This sample is not that confirmation.", low: "A low value is not a hypoglycemia diagnosis. Hemoglobin variants and anemia can lower the percentage." },
       "LDL-C": { about: "LDL cholesterol is the laboratory low-density lipoprotein concentration in mmol/L.", mid: "Under about 3.4 mmol/L is the reference printed on this table. Treatment targets for people with vascular disease are often lower.", high: "A value above that reference is the high pattern. Decision-making uses overall risk, which this row does not contain.", low: "A low LDL is the favorable direction on this reference." },
-      "HDL-C": { about: "HDL cholesterol is the high-density lipoprotein concentration. On this table the unfavorable direction is downward.", mid: "Above about 1.0 mmol/L meets the reference printed here.", high: "A value under 1.0 mmol/L is low on that reference and is a risk marker, not a diagnosis.", low: "A higher HDL meets the reference. It is not a reason to ignore a high LDL." },
+      "HDL-C": { adverse: "low", about: "HDL cholesterol is the high-density lipoprotein concentration. On this table the unfavorable direction is downward.", mid: "Above about 1.0 mmol/L meets the reference printed here.", high: "A value under 1.0 mmol/L is low on that reference and is a risk marker, not a diagnosis.", low: "A higher HDL meets the reference. It is not a reason to ignore a high LDL." },
       "TG": { about: "Triglyceride is the fasting or non-fasting concentration in mmol/L. This table does not state whether the sample was fasting.", mid: "Under about 1.7 mmol/L is the reference printed here.", high: "A value above that reference is high. Very high values, well above this table, are the range associated with pancreatitis risk; these samples are not in that range.", low: "A low triglyceride meets the reference." },
-      "eGFR": { about: "Estimated GFR is a filtration estimate from creatinine, age, and sex, in mL/min/1.73 m². The equation is not shown.", mid: "At or above 90 is the usual stage for normal filtration.", high: "The unfavorable direction is downward. A value in the 70s is mildly reduced and is staged only with a repeat and with urine protein, which this row does not include.", low: "A value above 90 meets the reference printed here." },
+      "eGFR": { adverse: "low", about: "Estimated GFR is a filtration estimate from creatinine, age, and sex, in mL/min/1.73 m². The equation is not shown.", mid: "At or above 90 is the usual stage for normal filtration.", high: "The unfavorable direction is downward. A value in the 70s is mildly reduced and is staged only with a repeat and with urine protein, which this row does not include.", low: "A value above 90 meets the reference printed here." },
       "ALT": { about: "ALT is a liver enzyme in U/L. It rises when hepatocytes are injured and also rises after hard exercise.", mid: "Under about 40 U/L is the reference printed on this table. Laboratories differ.", high: "A value above that reference is the high pattern. The degree matters: a value in the 50s is a mild elevation and is not a diagnosis of a liver disease.", low: "A low ALT is not clinically useful as a finding." },
       "hs-CRP": { about: "High-sensitivity C-reactive protein is an inflammation marker in mg/L. It moves with infection, injury, and adiposity.", mid: "Under about 3 mg/L is the reference printed here. Cardiovascular risk cut-points often use 1 and 3 mg/L, and they apply only when the person is otherwise well.", high: "A value above 3 mg/L, and especially above 10, is more likely an acute-phase response than a chronic risk marker. This table cannot say which.", low: "A low value is the quieter inflammation pattern." },
       "TSH": { about: "TSH is the pituitary signal to the thyroid, in mIU/L. The printed reference is about 0.4–4.0, and assays differ.", mid: "A value inside that interval is the euthyroid pattern on this reference.", high: "Above the interval is the pattern of an under-stimulated thyroid response, interpreted with free T4, which is not on this row.", low: "Below the interval is the pattern of a suppressed TSH, also interpreted with free hormone, which is not on this row." },
       "Routine": { about: "The bar is the count of completed skincare sessions on each sample day. The drawn target is 2.", mid: "Days at the target meet the routine this panel is tracking.", high: "The unfavorable direction is a count under the target. It describes behavior, not the barrier.", low: "A missed day does not, by itself, change transepidermal water loss." },
-      "Glow": { about: "Glow is a 0–100 device estimate of surface reflectance. It is a cosmetic instrument reading.", mid: "A mid or high score is the brighter surface on this scale.", high: "A low score fits a duller surface and is read with roughness and hydration.", low: "A higher score is the favorable direction on this panel." },
+      "Glow": { adverse: "low", about: "Glow is a 0–100 device estimate of surface reflectance. It is a cosmetic instrument reading.", mid: "A mid or high score is the brighter surface on this scale.", high: "A low score fits a duller surface and is read with roughness and hydration.", low: "A higher score is the favorable direction on this panel." },
       "Pores": { about: "The pore figure is a device count or grade of visible pores at the imaged site.", mid: "A lower figure is the finer pattern on this panel.", high: "A higher figure means more visible pores at that site. It is not an acne count.", low: "A low figure is the favorable direction here." },
       "ΔE": { about: "ΔE is a color-difference figure between sites or against a reference patch. Larger means a more visible color step.", mid: "A small ΔE is a difference many observers would not call obvious.", high: "A larger ΔE means the color step is easier to see. It does not name the pigment.", low: "A very small ΔE fits an even tone on the sites that were compared." },
     };
@@ -1940,10 +2026,39 @@
     }
     function bandText(note, flag) {
       if (!note) return "";
+      const lowAdverse = note.adverse === "low";
       if (flag === "bad" || flag === "high") return note.high || note.mid;
-      if (flag === "low") return note.low || note.mid;
+      if (flag === "low") return (lowAdverse ? note.high : note.low) || note.mid;
       if (flag === "watch") return note.watch || note.mid;
       return note.mid;
+    }
+    function flagPhrase(flag, note) {
+      if (!flag) return "without an adverse sample flag";
+      if (flag === "watch") return "at the edge of the sample flag";
+      const lowSide = flag === "low" || (flag === "bad" && note && note.adverse === "low");
+      return lowSide ? "on the low side of the sample flag" : "on the high side of the sample flag";
+    }
+    const FOOT_BAND = {
+      "Pulse pressure": { low: 30, high: 55 },
+      "Mean arterial pressure": { low: 65, high: 110 },
+      "Shock index": { low: 0.4, high: 0.9 },
+      "Strain": { high: 60 },
+      "Recovery": { low: 50 },
+      "Sleep debt": { high: 2 },
+      "Debt h": { high: 2 },
+      "Bleed sites": { high: 20 },
+      "Mobile": { high: 1 },
+      "Glow": { low: 45 },
+      "Pores": { high: 40 },
+      "ΔE": { high: 4 },
+    };
+    function footFlag(label, value) {
+      const name = ALIAS[label] || label;
+      const rule = FOOT_BAND[name] || FOOT_BAND[label];
+      if (!rule || !Number.isFinite(value)) return "";
+      if (rule.high != null && value >= rule.high) return "bad";
+      if (rule.low != null && value < rule.low) return "low";
+      return "";
     }
     function subjectNow() {
       const board = DATA[state.board];
@@ -1983,7 +2098,7 @@
           return pack(
             "No imaging study",
             "This wellness sample has no imaging study on file. The frame is intentionally empty.",
-            "Dental radiographs, endoscopy, dermoscopy, and trichoscopy are filed on the dental, medical, skin, and scalp boards respectively. They are not shown here, because a wellness record of heart rate, sleep, and activity is not those examinations.",
+            "Dental radiographs, chest radiographs and CT, dermoscopy, and trichoscopy are filed on the dental, medical, skin, and scalp boards respectively. They are not shown here, because a wellness record of heart rate, sleep, and activity is not those examinations.",
             "An empty frame is not a normal imaging result. It means this sample was not given a study."
           );
         }
@@ -2001,7 +2116,7 @@
         const value = fmt(session.kpis[i], k.dp, k.group);
         const flag = subject.flags[i] || "";
         const note = resolveNote(label);
-        return pack(label, `The daily report shows ${label} at ${value}${k.unit ? " " + k.unit : ""}. On this panel the result sits ${flag === "bad" ? "on the high side of the sample flag" : flag === "low" ? "on the low side of the sample flag" : flag === "watch" ? "at the edge of the sample flag" : "without an adverse sample flag"}.`, `${note ? note.about + " " : ""}${bandText(note, flag) || `${label} is interpreted with the other results on this board, not as a standalone finding.`}`);
+        return pack(label, `The daily report shows ${label} at ${value}${k.unit ? " " + k.unit : ""}. On this panel the result sits ${flagPhrase(flag, note)}.`, `${note ? note.about + " " : ""}${bandText(note, flag) || `${label} is interpreted with the other results on this board, not as a standalone finding.`}`);
       }
       if (key === "pair:head" || key === "pair:left" || key === "pair:right") {
         const side = key === "pair:right" ? "right" : "left";
@@ -2031,7 +2146,9 @@
         const label = board.big.foot[i].en;
         const value = fmt(session.foot[i], board.big.fdp[i]);
         const note = resolveNote(label);
-        return pack(label, `${label} is ${value} on the ${session.day} report.`, `${note ? note.about + " " + note.mid : `${label} is a secondary figure on the same card as ${board.big.title.en}. It should be read with that primary result.`}`);
+        const flag = footFlag(label, Number(value));
+        const reading = flag === "bad" ? "above the band described for an ordinary result" : flag === "low" ? "below the band described for an ordinary result" : "inside the ordinary band for this figure";
+        return pack(label, `${label} is ${value} on the ${session.day} report, ${reading}.`, `${note ? note.about + " " + (bandText(note, flag) || note.mid) : `${label} is a secondary figure on the same card as ${board.big.title.en}. It should be read with that primary result.`}`);
       }
       if (key.startsWith("line:")) {
         const i = Number(key.split(":")[1]);
