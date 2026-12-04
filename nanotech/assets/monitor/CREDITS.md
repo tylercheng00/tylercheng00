@@ -2,6 +2,8 @@
 
 These stills are educational samples. They are not photographs of Nanotech Innovation Limited patients, and the dashboard codes are sample placeholders.
 
+Each board shows only its own modality. Dental uses the panoramic and periapical films. Wellness has no imaging study in this set, so it does not borrow scans from the other boards. Medical uses the chest radiograph and the head and chest CT slices. Skin uses the dermatoscopy stills. Scalp uses the trichoscopy crops.
+
 | File | Commons file | License |
 | --- | --- | --- |
 | `opg-basic.jpg` | [Basic panoramic radiograph.jpg](https://commons.wikimedia.org/wiki/File:Basic_panoramic_radiograph.jpg) | CC BY 3.0 |
