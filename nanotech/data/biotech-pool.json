@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-03T18:20:21.536622Z",
+  "updatedAt": "2026-12-04T07:36:40.560448Z",
   "items": [
+    {
+      "id": "449d7b9dfffd114a",
+      "publishedAt": "2026-12-03T19:38:50Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence"
+      },
+      "summary": {
+        "en": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines."
+      },
+      "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "78a758a69bb0acab",
       "publishedAt": "2026-12-03T16:16:00Z",
@@ -2608,28 +2630,6 @@
         "en": "Historical tree-size records and aboveground biomass of selected hybrid populus trees at Dubrava, Lithuania"
       },
       "url": "https://www.nature.com/articles/s41598-026-82716-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6708dfd0cf411dab",
-      "publishedAt": "2026-11-29T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Recognition of disease conditions in free-range chickens based on fecal characteristics and improved YOLOv11"
-      },
-      "summary": {
-        "en": "Recognition of disease conditions in free-range chickens based on fecal characteristics and improved YOLOv11"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82440-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

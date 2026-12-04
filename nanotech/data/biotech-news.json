@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:20:21.538457Z",
+  "updatedAt": "2026-12-04T07:36:40.562165Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -15,8 +15,7 @@
   ],
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found",
-    "fail fierce-biotech: HTTP Error 403: Forbidden"
+    "fail fda-biologics: HTTP Error 404: Not Found"
   ],
   "items": [
     {
