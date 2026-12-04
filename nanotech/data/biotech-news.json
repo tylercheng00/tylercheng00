@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:36:40.562165Z",
+  "updatedAt": "2026-12-04T20:28:32.400125Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,20 +19,218 @@
   ],
   "items": [
     {
-      "id": "539896eba2bd8eae",
-      "publishedAt": "2026-12-03T16:00:00Z",
+      "id": "eb0d36384f736653",
+      "publishedAt": "2026-12-04T18:59:07Z",
       "source": "STAT",
       "title": {
-        "en": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing"
+        "en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements"
       },
       "summary": {
-        "en": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm."
+        "en": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith."
       },
-      "url": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "731ba8317ac40ab7",
+      "publishedAt": "2026-12-04T17:17:37Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: FDA approves first drug for CNS lymphoma"
+      },
+      "summary": {
+        "en": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer."
+      },
+      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d79f59ddd821d4dc",
+      "publishedAt": "2026-12-04T17:11:38Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus"
+      },
+      "summary": {
+        "en": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants."
+      },
+      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bcd858da16e6f829",
+      "publishedAt": "2026-12-04T16:09:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "The week in charts: the FDA’s revolving door"
+      },
+      "summary": {
+        "en": "The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks."
+      },
+      "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6499899f2664621a",
+      "publishedAt": "2026-12-04T14:25:39Z",
+      "source": "STAT",
+      "title": {
+        "en": "Gearing up for the first FDA-approved psychedelics"
+      },
+      "summary": {
+        "en": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?"
+      },
+      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d32f50b06a7f2a33",
+      "publishedAt": "2026-12-04T14:10:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Google deepens clinical AI push with new open model for developers"
+      },
+      "summary": {
+        "en": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
+      },
+      "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "82a81b94ccb6cea0",
+      "publishedAt": "2026-12-04T12:41:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
+      },
+      "summary": {
+        "en": "New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health."
+      },
+      "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cfcdfcbb775466c5",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
+      },
+      "summary": {
+        "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80573-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "56cdd72c2fe6d39f",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Causality at scale with high-content CRISPR screening"
+      },
+      "summary": {
+        "en": "Causality at scale with high-content CRISPR screening"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03371-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "30c4341335d2df37",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
+      },
+      "summary": {
+        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80221-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -63,72 +261,6 @@
       }
     },
     {
-      "id": "d9419982ffc7a138",
-      "publishedAt": "2026-12-03T13:15:43Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: GSK tests Shingrix in heart attack, stroke trial"
-      },
-      "summary": {
-        "en": "GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke."
-      },
-      "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6e7784fe9ec169e1",
-      "publishedAt": "2026-12-03T11:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: The fragility of ImmunityBio’s brain tumor survival data"
-      },
-      "summary": {
-        "en": "Billionaire physician Patrick Soon-Shiong, the majority owner of ImmunityBio, has a theory on his company's cancer treatment. A closer look raises questions."
-      },
-      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e677851c40a07339",
-      "publishedAt": "2026-12-03T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
-      },
-      "summary": {
-        "en": "“The absence of a complete takeover of U.S. biomedical research should not be misunderstood for détente,” researchers write."
-      },
-      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "6b27912c2c9b36ac",
       "publishedAt": "2026-12-03T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -143,138 +275,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ccbaa9f1fda9e329",
-      "publishedAt": "2026-12-02T14:14:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Cancer specialist CatalYm reloads with $153M"
-      },
-      "summary": {
-        "en": "CatalYm is betting that its lead drug visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia."
-      },
-      "url": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f7f7f6eee7596671",
-      "publishedAt": "2026-12-02T12:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Alterome banks $140M in search of a better KRAS drug"
-      },
-      "summary": {
-        "en": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations."
-      },
-      "url": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "957bd85276099d7b",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
-      },
-      "summary": {
-        "en": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo"
-      },
-      "url": "https://www.nature.com/articles/s41586-026-11360-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a9b4590cfb2d3fc6",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
-      },
-      "summary": {
-        "en": "TrypOne is a novel point-of-need CRISPR-LAMP diagnostic assay for trypanosomosis"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81324-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "94dffd0456852548",
-      "publishedAt": "2026-12-01T17:03:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
-      },
-      "summary": {
-        "en": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term."
-      },
-      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "93e02becb4e76988",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
-      },
-      "summary": {
-        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03351-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",

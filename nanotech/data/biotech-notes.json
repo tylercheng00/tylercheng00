@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-04T07:36:40.611539Z",
+  "updatedAt": "2026-12-04T20:28:32.454222Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-05": [
+      {
+        "id": "eb0d36384f736653",
+        "publishedAt": "2026-12-04",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+          "zh-Hans": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+          "en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。報導寫道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。报道写道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 4 December: Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements. The report says: The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "bcd858da16e6f829",
+        "publishedAt": "2026-12-04",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+        "title": {
+          "zh-Hant": "The week in charts: the FDA’s revolving door",
+          "zh-Hans": "The week in charts: the FDA’s revolving door",
+          "en": "The week in charts: the FDA’s revolving door"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「The week in charts: the FDA’s revolving door」。報導寫道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「The week in charts: the FDA’s revolving door」。报道写道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 4 December: The week in charts: the FDA’s revolving door. The report says: The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "6499899f2664621a",
+        "publishedAt": "2026-12-04",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Gearing up for the first FDA-approved psychedelics",
+          "zh-Hans": "Gearing up for the first FDA-approved psychedelics",
+          "en": "Gearing up for the first FDA-approved psychedelics"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Gearing up for the first FDA-approved psychedelics」。報導寫道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Gearing up for the first FDA-approved psychedelics」。报道写道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+          "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "d32f50b06a7f2a33",
+        "publishedAt": "2026-12-04",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+        "title": {
+          "zh-Hant": "Google deepens clinical AI push with new open model for developers",
+          "zh-Hans": "Google deepens clinical AI push with new open model for developers",
+          "en": "Google deepens clinical AI push with new open model for developers"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Google deepens clinical AI push with new open model for developers」。報導寫道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Google deepens clinical AI push with new open model for developers」。报道写道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 4 December: Google deepens clinical AI push with new open model for developers. The report says: Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "82a81b94ccb6cea0",
+        "publishedAt": "2026-12-04",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+        "title": {
+          "zh-Hant": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+          "zh-Hans": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+          "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。報導寫道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。报道写道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 4 December: Vaxcyte data sparks investor angst; Ardelyx cuts staff. The report says: New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      }
+    ],
     "2026-12-04": [
       {
         "id": "bc944c574a583a3d",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-02"
       }
-    ],
-    "2026-12-01": [
-      {
-        "id": "d73f4d16d42a141b",
-        "publishedAt": "2026-11-30",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-        "title": {
-          "zh-Hant": "Summit shares rebound with frontline lung cancer data",
-          "zh-Hans": "Summit shares rebound with frontline lung cancer data",
-          "en": "Summit shares rebound with frontline lung cancer data"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Summit shares rebound with frontline lung cancer data」。報導寫道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Summit shares rebound with frontline lung cancer data」。报道写道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 30 November: Summit shares rebound with frontline lung cancer data. The report says: A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-01"
-      },
-      {
-        "id": "07daadc4cfc66ea5",
-        "publishedAt": "2026-11-30",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-        "title": {
-          "zh-Hant": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-          "zh-Hans": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-          "en": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。報導寫道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。报道写道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 30 November: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal. The report says: Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-01"
-      },
-      {
-        "id": "7c3cd12f80b50210",
-        "publishedAt": "2026-11-30",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-        "title": {
-          "zh-Hant": "Novartis pill posts mixed results against tough-to-treat skin disease",
-          "zh-Hans": "Novartis pill posts mixed results against tough-to-treat skin disease",
-          "en": "Novartis pill posts mixed results against tough-to-treat skin disease"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Novartis pill posts mixed results against tough-to-treat skin disease」。報導寫道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Novartis pill posts mixed results against tough-to-treat skin disease」。报道写道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 30 November: Novartis pill posts mixed results against tough-to-treat skin disease. The report says: The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-01"
-      },
-      {
-        "id": "5ecf201ceb3341e9",
-        "publishedAt": "2026-11-30",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-          "zh-Hans": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-          "en": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。報導寫道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。报道写道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 30 November: Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks. The report says: At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-01"
-      },
-      {
-        "id": "ac11217517709832",
-        "publishedAt": "2026-11-30",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-          "zh-Hans": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-          "en": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。報導寫道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。报道写道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-01"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "eb0d36384f736653",
+      "publishedAt": "2026-12-04",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+        "zh-Hans": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+        "en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。報導寫道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。报道写道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 4 December: Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements. The report says: The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "bcd858da16e6f829",
+      "publishedAt": "2026-12-04",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+      "title": {
+        "zh-Hant": "The week in charts: the FDA’s revolving door",
+        "zh-Hans": "The week in charts: the FDA’s revolving door",
+        "en": "The week in charts: the FDA’s revolving door"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「The week in charts: the FDA’s revolving door」。報導寫道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「The week in charts: the FDA’s revolving door」。报道写道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 4 December: The week in charts: the FDA’s revolving door. The report says: The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "6499899f2664621a",
+      "publishedAt": "2026-12-04",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Gearing up for the first FDA-approved psychedelics",
+        "zh-Hans": "Gearing up for the first FDA-approved psychedelics",
+        "en": "Gearing up for the first FDA-approved psychedelics"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Gearing up for the first FDA-approved psychedelics」。報導寫道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Gearing up for the first FDA-approved psychedelics」。报道写道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+        "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "d32f50b06a7f2a33",
+      "publishedAt": "2026-12-04",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+      "title": {
+        "zh-Hant": "Google deepens clinical AI push with new open model for developers",
+        "zh-Hans": "Google deepens clinical AI push with new open model for developers",
+        "en": "Google deepens clinical AI push with new open model for developers"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Google deepens clinical AI push with new open model for developers」。報導寫道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Google deepens clinical AI push with new open model for developers」。报道写道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 4 December: Google deepens clinical AI push with new open model for developers. The report says: Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "82a81b94ccb6cea0",
+      "publishedAt": "2026-12-04",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
+      "title": {
+        "zh-Hant": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+        "zh-Hans": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
+        "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。報導寫道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。报道写道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 4 December: Vaxcyte data sparks investor angst; Ardelyx cuts staff. The report says: New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
     {
       "id": "bc944c574a583a3d",
       "publishedAt": "2026-12-03",
@@ -610,91 +695,6 @@
         "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-02"
-    },
-    {
-      "id": "d73f4d16d42a141b",
-      "publishedAt": "2026-11-30",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-      "title": {
-        "zh-Hant": "Summit shares rebound with frontline lung cancer data",
-        "zh-Hans": "Summit shares rebound with frontline lung cancer data",
-        "en": "Summit shares rebound with frontline lung cancer data"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Summit shares rebound with frontline lung cancer data」。報導寫道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Summit shares rebound with frontline lung cancer data」。报道写道：A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 30 November: Summit shares rebound with frontline lung cancer data. The report says: A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-01"
-    },
-    {
-      "id": "07daadc4cfc66ea5",
-      "publishedAt": "2026-11-30",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/vertex-povetacicept-bayer-hansoh-jnj-proteologix-ideaya-kelso/875825/",
-      "title": {
-        "zh-Hant": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-        "zh-Hans": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
-        "en": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。報導寫道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal」。报道写道：Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 30 November: Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal. The report says: Some analysts believe the FDA might enforce blood monitoring requirements that could put Vertex’s IgA nephropathy drug at a commercial disadvantage. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-01"
-    },
-    {
-      "id": "7c3cd12f80b50210",
-      "publishedAt": "2026-11-30",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-      "title": {
-        "zh-Hant": "Novartis pill posts mixed results against tough-to-treat skin disease",
-        "zh-Hans": "Novartis pill posts mixed results against tough-to-treat skin disease",
-        "en": "Novartis pill posts mixed results against tough-to-treat skin disease"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 11 月 30 日 的報導，題目是「Novartis pill posts mixed results against tough-to-treat skin disease」。報導寫道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 11 月 30 日 的报道，题目是「Novartis pill posts mixed results against tough-to-treat skin disease」。报道写道：The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 30 November: Novartis pill posts mixed results against tough-to-treat skin disease. The report says: The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-01"
-    },
-    {
-      "id": "5ecf201ceb3341e9",
-      "publishedAt": "2026-11-30",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-        "zh-Hans": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-        "en": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。報導寫道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks」。报道写道：At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 30 November: Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks. The report says: At least 6,000 people have now died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-01"
-    },
-    {
-      "id": "ac11217517709832",
-      "publishedAt": "2026-11-30",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-        "zh-Hans": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
-        "en": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 11 月 30 日 的報導，題目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。報導寫道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 11 月 30 日 的报道，题目是「Opinion: In blocking deramiocel, the FDA betrayed the rare disease community」。报道写道：FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 30 November: Opinion: In blocking deramiocel, the FDA betrayed the rare disease community. The report says: FDA’s recent actions appear to contradict its Rare Disease Framework Initiative, writes Duchenne advocate Catherine Jayasuriya. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-01"
     }
   ],
   "disclaimer": {
