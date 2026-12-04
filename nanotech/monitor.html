@@ -506,7 +506,6 @@
       .chart-top { flex-direction: column; align-items: flex-start; gap: 4px; }
       .chart-stat { font-size: 13px; }
       .legend { justify-content: flex-start; }
-      .menu { left: 0; right: auto; }
       #analysis {
         align-items: flex-end;
         padding:
@@ -2630,11 +2629,30 @@
       paint();
     });
     const menu = document.getElementById("menu");
+    function placeMenu() {
+      menu.style.left = "";
+      menu.style.right = "";
+      menu.style.maxWidth = "";
+      const edge = 8;
+      const avail = Math.max(160, window.innerWidth - edge * 2);
+      if (menu.getBoundingClientRect().width > avail) menu.style.maxWidth = avail + "px";
+      const rect = menu.getBoundingClientRect();
+      const wrap = menu.parentElement.getBoundingClientRect();
+      let left = rect.left;
+      const maxLeft = window.innerWidth - edge - rect.width;
+      if (left > maxLeft) left = Math.max(edge, maxLeft);
+      if (left < edge) left = edge;
+      if (Math.abs(left - rect.left) > 0.5) {
+        menu.style.right = "auto";
+        menu.style.left = (left - wrap.left) + "px";
+      }
+    }
     document.getElementById("more").addEventListener("click", (e) => {
       e.stopPropagation();
       const open = menu.hasAttribute("hidden");
       menu.hidden = !open;
       document.getElementById("more").setAttribute("aria-expanded", String(open));
+      if (open) placeMenu();
     });
     document.addEventListener("click", () => {
       menu.hidden = true;
@@ -2648,7 +2666,10 @@
       try { localStorage.setItem("nanotech-lang", lang); } catch (err) { /* ignore */ }
       render();
     });
-    window.addEventListener("resize", audit);
+    window.addEventListener("resize", () => {
+      audit();
+      if (!menu.hidden) placeMenu();
+    });
     window.addEventListener("hashchange", () => { readRoute(); render(); });
 
     document.getElementById("shell").addEventListener("click", (e) => {
