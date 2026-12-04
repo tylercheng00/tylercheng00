@@ -1396,17 +1396,19 @@
       const dual = meta.some((s) => s.axis === 2);
       const L = 46, R = dual ? 46 : 14, T = 8, B = 20;
       const iw = W - L - R, ih = H - T - B;
-      const ends = lineEnd || subject.lineEnd;
-      const built = meta.map((s, j) => wave(
-        s.seed + si * 13,
-        15,
-        ends[j],
-        s.amp,
-        (subject.lineBias && subject.lineBias[j] != null) ? subject.lineBias[j] : s.bias,
-        s.dp,
-        s.lo,
-        s.hi
-      ));
+      const built = session && session.lineSeries
+        ? session.lineSeries.map((arr) => arr.slice())
+        : meta.map((s, j) => wave(
+          s.seed + si * 13,
+          15,
+          (lineEnd || subject.lineEnd)[j],
+          s.amp,
+          (subject.lineBias && subject.lineBias[j] != null) ? subject.lineBias[j] : s.bias,
+          s.dp,
+          s.lo,
+          s.hi
+        ));
+      const ends = built.map((arr) => arr[arr.length - 1]);
       const leftArrs = [];
       const rightArrs = [];
       built.forEach((arr, j) => (meta[j].axis === 2 ? rightArrs : leftArrs).push(arr));
@@ -1807,6 +1809,42 @@
         session.lineEnd[1] = session.kpis[1];
         [0, 1, 2, 4, 5, 6].forEach((k, i) => { session.sparkEnd[i] = session.kpis[k]; });
       }
+      materializeSeries();
+    }
+    function materializeSeries() {
+      const board = DATA[state.board];
+      const si = state.panel[state.board];
+      const subject = board.subjects[si];
+      session.lineSeries = board.line.series.map((s, j) => wave(
+        s.seed + si * 13,
+        15,
+        session.lineEnd[j],
+        s.amp,
+        subject.lineBias && subject.lineBias[j] != null ? subject.lineBias[j] : s.bias,
+        s.dp,
+        s.lo,
+        s.hi
+      ));
+      session.sparkSeries = board.sparks.items.map((sp, i) => wave(
+        sp.seed + si * 13,
+        14,
+        session.sparkEnd[i],
+        sp.amp,
+        sp.bias,
+        sp.dp,
+        sp.lo,
+        sp.hi
+      ));
+    }
+    function pinLast(arr, value, spec) {
+      if (!arr || !arr.length) return value;
+      let v = Number(value);
+      if (spec.lo != null) v = Math.max(spec.lo, v);
+      if (spec.hi != null) v = Math.min(spec.hi, v);
+      const f = 10 ** (spec.dp || 0);
+      v = Math.round(v * f) / f;
+      arr[arr.length - 1] = v;
+      return v;
     }
     function syncMedicalDerived() {
       const pp = session.left - session.right;
@@ -1837,9 +1875,10 @@
       session.left = session.kpis[0];
       session.right = session.kpis[1];
       session.bars[session.bars.length - 1] = session.kpis[4];
-      session.sparkEnd[0] = session.kpis[0];
-      session.sparkEnd[1] = session.kpis[1];
-      session.sparkEnd[4] = session.kpis[4];
+      const sparks = DATA.wellness.sparks.items;
+      session.sparkEnd[0] = pinLast(session.sparkSeries[0], session.kpis[0], sparks[0]);
+      session.sparkEnd[1] = pinLast(session.sparkSeries[1], session.kpis[1], sparks[1]);
+      session.sparkEnd[4] = pinLast(session.sparkSeries[4], session.kpis[4], sparks[4]);
     }
     function tickMedical() {
       session.kpis[0] = nearBase(session.kpis[0], session.baseKpis[0], 0.1, 1);
@@ -1850,12 +1889,14 @@
       session.right = nearBase(session.right, session.baseRight, 1, 1);
       if (session.right > session.left - 20) session.right = session.baseRight;
       syncMedicalDerived();
-      session.sparkEnd[0] = session.kpis[0];
-      session.sparkEnd[1] = session.kpis[6];
-      session.sparkEnd[2] = session.kpis[2];
-      session.sparkEnd[3] = session.kpis[3];
-      session.lineEnd[0] = session.left;
-      session.lineEnd[1] = session.right;
+      const sparks = DATA.medical.sparks.items;
+      const line = DATA.medical.line.series;
+      session.sparkEnd[0] = pinLast(session.sparkSeries[0], session.kpis[0], sparks[0]);
+      session.sparkEnd[1] = pinLast(session.sparkSeries[1], session.kpis[6], sparks[1]);
+      session.sparkEnd[2] = pinLast(session.sparkSeries[2], session.kpis[2], sparks[2]);
+      session.sparkEnd[3] = pinLast(session.sparkSeries[3], session.kpis[3], sparks[3]);
+      session.lineEnd[0] = pinLast(session.lineSeries[0], session.left, line[0]);
+      session.lineEnd[1] = pinLast(session.lineSeries[1], session.right, line[1]);
     }
     function noteSnap() {
       const s = [session.kpis.join(","), session.left, session.right, session.big, session.foot.join(",")].join(";");
@@ -1959,7 +2000,10 @@
       "Oral index": { adverse: "low", about: "The oral index is a 0–100 summary constructed for this panel. It is not a published periodontal classification.", mid: "A score in the green band means the sample’s plaque, bleeding, and depth inputs are mostly quiet.", high: "A score below the green band means one or more of those inputs is unfavorable. The index should be unpacked into those inputs before any conclusion.", low: "On this panel a low score is the unfavorable direction, because the scale treats 100 as the quieter pattern." },
       "Bleed sites": { about: "This is a count of sites recorded as bleeding, not a percentage.", mid: "A modest count matches localized bleeding.", high: "A high count means bleeding was recorded at many sites and should be read with the bleeding percentage.", low: "A count at or near zero matches an examination with little bleeding." },
       "Mobile": { about: "The count is teeth recorded with mobility. Mobility is a clinical sign of reduced support or of occlusal load, and the grade is not shown on this summary.", mid: "A zero or very small count means mobility was not a feature of this sample.", high: "Any counted mobile tooth is a structural finding and is not explained by the plaque index alone.", low: "A zero count is the expected recording when no mobility was found." },
-      "Plaque teeth": { about: "The count is teeth with visible plaque at the examination, a coarser figure than the plaque index.", mid: "A limited count means plaque was not on most of the dentition.", high: "A high count means plaque control is not reaching most teeth.", low: "A very low count fits a dentition that was clean at this visit." },
+      "Plaque teeth": { about: "The count is teeth with visible plaque at the examination, a coarser figure than the plaque index. On this card a count of 16 or more is the high band.", mid: "A limited count means plaque was not on most of the dentition.", high: "A count of 16 or more means plaque control is not reaching most teeth.", low: "A very low count fits a dentition that was clean at this visit." },
+      "Oil zone": { about: "Oil zone is the share of the examined scalp recorded as oily, on a 0–100 sample scale. It is not the sebum probe reading in µg/cm².", mid: "A share under 40 is the quieter pattern on this card.", high: "A share of 40 or more means oil was recorded over a large part of the examined scalp and is read with the sebum figure.", low: "A small oily share is the drier direction on this card." },
+      "Flake cov.": { about: "Flake coverage is the share of the examined scalp with visible scale, on a 0–100 sample scale. It is not the 0–4 flake score.", mid: "A share under 25 is limited coverage on this card.", high: "A share of 25 or more means scale was recorded over a substantial part of the scalp and is read with the flake score.", low: "A small covered share means little visible scale at the examination." },
+      "Barrier": { adverse: "low", about: "The barrier score is a 0–100 summary of scalp barrier function on this card. Higher is the more competent direction.", mid: "A score of 50 or more is the quieter side of this card.", high: "A score under 50 means the barrier summary is unfavorable and should be read with water loss and scale.", low: "A higher score is the more competent direction on this card." },
       "Brushing": { about: "Brushing duration is the recorded minutes of toothbrushing on each of seven sample days. The panel target is 2 minutes.", mid: "Days at or above 2 minutes meet the target drawn on this chart.", high: "A series that sits under the target on most days is a hygiene-behavior finding, not a measure of gingival health by itself.", low: "Durations well under the target are the unfavorable direction on this chart." },
       "Rest HR": { about: "Resting heart rate is the pulse in beats per minute when the person is still. On the wellness board it is a sample of that resting value; on the medical board the same physiology is shown as heart rate and as pulse.", mid: "A rate in the green band of this gauge, roughly the 60s to the 80s for the wellness scale, is the ordinary resting pattern for many adults.", high: "A rate in the upper amber or red band is fast for rest. Fever, pain, anemia, dehydration, and poor fitness are among the reasons a clinician would consider; the number does not choose among them.", low: "A rate in the lower red or amber band is slow for rest. Athlete conditioning and conduction disease are both in the differential, and the sample does not distinguish them." },
       "HRV": { adverse: "low", about: "Heart-rate variability here is a millisecond summary, often related to beat-to-beat variation. Higher is not automatically healthier, and the metric depends on the device and the recording length.", mid: "A value in the green band of this gauge is the pattern the panel treats as adequate variation.", high: "The wellness gauge treats low variation as the unfavorable direction. A low value can be seen with strain, poor sleep, or illness, and it is not a diagnosis.", low: "A higher value stays in the favorable direction on this gauge." },
@@ -2019,7 +2063,7 @@
     function resolveNote(label) {
       const raw = String(label || "");
       const key = raw.replace(/%$/, "");
-      return NOTES[`${state.board}:${raw}`] || NOTES[ALIAS[raw]] || NOTES[raw] || NOTES[ALIAS[key]] || NOTES[key] || null;
+      return NOTES[`${state.board}:${raw}`] || NOTES[raw] || NOTES[ALIAS[raw]] || NOTES[ALIAS[key]] || NOTES[key] || null;
     }
     function enShown(text) {
       return ROW_EN[text] || text;
@@ -2051,11 +2095,14 @@
       "Glow": { low: 45 },
       "Pores": { high: 40 },
       "ΔE": { high: 4 },
+      "Plaque teeth": { high: 16 },
+      "Oil zone": { high: 40 },
+      "Flake cov.": { high: 25 },
+      "Barrier": { low: 50 },
     };
     function footFlag(label, value) {
-      const name = ALIAS[label] || label;
-      const rule = FOOT_BAND[name] || FOOT_BAND[label];
-      if (!rule || !Number.isFinite(value)) return "";
+      const rule = FOOT_BAND[label] || FOOT_BAND[ALIAS[label] || ""];
+      if (!rule || !Number.isFinite(value)) return null;
       if (rule.high != null && value >= rule.high) return "bad";
       if (rule.low != null && value < rule.low) return "low";
       return "";
@@ -2147,8 +2194,16 @@
         const value = fmt(session.foot[i], board.big.fdp[i]);
         const note = resolveNote(label);
         const flag = footFlag(label, Number(value));
-        const reading = flag === "bad" ? "above the band described for an ordinary result" : flag === "low" ? "below the band described for an ordinary result" : "inside the ordinary band for this figure";
-        return pack(label, `${label} is ${value} on the ${session.day} report, ${reading}.`, `${note ? note.about + " " + (bandText(note, flag) || note.mid) : `${label} is a secondary figure on the same card as ${board.big.title.en}. It should be read with that primary result.`}`);
+        const known = flag !== null;
+        const reading = !known
+          ? "No separate reference band is defined for this figure, so it is not called ordinary or out of range."
+          : flag === "bad"
+            ? "above the band described for an ordinary result"
+            : flag === "low"
+              ? "below the band described for an ordinary result"
+              : "inside the ordinary band for this figure";
+        const band = note ? (known ? (bandText(note, flag) || note.mid) : "") : "";
+        return pack(label, `${label} is ${value} on the ${session.day} report, ${reading}.`, `${note ? `${note.about} ${band}`.trim() : `${label} is a secondary figure on the same card as ${board.big.title.en}. It should be read with that primary result.`}`);
       }
       if (key.startsWith("line:")) {
         const i = Number(key.split(":")[1]);
@@ -2304,7 +2359,10 @@
       mountPlot("bar", t(board.bar.title), (w, h) => barSVG(board, subject, session.bars, w, h));
 
       const sparks = board.sparks.items.map((sp, i) => {
-        const arr = wave(sp.seed + si * 13, 14, session.sparkEnd[i], sp.amp, sp.bias, sp.dp, sp.lo, sp.hi);
+        const arr = session.sparkSeries && session.sparkSeries[i]
+          ? session.sparkSeries[i].slice()
+          : wave(sp.seed + si * 13, 14, session.sparkEnd[i], sp.amp, sp.bias, sp.dp, sp.lo, sp.hi);
+        const end = arr[arr.length - 1];
         const d = arr[arr.length - 1] - arr[arr.length - 2];
         const eps = sp.dp === 0 ? 0.5 : 0.05;
         let cls = "flat";
@@ -2314,8 +2372,8 @@
           cls = sp.good === "flat" ? "flat" : improved ? "up" : "down";
           shown = (d > 0 ? "+" : "−") + fmt(Math.abs(d), sp.dp);
         }
-        const grouped = sp.dp === 0 && session.sparkEnd[i] >= 1000;
-        return `<div class="spark hit" data-read="spark:${i}" tabindex="0" role="button"><div class="hd"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(session.sparkEnd[i], sp.dp, grouped)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
+        const grouped = sp.dp === 0 && end >= 1000;
+        return `<div class="spark hit" data-read="spark:${i}" tabindex="0" role="button"><div class="hd"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(end, sp.dp, grouped)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
       }).join("");
       document.getElementById("sparks").innerHTML =
         `<div class="card-h"><div><div class="card-title">${t(board.sparks.title)}</div><div class="card-sub">${subject.id}</div></div></div><div class="spark-grid">${sparks}</div>`;
