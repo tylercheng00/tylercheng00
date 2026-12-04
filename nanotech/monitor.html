@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>健康監測台 · 納米科研技術有限公司</title>
   <meta name="description" content="納米科研技術有限公司健康監測台：牙科、保健、醫療、護膚、頭皮。一屏樣本數據，非醫療器材。" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
@@ -107,10 +107,12 @@
       outline: 2px solid var(--blue);
       outline-offset: 1px;
     }
+    .top { position: relative; z-index: 5; }
+    .more-wrap { position: relative; flex: none; }
     .menu {
       position: absolute;
-      top: 86px;
-      right: 14px;
+      top: calc(100% + 6px);
+      right: 0;
       width: 196px;
       background: #fff;
       border: 1px solid var(--line);
@@ -406,6 +408,117 @@
     .analysis-card p { margin: 0; font-size: 14px; line-height: 1.55; letter-spacing: 0; }
     .analysis-close { float: right; margin: 0 0 8px 12px; border: 1px solid #e5e7eb; background: #fff; border-radius: 8px; padding: 4px 10px; cursor: pointer; font: inherit; }
     .report-btn { white-space: nowrap; }
+    @media (max-width: 1100px) {
+      html, body {
+        height: auto;
+        min-height: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+      }
+      #shell {
+        position: relative;
+        inset: auto;
+        height: auto;
+        min-height: 100%;
+        padding:
+          calc(12px + env(safe-area-inset-top))
+          calc(12px + env(safe-area-inset-right))
+          calc(24px + env(safe-area-inset-bottom))
+          calc(12px + env(safe-area-inset-left));
+        gap: 10px;
+      }
+      .top {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .brand { align-items: flex-start; }
+      .co, .nm { white-space: normal; }
+      .nm { font-size: 18px; }
+      .tabs {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .tab { flex: none; min-height: 36px; padding: 8px 14px; font-size: 14px; }
+      .tools { flex-wrap: wrap; justify-content: flex-start; gap: 8px; }
+      .when { white-space: normal; }
+      .record {
+        height: auto;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        white-space: normal;
+        overflow: visible;
+        padding: 8px 12px;
+        gap: 6px 12px;
+        line-height: 1.4;
+      }
+      .main {
+        flex: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .r1, .r2, .r3 {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .card { overflow: visible; height: auto; padding: 12px; }
+      .kpis {
+        overflow: visible;
+        height: auto;
+        grid-template-rows: none;
+        grid-auto-rows: minmax(72px, auto);
+      }
+      .kpi { min-height: 72px; padding: 10px 12px; }
+      .kpi-val { font-size: 22px; }
+      .kpi-lab { font-size: 12px; white-space: normal; }
+      .pair-gauges, .big-gauge { flex: none; height: 168px; min-height: 168px; }
+      .gauge-hit { height: 100%; }
+      .study {
+        flex: none;
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .cine { height: 240px; min-height: 240px; }
+      .plot-wrap { flex: none; height: 240px; }
+      .spark-grid {
+        flex: none;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: none;
+        gap: 10px 12px;
+      }
+      .spark svg { height: 44px; }
+      .spark .lab, .spark .val { font-size: 13px; }
+      .donut-body {
+        flex: none;
+        min-height: 148px;
+        grid-template-columns: 128px 1fr;
+      }
+      .grow { flex: none; overflow-x: auto; }
+      table { height: auto; min-width: 100%; }
+      th, td { padding: 7px 6px; line-height: 1.35; }
+      th { font-size: 11px; }
+      td { font-size: 13px; }
+      .chart-top { flex-direction: column; align-items: flex-start; gap: 4px; }
+      .chart-stat { font-size: 13px; }
+      .legend { justify-content: flex-start; }
+      .menu { left: 0; right: auto; }
+      #analysis {
+        align-items: flex-end;
+        padding:
+          calc(12px + env(safe-area-inset-top))
+          calc(12px + env(safe-area-inset-right))
+          calc(12px + env(safe-area-inset-bottom))
+          calc(12px + env(safe-area-inset-left));
+      }
+      .analysis-card {
+        max-height: calc(88vh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+      }
+    }
   </style>
 </head>
 <body>
@@ -425,9 +538,19 @@
         <span class="chip" id="chip"></span>
         <span class="when" id="when"></span>
         <button class="iconbtn" id="refresh" type="button" aria-label="Refresh"></button>
-        <button class="iconbtn" id="more" type="button" aria-label="More" aria-expanded="false">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>
-        </button>
+        <div class="more-wrap">
+          <button class="iconbtn" id="more" type="button" aria-label="More" aria-expanded="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>
+          </button>
+          <div class="menu" id="menu" hidden>
+            <div class="menu-row" id="langs">
+              <button type="button" data-lang="zh-Hant">繁</button>
+              <button type="button" data-lang="zh-Hans">简</button>
+              <button type="button" data-lang="en">EN</button>
+            </div>
+            <a href="index.html" id="homeLink"></a>
+          </div>
+        </div>
       </div>
     </header>
     <div class="record" id="record"></div>
@@ -446,14 +569,6 @@
         <section class="card" id="donut"></section>
         <section class="card table-card" id="table"></section>
       </div>
-    </div>
-    <div class="menu" id="menu" hidden>
-      <div class="menu-row" id="langs">
-        <button type="button" data-lang="zh-Hant">繁</button>
-        <button type="button" data-lang="zh-Hans">简</button>
-        <button type="button" data-lang="en">EN</button>
-      </div>
-      <a href="index.html" id="homeLink"></a>
     </div>
   </div>
   <div id="analysis" hidden>
@@ -2476,6 +2591,9 @@
         document.documentElement.dataset.reportDay = session.day;
         document.documentElement.dataset.reportKpis = session.kpis.join(",");
       }
+      document.documentElement.dataset.pageScroll = document.documentElement.scrollHeight > window.innerHeight + 24 ? "1" : "0";
+      document.documentElement.dataset.docW = String(document.documentElement.scrollWidth);
+      document.documentElement.dataset.viewW = String(window.innerWidth);
     }
 
     function readRoute() {
