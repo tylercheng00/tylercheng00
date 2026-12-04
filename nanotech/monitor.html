@@ -286,7 +286,7 @@
       right: 0;
       height: 18%;
       background: linear-gradient(180deg, transparent, rgba(125, 255, 196, 0.28), transparent);
-      animation: scan 2.2s linear infinite;
+      animation: scan 8s linear infinite;
       pointer-events: none;
     }
     @keyframes scan { from { top: -18%; } to { top: 100%; } }
@@ -306,7 +306,7 @@
     .mini-side { min-height: 0; display: flex; flex-direction: column; }
     .mini-side .big-gauge { flex: 1; }
     #big .g-foot { grid-template-columns: 1fr; gap: 1px; padding-top: 4px; }
-    #big .g-foot div { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; }
+    #big .g-foot .foot-hit { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; width: 100%; }
     #big .g-foot b { font-size: 13px; }
     #big .g-foot span { font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .legend { display: flex; gap: 10px; align-items: center; font-size: 11px; color: #4b5563; flex-wrap: wrap; justify-content: flex-end; }
@@ -352,6 +352,60 @@
     td.bad { color: var(--red); font-weight: 700; }
     td.watch { color: var(--amber); font-weight: 700; }
     td.low { color: var(--low); font-weight: 700; }
+    button.hit, .hit { cursor: pointer; }
+    button.hit {
+      font: inherit;
+      color: inherit;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      text-align: inherit;
+    }
+    button.kpi { width: 100%; }
+    .gauge-hit { width: 100%; height: 100%; min-height: 0; }
+    .gauge-hit svg { width: 100%; height: 100%; display: block; }
+    .legend .hit { font-size: 11px; color: #4b5563; }
+    tr.hit:hover td { background: #f8fafc; }
+    .hit:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+    .cine-empty {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      padding: 28px 12px 12px;
+      color: #d5dde6;
+      font-size: 13px;
+      line-height: 1.4;
+      letter-spacing: 0;
+      background: #121a22;
+    }
+    #analysis {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+      background: rgba(15, 23, 32, 0.48);
+    }
+    #analysis[hidden] { display: none; }
+    .analysis-card {
+      width: min(680px, 100%);
+      max-height: min(78vh, 760px);
+      overflow: auto;
+      background: #fff;
+      color: #1f2937;
+      border-radius: 12px;
+      padding: 18px 20px 16px;
+      box-shadow: 0 16px 50px rgba(0, 0, 0, 0.22);
+    }
+    .analysis-kicker { margin: 0 0 6px; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #64748b; }
+    .analysis-card h2 { margin: 0; font-size: 20px; letter-spacing: 0; line-height: 1.3; }
+    .analysis-card h3 { margin: 16px 0 4px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #64748b; }
+    .analysis-card p { margin: 0; font-size: 14px; line-height: 1.55; letter-spacing: 0; }
+    .analysis-close { float: right; margin: 0 0 8px 12px; border: 1px solid #e5e7eb; background: #fff; border-radius: 8px; padding: 4px 10px; cursor: pointer; font: inherit; }
+    .report-btn { white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -400,6 +454,19 @@
         <button type="button" data-lang="en">EN</button>
       </div>
       <a href="index.html" id="homeLink"></a>
+    </div>
+  </div>
+  <div id="analysis" hidden>
+    <div class="analysis-card" role="dialog" aria-modal="true" aria-labelledby="analysisTitle">
+      <button type="button" class="analysis-close" id="analysisClose">Close</button>
+      <p class="analysis-kicker" id="analysisKicker"></p>
+      <h2 id="analysisTitle"></h2>
+      <h3>Findings</h3>
+      <p id="analysisFind"></p>
+      <h3>Interpretation</h3>
+      <p id="analysisInterp"></p>
+      <h3>Caveats</h3>
+      <p id="analysisCaveat"></p>
     </div>
   </div>
   <script>
@@ -473,18 +540,8 @@
         shot("assets/monitor/opg-basic.jpg", "OPG", "全景片", "Panoramic"),
         shot("assets/monitor/opg-crowd.jpg", "OPG", "牙列", "Dentition"),
         shot("assets/monitor/iopa-38.jpg", "IOPA", "根尖片", "Periapical"),
-        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
-        shot("assets/monitor/ct-lung.jpg", "CT", "胸部軸位", "Chest axial"),
-        shot("assets/monitor/endo-hh.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
       ],
-      wellness: [
-        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
-        shot("assets/monitor/ct-lung.jpg", "CT", "胸部軸位", "Chest axial"),
-        shot("assets/monitor/ct-18.jpg", "CT", "頭部軸位", "Head axial"),
-        shot("assets/monitor/ct-26.jpg", "CT", "頭部軸位", "Head axial"),
-        shot("assets/monitor/endo-eso.jpg", "EGD", "食道鏡", "Esophagus", "cover"),
-        shot("assets/monitor/opg-basic.jpg", "OPG", "全景片", "Panoramic"),
-      ],
+      wellness: [],
       medical: [
         shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
         shot("assets/monitor/ct-lung.jpg", "CT", "胸部軸位", "Chest axial"),
@@ -492,28 +549,16 @@
         shot("assets/monitor/ct-18.jpg", "CT", "頭部 18", "Head 18"),
         shot("assets/monitor/ct-26.jpg", "CT", "頭部 26", "Head 26"),
         shot("assets/monitor/ct-38.jpg", "CT", "頭部 38", "Head 38"),
-        shot("assets/monitor/endo-hh.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
-        shot("assets/monitor/endo-eso.jpg", "EGD", "食道", "Esophagus", "cover"),
-        shot("assets/monitor/endo-biopsy.jpg", "EGD", "活檢位", "Biopsy sites", "cover"),
-        shot("assets/monitor/iopa-38.jpg", "IOPA", "根尖片", "Periapical"),
       ],
       skin: [
         shot("assets/monitor/derm-nevus.jpg", "DERM", "痣", "Nevus", "cover"),
         shot("assets/monitor/derm-angioma.jpg", "DERM", "血管瘤", "Angioma", "cover"),
         shot("assets/monitor/derm-sebk.jpg", "DERM", "脂漏角化", "SebK", "cover"),
-        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
-        shot("assets/monitor/ct-18.jpg", "CT", "頭部軸位", "Head axial"),
-        shot("assets/monitor/endo-biopsy.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
-        shot("assets/monitor/opg-crowd.jpg", "OPG", "牙片", "Dental film"),
       ],
       scalp: [
         shot("assets/monitor/tricho-a.jpg", "TRICHO", "頭皮鏡", "Trichoscopy", "cover"),
         shot("assets/monitor/tricho-b.jpg", "TRICHO", "頭皮鏡", "Trichoscopy", "cover"),
         shot("assets/monitor/tricho-c.jpg", "TRICHO", "頭皮鏡", "Trichoscopy", "cover"),
-        shot("assets/monitor/cxr.jpg", "CXR", "胸部X光", "Chest X-ray"),
-        shot("assets/monitor/ct-38.jpg", "CT", "頭部軸位", "Head axial"),
-        shot("assets/monitor/endo-hh.jpg", "EGD", "胃鏡", "Gastroscopy", "cover"),
-        shot("assets/monitor/iopa-38.jpg", "IOPA", "牙片", "Dental film"),
       ],
     };
     function mulberry32(a) {
@@ -1395,7 +1440,7 @@
         return `<polyline points="${pts}" fill="none" stroke="${meta[j].color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` +
           `<circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.6" fill="${meta[j].color}"/>`;
       }).join("");
-      const legend = meta.map((s, j) => `<span><i style="background:${s.color}"></i>${t(s.name)} ${fmt(ends[j], s.dp)}</span>`).join("");
+      const legend = meta.map((s, j) => `<button type="button" class="hit" data-read="line:${j}"><i style="background:${s.color}"></i>${t(s.name)} ${fmt(ends[j], s.dp)}</button>`).join("");
       const per = lang === "en" ? "d" : "日";
       return {
         legend,
@@ -1465,7 +1510,7 @@
         dots += `<circle cx="${x.toFixed(1)}" cy="${ty.toFixed(1)}" r="3.2" fill="${GOLD}"/>`;
       });
       const targetLine = `<line x1="${L}" y1="${ty.toFixed(1)}" x2="${W - R}" y2="${ty.toFixed(1)}" stroke="${GOLD}" stroke-width="1.6"/>${dots}`;
-      const legend = `<span><i style="background:${TEAL}"></i>${t(board.bar.name)}</span><span><i class="ln"></i>${t(board.bar.targetName)}</span>`;
+      const legend = `<button type="button" class="hit" data-read="bar"><i style="background:${TEAL}"></i>${t(board.bar.name)}</button><span><i class="ln"></i>${t(board.bar.targetName)}</span>`;
       const st = seriesStat(values);
       const lower = board.bar.better === "down";
       const over = values.filter((v) => (lower ? v <= board.bar.target : v >= board.bar.target)).length;
@@ -1587,7 +1632,9 @@
         [L("用藥", "Rx"), c.meds],
         [L("上次", "Last"), c.last],
       ];
-      return bits.map(([k, v]) => `<span><span class="k">${t(k)}</span><b>${typeof v === "string" ? v : t(v)}</b></span>`).join("");
+      const bitsHtml = bits.map(([k, v]) => `<span><span class="k">${t(k)}</span><b>${typeof v === "string" ? v : t(v)}</b></span>`).join("");
+      const report = `<button type="button" class="hit report-btn" data-read="daily"><span class="k">${t(L("每日報告", "Daily report"))}</span><b>${reportDay()}</b></button>`;
+      return report + bitsHtml;
     }
     function nudgedCell(cell, numeric, nudge) {
       if (!numeric || !nudge) return cellHTML(cell, numeric);
@@ -1601,27 +1648,96 @@
 
     let session = null;
     let liveTimer = null;
+    let clockTimer = null;
+    let cineTimer = null;
+    let cineIdx = 0;
+    let cineAt = 0;
 
+    function reportDay() {
+      const q = new URLSearchParams(location.search).get("report");
+      if (/^\d{4}-\d{2}-\d{2}$/.test(q || "")) return q;
+      return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Hong_Kong",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+    }
+    function hash32(s) {
+      let h = 2166136261;
+      for (let i = 0; i < s.length; i++) {
+        h ^= s.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return h >>> 0;
+    }
+    function shiftNum(base, dp, tag, lo, hi) {
+      const n0 = Number(base);
+      if (!Number.isFinite(n0) || n0 === 0) return Number.isFinite(n0) ? n0 : base;
+      const h = hash32(`${reportDay()}:${tag}`);
+      let n;
+      if (Math.abs(n0) >= 500) {
+        n = Math.round(n0 * (1 + ((h % 5) - 2) / 100));
+      } else {
+        const step = dp == null || dp === 0 ? 1 : 10 ** -dp;
+        n = n0 + ((h % 3) - 1) * step;
+        const f = 10 ** (dp || 0);
+        n = Math.round(n * f) / f;
+      }
+      if (n0 > 0 && n < 0) n = 0;
+      if (lo != null && n < lo) n = lo;
+      if (hi != null && n > hi) n = hi;
+      return n;
+    }
     function arm() {
       const board = DATA[state.board];
       const si = state.panel[state.board];
       const subject = board.subjects[si];
+      const day = reportDay();
+      const id = subject.id;
+      const kpis = subject.kpis.map((v, i) => shiftNum(v, board.kpis[i].dp, `${id}:kpi:${i}`));
+      const left = shiftNum(subject.left, board.pair.lDp, `${id}:left`, board.pair.lMin, board.pair.lMax);
+      const right = shiftNum(subject.right, board.pair.rDp, `${id}:right`, board.pair.rMin, board.pair.rMax);
+      const big = shiftNum(subject.big, board.big.dp, `${id}:big`, board.big.min, board.big.max);
+      const foot = subject.foot.map((v, i) => shiftNum(v, board.big.fdp[i], `${id}:foot:${i}`));
+      const lineEnd = subject.lineEnd.map((v, i) => {
+        const s = board.line.series[i];
+        return shiftNum(v, s.dp, `${id}:line:${i}`, s.lo, s.hi);
+      });
+      const bars = subject.bars.map((v, i) => shiftNum(v, board.bar.dp, `${id}:bar:${i}`, 0, null));
+      const sparkEnd = subject.sparkEnd.map((v, i) => {
+        const s = board.sparks.items[i];
+        return shiftNum(v, s.dp, `${id}:spark:${i}`, s.lo, s.hi);
+      });
+      const donut = subject.donut.map((v, i) => shiftNum(v, board.donut.dp, `${id}:donut:${i}`, 0, null));
+      let center = subject.center != null ? Number(subject.center) : null;
+      if (center != null && !Number.isNaN(center)) center = shiftNum(center, 1, `${id}:center`, 0, null);
+      const nudge = subject.table.map((row, r) => row.map((cell, c) => {
+        if (!board.table.nums[c]) return 0;
+        const raw = cell && typeof cell === "object" ? String(cell.v) : String(cell);
+        if (!/^-?\d+(\.\d+)?$/.test(raw)) return 0;
+        const base = Number(raw);
+        const dp = raw.includes(".") ? raw.split(".")[1].length : 0;
+        return shiftNum(base, dp, `${id}:cell:${r}:${c}`) - base;
+      }));
       session = {
-        key: `${state.board}:${si}:${lang}`,
-        kpis: subject.kpis.slice(),
-        left: subject.left,
-        right: subject.right,
-        big: subject.big,
-        foot: subject.foot.slice(),
-        lineEnd: subject.lineEnd.slice(),
-        bars: subject.bars.slice(),
-        sparkEnd: subject.sparkEnd.slice(),
-        donut: subject.donut.slice(),
-        center: subject.center != null ? Number(subject.center) : null,
-        nudge: subject.table.map((row) => row.map(() => 0)),
+        key: `${state.board}:${si}:${lang}:${day}`,
+        day,
+        baseKpis: kpis.slice(),
+        kpis, left, right, big, foot, lineEnd, bars, sparkEnd, donut, center, nudge,
+        baseLeft: left,
+        baseRight: right,
       };
+      if (state.board === "wellness") session.bars[session.bars.length - 1] = session.kpis[4];
+      if (state.board === "medical") syncMedicalDerived();
     }
-
+    function syncMedicalDerived() {
+      const pp = session.left - session.right;
+      session.foot[0] = pp;
+      session.foot[1] = Math.round(session.right + pp / 3);
+      session.foot[2] = Math.round((session.kpis[2] / session.left) * 100) / 100;
+      session.big = session.kpis[2];
+    }
     function nearBase(cur, base, step, band) {
       const scale = Math.round(1 / step);
       const c = Math.round(cur * scale);
@@ -1636,89 +1752,379 @@
       if (Math.random() > p) return cur;
       return cur + step;
     }
-    function tickWellness(subject) {
-      session.kpis[0] = nearBase(session.kpis[0], subject.kpis[0], 1, 1);
-      session.kpis[1] = nearBase(session.kpis[1], subject.kpis[1], 1, 1);
-      session.kpis[4] = creepUp(session.kpis[4], 1, 0.4);
-      session.kpis[5] = creepUp(session.kpis[5], 1, 0.08);
+    function tickWellness() {
+      session.kpis[0] = nearBase(session.kpis[0], session.baseKpis[0], 1, 1);
+      session.kpis[1] = nearBase(session.kpis[1], session.baseKpis[1], 1, 1);
+      session.kpis[4] = creepUp(session.kpis[4], 1, 1);
+      session.kpis[5] = creepUp(session.kpis[5], 1, 0.5);
       session.left = session.kpis[0];
       session.right = session.kpis[1];
       session.bars[session.bars.length - 1] = session.kpis[4];
     }
-    function tickMedical(subject) {
-      session.kpis[0] = nearBase(session.kpis[0], subject.kpis[0], 0.1, 1);
-      session.kpis[2] = nearBase(session.kpis[2], subject.kpis[2], 1, 1);
-      session.kpis[3] = nearBase(session.kpis[3], subject.kpis[3], 1, 1);
-      session.kpis[6] = Math.min(100, nearBase(session.kpis[6], subject.kpis[6], 0.1, 1));
-      session.left = nearBase(session.left, subject.left, 1, 1);
-      session.right = nearBase(session.right, subject.right, 1, 1);
-      if (session.right > session.left - 20) session.right = subject.right;
-      session.big = session.kpis[2];
-      const pp = session.left - session.right;
-      session.foot[0] = pp;
-      session.foot[1] = Math.round(session.right + pp / 3);
-      session.foot[2] = Math.round((session.kpis[2] / session.left) * 100) / 100;
+    function tickMedical() {
+      session.kpis[0] = nearBase(session.kpis[0], session.baseKpis[0], 0.1, 1);
+      session.kpis[2] = nearBase(session.kpis[2], session.baseKpis[2], 1, 1);
+      session.kpis[3] = nearBase(session.kpis[3], session.baseKpis[3], 1, 1);
+      session.kpis[6] = Math.min(100, nearBase(session.kpis[6], session.baseKpis[6], 0.1, 1));
+      session.left = nearBase(session.left, session.baseLeft, 1, 1);
+      session.right = nearBase(session.right, session.baseRight, 1, 1);
+      if (session.right > session.left - 20) session.right = session.baseRight;
+      syncMedicalDerived();
     }
     function noteSnap() {
-      const s = [
-        session.kpis.join(","),
-        session.left,
-        session.right,
-        session.big,
-        session.foot.join(","),
-        session.lineEnd.join(","),
-        session.bars.join(","),
-        session.sparkEnd.join(","),
-        session.donut.join(","),
-      ].join(";");
+      const s = [session.kpis.join(","), session.left, session.right, session.big, session.foot.join(",")].join(";");
       const prev = document.documentElement.dataset.numLog || "";
-      if (prev.endsWith(s)) return;
       document.documentElement.dataset.numLog = (prev ? `${prev}||` : "") + s;
     }
-
     function tickLive() {
       const board = DATA[state.board];
       const si = state.panel[state.board];
-      const subject = board.subjects[si];
-      const key = `${state.board}:${si}:${lang}`;
+      const key = `${state.board}:${si}:${lang}:${reportDay()}`;
       if (!session || session.key !== key) arm();
-      if (state.board === "wellness") tickWellness(subject);
-      else if (state.board === "medical") tickMedical(subject);
+      if (state.board === "wellness") tickWellness();
+      else if (state.board === "medical") tickMedical();
+      else return;
       noteSnap();
       paint();
     }
-
-    function cineIndex(n) {
-      return Math.floor(Date.now() / 1000) % n;
+    function markCine(idx) {
+      const sec = Math.floor(Date.now() / 1000);
+      const mark = `${sec}:${idx}`;
+      const prev = document.documentElement.dataset.cineLog || "";
+      const parts = prev ? prev.split(",") : [];
+      if (parts[parts.length - 1] === mark) return;
+      const last = parts[parts.length - 1];
+      if (last && Number(last.split(":")[0]) === sec) {
+        document.documentElement.dataset.cineFast = "1";
+        return;
+      }
+      parts.push(mark);
+      document.documentElement.dataset.cineLog = parts.slice(-12).join(",");
+      document.documentElement.dataset.cineN = String(idx);
+      document.documentElement.dataset.cineSec = String(sec);
     }
-    function paintStudy(subject) {
-      const reel = STUDIES[state.board];
-      const idx = cineIndex(reel.length);
-      const shot = reel[idx];
-      if (!document.getElementById("cineImg")) {
+    function advanceCine() {
+      const now = Date.now();
+      if (cineAt && now - cineAt < 1000) return;
+      const reel = STUDIES[state.board] || [];
+      if (reel.length < 2) return;
+      cineIdx = (cineIdx + 1) % reel.length;
+      cineAt = now;
+      showCine();
+      markCine(cineIdx);
+    }
+    function showCine() {
+      const board = DATA[state.board];
+      const subject = board.subjects[state.panel[state.board]];
+      const reel = STUDIES[state.board] || [];
+      if (!document.getElementById("cineBox")) {
         document.getElementById("big").innerHTML =
           `<div class="g-head"><div class="g-metric" id="bigMetric"></div><div class="g-status" id="bigStatus"></div></div>` +
-          `<div class="study"><div class="cine"><img id="cineImg" alt=""><div class="scan"></div><div class="cine-cap"><b id="cineMod"></b><span id="cineNote"></span><span id="cineN"></span></div></div>` +
+          `<div class="study"><div class="cine" id="cineBox" data-read="study" role="button" tabindex="0"></div>` +
           `<div class="mini-side"><div class="big-gauge" id="bigGauge"></div><div class="g-foot" id="bigFoot"></div></div></div>`;
       }
-      document.getElementById("bigMetric").textContent = t(DATA[state.board].big.title);
+      document.getElementById("bigMetric").textContent = t(board.big.title);
+      const box = document.getElementById("cineBox");
+      document.documentElement.dataset.reel = reel.map((s) => s.src.split("/").pop()).join(",");
+      if (!reel.length) {
+        box.innerHTML = `<div id="cineEmpty" class="cine-empty">${t(L("此保健樣本沒有影像檢查。牙科、內鏡、皮膚鏡和頭皮鏡留在各自的板。", "No imaging study is filed on this wellness sample. Dental, endoscopic, dermatoscopic, and trichoscopic stills stay on their own boards."))}</div>`;
+        document.documentElement.dataset.cineN = "none";
+        document.documentElement.dataset.cineMod = "none";
+        return;
+      }
+      const idx = cineIdx % reel.length;
+      const shot = reel[idx];
+      if (!document.getElementById("cineImg")) {
+        box.innerHTML = `<img id="cineImg" alt=""><div class="scan"></div><div class="cine-cap"><b id="cineMod"></b><span id="cineNote"></span><span id="cineN"></span></div>`;
+      }
       const img = document.getElementById("cineImg");
       if (img.getAttribute("data-slot") !== String(idx)) {
         img.src = shot.src;
         img.setAttribute("data-slot", String(idx));
-        img.alt = `${shot.mod} ${t(L("樣本影像", "Sample image"))}`;
+        img.alt = `${shot.mod} sample image`;
       }
       document.getElementById("cineMod").textContent = shot.mod;
       document.getElementById("cineNote").textContent = `${subject.id} · ${t(shot.note)}`;
       document.getElementById("cineN").textContent = `${idx + 1}/${reel.length} · ${t(L("樣本", "SAMPLE"))}`;
-      document.documentElement.dataset.cineN = String(idx);
-      const sec = Math.floor(Date.now() / 1000);
-      document.documentElement.dataset.cineSec = String(sec);
-      const mark = `${sec}:${idx}`;
-      const prev = document.documentElement.dataset.cineLog || "";
-      if (!prev.endsWith(mark)) {
-        document.documentElement.dataset.cineLog = (prev ? `${prev},${mark}` : mark).split(",").slice(-8).join(",");
+      document.documentElement.dataset.cineMod = shot.mod;
+    }
+
+    const CAVEAT = "This note describes a fictional sample panel for product demonstration. It is not a medical device output, not a patient record, and not a diagnosis or a treatment recommendation. One displayed value does not establish a personal trend. Comparisons refer to the bands drawn on this panel and are educational, not individualized clinical advice.";
+    const ALIAS = {
+      "Heart rate": "Rest HR", "Pulse": "Rest HR", "HR": "Rest HR",
+      "PI": "Plaque PI", "GI": "Gingival GI", "Plaque": "Plaque PI", "Gingival": "Gingival GI",
+      "Sleep h": "Sleep", "Deep h": "Deep", "Debt h": "Sleep debt",
+      "Resp.": "Respiratory rate", "Pulse P.": "Pulse pressure", "MAP": "Mean arterial pressure", "Shock idx": "Shock index",
+      "Water": "Hydration", "Red": "Erythema", "R2": "Elasticity", "Hydr.": "Hydration",
+      "Flake cov.": "Flake", "Oil zone": "Sebum", "Brushed": "Brushing", "Done": "Routine",
+    };
+    const NOTES = {
+      "Plaque PI": { about: "The plaque index grades supragingival deposit, usually on a 0–3 scale, at the surfaces included in the examination.", mid: "A mean in the lower part of that scale fits plaque that is limited and still reachable by routine brushing and interdental cleaning.", high: "A mean above about 2 means deposit is present on most examined surfaces, including the gingival margin. If that pattern persists it is associated with gingival inflammation.", low: "A mean under 1 means little visible plaque at the examination. Bleeding, if present, should not be ascribed to heavy deposit alone." },
+      "Gingival GI": { about: "The gingival index grades redness, edema, and bleeding tendency. It describes the gingiva at the examination, not attachment loss by itself.", mid: "A low mean is compatible with gingiva that is quiet at most sites.", high: "A higher mean means inflammation is widespread on the sampled surfaces and usually travels with plaque that is not being removed.", low: "A very low mean fits gingiva without obvious inflammatory change at the sampled sites." },
+      "BOP": { about: "Bleeding on probing is the percentage of sites that bleed after gentle periodontal probing. It is a sign of inflammation at the pocket or sulcus.", mid: "A modest percentage means bleeding is present but not at most sites.", high: "A high percentage means bleeding is generalized. In periodontal care that finding usually prompts a review of hygiene and of pocket depths, rather than a label from the percentage alone.", low: "Little or no bleeding fits sulci that were quiet at this examination." },
+      "Sites ≥4 mm": { about: "The count is the number of probed sites at least 4 mm deep on this sample chart. Depth of 4 mm is a conventional threshold for a pocket that needs a site-level look.", mid: "A small count means only a few sites reach that threshold.", high: "A larger count means pocketing is no longer confined to an isolated site. The sextant table is the place to see where those sites sit.", low: "A count of none, or a count that stays at the floor of this panel, means the examination did not record a 4 mm site." },
+      "Saliva pH": { about: "Salivary pH on a resting or stimulated sample is a property of the oral fluid, not a diagnosis of caries.", mid: "A value near neutral is the usual range cited for resting saliva.", high: "A shift well above neutral is uncommon on a resting sample and would be rechecked before it was interpreted.", low: "A more acidic sample is one of several findings discussed with dry mouth and with dietary acid. It does not, by itself, diagnose erosion." },
+      "dental:pH": null,
+      "Flow": { about: "Salivary flow is the measured volume over time, often in mL/min. Hyposalivation is a clinical finding, not a number taken from a single unstandardized spot check.", mid: "A flow near 0.3–0.5 mL/min on a stimulated sample is commonly treated as adequate, depending on the method.", high: "A higher flow is not a disease finding on this panel.", low: "A clearly low flow, especially under 0.1 mL/min unstimulated, is the pattern described as hyposalivation and is worth confirming with a timed collection." },
+      "VSC": { about: "Volatile sulphur compounds are gases associated with oral malodour. The reading depends on the meter and on whether the mouth was closed beforehand.", mid: "A reading in the lower part of the meter range is the pattern usually described as not clinically obvious.", high: "A high reading supports a malodour finding at the time of sampling. Tongue coating, gingival inflammation, and the timing of the last meal all change the result.", low: "A very low reading does not exclude malodour at another time of day." },
+      "Sensitivity": { about: "The sensitivity score summarizes reported dentinal hypersensitivity. It is a symptom score, not a measure of pulp vitality.", mid: "A low score fits occasional, localized sensitivity.", high: "A higher score means the symptom is frequent or widespread enough to review recession, diet, and occlusion rather than to treat the score itself.", low: "A score near the floor of the scale fits little reported sensitivity at this visit." },
+      "PPD": { about: "Probing pocket depth is the distance from the gingival margin to the probeable base, in millimetres. It is technique-sensitive.", mid: "A mean under about 3 mm is the pattern usually called a shallow sulcus on this panel.", high: "A mean in the amber or red band means deeper sites are contributing. The sextant table shows whether that is generalized.", low: "A very shallow mean does not rule out recession, because depth does not include the cement–enamel junction." },
+      "CAL": { about: "Clinical attachment level estimates the position of the probeable attachment relative to a fixed landmark, usually the cement–enamel junction.", mid: "A small mean is compatible with limited attachment loss on the sampled sites.", high: "A higher mean means attachment loss is part of the sample, which is a structural finding and not the same as inflammation on the day.", low: "A mean near zero fits little recorded attachment loss. Recession can still be present if the landmark was hard to see." },
+      "Oral index": { about: "The oral index is a 0–100 summary constructed for this panel. It is not a published periodontal classification.", mid: "A score in the green band means the sample’s plaque, bleeding, and depth inputs are mostly quiet.", high: "A score below the green band means one or more of those inputs is unfavorable. The index should be unpacked into those inputs before any conclusion.", low: "On this panel a low score is the unfavorable direction, because the scale treats 100 as the quieter pattern." },
+      "Bleed sites": { about: "This is a count of sites recorded as bleeding, not a percentage.", mid: "A modest count matches localized bleeding.", high: "A high count means bleeding was recorded at many sites and should be read with the bleeding percentage.", low: "A count at or near zero matches an examination with little bleeding." },
+      "Mobile": { about: "The count is teeth recorded with mobility. Mobility is a clinical sign of reduced support or of occlusal load, and the grade is not shown on this summary.", mid: "A zero or very small count means mobility was not a feature of this sample.", high: "Any counted mobile tooth is a structural finding and is not explained by the plaque index alone.", low: "A zero count is the expected recording when no mobility was found." },
+      "Plaque teeth": { about: "The count is teeth with visible plaque at the examination, a coarser figure than the plaque index.", mid: "A limited count means plaque was not on most of the dentition.", high: "A high count means plaque control is not reaching most teeth.", low: "A very low count fits a dentition that was clean at this visit." },
+      "Brushing": { about: "Brushing duration is the recorded minutes of toothbrushing on each of seven sample days. The panel target is 2 minutes.", mid: "Days at or above 2 minutes meet the target drawn on this chart.", high: "A series that sits under the target on most days is a hygiene-behavior finding, not a measure of gingival health by itself.", low: "Durations well under the target are the unfavorable direction on this chart." },
+      "Rest HR": { about: "Resting heart rate is the pulse in beats per minute when the person is still. On the wellness board it is a sample of that resting value; on the medical board the same physiology is shown as heart rate and as pulse.", mid: "A rate in the green band of this gauge, roughly the 60s to the 80s for the wellness scale, is the ordinary resting pattern for many adults.", high: "A rate in the upper amber or red band is fast for rest. Fever, pain, anemia, dehydration, and poor fitness are among the reasons a clinician would consider; the number does not choose among them.", low: "A rate in the lower red or amber band is slow for rest. Athlete conditioning and conduction disease are both in the differential, and the sample does not distinguish them." },
+      "HRV": { about: "Heart-rate variability here is a millisecond summary, often related to beat-to-beat variation. Higher is not automatically healthier, and the metric depends on the device and the recording length.", mid: "A value in the green band of this gauge is the pattern the panel treats as adequate variation.", high: "The wellness gauge treats low variation as the unfavorable direction. A low value can be seen with strain, poor sleep, or illness, and it is not a diagnosis.", low: "A higher value stays in the favorable direction on this gauge." },
+      "Sleep": { about: "Sleep duration is the hours recorded for the night, not a polysomnogram.", mid: "About 7–8 hours is the range many adult guidelines discuss. The sample’s own target is the shape of the chart, not a prescription.", high: "A short night, especially under about 6 hours on this panel, is the pattern associated with next-day strain and with a lower readiness score.", low: "A long recorded night is not by itself a disorder. It should be read with the deep-sleep fraction." },
+      "Deep": { about: "Deep sleep is the hours staged as deep on the sample tracker. Consumer staging is an estimate.", mid: "Around 1–2 hours is a common estimate for an adult night, with wide person-to-person variation.", high: "A very small deep-sleep estimate is a tracker finding. It is not a diagnosis of a sleep disorder.", low: "A larger deep-sleep estimate is the favorable direction on this panel." },
+      "Steps": { about: "Steps are the day’s counted steps. The chart target is 10,000, which is a common public target and not a clinical threshold.", mid: "A count near the target meets the goal drawn on this board.", high: "A count far under the target is the low-activity pattern on this sample.", low: "The step count is not expected to fall during the day. The minute update only adds steps." },
+      "Active": { about: "Active calories are the estimated energy above rest. The estimate depends on the device.", mid: "The figure moves only with the minute update, and only upward, because a day’s activity total does not decrease.", high: "A low total fits a low-activity day when it is read with the step count.", low: "A higher total is the more active direction on this panel." },
+      "Weight": { about: "Weight is the sample body mass in kilograms. It is not expected to change from minute to minute, so it stays on the daily report.", mid: "Day-to-day movement of a tenth of a kilogram is within ordinary scale and fluid variation.", high: "A larger change across daily reports is still a sample shift, not a measured fluid loss.", low: "Interpretation of weight needs height, which this panel carries as BMI on the medical board rather than here." },
+      "Body fat": { about: "Body-fat percentage on a consumer device is a model output, usually from bioimpedance.", mid: "The figure is read as a trend across days, not as a laboratory body-composition study.", high: "A higher percentage is the direction this panel marks for review beside weight and activity.", low: "A lower percentage is not, by itself, a fitness assessment." },
+      "Readiness": { about: "Readiness is a 0–100 summary built for this wellness panel from sleep, heart rate, and activity. It is not a validated clinical score.", mid: "A score in the green band means those inputs are mostly favorable on the daily report.", high: "A score under the green band means sleep, heart rate, or activity is unfavorable. The score should be opened into those inputs.", low: "On this scale a low score is the unfavorable direction." },
+      "Strain": { about: "Strain is a unitless load score for the day. Higher is more load on this panel.", mid: "A mid-range score is ordinary daily load.", high: "A high score is the direction associated with shorter sleep and lower heart-rate variability on this sample.", low: "A low score fits a lighter day, not a medical clearance." },
+      "Recovery": { about: "Recovery is a 0–100 sample score for how completely the prior load appears to have settled.", mid: "A high score is the favorable direction on this panel.", high: "A low score means the sample still shows load, usually beside a short night or a high strain figure.", low: "A high recovery score does not mean the person is fit for a particular effort." },
+      "Sleep debt": { about: "Sleep debt is the sample’s estimated hours short of its own sleep need. It is a tracker construct.", mid: "A debt near zero means the recorded week is close to that need.", high: "A debt of about 2 hours or more is the pattern this panel treats as accumulated short sleep.", low: "A zero debt is the favorable recording." },
+      "Temp": { about: "Temperature is in degrees Celsius. A single reading depends on the site (oral, tympanic, or axillary), which this summary does not specify.", mid: "About 36.5–37.2 °C is the ordinary band for many oral readings.", high: "A reading at or above about 37.5 °C is the pattern called fever until the site and a repeat reading are known.", low: "A low reading can be measurement site or a true low temperature. The sample does not separate those." },
+      "Cholesterol": { about: "Total cholesterol is a laboratory concentration in mmol/L. It is not a minute-to-minute vital sign, so it stays on the daily report.", mid: "Many laboratories treat a total under about 5.2 mmol/L as the desirable side, but treatment decisions use LDL, HDL, and risk, not the total alone.", high: "A total in the mid-6 mmol/L range, as on one of these samples, sits above that desirable band and is read with the LDL row.", low: "A low total is not automatically favorable if HDL is also low." },
+      "Respiratory rate": { about: "Respiratory rate is breaths per minute at rest. The count is easy to disturb by talking or by awareness of being counted.", mid: "About 12–20 breaths per minute is the usual adult resting band.", high: "A rate above that band is tachypnea. Pain, anxiety, fever, and lung or metabolic disease are all possible, and the rate does not choose.", low: "A rate under about 12 is slow for a resting adult and is interpreted with the mental state and with drugs, which this sample does not list unless they appear in the record line." },
+      "Glucose": { about: "Fasting glucose is a laboratory result in mmol/L. It does not move every minute; the chart is a seven-day sample of fasting values.", mid: "A fasting value under about 5.6 mmol/L is the band this panel marks as meeting the target.", high: "A fasting value in the 7 mmol/L range is above the usual diagnostic threshold for diabetes if it were confirmed, and a single sample panel is not that confirmation.", low: "A low fasting value, especially under about 4 mmol/L with symptoms, is the hypoglycemia pattern. This sample does not record symptoms." },
+      "Readmit": { about: "Readmission risk is a percentage constructed for this panel. It is not a validated hospital model and it is not a probability for a real person.", mid: "A single-digit percentage is the quieter pattern on this display.", high: "A percentage near 20 is the high pattern on this display. It should not be quoted as an individual risk.", low: "A low percentage is still not a clearance for discharge or for a procedure." },
+      "SpO2": { about: "Oxygen saturation is the pulse-oximeter estimate. It is a vital sign and may move by a tenth of a percent at the minute update.", mid: "At or above 95% is the band usually treated as acceptable on room air for a person without chronic lung disease.", high: "The unfavorable direction is downward. A value in the low 90s is the hypoxemia pattern and would be repeated, with the probe site checked, before it was acted on.", low: "A value of 99–100% is at the top of the scale. It does not measure ventilation." },
+      "BMI": { about: "Body-mass index is weight in kilograms divided by height in metres squared. It is a screening ratio, not a measure of fat or of fitness.", mid: "About 18.5–24.9 is the usual adult screening band.", high: "A BMI near 29 is in the range many guidelines call overweight to obese. The ratio does not describe where the weight is carried.", low: "A BMI under about 18.5 is the underweight screening range." },
+      "Systolic": { about: "Systolic pressure is the peak arterial pressure during the cardiac cycle, in mmHg, from the sample cuff reading.", mid: "On this gauge the green band is about 100–130 mmHg.", high: "A systolic pressure in the 150s is in the hypertensive range used by most office classifications. One reading does not make the diagnosis.", low: "A systolic pressure under about 90–100 mmHg is low for many adults and is read with symptoms and with the diastolic value." },
+      "Diastolic": { about: "Diastolic pressure is the pressure at the end of diastole, in mmHg.", mid: "On this gauge the green band is about 60–85 mmHg.", high: "A diastolic pressure in the mid-90s is high on standard office bands. It is interpreted with the systolic value, not alone.", low: "A diastolic pressure under about 60 mmHg widens the pulse pressure when systolic is preserved, and it is low if both numbers are low." },
+      "Pulse pressure": { about: "Pulse pressure is systolic minus diastolic pressure. On this board it is calculated from the two live readings, not measured separately.", mid: "About 40 mmHg is a typical resting difference.", high: "A difference near 60 mmHg is wide. Stiff arteries are one explanation in older adults; aortic runoff is another, and this sample cannot tell them apart.", low: "A narrow difference, especially with a low systolic pressure, is the pattern seen in low stroke volume." },
+      "Mean arterial pressure": { about: "Mean arterial pressure is estimated here as diastolic pressure plus one third of the pulse pressure. It is a calculated summary of the two cuff numbers.", mid: "A mean near 70–100 mmHg is the ordinary calculated range when both cuff numbers are in band.", high: "A mean above about 110 mmHg follows from high systolic and diastolic readings.", low: "A mean under about 65 mmHg is the range often discussed as low perfusion pressure. The formula is an estimate, not an arterial-line measurement." },
+      "Shock index": { about: "Shock index is heart rate divided by systolic pressure. It is calculated from the two displayed numbers.", mid: "A ratio near 0.5–0.7 is the usual resting range.", high: "A ratio approaching 1 is the pattern associated with disproportionate tachycardia or a falling systolic pressure. It is a prompt to look at both inputs, not a diagnosis of shock.", low: "A low ratio follows from a slow rate or a high systolic pressure." },
+      "TEWL": { about: "Transepidermal water loss is the evaporative water flux through the stratum corneum, here in g/m²h. The probe, the site, and the room humidity all change it.", mid: "A value under about 15 g/m²h is the quieter barrier pattern on this panel.", high: "A value in the mid-20s means the barrier is letting more water out. That is a biophysical finding, often beside low hydration, and it is not a diagnosis of a named dermatitis by itself.", low: "A low value fits a competent barrier at the site that was measured." },
+      "Hydration": { about: "Hydration is the capacitance or conductance estimate of water in the outer epidermis, shown here as a percentage of the device scale.", mid: "A value in the mid-40s or higher is the better-hydrated side of this panel.", high: "The unfavorable direction is downward. A value near 30 fits a dry outer epidermis and is read with water loss.", low: "A higher percentage is the favorable direction on this scale." },
+      "Sebum": { about: "Sebum is the lipid amount on the skin or scalp surface, in µg/cm², from a device tape or probe.", mid: "A mid-range value is ordinary sebum for the site.", high: "A high value is the oily pattern. On the face it clusters with the pore and acne findings; on the scalp it clusters with oily scale.", low: "A low value fits a dry surface and is not, by itself, a barrier defect." },
+      "Skin pH": { about: "Skin surface pH is normally mildly acidic. The reading is site-specific and is changed by washing and by products.", mid: "About 4.5–5.5 is the acidic range usually described for healthy skin surface.", high: "A pH approaching 6 is less acidic than that range and is discussed with barrier stress. It is not a diagnosis.", low: "A more acidic reading stays on the ordinary side of this panel." },
+      "Erythema": { about: "The erythema index is a device measure of redness. It is not a clinical grade of a rash unless a clinician has looked at the site.", mid: "A mid-range index fits background skin color plus a little redness.", high: "A high index means the probe saw more redness. Inflammation, recent washing, and the site itself can all raise it.", low: "A lower index fits less redness at the probed site." },
+      "Melanin": { about: "The melanin index is an optical estimate of pigment. It varies with skin type and with the site, and it is not a melanoma score.", mid: "The number describes pigment at the probe site on this device’s scale.", high: "A higher index means more pigment signal. It does not classify a lesion.", low: "A lower index means less pigment signal at that site." },
+      "Elasticity": { about: "R2 is a cutometer-style ratio of elastic recovery. Higher means more of the deformation came back.", mid: "A ratio around 0.6 is a mid-range recovery on this panel.", high: "The unfavorable direction is a lower ratio. Around 0.4 means less elastic return, which is a biophysical finding of the site, not a diagnosis of aging.", low: "A higher ratio is the better recovery direction on this scale." },
+      "Roughness": { about: "Roughness is a surface-texture measure in micrometres. Method and site determine the number.", mid: "A mid-range value is ordinary texture for the site.", high: "A higher value means a rougher surface on this scale and is read with dryness.", low: "A lower value means a smoother traced surface." },
+      "Skin index": { about: "The skin index is a 0–100 summary of this panel’s barrier, redness, and oil inputs. It is not a published dermatology score.", mid: "A score in the green band means those inputs are mostly favorable.", high: "A score under the green band should be opened into water loss, hydration, and redness rather than quoted alone.", low: "On this scale a low score is the unfavorable direction." },
+      "Flake": { about: "The flake score grades visible scale from 0 to 4. It is a clinical impression, not a weight of scale.", mid: "A score under about 1.5 meets the target drawn on the scalp chart.", high: "A score of 2.5 or more is obvious scale and, with oil and itch, is the pattern this sample labels seborrheic.", low: "A low score means little visible scale at the examination." },
+      "Itch": { about: "Itch is a 0–10 visual analogue score reported by the sample subject. It is a symptom, not a sign.", mid: "A score under about 2 is mild on this panel.", high: "A score above about 4 is moderate or worse and is read with scale and erythema.", low: "A score near zero means little reported itch." },
+      "Shed": { about: "Shed is the counted hairs per wash. Wash method and hair length change the count, so the series matters more than one day.", mid: "A count around 50–80 per wash is a common range cited for a full head of hair, with a wide spread.", high: "A count near 100 per wash is high for that casual range and is a reason to look at density over months, not at one wash.", low: "A lower count is the quieter direction on this panel." },
+      "Density": { about: "Follicular density is hairs per square centimetre at the photographed site. Trichoscopy density depends on the site and on whether only terminal hairs were counted.", mid: "Around 160–180 terminal hairs per cm² is a mid-range figure often quoted for a non-balding scalp site.", high: "The unfavorable direction on a density follow-up is downward. A count in the 140s is thinner than the mid-range quote and is interpreted only with the same site repeated.", low: "A higher density is the fuller direction on this panel." },
+      "Scalp index": { about: "The scalp index is a 0–100 summary of flake, oil, itch, and density on this panel. It is not a scarring-alopecia score.", mid: "A score in the green band means those inputs are mostly quiet.", high: "A score under the green band should be opened into flake, sebum, and itch.", low: "On this scale a low score is the unfavorable direction." },
+      "scalp:pH": { about: "Scalp surface pH is normally mildly acidic, in the same general region as facial skin, and it is changed by washing and by medicaments.", mid: "About 4.5–5.5 is the acidic range usually described for an untreated scalp surface.", high: "A pH near 6 is less acidic and is discussed with barrier irritation. The ketoconazole wash listed on some of these samples can itself change the reading.", low: "A more acidic reading stays on the ordinary side of this panel." },
+      "skin:pH": { about: "Skin surface pH is normally mildly acidic. The reading is site-specific and is changed by washing and by leave-on products.", mid: "About 4.5–5.5 is the acidic range usually described for healthy facial skin.", high: "A pH approaching 6 is less acidic than that range and is discussed with barrier stress.", low: "A more acidic reading stays on the ordinary side of this panel." },
+      "HbA1c": { about: "HbA1c is the percentage of hemoglobin that is glycated. It summarizes average glucose over about three months. It is not changed by a single meal.", mid: "Under 5.7% is the usual non-diabetic laboratory band.", high: "A value of 6.5% or more is the laboratory range used, with confirmation, in the diagnosis of diabetes. A value of 5.7–6.4% is the prediabetes range. This sample is not that confirmation.", low: "A low value is not a hypoglycemia diagnosis. Hemoglobin variants and anemia can lower the percentage." },
+      "LDL-C": { about: "LDL cholesterol is the laboratory low-density lipoprotein concentration in mmol/L.", mid: "Under about 3.4 mmol/L is the reference printed on this table. Treatment targets for people with vascular disease are often lower.", high: "A value above that reference is the high pattern. Decision-making uses overall risk, which this row does not contain.", low: "A low LDL is the favorable direction on this reference." },
+      "HDL-C": { about: "HDL cholesterol is the high-density lipoprotein concentration. On this table the unfavorable direction is downward.", mid: "Above about 1.0 mmol/L meets the reference printed here.", high: "A value under 1.0 mmol/L is low on that reference and is a risk marker, not a diagnosis.", low: "A higher HDL meets the reference. It is not a reason to ignore a high LDL." },
+      "TG": { about: "Triglyceride is the fasting or non-fasting concentration in mmol/L. This table does not state whether the sample was fasting.", mid: "Under about 1.7 mmol/L is the reference printed here.", high: "A value above that reference is high. Very high values, well above this table, are the range associated with pancreatitis risk; these samples are not in that range.", low: "A low triglyceride meets the reference." },
+      "eGFR": { about: "Estimated GFR is a filtration estimate from creatinine, age, and sex, in mL/min/1.73 m². The equation is not shown.", mid: "At or above 90 is the usual stage for normal filtration.", high: "The unfavorable direction is downward. A value in the 70s is mildly reduced and is staged only with a repeat and with urine protein, which this row does not include.", low: "A value above 90 meets the reference printed here." },
+      "ALT": { about: "ALT is a liver enzyme in U/L. It rises when hepatocytes are injured and also rises after hard exercise.", mid: "Under about 40 U/L is the reference printed on this table. Laboratories differ.", high: "A value above that reference is the high pattern. The degree matters: a value in the 50s is a mild elevation and is not a diagnosis of a liver disease.", low: "A low ALT is not clinically useful as a finding." },
+      "hs-CRP": { about: "High-sensitivity C-reactive protein is an inflammation marker in mg/L. It moves with infection, injury, and adiposity.", mid: "Under about 3 mg/L is the reference printed here. Cardiovascular risk cut-points often use 1 and 3 mg/L, and they apply only when the person is otherwise well.", high: "A value above 3 mg/L, and especially above 10, is more likely an acute-phase response than a chronic risk marker. This table cannot say which.", low: "A low value is the quieter inflammation pattern." },
+      "TSH": { about: "TSH is the pituitary signal to the thyroid, in mIU/L. The printed reference is about 0.4–4.0, and assays differ.", mid: "A value inside that interval is the euthyroid pattern on this reference.", high: "Above the interval is the pattern of an under-stimulated thyroid response, interpreted with free T4, which is not on this row.", low: "Below the interval is the pattern of a suppressed TSH, also interpreted with free hormone, which is not on this row." },
+      "Routine": { about: "The bar is the count of completed skincare sessions on each sample day. The drawn target is 2.", mid: "Days at the target meet the routine this panel is tracking.", high: "The unfavorable direction is a count under the target. It describes behavior, not the barrier.", low: "A missed day does not, by itself, change transepidermal water loss." },
+      "Glow": { about: "Glow is a 0–100 device estimate of surface reflectance. It is a cosmetic instrument reading.", mid: "A mid or high score is the brighter surface on this scale.", high: "A low score fits a duller surface and is read with roughness and hydration.", low: "A higher score is the favorable direction on this panel." },
+      "Pores": { about: "The pore figure is a device count or grade of visible pores at the imaged site.", mid: "A lower figure is the finer pattern on this panel.", high: "A higher figure means more visible pores at that site. It is not an acne count.", low: "A low figure is the favorable direction here." },
+      "ΔE": { about: "ΔE is a color-difference figure between sites or against a reference patch. Larger means a more visible color step.", mid: "A small ΔE is a difference many observers would not call obvious.", high: "A larger ΔE means the color step is easier to see. It does not name the pigment.", low: "A very small ΔE fits an even tone on the sites that were compared." },
+    };
+    NOTES["dental:pH"] = NOTES["Saliva pH"];
+    NOTES["skin:pH"] = NOTES["skin:pH"];
+    function resolveNote(label) {
+      const raw = String(label || "");
+      const key = raw.replace(/%$/, "");
+      return NOTES[`${state.board}:${raw}`] || NOTES[ALIAS[raw]] || NOTES[raw] || NOTES[ALIAS[key]] || NOTES[key] || null;
+    }
+    function enShown(text) {
+      return ROW_EN[text] || text;
+    }
+    function bandText(note, flag) {
+      if (!note) return "";
+      if (flag === "bad" || flag === "high") return note.high || note.mid;
+      if (flag === "low") return note.low || note.mid;
+      if (flag === "watch") return note.watch || note.mid;
+      return note.mid;
+    }
+    function subjectNow() {
+      const board = DATA[state.board];
+      return board.subjects[state.panel[state.board]];
+    }
+    function pack(title, findings, interpretation, extraCaveat) {
+      const subject = subjectNow();
+      return {
+        kicker: `Sample review · ${subject.id} · ${session.day} · Not a diagnosis`,
+        title,
+        findings,
+        interpretation,
+        caveats: extraCaveat ? `${CAVEAT} ${extraCaveat}` : CAVEAT,
+      };
+    }
+    function enLabel(label) {
+      return label && label.en ? label.en : String(label || "");
+    }
+    function buildRead(key) {
+      if (!session) return null;
+      const board = DATA[state.board];
+      const subject = subjectNow();
+      const chart = CHARTS[subject.id];
+      if (key === "daily") {
+        const lines = board.kpis.map((k, i) => `${k.label.en} ${fmt(session.kpis[i], k.dp, k.group)}${k.unit ? " " + k.unit : ""}`).join("; ");
+        return pack(
+          "Daily sample report",
+          `The report key is ${session.day} in Asia/Hong_Kong. Sample ${subject.id} (${chart ? chart.mrn : ""}) is on the ${board.title.en}. The date-keyed figures are: ${lines}.`,
+          "The same sample code produces a different numeric report on a different calendar day, and it keeps that report for the whole day. Wellness heart rate, heart-rate variability, steps, and active calories, and the medical temperature, heart rate, respiratory rate, oxygen saturation, and blood pressure, may each move by one display step at the next minute. Exam scores, laboratories, and the historical charts stay on the day’s report. Dental, skin, and scalp numbers do not jitter between minutes.",
+          "Tomorrow’s report is another sample day, not a recorded clinical course."
+        );
       }
+      if (key === "study") {
+        const reel = STUDIES[state.board] || [];
+        const shot = reel.length ? reel[cineIdx % reel.length] : null;
+        if (!shot) {
+          return pack(
+            "No imaging study",
+            "This wellness sample has no imaging study on file. The frame is intentionally empty.",
+            "Dental radiographs, endoscopy, dermoscopy, and trichoscopy are filed on the dental, medical, skin, and scalp boards respectively. They are not shown here, because a wellness record of heart rate, sleep, and activity is not those examinations.",
+            "An empty frame is not a normal imaging result. It means this sample was not given a study."
+          );
+        }
+        return pack(
+          `${shot.mod} sample still`,
+          `The frame is a ${shot.mod} educational still (${shot.note.en}) matched to the ${board.title.en}. It is still ${cineIdx % reel.length + 1} of ${reel.length}, and the reel does not advance more than once a second.`,
+          `A ${shot.mod} image is the modality that belongs on this board. The pixels are a credited teaching image. No measurement, no lesion call, and no comparison with a prior study is made from them, because the still is not a scan of sample ${subject.id}.`,
+          "The still is not a radiograph, dermatoscopy, or trichoscopy of the sample subject."
+        );
+      }
+      if (key.startsWith("kpi:")) {
+        const i = Number(key.split(":")[1]);
+        const k = board.kpis[i];
+        const label = k.label.en;
+        const value = fmt(session.kpis[i], k.dp, k.group);
+        const flag = subject.flags[i] || "";
+        const note = resolveNote(label);
+        return pack(label, `The daily report shows ${label} at ${value}${k.unit ? " " + k.unit : ""}. On this panel the result sits ${flag === "bad" ? "on the high side of the sample flag" : flag === "low" ? "on the low side of the sample flag" : flag === "watch" ? "at the edge of the sample flag" : "without an adverse sample flag"}.`, `${note ? note.about + " " : ""}${bandText(note, flag) || `${label} is interpreted with the other results on this board, not as a standalone finding.`}`);
+      }
+      if (key === "pair:head" || key === "pair:left" || key === "pair:right") {
+        const side = key === "pair:right" ? "right" : "left";
+        const label = enLabel(side === "left" ? board.pair.left : board.pair.right);
+        const value = side === "left" ? fmt(session.left, board.pair.lDp) : fmt(session.right, board.pair.rDp);
+        const unit = side === "left" ? (board.pair.lUnit || board.pair.unit) : (board.pair.rUnit || board.pair.unit);
+        const zones = side === "left" ? board.pair.lZones : board.pair.rZones;
+        const note = resolveNote(label);
+        const color = zoneColor(side === "left" ? session.left : session.right, zones);
+        const flag = color === RED ? (redIsLow(side === "left" ? session.left : session.right, zones) ? "low" : "bad") : color === AMBER ? "watch" : "";
+        const greens = zones.filter((z) => z.color === GREEN);
+        const band = greens.length ? ` The green band on this gauge runs from ${Math.min(...greens.map((z) => z.from))} to ${Math.max(...greens.map((z) => z.to))}.` : "";
+        const both = key === "pair:head" ? ` The paired reading is ${fmt(session.left, board.pair.lDp)}/${fmt(session.right, board.pair.rDp)}.` : "";
+        return pack(key === "pair:head" ? board.pair.title.en : label, `${label} is ${value}${unit ? " " + unit : ""}.${both}${band}`, `${note ? note.about + " " : ""}${bandText(note, flag)}`);
+      }
+      if (key === "big") {
+        const label = board.big.title.en;
+        const value = fmt(session.big, board.big.dp);
+        const zones = board.big.zones;
+        const color = zoneColor(session.big, zones);
+        const flag = color === RED ? (redIsLow(session.big, zones) ? "low" : "bad") : color === AMBER ? "watch" : "";
+        const note = resolveNote(label === "Pulse" ? "Rest HR" : label);
+        return pack(label, `${label} reads ${value}${board.big.unit ? " " + board.big.unit : ""}.`, `${note ? note.about + " " : ""}${bandText(note, flag) || "The gauge is a panel summary and should be read with the numbers that feed it."}`);
+      }
+      if (key.startsWith("foot:")) {
+        const i = Number(key.split(":")[1]);
+        const label = board.big.foot[i].en;
+        const value = fmt(session.foot[i], board.big.fdp[i]);
+        const note = resolveNote(label);
+        return pack(label, `${label} is ${value} on the ${session.day} report.`, `${note ? note.about + " " + note.mid : `${label} is a secondary figure on the same card as ${board.big.title.en}. It should be read with that primary result.`}`);
+      }
+      if (key.startsWith("line:")) {
+        const i = Number(key.split(":")[1]);
+        const s = board.line.series[i];
+        const label = s.name.en;
+        const value = fmt(session.lineEnd[i], s.dp);
+        const note = resolveNote(label);
+        return pack(label, `The latest point on the 15-day sample series for ${label} is ${value}. Earlier points stay on the daily report and are not rewritten each minute.`, `${note ? note.about + " " + note.mid : `${label} is a historical series ending at the day’s value.`} A slope printed beside the chart is the ordinary least-squares slope of that sample series, not a forecast.`);
+      }
+      if (key === "bar") {
+        const label = board.bar.name.en;
+        const note = resolveNote(label);
+        const lower = board.bar.better === "down";
+        const last = session.bars[session.bars.length - 1];
+        return pack(board.bar.title.en, `The seven daily values for ${label} end at ${fmt(last, board.bar.dp)}. The drawn target is ${board.bar.target}. ${lower ? "Lower than the target is the direction this chart treats as met." : "At or above the target is the direction this chart treats as met."}`, `${note ? note.about + " " + note.mid : "The bars are a seven-day sample, held for the calendar day."} Past days are not moved by the minute update.`);
+      }
+      if (key.startsWith("spark:")) {
+        const i = Number(key.split(":")[1]);
+        const s = board.sparks.items[i];
+        const label = s.label.en;
+        const value = fmt(session.sparkEnd[i], s.dp);
+        const note = resolveNote(label);
+        return pack(label, `The 14-day spark for ${label} ends at ${value}${s.unit ? " " + s.unit : ""}. The small delta is the change from the previous sample day to this endpoint.`, `${note ? note.about + " " + note.mid : `${label} is shown as a short trend so the endpoint is not read alone.`}`);
+      }
+      if (key.startsWith("donut:")) {
+        const i = Number(key.split(":")[1]);
+        const name = board.donut.slices[i].en;
+        const value = fmt(session.donut[i], board.donut.dp);
+        const sum = session.donut.reduce((a, b) => a + b, 0);
+        return pack(name, `${name} is ${value} ${enLabel(board.donut.unit)} in the ${board.donut.title.en} breakdown. The slices sum to ${fmt(sum, board.donut.dp)}.`, `This is a composition of the sample, not a new measurement. A larger slice means a larger share of that composition. It should be read with the title of the chart, because the same word can mean a region, a sleep stage, a cell line, or a skin attribute.`);
+      }
+      if (key.startsWith("table:")) {
+        const r = Number(key.split(":")[1]);
+        const row = subject.table[r];
+        const cells = row.map((cell, c) => {
+          const raw = cell && typeof cell === "object" ? String(cell.v) : String(cell);
+          const flag = cell && typeof cell === "object" ? cell.f || "" : "";
+          let shown = raw;
+          if (board.table.nums[c] && /^-?\d+(\.\d+)?$/.test(raw)) {
+            const dp = raw.includes(".") ? raw.split(".")[1].length : 0;
+            shown = fmt(Number(raw) + (session.nudge[r][c] || 0), dp);
+          }
+          return { name: enLabel(board.table.cols[c]), shown: enShown(shown), flag, text: enShown(raw) };
+        });
+        const title = cells[0].shown;
+        const body = cells.map((c) => `${c.name} ${c.shown}`).join("; ");
+        const lead = resolveNote(title);
+        const marked = cells.find((c) => c.flag);
+        const interp = cells.slice(1).map((c) => {
+          const note = resolveNote(c.name) || resolveNote(c.text);
+          if (!note || note === lead) return "";
+          return `${c.name}: ${bandText(note, c.flag)}`;
+        }).filter(Boolean).join(" ");
+        const leadText = lead ? `${lead.about} ${bandText(lead, marked ? marked.flag : "")}` : "";
+        return pack(String(title), `Row ${title} on ${board.table.title.en}: ${body}.`, [leadText, interp].filter(Boolean).join(" ") || `The row is one site or one analyte on the ${session.day} table. Numeric cells that carry a high, low, or watch mark are already flagged on the sample; the others sit inside the reference printed beside them.`);
+      }
+      return null;
+    }
+    function openRead(key) {
+      const note = buildRead(key);
+      if (!note) return;
+      document.getElementById("analysisKicker").textContent = note.kicker;
+      document.getElementById("analysisTitle").textContent = note.title;
+      document.getElementById("analysisFind").textContent = note.findings;
+      document.getElementById("analysisInterp").textContent = note.interpretation;
+      document.getElementById("analysisCaveat").textContent = note.caveats;
+      const box = document.getElementById("analysis");
+      box.hidden = false;
+      document.getElementById("analysisClose").focus();
+    }
+    function closeRead() {
+      document.getElementById("analysis").hidden = true;
+    }
+    function armClocks() {
+      if (liveTimer) clearTimeout(liveTimer);
+      if (clockTimer) clearInterval(clockTimer);
+      if (cineTimer) clearInterval(cineTimer);
+      cineAt = Date.now();
+      const minuteStep = () => {
+        tickLive();
+        liveTimer = setTimeout(minuteStep, 60000);
+      };
+      const wait = 60000 - (Date.now() % 60000);
+      liveTimer = setTimeout(minuteStep, wait > 0 ? wait : 60000);
+      clockTimer = setInterval(() => {
+        const el = document.getElementById("when");
+        if (el) el.textContent = stamp();
+        if (session && session.day !== reportDay()) {
+          arm();
+          paint();
+        }
+      }, 1000);
+      cineTimer = setInterval(advanceCine, 1000);
     }
 
     function mountPlot(id, title, draw) {
@@ -1732,6 +2138,10 @@
       card.querySelector(".legend").innerHTML = drawn.legend;
       card.querySelector(".chart-stat").textContent = drawn.stat;
       plot.innerHTML = drawn.svg;
+      plot.dataset.read = id === "line" ? "line:0" : "bar";
+      plot.classList.add("hit");
+      plot.tabIndex = 0;
+      plot.setAttribute("role", "button");
     }
 
     function paint() {
@@ -1744,7 +2154,7 @@
       document.getElementById("kpis").innerHTML = board.kpis.map((k, i) => {
         const flag = subject.flags[i];
         const dot = flag ? `<i class="dot ${flag}"></i>` : "";
-        return `<div class="kpi"><div class="kpi-ic">${ic(k.icon)}</div><div class="kpi-val">${fmt(session.kpis[i], k.dp, k.group)}${k.unit ? `<span class="unit">${k.unit}</span>` : ""}</div><div class="kpi-lab">${t(k.label)}${dot}</div></div>`;
+        return `<button type="button" class="kpi hit" data-read="kpi:${i}"><div class="kpi-ic">${ic(k.icon)}</div><div class="kpi-val">${fmt(session.kpis[i], k.dp, k.group)}${k.unit ? `<span class="unit">${k.unit}</span>` : ""}</div><div class="kpi-lab">${t(k.label)}${dot}</div></button>`;
       }).join("");
 
       const pst = ST[liveStatus(subject.pairStatus, subject.left, session.left, board.pair.lZones)];
@@ -1758,20 +2168,20 @@
       };
       const headlineUnit = board.pair.lUnit ? "" : board.pair.unit;
       document.getElementById("pair").innerHTML =
-        `<div class="g-head"><div class="g-metric">${t(board.pair.title)} ${fmt(session.left, board.pair.lDp)}/${fmt(session.right, board.pair.rDp)}${headlineUnit ? " " + headlineUnit : ""}</div><div class="g-status" style="color:${pst.c}">${t(pst)}</div></div>` +
+        `<div class="g-head"><button type="button" class="hit g-metric" data-read="pair:head">${t(board.pair.title)} ${fmt(session.left, board.pair.lDp)}/${fmt(session.right, board.pair.rDp)}${headlineUnit ? " " + headlineUnit : ""}</button><div class="g-status" style="color:${pst.c}">${t(pst)}</div></div>` +
         `<div class="g-names"><span>${t(board.pair.left)}</span><span>${t(board.pair.right)}</span></div>` +
-        `<div class="pair-gauges">${gaugeSVG(leftSpec, session.left)}${gaugeSVG(rightSpec, session.right)}</div>`;
+        `<div class="pair-gauges"><button type="button" class="hit gauge-hit" data-read="pair:left">${gaugeSVG(leftSpec, session.left)}</button><button type="button" class="hit gauge-hit" data-read="pair:right">${gaugeSVG(rightSpec, session.right)}</button></div>`;
 
       const bigSpec = {
         min: board.big.min, max: board.big.max, dp: board.big.dp,
         ticks: board.big.ticks, zones: board.big.zones, unit: board.big.unit,
       };
       const bst = ST[liveStatus(subject.bigStatus, subject.big, session.big, board.big.zones)];
-      paintStudy(subject);
+      showCine();
       document.getElementById("bigStatus").textContent = t(bst);
       document.getElementById("bigStatus").style.color = bst.c;
-      document.getElementById("bigGauge").innerHTML = gaugeSVG(bigSpec, session.big);
-      document.getElementById("bigFoot").innerHTML = board.big.foot.map((lab, i) => `<div><b>${fmt(session.foot[i], board.big.fdp[i])}</b><span>${t(lab)}</span></div>`).join("");
+      document.getElementById("bigGauge").innerHTML = `<button type="button" class="hit gauge-hit" data-read="big">${gaugeSVG(bigSpec, session.big)}</button>`;
+      document.getElementById("bigFoot").innerHTML = board.big.foot.map((lab, i) => `<button type="button" class="hit foot-hit" data-read="foot:${i}"><b>${fmt(session.foot[i], board.big.fdp[i])}</b><span>${t(lab)}</span></button>`).join("");
 
       mountPlot("line", t(board.line.title), (w, h) => lineSVG(board, subject, si, session.lineEnd, w, h));
       mountPlot("bar", t(board.bar.title), (w, h) => barSVG(board, subject, session.bars, w, h));
@@ -1788,7 +2198,7 @@
           shown = (d > 0 ? "+" : "−") + fmt(Math.abs(d), sp.dp);
         }
         const grouped = sp.dp === 0 && session.sparkEnd[i] >= 1000;
-        return `<div class="spark"><div class="hd"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(session.sparkEnd[i], sp.dp, grouped)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
+        return `<div class="spark hit" data-read="spark:${i}" tabindex="0" role="button"><div class="hd"><span class="lab">${t(sp.label)}</span><span class="val">${fmt(session.sparkEnd[i], sp.dp, grouped)}${sp.unit ? " " + sp.unit : ""}<span class="d ${cls}">${shown}</span></span></div>${sparkSVG(arr)}</div>`;
       }).join("");
       document.getElementById("sparks").innerHTML =
         `<div class="card-h"><div><div class="card-title">${t(board.sparks.title)}</div><div class="card-sub">${subject.id}</div></div></div><div class="spark-grid">${sparks}</div>`;
@@ -1805,10 +2215,10 @@
       const unit = t(board.donut.unit);
       document.getElementById("donut").innerHTML =
         `<div class="card-h"><div><div class="card-title">${t(board.donut.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
-        `<div class="donut-body">${donutSVG(slices, center, unit)}<div class="d-leg">${slices.map((s) => `<div><span><i style="background:${s.color}"></i>${t(s.name)}</span><b>${fmt(s.v, board.donut.dp)}</b></div>`).join("")}</div></div>`;
+        `<div class="donut-body">${donutSVG(slices, center, unit)}<div class="d-leg">${slices.map((s, i) => `<div class="hit" data-read="donut:${i}" tabindex="0" role="button"><span><i style="background:${s.color}"></i>${t(s.name)}</span><b>${fmt(s.v, board.donut.dp)}</b></div>`).join("")}</div></div>`;
 
       const head = board.table.cols.map((c, i) => `<th class="${board.table.nums[i] ? "num" : ""}">${t(c)}</th>`).join("");
-      const rows = subject.table.map((row, r) => `<tr>${row.map((c, i) => nudgedCell(c, board.table.nums[i], session.nudge[r][i])).join("")}</tr>`).join("");
+      const rows = subject.table.map((row, r) => `<tr class="hit" data-read="table:${r}" tabindex="0">${row.map((c, i) => nudgedCell(c, board.table.nums[i], session.nudge[r][i])).join("")}</tr>`).join("");
       document.getElementById("table").innerHTML =
         `<div class="card-h"><div><div class="card-title">${t(board.table.title)}</div><div class="card-sub">${subject.id}</div></div></div>` +
         `<div class="grow"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
@@ -1821,6 +2231,8 @@
       const si = state.panel[key];
       const subject = board.subjects[si];
       document.getElementById("big").innerHTML = "";
+      cineIdx = 0;
+      cineAt = Date.now();
       document.documentElement.lang = lang === "en" ? "en" : lang;
       document.getElementById("co").textContent = t(L("納米科研技術有限公司", "Nanotech Innovation"));
       document.getElementById("title").textContent = t(board.title);
@@ -1885,6 +2297,10 @@
         document.documentElement.dataset.imgW = String(Math.round(ir.width));
         document.documentElement.dataset.imgH = String(Math.round(ir.height));
       }
+      if (session) {
+        document.documentElement.dataset.reportDay = session.day;
+        document.documentElement.dataset.reportKpis = session.kpis.join(",");
+      }
     }
 
     function readRoute() {
@@ -1942,23 +2358,31 @@
     window.addEventListener("resize", audit);
     window.addEventListener("hashchange", () => { readRoute(); render(); });
 
-    let cineTimer = null;
-    function armCine() {
-      if (cineTimer) clearTimeout(cineTimer);
-      const step = () => {
-        const board = DATA[state.board];
-        const subject = board.subjects[state.panel[state.board]];
-        if (document.getElementById("cineImg")) paintStudy(subject);
-        const wait = 1000 - (Date.now() % 1000);
-        cineTimer = setTimeout(step, wait > 0 ? wait : 1000);
-      };
-      step();
-    }
+    document.getElementById("shell").addEventListener("click", (e) => {
+      const hit = e.target.closest("[data-read]");
+      if (!hit) return;
+      openRead(hit.dataset.read);
+    });
+    document.getElementById("shell").addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const hit = e.target.closest("[data-read]");
+      if (!hit || hit.tagName === "BUTTON") return;
+      e.preventDefault();
+      openRead(hit.dataset.read);
+    });
+    document.getElementById("analysisClose").addEventListener("click", closeRead);
+    document.getElementById("analysis").addEventListener("click", (e) => {
+      if (e.target.id === "analysis") closeRead();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeRead();
+    });
 
     readRoute();
     render();
-    liveTimer = setInterval(tickLive, 1000);
-    armCine();
+    armClocks();
+    const wantRead = new URLSearchParams(location.search).get("read");
+    if (wantRead) openRead(wantRead);
   </script>
 </body>
 </html>
