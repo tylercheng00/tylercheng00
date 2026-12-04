@@ -107,10 +107,12 @@
       outline: 2px solid var(--blue);
       outline-offset: 1px;
     }
+    .top { position: relative; z-index: 5; }
+    .more-wrap { position: relative; flex: none; }
     .menu {
       position: absolute;
-      top: 86px;
-      right: 14px;
+      top: calc(100% + 6px);
+      right: 0;
       width: 196px;
       background: #fff;
       border: 1px solid var(--line);
@@ -418,7 +420,11 @@
         inset: auto;
         height: auto;
         min-height: 100%;
-        padding: 12px 12px calc(24px + env(safe-area-inset-bottom));
+        padding:
+          calc(12px + env(safe-area-inset-top))
+          calc(12px + env(safe-area-inset-right))
+          calc(24px + env(safe-area-inset-bottom))
+          calc(12px + env(safe-area-inset-left));
         gap: 10px;
       }
       .top {
@@ -500,9 +506,18 @@
       .chart-top { flex-direction: column; align-items: flex-start; gap: 4px; }
       .chart-stat { font-size: 13px; }
       .legend { justify-content: flex-start; }
-      .menu { position: fixed; top: 12px; right: 12px; }
-      #analysis { padding: 12px; align-items: flex-end; }
-      .analysis-card { max-height: 88vh; }
+      .menu { left: 0; right: auto; }
+      #analysis {
+        align-items: flex-end;
+        padding:
+          calc(12px + env(safe-area-inset-top))
+          calc(12px + env(safe-area-inset-right))
+          calc(12px + env(safe-area-inset-bottom))
+          calc(12px + env(safe-area-inset-left));
+      }
+      .analysis-card {
+        max-height: calc(88vh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+      }
     }
   </style>
 </head>
@@ -523,9 +538,19 @@
         <span class="chip" id="chip"></span>
         <span class="when" id="when"></span>
         <button class="iconbtn" id="refresh" type="button" aria-label="Refresh"></button>
-        <button class="iconbtn" id="more" type="button" aria-label="More" aria-expanded="false">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>
-        </button>
+        <div class="more-wrap">
+          <button class="iconbtn" id="more" type="button" aria-label="More" aria-expanded="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg>
+          </button>
+          <div class="menu" id="menu" hidden>
+            <div class="menu-row" id="langs">
+              <button type="button" data-lang="zh-Hant">繁</button>
+              <button type="button" data-lang="zh-Hans">简</button>
+              <button type="button" data-lang="en">EN</button>
+            </div>
+            <a href="index.html" id="homeLink"></a>
+          </div>
+        </div>
       </div>
     </header>
     <div class="record" id="record"></div>
@@ -544,14 +569,6 @@
         <section class="card" id="donut"></section>
         <section class="card table-card" id="table"></section>
       </div>
-    </div>
-    <div class="menu" id="menu" hidden>
-      <div class="menu-row" id="langs">
-        <button type="button" data-lang="zh-Hant">繁</button>
-        <button type="button" data-lang="zh-Hans">简</button>
-        <button type="button" data-lang="en">EN</button>
-      </div>
-      <a href="index.html" id="homeLink"></a>
     </div>
   </div>
   <div id="analysis" hidden>
