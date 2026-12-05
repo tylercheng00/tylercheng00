@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-05T06:38:42.320040Z",
+  "updatedAt": "2026-12-05T20:01:33.344585Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-05": [
+    "2026-12-06": [
       {
         "id": "eb0d36384f736653",
         "publishedAt": "2026-12-04",
@@ -22,7 +22,7 @@
           "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。报道写道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 4 December: Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements. The report says: The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-05"
+        "day": "2026-12-06"
       },
       {
         "id": "bcd858da16e6f829",
@@ -39,7 +39,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「The week in charts: the FDA’s revolving door」。报道写道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 4 December: The week in charts: the FDA’s revolving door. The report says: The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-05"
+        "day": "2026-12-06"
       },
       {
         "id": "6499899f2664621a",
@@ -56,7 +56,7 @@
           "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Gearing up for the first FDA-approved psychedelics」。报道写道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
           "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
         },
-        "day": "2026-12-05"
+        "day": "2026-12-06"
       },
       {
         "id": "d32f50b06a7f2a33",
@@ -73,7 +73,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Google deepens clinical AI push with new open model for developers」。报道写道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 4 December: Google deepens clinical AI push with new open model for developers. The report says: Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-05"
+        "day": "2026-12-06"
       },
       {
         "id": "82a81b94ccb6cea0",
@@ -90,10 +90,78 @@
           "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。报道写道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 4 December: Vaxcyte data sparks investor angst; Ardelyx cuts staff. The report says: New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-05"
+        "day": "2026-12-06"
       }
     ],
-    "2026-12-04": [
+    "2026-12-05": [
+      {
+        "id": "0eb55a35f7fc87b9",
+        "publishedAt": "2026-12-04",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+          "zh-Hans": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+          "en": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。報導寫道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。报道写道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 4 December: Hypermobile Ehlers-Danlos is getting a new name, and patients are furious. The report says: Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "a47d922bab89d71e",
+        "publishedAt": "2026-12-04",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "New NIH proposal would get research in public much earlier",
+          "zh-Hans": "New NIH proposal would get research in public much earlier",
+          "en": "New NIH proposal would get research in public much earlier"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「New NIH proposal would get research in public much earlier」。報導寫道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「New NIH proposal would get research in public much earlier」。报道写道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 4 December: New NIH proposal would get research in public much earlier. The report says: NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "86eb1391d5b99eb4",
+        "publishedAt": "2026-12-04",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+          "zh-Hans": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+          "en": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。報導寫道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。报道写道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 4 December: Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding. The report says: “There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
+      {
+        "id": "49558909ad52a517",
+        "publishedAt": "2026-12-04",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+          "zh-Hans": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+          "en": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。報導寫道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。报道写道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 4 December: Deaths of two young marathoners raise new research questions about rhabdomyolysis. The report says: After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-05"
+      },
       {
         "id": "bc944c574a583a3d",
         "publishedAt": "2026-12-03",
@@ -109,25 +177,10 @@
           "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「5 pharma policy fights to watch in the next Congress」。报道写道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 3 December: 5 pharma policy fights to watch in the next Congress. The report says: Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-04"
-      },
-      {
-        "id": "e677851c40a07339",
-        "publishedAt": "2026-12-03",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-          "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-          "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-04"
-      },
+        "day": "2026-12-05"
+      }
+    ],
+    "2026-12-04": [
       {
         "id": "78a758a69bb0acab",
         "publishedAt": "2026-12-03",
@@ -176,6 +229,40 @@
           "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Rising health care costs are not affecting states equally」。報導寫道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Rising health care costs are not affecting states equally」。报道写道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      },
+      {
+        "id": "e677851c40a07339",
+        "publishedAt": "2026-12-03",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+          "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+          "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-04"
+      },
+      {
+        "id": "fd05b6d97041bcee",
+        "publishedAt": "2026-12-03",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Medical schools must build climate change into the curriculum",
+          "zh-Hans": "Opinion: Medical schools must build climate change into the curriculum",
+          "en": "Opinion: Medical schools must build climate change into the curriculum"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: Medical schools must build climate change into the curriculum」。報導寫道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: Medical schools must build climate change into the curriculum」。报道写道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 3 December: Opinion: Medical schools must build climate change into the curriculum. The report says: “Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-04"
       }
@@ -266,93 +353,6 @@
         },
         "day": "2026-12-03"
       }
-    ],
-    "2026-12-02": [
-      {
-        "id": "6721448b0215321d",
-        "publishedAt": "2026-12-02",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Kennedy’s definition of ultra-processed foods is here at last",
-          "zh-Hans": "Kennedy’s definition of ultra-processed foods is here at last",
-          "en": "Kennedy’s definition of ultra-processed foods is here at last"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Kennedy’s definition of ultra-processed foods is here at last」。報導寫道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Kennedy’s definition of ultra-processed foods is here at last」。报道写道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 2 December: Kennedy’s definition of ultra-processed foods is here at last. The report says: After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-02"
-      },
-      {
-        "id": "8ac130132b57594d",
-        "publishedAt": "2026-12-02",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "How STAT got inside Epic Systems",
-          "zh-Hans": "How STAT got inside Epic Systems",
-          "en": "How STAT got inside Epic Systems"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「How STAT got inside Epic Systems」。報導寫道：STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「How STAT got inside Epic Systems」。报道写道：STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 2 December: How STAT got inside Epic Systems. The report says: STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-02"
-      },
-      {
-        "id": "c18e6e20a7db29cb",
-        "publishedAt": "2026-12-02",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
-          "zh-Hans": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
-          "en": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。報導寫道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。报道写道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 2 December: Bipartisan group of lawmakers oppose Medicare pay cut for doctors. The report says: A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-02"
-      },
-      {
-        "id": "f4a7091970b36cbd",
-        "publishedAt": "2026-12-02",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: What the White House gets right about fixing American science",
-          "zh-Hans": "Opinion: What the White House gets right about fixing American science",
-          "en": "Opinion: What the White House gets right about fixing American science"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Opinion: What the White House gets right about fixing American science」。報導寫道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Opinion: What the White House gets right about fixing American science」。报道写道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 2 December: Opinion: What the White House gets right about fixing American science. The report says: “Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-02"
-      },
-      {
-        "id": "94dffd0456852548",
-        "publishedAt": "2026-12-01",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-        "title": {
-          "zh-Hant": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-          "zh-Hans": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-          "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-02"
-      }
     ]
   },
   "articles": [
@@ -371,7 +371,7 @@
         "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。报道写道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 4 December: Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements. The report says: The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-05"
+      "day": "2026-12-06"
     },
     {
       "id": "bcd858da16e6f829",
@@ -388,7 +388,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「The week in charts: the FDA’s revolving door」。报道写道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 4 December: The week in charts: the FDA’s revolving door. The report says: The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-05"
+      "day": "2026-12-06"
     },
     {
       "id": "6499899f2664621a",
@@ -405,7 +405,7 @@
         "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Gearing up for the first FDA-approved psychedelics」。报道写道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
       },
-      "day": "2026-12-05"
+      "day": "2026-12-06"
     },
     {
       "id": "d32f50b06a7f2a33",
@@ -422,7 +422,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Google deepens clinical AI push with new open model for developers」。报道写道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 4 December: Google deepens clinical AI push with new open model for developers. The report says: Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-05"
+      "day": "2026-12-06"
     },
     {
       "id": "82a81b94ccb6cea0",
@@ -438,6 +438,74 @@
         "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。報導寫道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。报道写道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 4 December: Vaxcyte data sparks investor angst; Ardelyx cuts staff. The report says: New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-06"
+    },
+    {
+      "id": "0eb55a35f7fc87b9",
+      "publishedAt": "2026-12-04",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+        "zh-Hans": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+        "en": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。報導寫道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。报道写道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 4 December: Hypermobile Ehlers-Danlos is getting a new name, and patients are furious. The report says: Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "a47d922bab89d71e",
+      "publishedAt": "2026-12-04",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "New NIH proposal would get research in public much earlier",
+        "zh-Hans": "New NIH proposal would get research in public much earlier",
+        "en": "New NIH proposal would get research in public much earlier"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「New NIH proposal would get research in public much earlier」。報導寫道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「New NIH proposal would get research in public much earlier」。报道写道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 4 December: New NIH proposal would get research in public much earlier. The report says: NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "86eb1391d5b99eb4",
+      "publishedAt": "2026-12-04",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+        "zh-Hans": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+        "en": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。報導寫道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。报道写道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 4 December: Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding. The report says: “There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-05"
+    },
+    {
+      "id": "49558909ad52a517",
+      "publishedAt": "2026-12-04",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+        "zh-Hans": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+        "en": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。報導寫道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。报道写道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 4 December: Deaths of two young marathoners raise new research questions about rhabdomyolysis. The report says: After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-05"
     },
@@ -456,24 +524,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「5 pharma policy fights to watch in the next Congress」。报道写道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 3 December: 5 pharma policy fights to watch in the next Congress. The report says: Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-04"
-    },
-    {
-      "id": "e677851c40a07339",
-      "publishedAt": "2026-12-03",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-        "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-04"
+      "day": "2026-12-05"
     },
     {
       "id": "78a758a69bb0acab",
@@ -523,6 +574,40 @@
         "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Rising health care costs are not affecting states equally」。報導寫道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Rising health care costs are not affecting states equally」。报道写道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
+    {
+      "id": "e677851c40a07339",
+      "publishedAt": "2026-12-03",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+        "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-04"
+    },
+    {
+      "id": "fd05b6d97041bcee",
+      "publishedAt": "2026-12-03",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Medical schools must build climate change into the curriculum",
+        "zh-Hans": "Opinion: Medical schools must build climate change into the curriculum",
+        "en": "Opinion: Medical schools must build climate change into the curriculum"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: Medical schools must build climate change into the curriculum」。報導寫道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: Medical schools must build climate change into the curriculum」。报道写道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 3 December: Opinion: Medical schools must build climate change into the curriculum. The report says: “Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-04"
     },
@@ -610,91 +695,6 @@
         "en": "STAT, 2 December: CDC director says agency will release plan to regain U.S. measles elimination status. The report says: The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-03"
-    },
-    {
-      "id": "6721448b0215321d",
-      "publishedAt": "2026-12-02",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Kennedy’s definition of ultra-processed foods is here at last",
-        "zh-Hans": "Kennedy’s definition of ultra-processed foods is here at last",
-        "en": "Kennedy’s definition of ultra-processed foods is here at last"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Kennedy’s definition of ultra-processed foods is here at last」。報導寫道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Kennedy’s definition of ultra-processed foods is here at last」。报道写道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 2 December: Kennedy’s definition of ultra-processed foods is here at last. The report says: After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-02"
-    },
-    {
-      "id": "8ac130132b57594d",
-      "publishedAt": "2026-12-02",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "How STAT got inside Epic Systems",
-        "zh-Hans": "How STAT got inside Epic Systems",
-        "en": "How STAT got inside Epic Systems"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「How STAT got inside Epic Systems」。報導寫道：STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「How STAT got inside Epic Systems」。报道写道：STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 2 December: How STAT got inside Epic Systems. The report says: STAT reporters uncovered inside details about how one of health care’s most secretive, and influential, companies operates. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-02"
-    },
-    {
-      "id": "c18e6e20a7db29cb",
-      "publishedAt": "2026-12-02",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
-        "zh-Hans": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
-        "en": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。報導寫道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Bipartisan group of lawmakers oppose Medicare pay cut for doctors」。报道写道：A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 2 December: Bipartisan group of lawmakers oppose Medicare pay cut for doctors. The report says: A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-02"
-    },
-    {
-      "id": "f4a7091970b36cbd",
-      "publishedAt": "2026-12-02",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/02/white-house-science-report-training-scientists-phds-incentives/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: What the White House gets right about fixing American science",
-        "zh-Hans": "Opinion: What the White House gets right about fixing American science",
-        "en": "Opinion: What the White House gets right about fixing American science"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Opinion: What the White House gets right about fixing American science」。報導寫道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Opinion: What the White House gets right about fixing American science」。报道写道：“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 2 December: Opinion: What the White House gets right about fixing American science. The report says: “Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-02"
-    },
-    {
-      "id": "94dffd0456852548",
-      "publishedAt": "2026-12-01",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-      "title": {
-        "zh-Hant": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-        "zh-Hans": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
-        "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 1 日 的報導，題目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。報導寫道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 1 日 的报道，题目是「Sara Brenner again tapped to lead FDA as ‘acting’ commissioner」。报道写道：The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 1 December: Sara Brenner again tapped to lead FDA as ‘acting’ commissioner. The report says: The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-02"
     }
   ],
   "disclaimer": {

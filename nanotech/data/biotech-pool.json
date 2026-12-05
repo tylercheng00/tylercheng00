@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-05T06:38:42.219090Z",
+  "updatedAt": "2026-12-05T20:01:33.280187Z",
   "items": [
+    {
+      "id": "b6540cbd208242ce",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Impact of short-term frozen storage of canine fecal samples on in vitro fermentation characteristics of dietary fibers"
+      },
+      "summary": {
+        "en": "Impact of short-term frozen storage of canine fecal samples on in vitro fermentation characteristics of dietary fibers"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83654-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "4f28bf700d92c51e",
       "publishedAt": "2026-12-05T00:00:00Z",
@@ -24,6 +46,28 @@
       }
     },
     {
+      "id": "c305e24180e939a3",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance"
+      },
+      "summary": {
+        "en": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80378-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "39534f8d07c6efc5",
       "publishedAt": "2026-12-05T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -34,6 +78,28 @@
         "en": "Green-synthesized silver and copper oxide nanoparticles enhance groundnut growth and foliar disease management via seed priming and foliar spray"
       },
       "url": "https://www.nature.com/articles/s41598-026-83277-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fc1b8c7f660ff073",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "3D-printed ferulic acid-loaded alginate/PEG/nanocrystalline cellulose composite hydrogel inks for potential skin tissue engineering applications"
+      },
+      "summary": {
+        "en": "3D-printed ferulic acid-loaded alginate/PEG/nanocrystalline cellulose composite hydrogel inks for potential skin tissue engineering applications"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81561-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2564,72 +2630,6 @@
         "en": "Off-the-shelf multilayer vascular grafts with damage-resistant hydrogel coatings incorporating integrin targeting"
       },
       "url": "https://www.nature.com/articles/s44385-026-00107-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cc8ac830d5d50239",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
-      },
-      "summary": {
-        "en": "Comparative characterization of decellularized bovine pericardial scaffolds and in vivo evaluation for diabetic wound healing"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81841-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "aa6fdbbfcb9e3c89",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
-      },
-      "summary": {
-        "en": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness"
-      },
-      "url": "https://www.nature.com/articles/s41596-026-01456-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9fcf321f305314ef",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
-      },
-      "summary": {
-        "en": "Single-molecule force mapping reveals structural features of U and m1Ψ-modified vaccine mRNAs"
-      },
-      "url": "https://www.nature.com/articles/s44341-026-00060-8",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
