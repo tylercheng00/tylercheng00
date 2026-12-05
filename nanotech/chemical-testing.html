@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("nanotech-lang");
+        if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>化學檢測 · Nanotech Innovation</title>
+  <meta name="description" content="化學檢測服務：範圍、流程、交付與合規邊界" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-entities">
+        <span class="zh-hant">納米科研技術有限公司（香港）</span>
+        <span class="zh-hans">纳米科研技术有限公司（香港）</span>
+        <span class="en">Nanotech Innovation Limited (Hong Kong)</span>
+        <span class="zh-hant">康納科研技術（廣州）有限公司</span>
+        <span class="zh-hans">康纳科研技术（广州）有限公司</span>
+        <span class="en">Nanotech Innovation (Guangzhou) Limited</span>
+      </div>
+      <nav class="region-bar" aria-label="Region">
+        <a href="us/index.html" data-region-link="us"><span class="zh-hant">美國</span><span class="zh-hans">美国</span><span class="en">US</span></a>
+        <a href="hk/index.html" data-region-link="hk"><span class="zh-hant">香港</span><span class="zh-hans">香港</span><span class="en">HK</span></a>
+        <a href="cn/index.html" data-region-link="cn"><span class="zh-hant">內地</span><span class="zh-hans">内地</span><span class="en">CN</span></a>
+        <a href="au/index.html" data-region-link="au"><span class="zh-hant">澳洲</span><span class="zh-hans">澳洲</span><span class="en">AU</span></a>
+        <a href="sea/index.html" data-region-link="sea"><span class="zh-hant">東南亞</span><span class="zh-hans">东南亚</span><span class="en">SEA</span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh-Hant" aria-pressed="true">繁</button>
+        <button type="button" data-lang="zh-Hans" aria-pressed="false">简</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="assets/logo-mark.png" alt="" width="40" height="40" />
+        <span class="logo-text">
+          <strong class="zh-hant">納米科研技術有限公司</strong>
+          <strong class="zh-hans">纳米科研技术有限公司</strong>
+          <strong class="en">Nanotech Innovation Limited</strong>
+          <small class="zh-hant">香港 · 廣州</small>
+          <small class="zh-hans">香港 · 广州</small>
+          <small class="en">Hong Kong · Guangzhou</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html"><span class="zh-hant">關於我們</span><span class="zh-hans">关于我们</span><span class="en">About</span></a>
+        <a href="founder.html"><span class="zh-hant">創辦人</span><span class="zh-hans">创办人</span><span class="en">Founder</span></a>
+        <a href="services.html" aria-current="page"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a>
+        <a href="case-study.html"><span class="zh-hant">案例</span><span class="zh-hans">案例</span><span class="en">Case study</span></a>
+        <a href="insights.html"><span class="zh-hant">洞察</span><span class="zh-hans">洞察</span><span class="en">Insights</span></a>
+        <a href="patents.html"><span class="zh-hant">知識產權</span><span class="zh-hans">知识产权</span><span class="en">IP</span></a>
+        <a href="monitor.html"><span class="zh-hant">監測</span><span class="zh-hans">监测</span><span class="en">Monitor</span></a>
+        <a class="nav-cta" href="contact.html"><span class="zh-hant">聯絡我們</span><span class="zh-hans">联系我们</span><span class="en">Contact</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero has-photo">
+      <div class="page-hero-photo" aria-hidden="true" style="background-image:url('assets/media/lab-glassware.jpg')"></div>
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html"><span class="zh-hant">首頁</span><span class="zh-hans">首页</span><span class="en">Home</span></a> / <a href="services.html"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a> / <span class="zh-hant">化學檢測</span><span class="zh-hans">化学检测</span><span class="en">Chemical testing</span></div>
+        <h1 class="zh-hant">化學檢測服務</h1>
+        <h1 class="zh-hans">化学检测服务</h1>
+        <h1 class="en">Chemical testing services</h1>
+        <p class="zh-hant">為研發、品控與跨境合作對齊檢測範圍、方法與交付邊界——先書面確認，再收樣。</p>
+        <p class="zh-hans">为研发、品控与跨境合作对齐检测范围、方法与交付边界——先书面确认，再收样。</p>
+        <p class="en">Align scope, methods and deliverable boundaries for R&amp;D, QC and cross-border work — written confirmation before samples move.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <span class="section-label"><span class="zh-hant">服務範圍</span><span class="zh-hans">服务范围</span><span class="en">Scope</span></span>
+          <h2 class="section-title zh-hant">材料與工藝相關的化學分析路徑</h2>
+          <h2 class="section-title zh-hans">材料与工艺相关的化学分析路径</h2>
+          <h2 class="section-title en">Chemical analysis pathways for materials and process</h2>
+          <p class="section-lead zh-hant">我們協助合作方釐清「測什麼、用哪類方法、報告要回答什麼問題」。常見方向包括成分／雜質輪廓、溶劑與殘留相關指標、穩定性與批次一致性討論，以及把規格寫進可執行的驗收語言。具體項目以書面範圍為準，並可按需要協同合資格檢測實驗室執行。</p>
+          <p class="section-lead zh-hans">我们协助合作方厘清「测什么、用哪类方法、报告要回答什么问题」。常见方向包括成分／杂质轮廓、溶剂与残留相关指标、稳定性与批次一致性讨论，以及把规格写进可执行的验收语言。具体项目以书面范围为准，并可按需要协同合资格检测实验室执行。</p>
+          <p class="section-lead en">We help partners decide what to measure, which method families fit, and what question the report must answer. Typical themes: composition / impurity profiles, solvent and residue-related markers, stability and lot-consistency discussions, and turning specs into workable acceptance language. Projects follow a written scope and may be executed with qualified testing laboratories when needed.</p>
+        </div>
+        <div class="reveal">
+          <p class="zh-hant" style="color:var(--ink-soft);max-width:42ch">本服務不作臨床診斷、不作藥品／醫療器材註冊擔保，亦不虛構未經驗證的配方或功效數據。</p>
+          <p class="zh-hans" style="color:var(--ink-soft);max-width:42ch">本服务不作临床诊断、不作药品／医疗器材注册担保，亦不虚构未经验证的配方或功效数据。</p>
+          <p class="en" style="color:var(--ink-soft);max-width:42ch">Not a clinical diagnosis service; not a guarantee of drug or device registration; we do not invent unverified formulas or efficacy data.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label"><span class="zh-hant">流程</span><span class="zh-hans">流程</span><span class="en">Process</span></span>
+          <h2 class="section-title zh-hant">從問題到報告</h2>
+          <h2 class="section-title zh-hans">从问题到报告</h2>
+          <h2 class="section-title en">From question to report</h2>
+        </div>
+        <div class="flow-track reveal">
+          <div class="flow-step">
+            <span class="n">01</span>
+            <h3><span class="zh-hant">對齊問題</span><span class="zh-hans">对齐问题</span><span class="en">Frame the question</span></h3>
+            <p class="zh-hant">樣本類型、目標指標、用途（研發／品控／合作交接）與合規語境。</p>
+            <p class="zh-hans">样本类型、目标指标、用途（研发／品控／合作交接）与合规语境。</p>
+            <p class="en">Sample type, target markers, use (R&amp;D / QC / partner handoff) and compliance context.</p>
+          </div>
+          <div class="flow-step">
+            <span class="n">02</span>
+            <h3><span class="zh-hant">書面範圍</span><span class="zh-hans">书面范围</span><span class="en">Written scope</span></h3>
+            <p class="zh-hant">方法家族、檢測限討論、交付物、時程與安全／運輸職責。</p>
+            <p class="zh-hans">方法家族、检测限讨论、交付物、时程与安全／运输职责。</p>
+            <p class="en">Method family, LOD/LOQ discussion, deliverables, timeline, safety and shipping duties.</p>
+          </div>
+          <div class="flow-step">
+            <span class="n">03</span>
+            <h3><span class="zh-hant">收樣與檢測</span><span class="zh-hans">收样与检测</span><span class="en">Receive &amp; test</span></h3>
+            <p class="zh-hant">按範圍收樣；必要時轉交合資格實驗室並保留鏈條紀錄。</p>
+            <p class="zh-hans">按范围收样；必要时转交合资格实验室并保留链条记录。</p>
+            <p class="en">Receive samples per scope; transfer to a qualified lab when needed and keep chain notes.</p>
+          </div>
+          <div class="flow-step">
+            <span class="n">04</span>
+            <h3><span class="zh-hant">交付與解讀邊界</span><span class="zh-hans">交付与解读边界</span><span class="en">Deliver &amp; bound interpretation</span></h3>
+            <p class="zh-hant">報告／摘要＋方法與限制說明；不越權解讀為臨床或註冊結論。</p>
+            <p class="zh-hans">报告／摘要＋方法与限制说明；不越权解读为临床或注册结论。</p>
+            <p class="en">Report or summary plus method and limits — not clinical or registration conclusions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label"><span class="zh-hant">對象與交付</span><span class="zh-hans">对象与交付</span><span class="en">Who &amp; deliverables</span></span>
+          <h2 class="section-title zh-hant">適合誰、拿到什麼</h2>
+          <h2 class="section-title zh-hans">适合谁、拿到什么</h2>
+          <h2 class="section-title en">Who it is for, what you receive</h2>
+        </div>
+        <div class="service-blocks">
+          <article class="service-block reveal"><div class="service-id">A</div><div>
+            <h2><span class="zh-hant">適合對象</span><span class="zh-hans">适合对象</span><span class="en">Audience</span></h2>
+            <p class="zh-hant">高校與產業研發組、配方／工藝團隊、需要跨境交接證據的合作方，以及希望把規格寫清楚的品控負責人。</p>
+            <p class="zh-hans">高校与产业研发组、配方／工艺团队、需要跨境交接证据的合作方，以及希望把规格写清楚的品控负责人。</p>
+            <p class="en">University and industry R&amp;D groups, formulation / process teams, partners who need handoff evidence across borders, and QC leads who need clearer specs.</p>
+          </div></article>
+          <article class="service-block reveal"><div class="service-id">B</div><div>
+            <h2><span class="zh-hant">交付物</span><span class="zh-hans">交付物</span><span class="en">Deliverables</span></h2>
+            <p class="zh-hant">書面範圍、方法與樣本要求清單、檢測報告或摘要（依項目）、限制與下一步建議（非法律／臨床意見）。</p>
+            <p class="zh-hans">书面范围、方法与样本要求清单、检测报告或摘要（依项目）、限制与下一步建议（非法律／临床意见）。</p>
+            <p class="en">Written scope, method and sample checklist, report or summary (by project), limits and next-step notes (not legal or clinical advice).</p>
+          </div></article>
+          <article class="service-block reveal"><div class="service-id">C</div><div>
+            <h2><span class="zh-hant">合規邊界</span><span class="zh-hans">合规边界</span><span class="en">Compliance boundaries</span></h2>
+            <p class="zh-hant">檢測結果受樣本品質、方法選擇與實驗室能力約束。我們不保證特定監管機關採納，亦不替代註冊代理人或合資格實驗室的正式認證表述。</p>
+            <p class="zh-hans">检测结果受样本质量、方法选择与实验室能力约束。我们不保证特定监管机关采纳，亦不替代注册代理人或合资格实验室的正式认证表述。</p>
+            <p class="en">Results depend on sample quality, method choice and lab capability. We do not guarantee regulator acceptance, and we do not replace a registration agent or a lab’s formal accreditation statements.</p>
+          </div></article>
+        </div>
+        <p class="reveal" style="margin-top:2rem"><a class="btn btn-dark" href="contact.html"><span class="zh-hant">查詢化學檢測</span><span class="zh-hans">查询化学检测</span><span class="en">Enquire about chemical testing</span></a>
+        <a class="btn btn-ghost" href="mailto:tyler.cheng@alumni.ust.hk?subject=%5BNanotech%5D%20Chemical%20testing" style="margin-left:0.75rem">tyler.cheng@alumni.ust.hk</a></p>
+      </div>
+    </section>
+    <section class="photo-band reveal" style="background-image:url('assets/media/lab-microscope.jpg')" aria-hidden="true"></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong class="zh-hant">納米科研技術有限公司</strong>
+          <strong class="zh-hans">纳米科研技术有限公司</strong>
+          <strong class="en">Nanotech Innovation Limited</strong>
+          <p class="zh-hant">香港納米科技與知識產權平台，連同廣州附屬公司服務大灣區研發落地。</p>
+          <p class="zh-hans">香港纳米科技与知识产权平台，连同广州附属公司服务大湾区研发落地。</p>
+          <p class="en">A Hong Kong nanotech and IP platform, with our Guangzhou affiliate supporting Greater Bay Area R&amp;D.</p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hant">導覽</span><span class="zh-hans">导览</span><span class="en">Explore</span></h4>
+          <a href="about.html"><span class="zh-hant">關於我們</span><span class="zh-hans">关于我们</span><span class="en">About</span></a>
+          <a href="founder.html"><span class="zh-hant">創辦人</span><span class="zh-hans">创办人</span><span class="en">Founder</span></a>
+          <a href="services.html"><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></a>
+          <a href="case-study.html"><span class="zh-hant">案例</span><span class="zh-hans">案例</span><span class="en">Case study</span></a>
+          <a href="insights.html"><span class="zh-hant">生物科技洞察</span><span class="zh-hans">生物科技洞察</span><span class="en">Biotech Insights</span></a>
+          <a href="index.html"><span class="zh-hant">教育合作</span><span class="zh-hans">教育合作</span><span class="en">Education</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hant">業務</span><span class="zh-hans">业务</span><span class="en">Services</span></h4>
+          <a href="services.html"><span class="zh-hant">業務概覽</span><span class="zh-hans">业务概览</span><span class="en">Overview</span></a>
+          <a href="patents.html"><span class="zh-hant">專利申請協助</span><span class="zh-hans">专利申请协助</span><span class="en">Patent support</span></a>
+          <a href="chemical-testing.html"><span class="zh-hant">化學檢測</span><span class="zh-hans">化学检测</span><span class="en">Chemical testing</span></a>
+          <a href="gene-testing.html"><span class="zh-hant">基因檢測</span><span class="zh-hans">基因检测</span><span class="en">Gene testing</span></a>
+          <a href="technology-transfer.html"><span class="zh-hant">技術轉移</span><span class="zh-hans">技术转移</span><span class="en">Tech transfer</span></a>
+          <a href="monitor.html"><span class="zh-hant">健康監測台</span><span class="zh-hans">健康监测台</span><span class="en">Health monitor</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hant">聯絡</span><span class="zh-hans">联络</span><span class="en">Contact</span></h4>
+          <a href="mailto:tyler.cheng@alumni.ust.hk">tyler.cheng@alumni.ust.hk</a>
+          <a href="contact.html"><span class="zh-hant">聯絡表格</span><span class="zh-hans">联络表格</span><span class="en">Enquiry form</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="zh-hant">© 2026 納米科研技術有限公司 · 康納科研技術（廣州）有限公司</span>
+        <span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span>
+        <span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
+      </div>
+      <p class="disclaimer zh-hant">本網站僅作公司介紹，不包含機密技術細節、臨床數據或已獲批醫療產品聲明。</p>
+      <p class="disclaimer zh-hans">本网站仅作公司介绍，不包含机密技术细节、临床数据或已获批医疗产品声明。</p>
+      <p class="disclaimer en">For company introduction only — no confidential technical details, clinical data, or approved medical product claims.</p>
+    </div>
+  </footer>
+  <script src="js/region.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

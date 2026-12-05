@@ -182,9 +182,10 @@ def page_shell(*, region: str | None, title: str, description: str, location: st
         <div class="footer-col">
           <h4>{T(region or "hk", "業務與工具", "业务与工具", "Work &amp; tools")}</h4>
           <a href="{p}insights.html">{T(region or "hk", "生物科技洞察", "生物科技洞察", "Biotech Insights")}</a>
-          <a href="{p}gene-testing.html">{T(region or "hk", "基因檢測導讀", "基因检测导读", "Gene testing primer")}</a>
+          <a href="{p}patents.html">{T(region or "hk", "專利申請協助", "专利申请协助", "Patent support")}</a>
+          <a href="{p}chemical-testing.html">{T(region or "hk", "化學檢測", "化学检测", "Chemical testing")}</a>
+          <a href="{p}gene-testing.html">{T(region or "hk", "基因檢測服務", "基因检测服务", "Gene testing")}</a>
           <a href="{p}monitor.html">{T(region or "hk", "健康監測台", "健康监测台", "Health monitor")}</a>
-          <a href="{p}patents.html">{T(region or "hk", "知識產權", "知识产权", "IP")}</a>
           {stem_footer}
         </div>
         <div class="footer-col">
@@ -214,7 +215,7 @@ def photo(src: str, root: bool = False) -> str:
 # —— HOME LAYOUTS (structurally different) ——
 
 def home_hk() -> str:
-    """Classic pre-redesign Nanotech home: hero + orbs, explore grid, photo, founder split."""
+    """Hong Kong desk: market + product through GBA context (STEM demoted)."""
     r = "hk"
     main = f'''  <main class="layout-hk">
     <section class="hero">
@@ -225,26 +226,27 @@ def home_hk() -> str:
       <div class="container hero-content">
         {region_bar("hk", location="region")}
         <h1 class="hero-brand">{T(r, "納米科研技術有限公司", "纳米科研技术有限公司", "Nanotech Innovation Limited")}</h1>
-        <p class="hero-headline">{T(r, "以納米科技與知識產權，推動科研成果落地。", "以纳米科技与知识产权，推动科研成果落地。", "Advancing research into real-world technology through nanotech and IP.")}</p>
-        <p class="hero-lead">{T(r, "技術轉移 · BTRDCC · 專利佈局 · 共同研發 · 基因檢測——服務香港與大灣區夥伴。", "技术转移 · BTRDCC · 专利布局 · 共同研发 · 基因检测——服务香港与大湾区伙伴。", "Technology transfer, BTRDCC, patent strategy, co-development and gene testing for Hong Kong and Greater Bay Area partners.")}</p>
+        <p class="hero-headline">{T(r, "在香港把科研成果做成可進入市場的產品路徑。", "在香港把科研成果做成可进入市场的产品路径。", "Turning research into market-ready product pathways from Hong Kong.")}</p>
+        <p class="hero-lead">{T(r, "合約、品牌與跨境通路在此對齊；廣州附屬公司支援研發落地。", "合约、品牌与跨境通路在此对齐；广州附属公司支援研发落地。", "Contracts, branding and cross-border routes align here; Guangzhou supports R&amp;D delivery.")}</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="services.html">{T(r, "了解業務", "了解业务", "Our services")}</a>
           <a class="btn btn-ghost" href="../case-study.html">{T(r, "查看案例", "查看案例", "Case study")}</a>
-          <a class="btn btn-ghost" href="../monitor.html">{T(r, "健康監測台", "健康监测台", "Health monitor")}</a>
+          <a class="btn btn-ghost" href="contact.html">{T(r, "聯絡我們", "联系我们", "Contact")}</a>
         </div>
       </div>
     </section>
     <section class="section section-dark">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-label">{T(r, "探索", "探索", "Explore")}</span>
-          <h2 class="section-title">{T(r, "核心方向", "核心方向", "Core directions")}</h2>
+          <span class="section-label">{T(r, "本地情境", "本地情境", "Local context")}</span>
+          <h2 class="section-title">{T(r, "大灣區窗口：市場與產品並重", "大湾区窗口：市场与产品并重", "Greater Bay Area window: market and product")}</h2>
+          <p class="section-lead">{T(r, "香港匯聚資金、專業服務與國際合約習慣，同時面對跨境合規、產品定位與通路碎片化。我們協助把技術包裝成可談判、可試銷、可授權的產品敘事。", "香港汇聚资金、专业服务与国际合约习惯，同时面对跨境合规、产品定位与通路碎片化。我们协助把技术包装成可谈判、可试销、可授权的产品叙事。", "Hong Kong concentrates capital, professional services and international contracting — and still faces cross-border compliance, product positioning and fragmented channels. We help package technology into narratives that can be negotiated, piloted and licensed.")}</p>
         </div>
         <div class="home-grid reveal">
-          <a class="home-tile" href="../technology-transfer.html"><div class="tile-num">01</div><h3>{T(r, "技術轉移", "技术转移", "Technology transfer")}</h3><p>{T(r, "從評估到授權的完整轉化流程。", "从评估到授权的完整转化流程。", "From assessment to licensing.")}</p></a>
-          <a class="home-tile" href="../btrdcc.html"><div class="tile-num">02</div><h3>BTRDCC</h3><p>{T(r, "AI × 生物科技 · 納米標靶研發諮詢。", "AI × 生物科技 · 纳米靶向研发咨询。", "AI × biotech · nano-targeting consultation.")}</p></a>
-          <a class="home-tile" href="../patents.html"><div class="tile-num">03</div><h3>{T(r, "知識產權", "知识产权", "Intellectual property")}</h3><p>{T(r, "專利組合與申請協助。", "专利组合与申请协助。", "Portfolio and filing support.")}</p></a>
-          <a class="home-tile" href="../case-study.html"><div class="tile-num">04</div><h3>{T(r, "前沿案例", "前沿案例", "Frontier case")}</h3><p>{T(r, "生物科技與 AI 結合的研究方向。", "生物科技与 AI 结合的研究方向。", "Where biotech meets AI.")}</p></a>
+          <a class="home-tile" href="about.html"><div class="tile-num">01</div><h3>{T(r, "通路與合規張力", "通路与合规张力", "Access &amp; compliance tension")}</h3><p>{T(r, "同一配方或裝置，在港、內地與海外的標示、聲稱與進場門檻並不相同。", "同一配方或装置，在港、内地与海外的标示、声称与进场门槛并不相同。", "The same formula or device faces different labelling, claims and entry bars in HK, the mainland and overseas.")}</p></a>
+          <a class="home-tile" href="services.html"><div class="tile-num">02</div><h3>{T(r, "產品怎麼說清楚", "产品怎么说清楚", "Making the product clear")}</h3><p>{T(r, "把技術優勢收斂成買家與合資方聽得懂的範圍、交付與邊界。", "把技术优势收敛成买家与合资方听得懂的范围、交付与边界。", "Condense technical strength into scope, deliverables and boundaries buyers and JV partners can act on.")}</p></a>
+          <a class="home-tile" href="../patents.html"><div class="tile-num">03</div><h3>{T(r, "知識產權護航", "知识产权护航", "IP as market armour")}</h3><p>{T(r, "交底整理與申請節奏，與專利代理人協同——不作授權結果承諾。", "交底整理与申请节奏，与专利代理人协同——不作授权结果承诺。", "Disclosure organising and filing cadence with counsel — no grant promises.")}</p></a>
+          <a class="home-tile" href="services.html"><div class="tile-num">04</div><h3>{T(r, "檢測與化學服務", "检测与化学服务", "Testing services")}</h3><p>{T(r, "基因檢測與化學檢測專頁見業務範圍，供合作方對齊適用場景與合規邊界。", "基因检测与化学检测专页见业务范围，供合作方对齐适用场景与合规边界。", "Gene and chemical testing pages are listed under Services — align use-cases and compliance boundaries.")}</p></a>
         </div>
       </div>
     </section>
@@ -252,10 +254,10 @@ def home_hk() -> str:
     <section class="section">
       <div class="container split">
         <div class="reveal">
-          <span class="section-label">{T(r, "創辦人", "创办人", "Founder")}</span>
-          <h2 class="section-title">鄭迪珉 Tyler Tik Man Cheng</h2>
-          <p class="section-lead">{T(r, "聯合創辦人兼營運總監。跨生物科技、知識產權與技術商業化，推動科研成果落地。", "联合创办人兼运营总监。跨生物科技、知识产权与技术商业化，推动科研成果落地。", "Co-founder &amp; COO. Working across biotech, IP and technology commercialisation.")}</p>
-          <a class="btn btn-dark" href="founder.html">{T(r, "認識創辦人", "认识创办人", "Meet the founder")}</a>
+          <span class="section-label">{T(r, "我們如何幫忙", "我们如何帮忙", "How we help")}</span>
+          <h2 class="section-title">{T(r, "市場對接＋產品落地", "市场对接＋产品落地", "Market access + product landing")}</h2>
+          <p class="section-lead">{T(r, "技術轉移評估、專利申請協助、共同研發範圍書，以及面向香港與大灣區的產品敘事——先書面確認，再進場。", "技术转移评估、专利申请协助、共同研发范围书，以及面向香港与大湾区的产品叙事——先书面确认，再进场。", "Transfer assessments, patent-filing support, co-development scopes, and product narratives for Hong Kong and the GBA — written first, then on-site.")}</p>
+          <a class="btn btn-dark" href="services.html">{T(r, "查看業務範圍", "查看业务范围", "See services")}</a>
         </div>
         <div class="split-visual has-photo reveal">
           <img src="../assets/media/tyler-portrait.jpg" alt="鄭迪珉 Tyler Tik Man Cheng" style="object-position:center top" />
@@ -264,20 +266,20 @@ def home_hk() -> str:
     </section>
     {photo("city-skyline.jpg")}
   </main>'''
-    return page_shell(region="hk", title="納米科研技術有限公司 · 香港", description="納米科研技術有限公司香港站", location="region", nav_current="home", main=main)
+    return page_shell(region="hk", title="納米科研技術有限公司 · 香港", description="香港站：市場與產品落地", location="region", nav_current="home", main=main)
 
 
 def home_us() -> str:
-    """Most polished: tight hero, dark fact strip, numbered workstreams, split contact."""
+    """US desk: research, R&D, drugs, genetics, QC — through local pain points."""
     r = "us"
     main = f'''  <main class="layout-us">
     <section class="page-hero has-photo">
       <div class="page-hero-photo" aria-hidden="true" style="background-image:url('../assets/media/biotech-lab.jpg')"></div>
       <div class="container">
         {region_bar("us", location="region")}
-        <p class="section-label" style="color:var(--lilac)">United States desk</p>
+        <p class="section-label" style="color:var(--lilac)">United States</p>
         <h1 class="en">Nanotech Innovation Limited</h1>
-        <p class="en" style="max-width:42ch;color:var(--purple-200)">Hong Kong company. US desk for technology transfer, IP filing support, and research partnership scopes — written before any visit.</p>
+        <p class="en" style="max-width:44ch;color:var(--purple-200)">Where US research intensity meets Asia execution — R&amp;D scopes, genetics partnerships, drug-adjacent programmes, and quality documentation written before travel.</p>
         <div class="hero-actions" style="margin-top:1.5rem">
           <a class="btn btn-primary" href="services.html">Services</a>
           <a class="btn btn-ghost" href="../case-study.html">Case study</a>
@@ -297,14 +299,15 @@ def home_us() -> str:
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-label en">Workstreams</span>
-          <h2 class="section-title en">What we scope in writing</h2>
+          <span class="section-label en">Local pressure</span>
+          <h2 class="section-title en">Research strength, access friction</h2>
+          <p class="section-lead en">US labs and biotechs lead in discovery, clinical culture and quality systems — yet cross-border data, sample logistics, counsel coordination and Asia manufacturing partners still create delays and ambiguity.</p>
         </div>
         <div class="service-blocks">
-          <article class="service-block reveal"><div class="service-id">01</div><div><h2 class="en">Technology transfer pack</h2><p class="en">Assessment outline, partner questions, next-step options.</p></div></article>
-          <article class="service-block reveal"><div class="service-id">02</div><div><h2 class="en">IP filing support</h2><p class="en">Disclosure organising and jurisdiction checklist — no grant promises.</p></div></article>
-          <article class="service-block reveal"><div class="service-id">03</div><div><h2 class="en">Collaborative R&amp;D</h2><p class="en">Prototype and process discussions with clear ownership notes.</p></div></article>
-          <article class="service-block reveal"><div class="service-id">04</div><div><h2 class="en">Gene-testing primer</h2><p class="en">Public education page for partners — not a clinical sales pitch.</p></div></article>
+          <article class="service-block reveal"><div class="service-id">01</div><div><h2 class="en">R&amp;D and drug programmes</h2><p class="en">Written scopes for collaborative research, process discussions and Asia co-development — ownership and safety duties listed up front.</p></div></article>
+          <article class="service-block reveal"><div class="service-id">02</div><div><h2 class="en">Genetics partnerships</h2><p class="en">Gene-testing service framing for education, consumer and partner use — non-diagnostic boundaries stated clearly; not medical advice.</p></div></article>
+          <article class="service-block reveal"><div class="service-id">03</div><div><h2 class="en">Quality control discipline</h2><p class="en">Chemical testing and documentation pathways so specs, methods and acceptance criteria travel with the project — not after a failed shipment.</p></div></article>
+          <article class="service-block reveal"><div class="service-id">04</div><div><h2 class="en">IP with counsel</h2><p class="en">Disclosure organising and jurisdiction checklists coordinated with patent counsel — no grant promises; global FTO deferred to counsel.</p></div></article>
         </div>
       </div>
     </section>
@@ -313,8 +316,8 @@ def home_us() -> str:
       <div class="container split">
         <div class="reveal">
           <span class="section-label en">Next step</span>
-          <h2 class="section-title en">Email a one-page scope</h2>
-          <p class="section-lead en">Subject line with “US”, organisation name, and the workstream you need.</p>
+          <h2 class="section-title en">Send a one-page research brief</h2>
+          <p class="section-lead en">Subject “US”, organisation, and whether you need R&amp;D, genetics, QC or patent support.</p>
           <a class="btn btn-dark" href="mailto:tyler.cheng@alumni.ust.hk?subject=%5BNanotech%5D%20US">tyler.cheng@alumni.ust.hk</a>
         </div>
         <div class="split-visual has-photo reveal">
@@ -323,11 +326,11 @@ def home_us() -> str:
       </div>
     </section>
   </main>'''
-    return page_shell(region="us", title="Nanotech Innovation · United States", description="US desk — tech transfer and IP support", location="region", nav_current="home", main=main)
+    return page_shell(region="us", title="Nanotech Innovation · United States", description="US desk — R&D, genetics, QC and IP support", location="region", nav_current="home", main=main)
 
 
 def home_cn() -> str:
-    """Mainland: vertical timeline + stacked blocks, Simplified only, Guangzhou R&D emphasis."""
+    """Mainland: R&D + market via Guangzhou affiliate; Simplified only."""
     r = "cn"
     main = f'''  <main class="layout-cn">
     <section class="page-hero has-photo">
@@ -335,45 +338,46 @@ def home_cn() -> str:
       <div class="container">
         {region_bar("cn", location="region")}
         <h1 class="zh-hans">纳米科研技术有限公司</h1>
-        <p class="zh-hans">内地工作台：技术转让、共同研发与广州附属公司协同；课标探究与创客合作见教育页。</p>
+        <p class="zh-hans">内地站面向研发落地与市场路径：与康纳科研技术（广州）有限公司协同原型与工艺，同时用香港主体对接跨境合约与产品叙事。</p>
       </div>
     </section>
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-label zh-hans">合作节奏</span>
-          <h2 class="section-title zh-hans">从意向到进场</h2>
+          <span class="section-label zh-hans">本地情境</span>
+          <h2 class="section-title zh-hans">研发加速，市场与合规仍需对齐</h2>
+          <p class="section-lead zh-hans">内地生物医药与材料创新活跃，但实验室成果到可试产、可谈判的产品包之间，常卡在工艺放大、检测证据、知识产权节奏与渠道语言不统一。</p>
         </div>
         <div class="timeline reveal" style="max-width:40rem">
-          <div class="timeline-item"><strong class="zh-hans">1 · 对齐需求</strong><p class="zh-hans">说明城市、单位、希望的业务线与时间窗口。</p></div>
-          <div class="timeline-item"><strong class="zh-hans">2 · 书面范围</strong><p class="zh-hans">回传评估大纲、材料与安全职责分工。</p></div>
-          <div class="timeline-item"><strong class="zh-hans">3 · 执行与存档</strong><p class="zh-hans">进场或线上交付后，留下一页回顾供教研或项目组存档。</p></div>
+          <div class="timeline-item"><strong class="zh-hans">1 · 痛点：证据链不完整</strong><p class="zh-hans">研发数据、化学检测与质量控制文件若不同步，下游买家与监管沟通成本陡增。</p></div>
+          <div class="timeline-item"><strong class="zh-hans">2 · 痛点：研发与市场脱节</strong><p class="zh-hans">技术优势未能写成渠道与合作方可执行的范围、交付与边界。</p></div>
+          <div class="timeline-item"><strong class="zh-hans">3 · 我们的做法</strong><p class="zh-hans">广州侧共研与检测协同，香港侧合约与跨境市场包装——先书面范围，再进场。</p></div>
         </div>
       </div>
     </section>
     {photo("lab-microscope.jpg")}
     <section class="section section-alt">
       <div class="container service-blocks">
-        <article class="service-block reveal"><div class="service-id">01</div><div><h2 class="zh-hans">技术转让评估</h2><p class="zh-hans">书面范围、合作问题清单与下一步选项。</p></div></article>
-        <article class="service-block reveal"><div class="service-id">02</div><div><h2 class="zh-hans">共同研发</h2><p class="zh-hans">与广州附属公司协同的原型与工艺讨论。</p></div></article>
-        <article class="service-block reveal"><div class="service-id">03</div><div><h2 class="zh-hans">专利申请协助</h2><p class="zh-hans">交底整理与辖区清单；不作授权结果承诺。</p></div></article>
-        <article class="service-block reveal"><div class="service-id">04</div><div><h2 class="zh-hans">基因检测导读</h2><p class="zh-hans">公众科普页面，供合作方了解原理与流程。</p></div></article>
+        <article class="service-block reveal"><div class="service-id">01</div><div><h2 class="zh-hans">共同研发</h2><p class="zh-hans">与广州附属公司对齐原型、工艺与权属笔记，适合高校课题组与产业创新部门。</p></div></article>
+        <article class="service-block reveal"><div class="service-id">02</div><div><h2 class="zh-hans">市场路径包装</h2><p class="zh-hans">技术转让评估、产品叙事与合作问题清单，服务内地到大湾区／海外的对接。</p></div></article>
+        <article class="service-block reveal"><div class="service-id">03</div><div><h2 class="zh-hans">专利申请协助</h2><p class="zh-hans">交底整理与辖区节奏，协同专利代理人；不作授权承诺，全球自由实施意见交由律师。</p></div></article>
+        <article class="service-block reveal"><div class="service-id">04</div><div><h2 class="zh-hans">化学与基因检测</h2><p class="zh-hans">为研发与合作场景对齐检测范围、流程与合规边界——不作未核实临床宣称。</p></div></article>
       </div>
     </section>
     {photo("collab-research.jpg")}
     <section class="section section-dark">
       <div class="container reveal">
         <h2 class="section-title zh-hans">联络</h2>
-        <p class="section-lead zh-hans">主旨注明「中国内地」与单位名称。tyler.cheng@alumni.ust.hk</p>
+        <p class="section-lead zh-hans">主旨注明「中国内地」、单位名称与希望的业务线。tyler.cheng@alumni.ust.hk</p>
         <a class="btn btn-primary" href="contact.html">填写联络表</a>
       </div>
     </section>
   </main>'''
-    return page_shell(region="cn", title="纳米科研技术有限公司 · 中国（内地）", description="内地站：技术转让与共同研发", location="region", nav_current="home", main=main)
+    return page_shell(region="cn", title="纳米科研技术有限公司 · 中国（内地）", description="内地站：研发落地与市场路径", location="region", nav_current="home", main=main)
 
 
 def home_au() -> str:
-    """Australia: programme cards / insight-list rhythm, wider leads, Science Week note."""
+    """Australia desk: market focus — Asia pathways, not STEM-first hero."""
     r = "au"
     main = f'''  <main class="layout-au">
     <section class="hero" style="min-height:70vh">
@@ -382,8 +386,8 @@ def home_au() -> str:
       <div class="container hero-content">
         {region_bar("au", location="region")}
         <h1 class="hero-brand en">Nanotech Innovation Limited</h1>
-        <p class="hero-headline en">Australian desk — Science and Design and Technologies programmes, transfer packs, and IP support.</p>
-        <p class="hero-lead en">We lock a programme outline with success criteria before the term week is fixed.</p>
+        <p class="hero-headline en">Australian partners bridging into Asian biotech markets — with written scopes before anyone flies.</p>
+        <p class="hero-lead en">Strong local research and a careful regulatory culture; the gap is often commercial access into Hong Kong, Greater Bay Area and ASEAN channels.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="services.html">Services</a>
           <a class="btn btn-ghost" href="contact.html">Contact</a>
@@ -393,13 +397,13 @@ def home_au() -> str:
     <section class="section">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-label en">Programmes</span>
-          <h2 class="section-title en">How Australian partners usually book</h2>
+          <span class="section-label en">Local pressure</span>
+          <h2 class="section-title en">Distance, diligence, and market translation</h2>
         </div>
         <ul class="insight-list">
-          <li class="insight-item reveal"><div class="insight-meta">Curriculum day</div><h3 class="en">Workshop mapped to outcomes</h3><p class="en">Half- or full-day with Science / Technologies tags where useful.</p></li>
-          <li class="insight-item reveal"><div class="insight-meta">Science Week</div><h3 class="en">Station carousel</h3><p class="en">Rotating builds and evidence talks for the national week.</p></li>
-          <li class="insight-item reveal"><div class="insight-meta">Transfer / IP</div><h3 class="en">Written packs</h3><p class="en">Assessment outlines and filing checklists before travel.</p></li>
+          <li class="insight-item reveal"><div class="insight-meta">Access</div><h3 class="en">Asia partners feel far</h3><p class="en">Finding credible counterparties in Hong Kong or the mainland — and knowing what to put in a first pack — slows otherwise ready technologies.</p></li>
+          <li class="insight-item reveal"><div class="insight-meta">Healthcare &amp; claims</div><h3 class="en">TGA-aware language</h3><p class="en">Product stories that work at home can trip overseas labelling and claims rules; we help flag boundaries early without inventing clinical claims.</p></li>
+          <li class="insight-item reveal"><div class="insight-meta">What we bring</div><h3 class="en">Market packaging + IP cadence</h3><p class="en">Transfer assessments, patent-filing support with counsel, and testing enquiries so evidence travels with the commercial conversation.</p></li>
         </ul>
       </div>
     </section>
@@ -410,17 +414,17 @@ def home_au() -> str:
         <div class="reveal">
           <span class="section-label en">Company</span>
           <h2 class="section-title en">Hong Kong entity, Guangzhou R&amp;D</h2>
-          <p class="section-lead en">Contracting via Nanotech Innovation Limited. Public email tyler.cheng@alumni.ust.hk.</p>
+          <p class="section-lead en">Contracting via Nanotech Innovation Limited; Nanotech Innovation (Guangzhou) Limited for R&amp;D support. tyler.cheng@alumni.ust.hk</p>
           <a class="btn btn-dark" href="about.html">About</a>
         </div>
       </div>
     </section>
   </main>'''
-    return page_shell(region="au", title="Nanotech Innovation · Australia", description="Australian desk — programmes and transfer", location="region", nav_current="home", main=main)
+    return page_shell(region="au", title="Nanotech Innovation · Australia", description="Australian desk — market pathways into Asia", location="region", nav_current="home", main=main)
 
 
 def home_sea() -> str:
-    """SEA: bridge cards to BTRDCC + intensives, ASEAN framing."""
+    """SEA desk: market focus across ASEAN; BTRDCC as optional bridge."""
     r = "sea"
     main = f'''  <main class="layout-sea">
     <section class="page-hero has-photo">
@@ -428,7 +432,7 @@ def home_sea() -> str:
       <div class="container">
         {region_bar("sea", location="region")}
         <h1 class="en">Nanotech Innovation · Southeast Asia</h1>
-        <p class="en" style="max-width:44ch;color:var(--purple-200)">ASEAN desk — school and partner intensives in English, with an optional bridge to BTRDCC in Nusantara, Indonesia.</p>
+        <p class="en" style="max-width:46ch;color:var(--purple-200)">ASEAN markets grow fast and unevenly — English-first partner intros, written scopes, and an optional bridge to BTRDCC in Nusantara when research consultation helps the commercial path.</p>
         <div class="hero-actions" style="margin-top:1.25rem">
           <a class="btn btn-primary" href="services.html">Services</a>
           <a class="btn btn-ghost" href="../btrdcc.html">BTRDCC</a>
@@ -437,9 +441,14 @@ def home_sea() -> str:
     </section>
     <section class="section">
       <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label en">Local pressure</span>
+          <h2 class="section-title en">Fragmented access, shared ambition</h2>
+          <p class="section-lead en">Healthcare regulation, import pathways and buyer language differ sharply across ASEAN. Teams often need a single commercial narrative that still respects each country’s claims and logistics reality.</p>
+        </div>
         <div class="region-grid reveal">
-          <a class="region-card" href="../btrdcc.html"><span class="region-code">BRIDGE</span><h3 class="en">BTRDCC · Nusantara</h3><p class="en">AI × biotech consultation link for Indonesia and regional partners.</p><span class="region-cta">Open BTRDCC →</span></a>
-          <a class="region-card" href="services.html"><span class="region-code">DESK</span><h3 class="en">SEA workstreams</h3><p class="en">Transfer intros, intensives, IP checklists — travel and materials listed up front.</p><span class="region-cta">See services →</span></a>
+          <a class="region-card" href="services.html"><span class="region-code">MARKET</span><h3 class="en">Partner and channel scoping</h3><p class="en">Who to talk to, what to send first, and what stays out of the first meeting — travel and materials listed up front.</p><span class="region-cta">See services →</span></a>
+          <a class="region-card" href="../btrdcc.html"><span class="region-code">BRIDGE</span><h3 class="en">BTRDCC · Nusantara</h3><p class="en">Optional AI × biotech consultation link when Indonesia or regional R&amp;D questions sit beside the market brief.</p><span class="region-cta">Open BTRDCC →</span></a>
         </div>
       </div>
     </section>
@@ -447,13 +456,13 @@ def home_sea() -> str:
     <section class="section section-dark">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-label en">Intensives</span>
-          <h2 class="section-title en">Typical SEA bookings</h2>
+          <span class="section-label en">How we help</span>
+          <h2 class="section-title en">Market first — evidence when needed</h2>
         </div>
         <div class="flow-track reveal">
-          <div class="flow-step"><span class="n">01</span><h3 class="en">3–5 day intensive</h3><p class="en">Morning builds, afternoon talks, closing showcase.</p></div>
-          <div class="flow-step"><span class="n">02</span><h3 class="en">Partner intro</h3><p class="en">Written scope plus optional BTRDCC note.</p></div>
-          <div class="flow-step"><span class="n">03</span><h3 class="en">IP checklist</h3><p class="en">Jurisdiction list — no grant promises.</p></div>
+          <div class="flow-step"><span class="n">01</span><h3 class="en">Market brief</h3><p class="en">Country focus, buyer type, claims boundaries.</p></div>
+          <div class="flow-step"><span class="n">02</span><h3 class="en">Transfer / IP pack</h3><p class="en">Assessment outline and counsel-coordinated filing checklist.</p></div>
+          <div class="flow-step"><span class="n">03</span><h3 class="en">Testing enquiries</h3><p class="en">Chemical or gene-testing fit — compliance boundaries stated.</p></div>
         </div>
       </div>
     </section>
@@ -465,24 +474,119 @@ def home_sea() -> str:
       </div>
     </section>
   </main>'''
-    return page_shell(region="sea", title="Nanotech Innovation · Southeast Asia", description="SEA desk — intensives and BTRDCC bridge", location="region", nav_current="home", main=main)
+    return page_shell(region="sea", title="Nanotech Innovation · Southeast Asia", description="SEA desk — ASEAN market pathways", location="region", nav_current="home", main=main)
 
 
 def build_about(region: str) -> str:
     titles = {
-        "us": ("About · US", "About the US desk"),
-        "hk": ("關於我們 · 香港", "香港站與集團結構"),
-        "cn": ("关于我们 · 中国（内地）", "内地站与集团结构"),
-        "au": ("About · Australia", "Australian desk and group"),
-        "sea": ("About · Southeast Asia", "SEA desk and BTRDCC bridge"),
+        "us": ("About · US", "US context — R&D, genetics, QC"),
+        "hk": ("關於我們 · 香港", "香港情境：市場與產品"),
+        "cn": ("关于我们 · 中国（内地）", "内地情境：研发与市场"),
+        "au": ("About · Australia", "Australian market pathways"),
+        "sea": ("About · Southeast Asia", "ASEAN market pathways"),
     }
-    focus = {
-        "us": T("us", "", "", "For US partners we document deliverables in English first: outlines, materials lists, and written recaps."),
-        "hk": T("hk", "香港是合約與市場窗口；廣州附屬公司負責研發支援。", "香港是合约与市场窗口；广州附属公司负责研发支援。", "Hong Kong is the contracting and market window; Guangzhou supports R&amp;D."),
-        "cn": T("cn", "", "内地合作侧重与广州研发能力协同，可按需要以普通话沟通。", ""),
-        "au": T("au", "", "", "Australian partners receive English programme notes with curriculum outcome tags where relevant."),
-        "sea": T("sea", "", "", "SEA work connects Hong Kong contracting with Indonesia R&amp;D consultation through BTRDCC when useful."),
-    }
+    # Situation / pain / help — not blunt org-chart capability labels
+    desk = {
+        "us": {
+            "label": T("us", "", "", "United States"),
+            "h2": T("us", "", "", "Research depth meets cross-border execution"),
+            "lead": T(
+                "us", "", "",
+                "US partners operate in a high-bar research, drug-development and quality culture. The recurring friction is not ideas — it is aligning Asia co-development, genetics partnerships, QC evidence and counsel-ready disclosures without slowing the science.",
+            ),
+            "pain_h": T("us", "", "", "What slows programmes"),
+            "pain": T(
+                "us", "", "",
+                "Sample and data logistics across jurisdictions; ambiguous ownership in early collaborations; product or assay claims that outrun evidence; and IP steps started without a jurisdiction plan. Global freedom-to-operate stays with counsel.",
+            ),
+            "help_h": T("us", "", "", "How Nanotech shows up"),
+            "help": T(
+                "us", "", "",
+                "English-first written scopes for collaborative R&amp;D, genetics and chemical-testing enquiries with clear non-diagnostic / non-advice boundaries where needed, QC documentation pathways, and patent-filing support coordinated with counsel — never grant promises.",
+            ),
+        },
+        "hk": {
+            "label": T("hk", "香港", "香港", "Hong Kong"),
+            "h2": T("hk", "合約與產品敘事的交匯點", "合约与产品叙事的交汇点", "Where contracts meet product narrative"),
+            "lead": T(
+                "hk",
+                "香港連結國際資金、專業服務與大灣區製造／研發節奏。本地夥伴常同時面對：跨境聲稱差異、通路碎片，以及技術故事難以寫成買家可執行的範圍。",
+                "香港连结国际资金、专业服务与大湾区制造／研发节奏。本地伙伴常同时面对：跨境声称差异、通路碎片，以及技术故事难以写成买家可执行的范围。",
+                "Hong Kong links international capital, professional services and Greater Bay Area manufacturing / R&amp;D tempo. Local partners often face cross-border claims differences, fragmented channels, and technology stories that are hard to turn into buyer-ready scope.",
+            ),
+            "pain_h": T("hk", "常見風險", "常见风险", "Common risks"),
+            "pain": T(
+                "hk",
+                "過早對外聲稱功效；港、內地與海外進場文件不一致；知識產權節奏落後於商業談判。",
+                "过早对外声称功效；港、内地与海外进场文件不一致；知识产权节奏落后于商业谈判。",
+                "Claims published too early; entry packs that diverge across HK, mainland and overseas; IP cadence lagging commercial talks.",
+            ),
+            "help_h": T("hk", "我們如何幫忙", "我们如何帮忙", "How we help"),
+            "help": T(
+                "hk",
+                "以市場與產品為軸：技術轉移評估、產品敘事、專利申請協助（協同代理人），以及檢測服務查詢——廣州附屬公司支援研發落地。",
+                "以市场与产品为轴：技术转让评估、产品叙事、专利申请协助（协同代理人），以及检测服务查询——广州附属公司支援研发落地。",
+                "Market and product first: transfer assessment, product narrative, patent-filing support with counsel, and testing enquiries — Guangzhou affiliate for R&amp;D delivery.",
+            ),
+        },
+        "cn": {
+            "label": T("cn", "", "中国（内地）", ""),
+            "h2": T("cn", "", "研发要快，市场路径也要清楚", ""),
+            "lead": T(
+                "cn", "",
+                "内地创新活跃，广州及大湾区具备工艺与供应链优势。合作卡点往往出在：研发证据、检测与质量控制未同步，以及技术优势未能翻译成可谈判的市场包。",
+                "",
+            ),
+            "pain_h": T("cn", "", "痛点与风险", ""),
+            "pain": T(
+                "cn", "",
+                "工艺放大缺少书面验收；化学／基因检测边界不清；专利交底滞后；跨境合约主体与权属表述含糊。",
+                "",
+            ),
+            "help_h": T("cn", "", "我们如何衔接", ""),
+            "help": T(
+                "cn", "",
+                "研发＋市场双线：与康纳科研技术（广州）有限公司协同共研，香港主体对接跨境合约与产品包装；专利申请协助交由代理人出具法律意见。",
+                "",
+            ),
+        },
+        "au": {
+            "label": T("au", "", "", "Australia"),
+            "h2": T("au", "", "", "Strong science, long bridge to Asian markets"),
+            "lead": T(
+                "au", "", "",
+                "Australian teams bring careful regulatory instincts and solid research. The practical gap is often market translation into Hong Kong, Greater Bay Area and ASEAN — who to approach, what evidence to carry, and how to keep claims disciplined.",
+            ),
+            "pain_h": T("au", "", "", "What gets in the way"),
+            "pain": T(
+                "au", "", "",
+                "Distance and diligence cycles; partners who want Asia access without a first pack; labelling language that does not travel; IP and testing left until after a failed pitch.",
+            ),
+            "help_h": T("au", "", "", "How we help"),
+            "help": T(
+                "au", "", "",
+                "Market packaging: transfer assessments, counsel-coordinated patent support, and chemical / gene-testing enquiries so evidence sits beside the commercial conversation. Education programmes remain available via the education page — not the hero of this desk.",
+            ),
+        },
+        "sea": {
+            "label": T("sea", "", "", "Southeast Asia"),
+            "h2": T("sea", "", "", "One region, many market rules"),
+            "lead": T(
+                "sea", "", "",
+                "ASEAN growth is real and uneven. Healthcare access, import pathways and buyer expectations differ by country; a single English brief still needs country-aware boundaries.",
+            ),
+            "pain_h": T("sea", "", "", "Friction we see"),
+            "pain": T(
+                "sea", "", "",
+                "Fragmented counterparties; over-broad health claims; unclear logistics for samples or finished goods; research conversations that never connect to a market next step.",
+            ),
+            "help_h": T("sea", "", "", "How we help"),
+            "help": T(
+                "sea", "", "",
+                "Market-first scoping from Hong Kong contracting, optional BTRDCC bridge in Nusantara when R&amp;D consultation helps, plus IP checklists and testing enquiries with compliance boundaries stated.",
+            ),
+        },
+    }[region]
     img = {"us": "biotech-lab.jpg", "hk": "city-skyline.jpg", "cn": "lab-workspace.jpg", "au": "science-research.jpg", "sea": "collab-research.jpg"}[region]
     main = f'''  <main>
     <section class="page-hero has-photo">
@@ -496,25 +600,34 @@ def build_about(region: str) -> str:
     <section class="section">
       <div class="container split">
         <div class="reveal">
-          <span class="section-label">{T(region, "本區", "本区", "This desk")}</span>
-          <h2 class="section-title">{T(region, "地區工作台如何運作", "地区工作台如何运作", "How this desk works")}</h2>
-          <p class="section-lead">{focus[region]}</p>
+          <span class="section-label">{desk["label"]}</span>
+          <h2 class="section-title">{desk["h2"]}</h2>
+          <p class="section-lead">{desk["lead"]}</p>
         </div>
         <div class="split-visual has-photo reveal"><img src="../assets/media/{img}" alt="" /></div>
       </div>
     </section>
-    {photo("lab-glassware.jpg")}
     <section class="section section-alt">
+      <div class="container">
+        <div class="service-blocks">
+          <article class="service-block reveal"><div class="service-id">01</div><div><h2>{desk["pain_h"]}</h2><p>{desk["pain"]}</p></div></article>
+          <article class="service-block reveal"><div class="service-id">02</div><div><h2>{desk["help_h"]}</h2><p>{desk["help"]}</p></div></article>
+        </div>
+      </div>
+    </section>
+    {photo("lab-glassware.jpg")}
+    <section class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-label">{T(region, "集團", "集团", "Group")}</span>
-          <h2 class="section-title">{T(region, "Tyler, Inc 概覽", "Tyler, Inc 概览", "Tyler, Inc overview")}</h2>
+          <h2 class="section-title">{T(region, "相關實體", "相关实体", "Related entities")}</h2>
+          <p class="section-lead">{T(region, "結構僅供識別合約與研發支援關係，不代表各地「只做某一項職能」的目錄式切分。", "结构仅供识别合约与研发支援关系，不代表各地「只做某一项职能」的目录式切分。", "Structure identifies contracting and R&amp;D support relationships — not a directory of single-function local offices.")}</p>
         </div>
         <div class="org-chart reveal">
           <div class="org-parent"><span class="org-name">Tyler, Inc</span></div>
           <ul class="org-children">
             <li><span class="org-name">Nanotech Innovation Limited</span><span class="org-meta">Hong Kong</span></li>
-            <li><span class="org-name">Nanotech Innovation (Guangzhou) Limited</span><span class="org-meta">Guangzhou</span></li>
+            <li><span class="org-name">Nanotech Innovation (Guangzhou) Limited</span><span class="org-meta">{T(region, "廣州 · 康納科研技術（廣州）有限公司", "广州 · 康纳科研技术（广州）有限公司", "Guangzhou · Nanotech Innovation (Guangzhou) Limited")}</span></li>
             <li><span class="org-name">BTRDCC</span><span class="org-meta">Nusantara</span></li>
             <li><span class="org-name">Cosmaire, Inc</span><span class="org-meta">United States</span></li>
           </ul>
@@ -526,55 +639,69 @@ def build_about(region: str) -> str:
 
 
 def build_services(region: str) -> str:
+    # (num, title_hant, title_hans, title_en, body_hant, body_hans, body_en, href_or_None)
     blocks = {
         "us": [
-            ("01", "Technology transfer", "Assessment outline and next steps in writing."),
-            ("02", "IP filing support", "Disclosure organising; no grant promises."),
-            ("03", "Collaborative R&D", "Prototype discussions with ownership notes."),
-            ("04", "Gene-testing primer", "Education page for partners."),
+            ("01", "", "", "Collaborative R&D", "", "", "Prototype and process discussions with Asia co-development notes — ownership and safety duties in writing.", None),
+            ("02", "", "", "Patent application support", "", "", "Disclosure organising and jurisdiction cadence with counsel — no grant promises; FTO deferred to counsel.", "../patents.html"),
+            ("03", "", "", "Chemical testing", "", "", "Method and specification pathways for materials and process QC — scope confirmed before samples move.", "../chemical-testing.html"),
+            ("04", "", "", "Gene testing services", "", "", "Educational, consumer and partner framing with non-diagnostic / not-medical-advice boundaries where appropriate.", "../gene-testing.html"),
+            ("05", "", "", "Technology transfer pack", "", "", "Assessment outline, partner questions and next-step options before travel.", "../technology-transfer.html"),
         ],
         "hk": [
-            ("01", "技術轉移", "評估範圍與下一步選項。"),
-            ("02", "專利申請協助", "交底整理與司法管轄區清單。"),
-            ("03", "共同研發", "原型與工藝討論，權屬寫清楚。"),
-            ("04", "基因檢測導讀", "公眾科普頁，供合作方參考。"),
+            ("01", "技術轉移與產品包裝", "技术转让与产品包装", "Transfer &amp; product packaging", "評估範圍、產品敘事與下一步選項，服務香港與大灣區市場對接。", "评估范围、产品叙事与下一步选项，服务香港与大湾区市场对接。", "Assessment, product narrative and next steps for Hong Kong and GBA market talks.", "../technology-transfer.html"),
+            ("02", "專利申請協助", "专利申请协助", "Patent application support", "交底整理與司法管轄區節奏，與專利代理人協同；不作授權結果承諾。", "交底整理与辖区节奏，与专利代理人协同；不作授权结果承诺。", "Disclosure organising and filing cadence with counsel — no grant promises.", "../patents.html"),
+            ("03", "化學檢測", "化学检测", "Chemical testing", "為研發與品控對齊檢測範圍、方法與交付邊界。", "为研发与品控对齐检测范围、方法与交付边界。", "Align testing scope, methods and deliverable boundaries for R&amp;D and QC.", "../chemical-testing.html"),
+            ("04", "基因檢測服務", "基因检测服务", "Gene testing services", "面向教育／消費／合作場景的查詢與流程說明；不作診斷保證，不替代醫護判斷。", "面向教育／消费／合作场景的查询与流程说明；不作诊断保证，不替代医护判断。", "Education, consumer and partner enquiries — no diagnostic guarantees; not a substitute for clinicians.", "../gene-testing.html"),
+            ("05", "共同研發", "共同研发", "Collaborative R&amp;D", "原型與工藝討論，權屬與安全職責寫清楚；廣州附屬公司可協同。", "原型与工艺讨论，权属与安全职责写清楚；广州附属公司可协同。", "Prototype and process talks with clear ownership; Guangzhou affiliate can support.", None),
         ],
         "cn": [
-            ("01", "技术转让评估", "书面范围与下一步选项。"),
-            ("02", "专利申请协助", "交底整理与辖区清单。"),
-            ("03", "共同研发", "与广州附属公司协同讨论。"),
-            ("04", "基因检测导读", "公众科普页。"),
+            ("01", "", "共同研发", "", "", "与康纳科研技术（广州）有限公司协同原型、工艺与权属笔记。", "", None),
+            ("02", "", "市场路径与技术转让", "", "", "书面评估、产品叙事与合作问题清单，服务内地到跨境对接。", "", "../technology-transfer.html"),
+            ("03", "", "专利申请协助", "", "", "交底整理与辖区节奏，协同专利代理人；全球自由实施意见交由律师。", "", "../patents.html"),
+            ("04", "", "化学检测", "", "", "为研发与质量控制对齐方法、规格与交付物边界。", "", "../chemical-testing.html"),
+            ("05", "", "基因检测服务", "", "", "教育／消费／合作场景查询；明确非诊断、非医疗建议边界。", "", "../gene-testing.html"),
         ],
         "au": [
-            ("01", "Tech transfer pack", "Written assessment before travel."),
-            ("02", "Curriculum / Science Week", "Workshop day or carousel."),
-            ("03", "IP support", "Filing checklist support."),
-            ("04", "Education primer", "Gene-testing primer for classrooms."),
+            ("01", "", "", "Asia market packaging", "", "", "Written briefs that translate Australian strength into Hong Kong / GBA / ASEAN conversations.", None),
+            ("02", "", "", "Technology transfer pack", "", "", "Assessment outline and partner questions before travel.", "../technology-transfer.html"),
+            ("03", "", "", "Patent application support", "", "", "Filing checklist support coordinated with counsel — no grant promises.", "../patents.html"),
+            ("04", "", "", "Chemical testing", "", "", "Enquiry pathways so evidence can sit beside market talks; compliance boundaries stated.", "../chemical-testing.html"),
+            ("05", "", "", "Gene testing services", "", "", "Education, consumer and partner framing — non-diagnostic / not medical advice where appropriate.", "../gene-testing.html"),
         ],
         "sea": [
-            ("01", "Transfer & partner intro", "Written scope; optional BTRDCC note."),
-            ("02", "Intensives", "Holiday or term intensives with materials listed."),
-            ("03", "IP support", "Jurisdiction checklist."),
-            ("04", "Education primer", "Shared primers for partners."),
+            ("01", "", "", "Market &amp; partner intro", "", "", "Country-aware commercial brief; travel and materials listed up front.", None),
+            ("02", "", "", "Optional BTRDCC bridge", "", "", "Nusantara consultation link when R&amp;D questions sit beside the market path.", "../btrdcc.html"),
+            ("03", "", "", "Patent application support", "", "", "Jurisdiction checklist with counsel coordination — no grant promises.", "../patents.html"),
+            ("04", "", "", "Chemical testing", "", "", "Fit assessment for chemical testing with clear compliance boundaries.", "../chemical-testing.html"),
+            ("05", "", "", "Gene testing services", "", "", "Fit assessment for gene testing — non-diagnostic / not medical advice where appropriate.", "../gene-testing.html"),
         ],
     }[region]
     arts = []
-    for num, title, body in blocks:
-        if region == "us" or region == "au" or region == "sea":
-            arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2 class="en">{title}</h2><p class="en">{body}</p></div></article>')
+    for row in blocks:
+        num, th, ts, te, bh, bs, be, href = row
+        if region in ("us", "au", "sea"):
+            link = f'<p style="margin-top:1rem"><a class="btn btn-dark" href="{href}">Open</a></p>' if href else ""
+            arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2 class="en">{te}</h2><p class="en">{be}</p>{link}</div></article>')
         elif region == "cn":
-            arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2 class="zh-hans">{title}</h2><p class="zh-hans">{body}</p></div></article>')
+            link = f'<p style="margin-top:1rem"><a class="btn btn-dark" href="{href}">查看专页</a></p>' if href else ""
+            arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2 class="zh-hans">{ts}</h2><p class="zh-hans">{bs}</p>{link}</div></article>')
         else:
-            hans = {"技術轉移": "技术转移", "專利申請協助": "专利申请协助", "共同研發": "共同研发", "基因檢測導讀": "基因检测导读"}.get(title, title)
-            body_hans = body.replace("評估", "评估").replace("選項", "选项").replace("交底整理與司法管轄區清單", "交底整理与辖区清单").replace("權屬寫清楚", "权属写清楚").replace("公眾科普頁，供合作方參考", "公众科普页，供合作方参考")
-            arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2>{T("hk", title, hans, title)}</h2><p>{T("hk", body, body_hans, body)}</p></div></article>')
-    # light link to stem at bottom of services only
+            link = f'<p style="margin-top:1rem"><a class="btn btn-dark" href="{href}">{T("hk", "查看專頁", "查看专页", "Open page")}</a></p>' if href else ""
+            arts.append(f'<article class="service-block reveal"><div class="service-id">{num}</div><div><h2>{T("hk", th, ts, te)}</h2><p>{T("hk", bh, bs, be)}</p>{link}</div></article>')
     stem_note = {
-        "us": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School education programmes — see <a href="stem.html">Education</a>.</p>',
-        "hk": f'<p style="margin-top:2rem;color:var(--ink-soft)">{T("hk", "學校教育合作詳見", "学校教育合作详见", "School education — see")} <a href="stem.html">{T("hk", "教育合作", "教育合作", "Education")}</a>。</p>',
-        "cn": '<p class="zh-hans" style="margin-top:2rem;color:var(--ink-soft)">学校教育合作详见 <a href="stem.html">教育合作</a>。</p>',
-        "au": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School programmes — <a href="stem.html">Education</a>.</p>',
-        "sea": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School intensives — <a href="stem.html">Education</a>.</p>',
+        "us": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School education programmes remain available — see <a href="stem.html">Education</a> (not featured on the home page).</p>',
+        "hk": f'<p style="margin-top:2rem;color:var(--ink-soft)">{T("hk", "學校教育合作詳見", "学校教育合作详见", "School education — see")} <a href="stem.html">{T("hk", "教育合作", "教育合作", "Education")}</a>{T("hk", "（首頁不作主推）。", "（首页不作主推）。", " (demoted on the home page).")}</p>',
+        "cn": '<p class="zh-hans" style="margin-top:2rem;color:var(--ink-soft)">学校教育合作详见 <a href="stem.html">教育合作</a>（首页不作主推）。</p>',
+        "au": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School programmes — <a href="stem.html">Education</a> (available, not the desk focus).</p>',
+        "sea": '<p class="en" style="margin-top:2rem;color:var(--ink-soft)">School intensives — <a href="stem.html">Education</a> (available on request).</p>',
+    }[region]
+    lead = {
+        "us": '<p class="en section-lead">US desk emphasis: research collaboration, genetics, quality control and counsel-coordinated IP — packaged for cross-border work.</p>',
+        "hk": f'<p class="section-lead">{T("hk", "香港站強調市場與產品落地，並銜接專利、化學檢測與基因檢測服務。", "香港站强调市场与产品落地，并衔接专利、化学检测与基因检测服务。", "Hong Kong desk emphasises market and product landing, with patent, chemical and gene testing services.")}</p>',
+        "cn": '<p class="zh-hans section-lead">内地站强调研发落地与市场路径，并提供专利与检测服务专页。</p>',
+        "au": '<p class="en section-lead">Australian desk emphasises market pathways into Asia, with transfer, IP and testing support.</p>',
+        "sea": '<p class="en section-lead">SEA desk emphasises ASEAN market access, with optional R&amp;D bridge and testing / IP support.</p>',
     }[region]
     main = f'''  <main>
     <section class="page-hero has-photo">
@@ -582,6 +709,7 @@ def build_services(region: str) -> str:
       <div class="container">
         {region_bar(region, location="region")}
         <h1>{T(region, "業務範圍", "业务范围", "Services")}</h1>
+        {lead}
       </div>
     </section>
     <section class="section">
@@ -764,11 +892,11 @@ def build_founder(region: str) -> str:
 def build_gateway() -> str:
     cards = []
     blurbs = {
-        "us": ("Most polished desk", "版式最嚴謹", "版式最严谨"),
-        "hk": ("Classic Nanotech layout", "沿用經典首頁結構", "沿用经典首页结构"),
-        "cn": ("Timeline + stacked services", "時間軸＋條列業務", "时间轴＋条列业务"),
-        "au": ("Programme card rhythm", "課程卡片節奏", "课程卡片节奏"),
-        "sea": ("BTRDCC bridge + intensives", "BTRDCC 銜接＋密集課", "BTRDCC 衔接＋密集课"),
+        "us": ("R&amp;D, genetics, QC &amp; IP", "研發、遺傳、品控與知識產權", "研发、遗传、品控与知识产权"),
+        "hk": ("Market &amp; product for the GBA", "大灣區市場與產品落地", "大湾区市场与产品落地"),
+        "cn": ("R&amp;D plus market pathways", "研發落地與市場路徑", "研发落地与市场路径"),
+        "au": ("Asia market pathways", "對接亞洲市場路徑", "对接亚洲市场路径"),
+        "sea": ("ASEAN market access", "東盟市場進入", "东盟市场进入"),
     }
     for code, hant, hans, en, short in REGIONS:
         cards.append(

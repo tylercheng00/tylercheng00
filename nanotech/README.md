@@ -25,8 +25,10 @@ Root [index.html](index.html) is the region gateway. Language toggle is separate
 
 **Shared (site root):**
 
-- `insights.html`, `patents.html`, `gene-testing.html`, `monitor.html`, `case-study.html`, `technology-transfer.html`, `btrdcc.html`  
+- `insights.html`, `patents.html` (patent application support), `chemical-testing.html`, `gene-testing.html`, `monitor.html`, `case-study.html`, `technology-transfer.html`, `btrdcc.html`  
 - Legacy `stem-education*.html` redirect into the gateway / regional STEM pages  
+
+Regional desks emphasise local situation → pain points → how Nanotech helps (HK market+product; US R&amp;D/genetics/QC; CN R&amp;D+market; SEA/AU market). STEM stays demoted on regional homes.
 
 Live app (when published): https://nanotech-innovation.apps.grok.bot  
 
