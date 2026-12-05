@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>健康監測台 · 納米科研技術有限公司</title>
-  <meta name="description" content="納米科研技術有限公司健康監測台：牙科、保健、醫療、護膚、頭皮。一屏樣本數據，非醫療器材。" />
+  <title>Health monitor · Nanotech Innovation</title>
+  <meta name="description" content="Nanotech Innovation health monitor: dental, wellness, medical, skin, scalp. Sample data on one screen — not a medical device." />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -665,10 +665,11 @@
       low: { tc: "偏低", en: "LOW", c: "#1d4ed8" },
     };
 
-    let lang = "zh-Hant";
+    /* Open in English by default; ?lang= and the in-page toggle still override. */
+    let lang = "en";
     try {
-      const saved = localStorage.getItem("nanotech-lang");
-      if (saved === "en" || saved === "zh-Hans" || saved === "zh-Hant") lang = saved;
+      const qlang = new URLSearchParams(location.search).get("lang");
+      if (qlang === "en" || qlang === "zh-Hans" || qlang === "zh-Hant") lang = qlang;
     } catch (e) { /* ignore */ }
 
     const state = {

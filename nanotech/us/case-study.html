@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-region="us">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("nanotech-lang");
+        var region = document.documentElement.getAttribute("data-region");
+        var lock = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
+        if (region && lock[region]) document.documentElement.lang = lock[region];
+        else if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Case study · United States</title>
+  <meta name="description" content="AI-accelerated nano-targeting for U.S. research programmes" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="icon" href="../assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;min-height:36px">
+      <div class="topbar-entities">
+        <span class="en">Nanotech Innovation Limited</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+        <nav class="region-bar" aria-label="Region">
+        <a href="../us/index.html" data-region-link="us" aria-current="page"><span class="en">United States</span></a>
+        <a href="../hk/index.html" data-region-link="hk"><span class="en">Hong Kong</span></a>
+        <a href="../cn/index.html" data-region-link="cn"><span class="en">Mainland China</span></a>
+        <a href="../au/index.html" data-region-link="au"><span class="en">Australia</span></a>
+        <a href="../sea/index.html" data-region-link="sea"><span class="en">Southeast Asia</span></a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="../assets/logo-mark.png" alt="" width="40" height="40" />
+        <span class="logo-text">
+          <strong><span class="en">Nanotech Innovation Limited</span></strong>
+          <small><span class="en">Biotech · Intellectual property</span></small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html"><span class="en">About</span></a>
+        <a href="founder.html"><span class="en">Founder</span></a>
+        <a href="services.html"><span class="en">Services</span></a>
+        <a href="case-study.html" aria-current="page"><span class="en">Case study</span></a>
+        <a href="../insights.html"><span class="en">Insights</span></a>
+        <a href="../patents.html"><span class="en">IP</span></a>
+        <a href="../monitor.html?lang=en"><span class="en">Monitor</span></a>
+        <a class="nav-cta" href="contact.html"><span class="en">Contact</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero has-photo">
+      <div class="page-hero-photo" aria-hidden="true" style="background-image:url('../assets/media/biotech-lab.jpg')"></div>
+      <div class="container">
+        <nav class="region-bar" aria-label="Region">
+        <a href="../us/index.html" data-region-link="us" aria-current="page"><span class="en">United States</span></a>
+        <a href="../hk/index.html" data-region-link="hk"><span class="en">Hong Kong</span></a>
+        <a href="../cn/index.html" data-region-link="cn"><span class="en">Mainland China</span></a>
+        <a href="../au/index.html" data-region-link="au"><span class="en">Australia</span></a>
+        <a href="../sea/index.html" data-region-link="sea"><span class="en">Southeast Asia</span></a>
+        </nav>
+        <div class="breadcrumb"><a href="index.html"><span class="en">Home</span></a> / <span class="en">Case study</span></div>
+        <h1><span class="en">Case study: Biotech × AI</span></h1>
+        <p><span class="en">A U.S. research framing: use AI to narrow nano-targeting designs before wet-lab screens — for university, national-lab and biotech programmes.</span></p>
+      </div>
+    </section>
+    <section class="section section-dark" style="padding-top:0;padding-bottom:0">
+      <div class="case-stage">
+        <canvas id="targeting-canvas" aria-label="Nano-targeting simulation"></canvas>
+        <div class="case-stage-controls">
+
+          <button type="button" class="btn btn-primary" id="targeting-toggle" aria-pressed="true">
+            <span data-mode="on"><span class="en">Targeting: ON</span></span>
+            <span data-mode="off" hidden><span class="en">Targeting: OFF</span></span>
+          </button>
+          <div class="case-legend">
+            <span class="tumour"><span class="en">Tumour</span></span>
+            <span class="healthy"><span class="en">Healthy</span></span>
+            <span class="nano"><span class="en">Nanoparticle</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="photo-band reveal" style="background-image:url('../assets/media/lab-glassware.jpg')" aria-hidden="true"></section>
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="section-label"><span class="en">Why it matters here</span></span>
+            <h2 class="section-title"><span class="en">From candidate space to testable U.S. lab work</span></h2>
+            <p class="section-lead"><span class="en">U.S. programmes already run high assay cost and long CMC lead times. AI can rank carrier and ligand options against biological signals first — the same logic BTRDCC explores — then hand a shortlist to the bench. Educational / conceptual only; not a product claim.</span></p>
+          </div>
+          <div class="reveal">
+            <div class="timeline">
+              <div class="timeline-item">
+                <strong><span class="en">Data layer</span></strong>
+                <p><span class="en">Integrate and clean biological / chemical signals.</span></p>
+              </div>
+              <div class="timeline-item">
+                <strong><span class="en">AI screening</span></strong>
+                <p><span class="en">Narrow carrier and targeting design candidates.</span></p>
+              </div>
+              <div class="timeline-item">
+                <strong><span class="en">Lab validation</span></strong>
+                <p><span class="en">Focus wet-lab effort on high-potential options.</span></p>
+              </div>
+              <div class="timeline-item">
+                <strong><span class="en">IP</span></strong>
+                <p><span class="en">Protect commercialisable outcomes early.</span></p>
+              </div>
+            </div>
+            <p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label"><span class="en">Disease context (conceptual)</span></span>
+          <h2 class="section-title"><span class="en">Haematologic malignancies as model systems</span></h2>
+          <p class="section-lead"><span class="en">Leukemia and lymphoma models are common in U.S. immuno-oncology and targeted-delivery literature. Overview only — not diagnosis, treatment advice, or an approved product claim.</span></p>
+        </div>
+        <div class="patent-summary reveal">
+          <article>
+            <h3><span class="en">Leukemia (blood cancer)</span></h3>
+            <p><span class="en">Leukemia is a group of clonal malignancies of haematopoietic tissue, often involving abnormal leukocyte proliferation in bone marrow and peripheral blood. Research contexts often focus on surface markers, the bone marrow microenvironment, and targetable pathways.</span></p>
+          </article>
+          <article>
+            <h3><span class="en">Lymphoma</span></h3>
+            <p><span class="en">Lymphoma arises mainly from malignant lymphoid cells of the lymphatic system. Targeting / nano-carrier discussions often involve tumour-associated antigens, tissue penetration and off-target risk.</span></p>
+          </article>
+        </div>
+        <p class="reveal" style="margin-top:1.75rem;font-size:0.85rem;color:var(--ink-soft);max-width:70ch"><span class="en">In this context, AI-assisted design can narrow carrier/ligand candidates for a given cell phenotype or microenvironment before wet-lab validation — the same logic as the targeting toggle above.</span></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong><span class="en">Nanotech Innovation Limited</span></strong>
+          <p><span class="en">A biotech and intellectual-property platform. Contact: tyler.cheng@alumni.ust.hk</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="en">Regional sites</span></h4>
+          <a href="../us/index.html" data-region-link="us"><span class="en">United States</span></a>
+          <a href="../hk/index.html" data-region-link="hk"><span class="en">Hong Kong</span></a>
+          <a href="../cn/index.html" data-region-link="cn"><span class="en">Mainland China</span></a>
+          <a href="../au/index.html" data-region-link="au"><span class="en">Australia</span></a>
+          <a href="../sea/index.html" data-region-link="sea"><span class="en">Southeast Asia</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="en">Work &amp; tools</span></h4>
+          <a href="../insights.html"><span class="en">Biotech Insights</span></a>
+          <a href="../patents.html"><span class="en">Patent support</span></a>
+          <a href="../chemical-testing.html"><span class="en">Chemical testing</span></a>
+          <a href="../gene-testing.html"><span class="en">Gene testing</span></a>
+          <a href="../monitor.html?lang=en"><span class="en">Health monitor</span></a>
+          <a href="stem.html"><span class="en">Education</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="en">Contact</span></h4>
+          <a href="mailto:tyler.cheng@alumni.ust.hk">tyler.cheng@alumni.ust.hk</a>
+          <a href="contact.html"><span class="en">Enquiry form</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="en">© 2026 Nanotech Innovation Limited · Nanotech Innovation (Guangzhou) Limited</span>
+      </div>
+      <p class="disclaimer"><span class="en">Company introduction only — no confidential technical details, clinical data, or approved medical product claims.</span></p>
+    </div>
+  </footer>
+  <script src="../js/region.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -83,10 +83,10 @@ def page_shell(*, region: str | None, title: str, description: str, location: st
                 nav_item("about.html", "關於我們", "关于我们", "About", "about"),
                 nav_item("founder.html", "創辦人", "创办人", "Founder", "founder"),
                 nav_item("services.html", "業務", "业务", "Services", "services"),
-                nav_item("../case-study.html", "案例", "案例", "Case study", "case"),
+                nav_item("case-study.html", "案例", "案例", "Case study", "case"),
                 nav_item("../insights.html", "洞察", "洞察", "Insights", "insights"),
                 nav_item("../patents.html", "知識產權", "知识产权", "IP", "ip"),
-                nav_item("../monitor.html", "監測", "监测", "Monitor", "monitor"),
+                nav_item("../monitor.html?lang=en", "監測", "监测", "Monitor", "monitor"),
             ]
         )
         cta_cur = ' aria-current="page"' if nav_current == "contact" else ""
@@ -101,7 +101,7 @@ def page_shell(*, region: str | None, title: str, description: str, location: st
                 nav_item("case-study.html", "案例", "案例", "Case study", "case"),
                 nav_item("insights.html", "洞察", "洞察", "Insights", "insights"),
                 nav_item("patents.html", "知識產權", "知识产权", "IP", "ip"),
-                nav_item("monitor.html", "監測", "监测", "Monitor", "monitor"),
+                nav_item("monitor.html?lang=en", "監測", "监测", "Monitor", "monitor"),
             ]
         )
         links = links + "\n        " + f'<a class="nav-cta" href="contact.html">{T("hk", "聯絡我們", "联系我们", "Contact")}</a>'
@@ -185,7 +185,7 @@ def page_shell(*, region: str | None, title: str, description: str, location: st
           <a href="{p}patents.html">{T(region or "hk", "專利申請協助", "专利申请协助", "Patent support")}</a>
           <a href="{p}chemical-testing.html">{T(region or "hk", "化學檢測", "化学检测", "Chemical testing")}</a>
           <a href="{p}gene-testing.html">{T(region or "hk", "基因檢測服務", "基因检测服务", "Gene testing")}</a>
-          <a href="{p}monitor.html">{T(region or "hk", "健康監測台", "健康监测台", "Health monitor")}</a>
+          <a href="{p}monitor.html?lang=en">{T(region or "hk", "健康監測台", "健康监测台", "Health monitor")}</a>
           {stem_footer}
         </div>
         <div class="footer-col">
@@ -230,7 +230,7 @@ def home_hk() -> str:
         <p class="hero-lead">{T(r, "對齊香港科技園、InnoHK 與粵港澳合作語境：產品定位、通路與知識產權節奏先行。", "对齐香港科技园、InnoHK 与粤港澳合作语境：产品定位、通路与知识产权节奏先行。", "Aligned with Hong Kong Science Park, InnoHK and GBA partnership language — product positioning, channels and IP cadence first.")}</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="services.html">{T(r, "了解業務", "了解业务", "Our services")}</a>
-          <a class="btn btn-ghost" href="../case-study.html">{T(r, "查看案例", "查看案例", "Case study")}</a>
+          <a class="btn btn-ghost" href="case-study.html">{T(r, "查看案例", "查看案例", "Case study")}</a>
           <a class="btn btn-ghost" href="contact.html">{T(r, "聯絡我們", "联系我们", "Contact")}</a>
         </div>
       </div>
@@ -282,7 +282,7 @@ def home_us() -> str:
         <p class="en" style="max-width:48ch;color:var(--purple-200)">Built around U.S. research programmes and talent — cell and gene therapy, AI-enabled discovery, multi-omics and quality systems that labs and biotechs already run.</p>
         <div class="hero-actions" style="margin-top:1.5rem">
           <a class="btn btn-primary" href="services.html">Services</a>
-          <a class="btn btn-ghost" href="../case-study.html">Case study</a>
+          <a class="btn btn-ghost" href="case-study.html">Case study</a>
           <a class="btn btn-ghost" href="contact.html">Contact</a>
         </div>
       </div>
@@ -1060,6 +1060,296 @@ def build_stem(region: str) -> str:
     return page_shell(region=region, title=f"Education · {region.upper()}", description="Education programmes", location="region", nav_current="stem", main=main)
 
 
+def build_case_study(region: str) -> str:
+    """Regional Biotech × AI case study — shared canvas, local framing."""
+    copy = {
+        "us": {
+            "title": "Case study · United States",
+            "desc": "AI-accelerated nano-targeting for U.S. research programmes",
+            "h1": T("us", "", "", "Case study: Biotech × AI"),
+            "lead": T(
+                "us",
+                "",
+                "",
+                "A U.S. research framing: use AI to narrow nano-targeting designs before wet-lab screens — for university, national-lab and biotech programmes.",
+            ),
+            "why_label": T("us", "", "", "Why it matters here"),
+            "why_h2": T("us", "", "", "From candidate space to testable U.S. lab work"),
+            "why_p": T(
+                "us",
+                "",
+                "",
+                "U.S. programmes already run high assay cost and long CMC lead times. AI can rank carrier and ligand options against biological signals first — the same logic BTRDCC explores — then hand a shortlist to the bench. Educational / conceptual only; not a product claim.",
+            ),
+            "ctx_label": T("us", "", "", "Disease context (conceptual)"),
+            "ctx_h2": T("us", "", "", "Haematologic malignancies as model systems"),
+            "ctx_lead": T(
+                "us",
+                "",
+                "",
+                "Leukemia and lymphoma models are common in U.S. immuno-oncology and targeted-delivery literature. Overview only — not diagnosis, treatment advice, or an approved product claim.",
+            ),
+            "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>',
+        },
+        "hk": {
+            "title": "案例 · 香港",
+            "desc": "生物科技與 AI：香港與大灣區語境",
+            "h1": T("hk", "案例：生物科技 × AI", "案例：生物科技 × AI", "Case study: Biotech × AI"),
+            "lead": T(
+                "hk",
+                "以人工智能加速納米標靶設計與實驗篩選——寫成科學園／大灣區夥伴可談的概念路徑。",
+                "以人工智能加速纳米靶向设计与实验筛选——写成科学园／大湾区伙伴可谈的概念路径。",
+                "AI to accelerate nano-targeting design and screening — framed for Science Park / GBA partner talks.",
+            ),
+            "why_label": T("hk", "為什麼重要", "为什么重要", "Why it matters"),
+            "why_h2": T("hk", "從海量候選到可驗證、可包裝方案", "从海量候选到可验证、可包装方案", "From endless candidates to testable, packageable designs"),
+            "why_p": T(
+                "hk",
+                "實驗成本高、週期長。AI 可先縮小載體設計空間，再交實驗室——並把故事寫成港、深、穗節點可對接的範圍。這正是 BTRDCC 所探索的路徑。",
+                "实验成本高、周期长。AI 可先缩小载体设计空间，再交实验室——并把故事写成港、深、穗节点可对接的范围。这正是 BTRDCC 所探索的路径。",
+                "Wet-lab work is costly and slow. AI can narrow carrier designs before experiments — and the narrative can be packaged for Hong Kong–Shenzhen–Guangzhou nodes. The path BTRDCC explores.",
+            ),
+            "ctx_label": T("hk", "疾病語境（概念）", "疾病语境（概念）", "Disease context (conceptual)"),
+            "ctx_h2": T("hk", "血液腫瘤：白血病與淋巴瘤", "血液肿瘤：白血病与淋巴瘤", "Haematologic malignancies: leukemia &amp; lymphoma"),
+            "ctx_lead": T(
+                "hk",
+                "在腫瘤免疫與標靶載體研究中，血液系統惡性腫瘤常被用作模型語境。以下僅作科普／概念說明，不構成診斷、治療建議或產品聲稱。",
+                "在肿瘤免疫与靶向载体研究中，血液系统恶性肿瘤常被用作模型语境。以下仅作科普／概念说明，不构成诊断、治疗建议或产品声称。",
+                "Haematologic cancers are often used as conceptual models in immuno-oncology and targeted-delivery research. Educational overview only — not diagnosis, treatment advice, or product claims.",
+            ),
+            "btrdcc": f'<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">{T("hk", "了解 BTRDCC", "了解 BTRDCC", "About BTRDCC")}</a></p>',
+        },
+        "cn": {
+            "title": "案例 · 中国内地",
+            "desc": "生物科技与 AI：研发落地与市场路径",
+            "h1": T("cn", "", "案例：生物科技 × AI", ""),
+            "lead": T(
+                "cn",
+                "",
+                "以人工智能加速纳米靶向设计与实验筛选——服务内地研发落地与大湾区市场路径讨论。",
+                "",
+            ),
+            "why_label": T("cn", "", "为什么重要", ""),
+            "why_h2": T("cn", "", "从海量候选到可验证方案", ""),
+            "why_p": T(
+                "cn",
+                "",
+                "传统生物实验成本高、周期长。AI 可先分析生物数据、缩小纳米载体设计空间，再把最有潜力的方案交给实验室——并可与康纳科研技术（广州）有限公司等实体协同书面范围。这正是 BTRDCC 所探索的路径。",
+                "",
+            ),
+            "ctx_label": T("cn", "", "疾病语境（概念）", ""),
+            "ctx_h2": T("cn", "", "血液肿瘤：白血病与淋巴瘤", ""),
+            "ctx_lead": T(
+                "cn",
+                "",
+                "在肿瘤免疫与靶向载体研究中，血液系统恶性肿瘤常被用作模型语境。以下仅作科普／概念说明，不构成诊断、治疗建议或产品声称。",
+                "",
+            ),
+            "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">了解 BTRDCC</a></p>',
+        },
+        "au": {
+            "title": "Case study · Australia",
+            "desc": "AI-accelerated nano-targeting — TGA-aware framing",
+            "h1": T("au", "", "", "Case study: Biotech × AI"),
+            "lead": T(
+                "au",
+                "",
+                "",
+                "An Australian framing: accelerate nano-targeting design with AI, then keep claim language TGA-aware when the story moves toward market packaging.",
+            ),
+            "why_label": T("au", "", "", "Why it matters here"),
+            "why_h2": T("au", "", "", "Shortlist designs before claims and trials talk"),
+            "why_p": T(
+                "au",
+                "",
+                "",
+                "Wet-lab cost and regulatory claim boundaries both bite early. AI can shrink the design space; commercial language still needs clear evidence limits. Conceptual path aligned with how BTRDCC thinks about screening — not a TGA approval or product claim.",
+            ),
+            "ctx_label": T("au", "", "", "Disease context (conceptual)"),
+            "ctx_h2": T("au", "", "", "Haematologic malignancies as model systems"),
+            "ctx_lead": T(
+                "au",
+                "",
+                "",
+                "Leukemia and lymphoma appear often as research models in targeted delivery. Educational overview only — not diagnosis, treatment advice, or a product claim.",
+            ),
+            "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>',
+        },
+        "sea": {
+            "title": "Case study · Southeast Asia",
+            "desc": "AI-accelerated nano-targeting — ASEAN market context",
+            "h1": T("sea", "", "", "Case study: Biotech × AI"),
+            "lead": T(
+                "sea",
+                "",
+                "",
+                "A Southeast Asia framing: use AI to narrow nano-targeting designs, then discuss country-specific market and partner pathways — with optional BTRDCC bridge when R&amp;D sits beside the commercial brief.",
+            ),
+            "why_label": T("sea", "", "", "Why it matters here"),
+            "why_h2": T("sea", "", "", "Design shortlists that travel with market briefs"),
+            "why_p": T(
+                "sea",
+                "",
+                "",
+                "ASEAN partners need both a clear technical shortlist and country-aware rules for claims, import and pilots. AI can reduce candidate space; commercial packs still list travel, materials and compliance up front. Same screening logic BTRDCC explores — conceptual only.",
+            ),
+            "ctx_label": T("sea", "", "", "Disease context (conceptual)"),
+            "ctx_h2": T("sea", "", "", "Haematologic malignancies as model systems"),
+            "ctx_lead": T(
+                "sea",
+                "",
+                "",
+                "Leukemia and lymphoma are common conceptual models in immuno-oncology and targeted delivery. Educational overview only — not diagnosis, treatment advice, or a product claim.",
+            ),
+            "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>',
+        },
+    }[region]
+    c = copy
+    timeline = f'''
+              <div class="timeline-item">
+                <strong>{T(region, "數據層", "数据层", "Data layer")}</strong>
+                <p>{T(region, "整合與清洗生物／化學相關數據訊號。", "整合与清洗生物／化学相关数据信号。", "Integrate and clean biological / chemical signals.")}</p>
+              </div>
+              <div class="timeline-item">
+                <strong>{T(region, "AI 篩選", "AI 筛选", "AI screening")}</strong>
+                <p>{T(region, "縮小載體與標靶設計候選集。", "缩小载体与靶向设计候选集。", "Narrow carrier and targeting design candidates.")}</p>
+              </div>
+              <div class="timeline-item">
+                <strong>{T(region, "實驗驗證", "实验验证", "Lab validation")}</strong>
+                <p>{T(region, "集中資源驗證高潛力方案。", "集中资源验证高潜力方案。", "Focus wet-lab effort on high-potential options.")}</p>
+              </div>
+              <div class="timeline-item">
+                <strong>{T(region, "知識產權", "知识产权", "IP")}</strong>
+                <p>{T(region, "及時保護可商業化成果。", "及时保护可商业化成果。", "Protect commercialisable outcomes early.")}</p>
+              </div>'''
+    disease = f'''
+          <article>
+            <h3>{T(region, "白血病（血癌）· Leukemia", "白血病（血癌）· Leukemia", "Leukemia (blood cancer)")}</h3>
+            <p>{T(
+                region,
+                "白血病是一組起源於造血組織的惡性克隆性疾病，常涉及骨髓與外周血中的異常白血球增殖。研究語境常關注細胞表面標誌、骨髓微環境以及可靶向的分子通路。",
+                "白血病是一组起源于造血组织的恶性克隆性疾病，常涉及骨髓与外周血中的异常白细胞增殖。研究语境常关注细胞表面标志、骨髓微环境以及可靶向的分子通路。",
+                "Leukemia is a group of clonal malignancies of haematopoietic tissue, often involving abnormal leukocyte proliferation in bone marrow and peripheral blood. Research contexts often focus on surface markers, the bone marrow microenvironment, and targetable pathways.",
+            )}</p>
+          </article>
+          <article>
+            <h3>{T(region, "淋巴瘤 · Lymphoma", "淋巴瘤 · Lymphoma", "Lymphoma")}</h3>
+            <p>{T(
+                region,
+                "淋巴瘤主要起源於淋巴系統的淋巴細胞惡性增生。標靶／奈米載體討論常涉及腫瘤相關抗原、組織滲透與脫靶風險等概念。",
+                "淋巴瘤主要起源于淋巴系统的淋巴细胞恶性增生。靶向／纳米载体讨论常涉及肿瘤相关抗原、组织渗透与脱靶风险等概念。",
+                "Lymphoma arises mainly from malignant lymphoid cells of the lymphatic system. Targeting / nano-carrier discussions often involve tumour-associated antigens, tissue penetration and off-target risk.",
+            )}</p>
+          </article>'''
+    toggle = f'''
+          <button type="button" class="btn btn-primary" id="targeting-toggle" aria-pressed="true">
+            <span data-mode="on">{T(region, "標靶：開", "靶向：开", "Targeting: ON")}</span>
+            <span data-mode="off" hidden>{T(region, "標靶：關", "靶向：关", "Targeting: OFF")}</span>
+          </button>
+          <div class="case-legend">
+            <span class="tumour">{T(region, "腫瘤細胞", "肿瘤细胞", "Tumour")}</span>
+            <span class="healthy">{T(region, "健康細胞", "健康细胞", "Healthy")}</span>
+            <span class="nano">{T(region, "納米粒子", "纳米粒子", "Nanoparticle")}</span>
+          </div>'''
+    main = f'''  <main>
+    <section class="page-hero has-photo">
+      <div class="page-hero-photo" aria-hidden="true" style="background-image:url('../assets/media/biotech-lab.jpg')"></div>
+      <div class="container">
+        {region_bar(region, location="region")}
+        <div class="breadcrumb"><a href="index.html">{T(region, "首頁", "首页", "Home")}</a> / {T(region, "案例", "案例", "Case study")}</div>
+        <h1>{c["h1"]}</h1>
+        <p>{c["lead"]}</p>
+      </div>
+    </section>
+    <section class="section section-dark" style="padding-top:0;padding-bottom:0">
+      <div class="case-stage">
+        <canvas id="targeting-canvas" aria-label="Nano-targeting simulation"></canvas>
+        <div class="case-stage-controls">
+{toggle}
+        </div>
+      </div>
+    </section>
+    {photo("lab-glassware.jpg")}
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="section-label">{c["why_label"]}</span>
+            <h2 class="section-title">{c["why_h2"]}</h2>
+            <p class="section-lead">{c["why_p"]}</p>
+          </div>
+          <div class="reveal">
+            <div class="timeline">{timeline}
+            </div>
+            {c["btrdcc"]}
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">{c["ctx_label"]}</span>
+          <h2 class="section-title">{c["ctx_h2"]}</h2>
+          <p class="section-lead">{c["ctx_lead"]}</p>
+        </div>
+        <div class="patent-summary reveal">{disease}
+        </div>
+        <p class="reveal" style="margin-top:1.75rem;font-size:0.85rem;color:var(--ink-soft);max-width:70ch">{T(
+            region,
+            "AI 輔助設計在此語境的潛在價值，在於先縮小針對特定細胞表型或微環境特徵的載體／配體候選，再交由實驗驗證——與頁首動畫的「標靶開關」同一邏輯。",
+            "AI 辅助设计在此语境的潜在价值，在于先缩小针对特定细胞表型或微环境特征的载体／配体候选，再交由实验验证——与页首动画的「靶向开关」同一逻辑。",
+            "In this context, AI-assisted design can narrow carrier/ligand candidates for a given cell phenotype or microenvironment before wet-lab validation — the same logic as the targeting toggle above.",
+        )}</p>
+      </div>
+    </section>
+  </main>'''
+    return page_shell(
+        region=region,
+        title=c["title"],
+        description=c["desc"],
+        location="region",
+        nav_current="case",
+        main=main,
+    )
+
+
+def case_study_gateway_redirect() -> str:
+    """Root case-study.html → last desk (or Hong Kong). No hardcoded HK meta-refresh."""
+    return '''<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Case study · Nanotech Innovation</title>
+  <script>
+    (function () {
+      var ok = { us: 1, hk: 1, cn: 1, au: 1, sea: 1 };
+      var r = null;
+      try { r = localStorage.getItem("nanotech-region"); } catch (e) {}
+      if (!ok[r]) r = "hk";
+      var target = r + "/case-study.html";
+      var meta = document.createElement("meta");
+      meta.httpEquiv = "refresh";
+      meta.content = "0;url=" + target;
+      document.head.appendChild(meta);
+      location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>Continue to case study:
+    <a href="us/case-study.html">US</a> ·
+    <a href="hk/case-study.html">HK</a> ·
+    <a href="cn/case-study.html">CN</a> ·
+    <a href="au/case-study.html">AU</a> ·
+    <a href="sea/case-study.html">SEA</a>
+  </p>
+</body>
+</html>
+'''
+
+
 def build_contact(region: str) -> str:
     label = dict(us="United States", hk="Hong Kong", cn="Mainland China", au="Australia", sea="Southeast Asia")[region]
     main = f'''  <main>
@@ -1171,10 +1461,12 @@ def main() -> None:
         (d / "about.html").write_text(build_about(code), encoding="utf-8")
         (d / "services.html").write_text(build_services(code), encoding="utf-8")
         (d / "stem.html").write_text(build_stem(code), encoding="utf-8")
+        (d / "case-study.html").write_text(build_case_study(code), encoding="utf-8")
         (d / "contact.html").write_text(build_contact(code), encoding="utf-8")
         (d / "founder.html").write_text(build_founder(code), encoding="utf-8")
         print("wrote", code)
     (ROOT / "index.html").write_text(build_gateway(), encoding="utf-8")
+    (ROOT / "case-study.html").write_text(case_study_gateway_redirect(), encoding="utf-8")
     (ROOT / "stem-education.html").write_text(redirect_html("index.html"), encoding="utf-8")
     for old, new in [
         ("stem-education-us.html", "us/stem.html"),
