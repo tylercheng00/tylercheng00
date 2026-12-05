@@ -1061,195 +1061,359 @@ def build_stem(region: str) -> str:
 
 
 def build_case_study(region: str) -> str:
-    """Regional Biotech × AI case study — shared canvas, local framing."""
-    copy = {
+    """Regional Biotech × AI case study — distinct disease / research focus per desk."""
+    # Each desk: local burden + active research modalities (conceptual only).
+    desks = {
         "us": {
             "title": "Case study · United States",
-            "desc": "AI-accelerated nano-targeting for U.S. research programmes",
-            "h1": T("us", "", "", "Case study: Biotech × AI"),
+            "desc": "AI screening for U.S. immuno-oncology and neurodegeneration programmes",
+            "h1": T("us", "", "", "Case study: AI × U.S. disease research"),
             "lead": T(
                 "us",
                 "",
                 "",
-                "A U.S. research framing: use AI to narrow nano-targeting designs before wet-lab screens — for university, national-lab and biotech programmes.",
+                "Built around two U.S. priorities: solid-tumour immuno-oncology / ADCs, and Alzheimer’s neurodegeneration — AI narrows designs before expensive wet-lab and CMC work.",
             ),
-            "why_label": T("us", "", "", "Why it matters here"),
-            "why_h2": T("us", "", "", "From candidate space to testable U.S. lab work"),
+            "why_label": T("us", "", "", "Why it matters in the U.S."),
+            "why_h2": T("us", "", "", "Rank targets before clinic-facing spend"),
             "why_p": T(
                 "us",
                 "",
                 "",
-                "U.S. programmes already run high assay cost and long CMC lead times. AI can rank carrier and ligand options against biological signals first — the same logic BTRDCC explores — then hand a shortlist to the bench. Educational / conceptual only; not a product claim.",
+                "U.S. cancer and Alzheimer’s programmes burn assay budget and CMC lead time early. AI can score antigens, ligands and delivery motifs against multi-omics first — then a shortlist goes to the bench. Conceptual only; not a product or FDA claim.",
             ),
-            "ctx_label": T("us", "", "", "Disease context (conceptual)"),
-            "ctx_h2": T("us", "", "", "Haematologic malignancies as model systems"),
+            "ctx_label": T("us", "", "", "U.S. disease &amp; research focus"),
+            "ctx_h2": T("us", "", "", "Solid tumours and neurodegeneration"),
             "ctx_lead": T(
                 "us",
                 "",
                 "",
-                "Leukemia and lymphoma models are common in U.S. immuno-oncology and targeted-delivery literature. Overview only — not diagnosis, treatment advice, or an approved product claim.",
+                "Cancer remains a leading cause of death; Alzheimer’s is a major ageing and R&amp;D priority. Below: conceptual notes on where U.S. labs and biotechs concentrate — not diagnosis or treatment advice.",
+            ),
+            "canvas_aria": "Nano-targeting simulation for tumour cells",
+            "legend_target": T("us", "", "", "Tumour"),
+            "legend_other": T("us", "", "", "Healthy"),
+            "legend_nano": T("us", "", "", "Nanoparticle"),
+            "toggle_on": T("us", "", "", "Targeting: ON"),
+            "toggle_off": T("us", "", "", "Targeting: OFF"),
+            "timeline": [
+                ("Multi-omics intake", "Pull expression, spatial and circulating signals from U.S. programme datasets."),
+                ("AI shortlist", "Rank ADC / ligand / carrier options for tumour antigens or CNS delivery constraints."),
+                ("Bench validation", "Confirm binding, payload release and off-target risk in written assay scopes."),
+                ("IP with counsel", "File cadence on constructs and methods — no grant promises; FTO deferred to counsel."),
+            ],
+            "diseases": [
+                (
+                    "NSCLC &amp; solid-tumour immuno-oncology",
+                    "Non-small cell lung cancer and other solid tumours drive much of U.S. immuno-oncology, checkpoint, bispecific and antibody–drug conjugate (ADC) work. Research talks often centre on antigen choice, tumour microenvironment penetration and combination sequencing — not a claim that any Nanotech product treats cancer.",
+                ),
+                (
+                    "Alzheimer’s disease &amp; neurodegeneration",
+                    "Alzheimer’s and related dementias are a top U.S. ageing and federal research theme (amyloid / tau pathways, biomarkers, delivery across the blood–brain barrier). AI can help triage ligand and carrier ideas before costly CNS assays. Educational framing only — not a diagnostic or therapeutic claim.",
+                ),
+            ],
+            "closing": T(
+                "us",
+                "",
+                "",
+                "Here, AI-assisted design means shrinking the option set for a U.S. tumour or neurodegeneration phenotype before wet-lab spend — the same logic as the targeting toggle above.",
             ),
             "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>',
         },
         "hk": {
             "title": "案例 · 香港",
-            "desc": "生物科技與 AI：香港與大灣區語境",
-            "h1": T("hk", "案例：生物科技 × AI", "案例：生物科技 × AI", "Case study: Biotech × AI"),
+            "desc": "肝癌與鼻咽癌研究語境下的 AI 標靶篩選",
+            "h1": T("hk", "案例：AI × 香港高負擔腫瘤", "案例：AI × 香港高负担肿瘤", "Case study: AI × Hong Kong high-burden cancers"),
             "lead": T(
                 "hk",
-                "以人工智能加速納米標靶設計與實驗篩選——寫成科學園／大灣區夥伴可談的概念路徑。",
-                "以人工智能加速纳米靶向设计与实验筛选——写成科学园／大湾区伙伴可谈的概念路径。",
-                "AI to accelerate nano-targeting design and screening — framed for Science Park / GBA partner talks.",
+                "對齊華南／香港疾病譜：肝細胞癌（HBV 相關）與鼻咽癌——以 AI 縮小標靶／載體候選，再寫成科學園與大灣區可談的概念路徑。",
+                "对齐华南／香港疾病谱：肝细胞癌（HBV 相关）与鼻咽癌——以 AI 缩小靶向／载体候选，再写成科学园与大湾区可谈的概念路径。",
+                "Aligned with the South China / Hong Kong spectrum: hepatocellular carcinoma (HBV-related) and nasopharyngeal carcinoma — AI narrows targeting candidates for Science Park / GBA talks.",
             ),
-            "why_label": T("hk", "為什麼重要", "为什么重要", "Why it matters"),
-            "why_h2": T("hk", "從海量候選到可驗證、可包裝方案", "从海量候选到可验证、可包装方案", "From endless candidates to testable, packageable designs"),
+            "why_label": T("hk", "為什麼在香港談", "为什么在香港谈", "Why it matters in Hong Kong"),
+            "why_h2": T("hk", "把本地高負擔癌種寫進可驗證範圍", "把本地高负担癌种写进可验证范围", "Turn local high-burden cancers into testable scopes"),
             "why_p": T(
                 "hk",
-                "實驗成本高、週期長。AI 可先縮小載體設計空間，再交實驗室——並把故事寫成港、深、穗節點可對接的範圍。這正是 BTRDCC 所探索的路徑。",
-                "实验成本高、周期长。AI 可先缩小载体设计空间，再交实验室——并把故事写成港、深、穗节点可对接的范围。这正是 BTRDCC 所探索的路径。",
-                "Wet-lab work is costly and slow. AI can narrow carrier designs before experiments — and the narrative can be packaged for Hong Kong–Shenzhen–Guangzhou nodes. The path BTRDCC explores.",
+                "華南肝癌與鼻咽癌研究網絡強，但實驗與多中心協作成本高。AI 可先對齊病毒相關抗原、組織微環境與載體候選，再交實驗室——並把敘事寫成港、深、穗節點可對接的書面範圍。概念說明，非產品聲稱。",
+                "华南肝癌与鼻咽癌研究网络强，但实验与多中心协作成本高。AI 可先对齐病毒相关抗原、组织微环境与载体候选，再交实验室——并把叙事写成港、深、穗节点可对接的书面范围。概念说明，非产品声称。",
+                "South China HCC and NPC research networks are strong, but multi-centre wet-lab work is costly. AI can align virus-linked antigens, tissue microenvironment and carrier options first — then package a written scope for Hong Kong–Shenzhen–Guangzhou nodes. Conceptual only.",
             ),
-            "ctx_label": T("hk", "疾病語境（概念）", "疾病语境（概念）", "Disease context (conceptual)"),
-            "ctx_h2": T("hk", "血液腫瘤：白血病與淋巴瘤", "血液肿瘤：白血病与淋巴瘤", "Haematologic malignancies: leukemia &amp; lymphoma"),
+            "ctx_label": T("hk", "香港／華南疾病與研究焦點", "香港／华南疾病与研究焦点", "Hong Kong / South China focus"),
+            "ctx_h2": T("hk", "肝細胞癌與鼻咽癌", "肝细胞癌与鼻咽癌", "Hepatocellular carcinoma and nasopharyngeal carcinoma"),
             "ctx_lead": T(
                 "hk",
-                "在腫瘤免疫與標靶載體研究中，血液系統惡性腫瘤常被用作模型語境。以下僅作科普／概念說明，不構成診斷、治療建議或產品聲稱。",
-                "在肿瘤免疫与靶向载体研究中，血液系统恶性肿瘤常被用作模型语境。以下仅作科普／概念说明，不构成诊断、治疗建议或产品声称。",
-                "Haematologic cancers are often used as conceptual models in immuno-oncology and targeted-delivery research. Educational overview only — not diagnosis, treatment advice, or product claims.",
+                "相對歐美血癌模型，香港與華南更常面對 HBV 相關肝癌與 EBV 相關鼻咽癌。以下僅作科普／概念，不構成診斷、治療建議或產品聲稱。",
+                "相对欧美血癌模型，香港与华南更常面对 HBV 相关肝癌与 EBV 相关鼻咽癌。以下仅作科普／概念，不构成诊断、治疗建议或产品声称。",
+                "Versus Western haematologic models, Hong Kong and South China more often face HBV-linked liver cancer and EBV-linked nasopharyngeal carcinoma. Educational only — not diagnosis, treatment advice, or product claims.",
+            ),
+            "canvas_aria": "Nano-targeting simulation for tumour cells",
+            "legend_target": T("hk", "腫瘤細胞", "肿瘤细胞", "Tumour"),
+            "legend_other": T("hk", "健康細胞", "健康细胞", "Healthy"),
+            "legend_nano": T("hk", "納米粒子", "纳米粒子", "Nanoparticle"),
+            "toggle_on": T("hk", "標靶：開", "靶向：开", "Targeting: ON"),
+            "toggle_off": T("hk", "標靶：關", "靶向：关", "Targeting: OFF"),
+            "timeline": [
+                (
+                    T("hk", "本地數據層", "本地数据层", "Local data layer"),
+                    T("hk", "整理與 HBV／EBV、肝與鼻咽組織相關的公開或合作訊號（書面授權範圍內）。", "整理与 HBV／EBV、肝与鼻咽组织相关的公开或合作信号（书面授权范围内）。", "Organise HBV/EBV-, liver- and NPC-linked signals within written data scopes."),
+                ),
+                (
+                    T("hk", "AI 篩選", "AI 筛选", "AI screening"),
+                    T("hk", "縮小針對肝腫瘤微環境或鼻咽上皮標誌的載體／配體候選。", "缩小针对肝肿瘤微环境或鼻咽上皮标志的载体／配体候选。", "Narrow carriers/ligands for liver TME or NPC epithelial markers."),
+                ),
+                (
+                    T("hk", "實驗與園區對接", "实验与园区对接", "Lab &amp; park alignment"),
+                    T("hk", "把短名單寫進科學園／大灣區可執行的驗證步驟與合規邊界。", "把短名单写进科学园／大湾区可执行的验证步骤与合规边界。", "Turn the shortlist into Science Park / GBA validation steps and claim boundaries."),
+                ),
+                (
+                    T("hk", "知識產權節奏", "知识产权节奏", "IP cadence"),
+                    T("hk", "交底與申請節奏與代理人協同——不作授權結果承諾。", "交底与申请节奏与代理人协同——不作授权结果承诺。", "Disclosure and filing cadence with counsel — no grant promises."),
+                ),
+            ],
+            "diseases": [
+                (
+                    T("hk", "肝細胞癌（HCC）· 常與慢性乙肝相關", "肝细胞癌（HCC）· 常与慢性乙肝相关", "Hepatocellular carcinoma (HCC) · often HBV-linked"),
+                    T(
+                        "hk",
+                        "在香港與華南，慢性乙型肝炎相關的肝細胞癌長期是重大負擔；研究關注肝硬化微環境、病毒抗原、介入／系統治療銜接與標靶遞送可行性。此處僅作概念語境，不構成治療或篩查建議。",
+                        "在香港与华南，慢性乙型肝炎相关的肝细胞癌长期是重大负担；研究关注肝硬化微环境、病毒抗原、介入／系统治疗衔接与靶向递送可行性。此处仅作概念语境，不构成治疗或筛查建议。",
+                        "In Hong Kong and South China, HBV-related HCC remains a major burden. Research often examines cirrhotic microenvironment, viral antigens, loco-regional / systemic sequencing and delivery feasibility. Conceptual only — not treatment or screening advice.",
+                    ),
+                ),
+                (
+                    T("hk", "鼻咽癌（NPC）· 華南高發、與 EBV 相關", "鼻咽癌（NPC）· 华南高发、与 EBV 相关", "Nasopharyngeal carcinoma (NPC) · South China, EBV-linked"),
+                    T(
+                        "hk",
+                        "鼻咽癌在粵語人群與華南顯著高發，與 Epstein–Barr 病毒密切相關；香港學界在 EBV、免疫與放射／系統治療銜接上累積深厚。標靶／奈米討論常涉及黏膜組織滲透與脫靶風險——僅作科普。",
+                        "鼻咽癌在粤语人群与华南显著高发，与 Epstein–Barr 病毒密切相关；香港学界在 EBV、免疫与放射／系统治疗衔接上累积深厚。靶向／纳米讨论常涉及黏膜组织渗透与脱靶风险——仅作科普。",
+                        "NPC is markedly more common in South China and Cantonese populations and is closely linked to Epstein–Barr virus. Hong Kong groups have deep EBV, immuno-oncology and radio/systemic sequencing expertise. Targeting talks often involve mucosal penetration and off-target risk — educational only.",
+                    ),
+                ),
+            ],
+            "closing": T(
+                "hk",
+                "在此語境，AI 的價值是先縮小針對肝癌或鼻咽癌表型的載體／配體候選，再交實驗與園區對接——與頁首「標靶開關」同一邏輯。",
+                "在此语境，AI 的价值是先缩小针对肝癌或鼻咽癌表型的载体／配体候选，再交实验与园区对接——与页首「靶向开关」同一逻辑。",
+                "Here AI means narrowing carrier/ligand options for an HCC or NPC phenotype before lab and park talks — the same logic as the targeting toggle above.",
             ),
             "btrdcc": f'<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">{T("hk", "了解 BTRDCC", "了解 BTRDCC", "About BTRDCC")}</a></p>',
         },
         "cn": {
             "title": "案例 · 中国内地",
-            "desc": "生物科技与 AI：研发落地与市场路径",
-            "h1": T("cn", "", "案例：生物科技 × AI", ""),
+            "desc": "肺癌与代谢慢病语境下的 AI 筛选与研发落地",
+            "h1": T("cn", "", "案例：AI × 内地高负担疾病", ""),
             "lead": T(
                 "cn",
                 "",
-                "以人工智能加速纳米靶向设计与实验筛选——服务内地研发落地与大湾区市场路径讨论。",
+                "对齐内地重大负担：肺癌（发病与死亡居前）与2型糖尿病／代谢慢病——以 AI 缩小靶向与检测相关候选，服务研发落地与市场路径讨论。",
                 "",
             ),
-            "why_label": T("cn", "", "为什么重要", ""),
-            "why_h2": T("cn", "", "从海量候选到可验证方案", ""),
+            "why_label": T("cn", "", "为什么在内地谈", ""),
+            "why_h2": T("cn", "", "把高发病种写进可验证、可合规的范围书", ""),
             "why_p": T(
                 "cn",
                 "",
-                "传统生物实验成本高、周期长。AI 可先分析生物数据、缩小纳米载体设计空间，再把最有潜力的方案交给实验室——并可与康纳科研技术（广州）有限公司等实体协同书面范围。这正是 BTRDCC 所探索的路径。",
+                "内地肺癌与糖尿病患病人群规模大，国产免疫、双抗、代谢药物与数字健康管线密集，但实验与多中心成本高。AI 可先压缩抗原／标志物／载体选项，再交给实验室，并可与康纳科研技术（广州）有限公司等实体协同书面范围。概念说明，非产品或诊疗声称。",
                 "",
             ),
-            "ctx_label": T("cn", "", "疾病语境（概念）", ""),
-            "ctx_h2": T("cn", "", "血液肿瘤：白血病与淋巴瘤", ""),
+            "ctx_label": T("cn", "", "内地疾病与研究焦点", ""),
+            "ctx_h2": T("cn", "", "肺癌与2型糖尿病", ""),
             "ctx_lead": T(
                 "cn",
                 "",
-                "在肿瘤免疫与靶向载体研究中，血液系统恶性肿瘤常被用作模型语境。以下仅作科普／概念说明，不构成诊断、治疗建议或产品声称。",
+                "相对单一血液肿瘤模型，内地公共健康与产业更常同时面对肺癌与代谢慢病。以下仅作科普／概念，不构成诊断、治疗建议或产品声称。",
+                "",
+            ),
+            "canvas_aria": "纳米靶向示意",
+            "legend_target": T("cn", "", "肿瘤细胞", ""),
+            "legend_other": T("cn", "", "健康细胞", ""),
+            "legend_nano": T("cn", "", "纳米粒子", ""),
+            "toggle_on": T("cn", "", "靶向：开", ""),
+            "toggle_off": T("cn", "", "靶向：关", ""),
+            "timeline": [
+                (T("cn", "", "数据与适应症对齐", ""), T("cn", "", "在书面授权内整理肺癌或代谢相关公开／合作数据信号。", "")),
+                (T("cn", "", "AI 筛选", ""), T("cn", "", "缩小针对驱动突变、免疫微环境或代谢通路的候选设计。", "")),
+                (T("cn", "", "实验与落地", ""), T("cn", "", "把短名单写成可执行验证步骤与合规边界，对接研发与市场路径。", "")),
+                (T("cn", "", "知识产权", ""), T("cn", "", "交底与辖区节奏协同专利代理人——不作授权结果承诺。", "")),
+            ],
+            "diseases": [
+                (
+                    T("cn", "", "肺癌 · 发病与死亡负担居前", ""),
+                    T(
+                        "cn",
+                        "",
+                        "肺癌长期是中国癌症发病与死亡的主要构成；研究与产业密集于驱动基因检测、免疫检查点、双特异性抗体与抗体偶联药物（ADC），以及可及的本土管线。靶向／纳米讨论关注组织渗透与脱靶——仅作概念语境。",
+                        "",
+                    ),
+                ),
+                (
+                    T("cn", "", "2型糖尿病与代谢慢病", ""),
+                    T(
+                        "cn",
+                        "",
+                        "2型糖尿病与肥胖相关代谢病患病人数巨大，推动降糖、减重、心血管获益与数字化管理研究。AI 可用于整理标志物与递送／制剂选项的优先级，再交实验验证。不作诊疗或产品功效声称。",
+                        "",
+                    ),
+                ),
+            ],
+            "closing": T(
+                "cn",
+                "",
+                "在此语境，AI 的价值是先缩小针对肺癌表型或代谢标志的候选，再交实验与合规包装——与页首「靶向开关」同一逻辑。",
                 "",
             ),
             "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">了解 BTRDCC</a></p>',
         },
         "au": {
             "title": "Case study · Australia",
-            "desc": "AI-accelerated nano-targeting — TGA-aware framing",
-            "h1": T("au", "", "", "Case study: Biotech × AI"),
+            "desc": "AI screening framed around melanoma and AMR — TGA-aware",
+            "h1": T("au", "", "", "Case study: AI × Australian disease priorities"),
             "lead": T(
                 "au",
                 "",
                 "",
-                "An Australian framing: accelerate nano-targeting design with AI, then keep claim language TGA-aware when the story moves toward market packaging.",
+                "Two Australian realities: world-high melanoma / skin-cancer burden with deep immuno-oncology research, and rising antimicrobial resistance — AI shortlists designs before TGA-aware packaging talks.",
             ),
-            "why_label": T("au", "", "", "Why it matters here"),
-            "why_h2": T("au", "", "", "Shortlist designs before claims and trials talk"),
+            "why_label": T("au", "", "", "Why it matters in Australia"),
+            "why_h2": T("au", "", "", "Shortlist for sun-belt oncology and AMR — then mind claims"),
             "why_p": T(
                 "au",
                 "",
                 "",
-                "Wet-lab cost and regulatory claim boundaries both bite early. AI can shrink the design space; commercial language still needs clear evidence limits. Conceptual path aligned with how BTRDCC thinks about screening — not a TGA approval or product claim.",
+                "Melanoma programmes and hospital AMR stewardship both face costly assays and strict claim language. AI can shrink antigen, ligand or antimicrobial-delivery options first; commercial briefs stay TGA-aware. Conceptual path only — not a TGA approval or product claim.",
             ),
-            "ctx_label": T("au", "", "", "Disease context (conceptual)"),
-            "ctx_h2": T("au", "", "", "Haematologic malignancies as model systems"),
+            "ctx_label": T("au", "", "", "Australian disease &amp; research focus"),
+            "ctx_h2": T("au", "", "", "Melanoma and antimicrobial resistance"),
             "ctx_lead": T(
                 "au",
                 "",
                 "",
-                "Leukemia and lymphoma appear often as research models in targeted delivery. Educational overview only — not diagnosis, treatment advice, or a product claim.",
+                "Australia has among the world’s highest skin-cancer rates and strong melanoma trial networks; AMR is a national health-security theme. Educational overview — not diagnosis, treatment advice, or a product claim.",
+            ),
+            "canvas_aria": "Nano-targeting simulation for melanoma cells",
+            "legend_target": T("au", "", "", "Melanoma"),
+            "legend_other": T("au", "", "", "Healthy"),
+            "legend_nano": T("au", "", "", "Nanoparticle"),
+            "toggle_on": T("au", "", "", "Targeting: ON"),
+            "toggle_off": T("au", "", "", "Targeting: OFF"),
+            "timeline": [
+                ("Incidence &amp; omics intake", "Align UV-linked melanoma or pathogen susceptibility signals inside written data scopes."),
+                ("AI shortlist", "Rank checkpoint / ADC / delivery motifs for cutaneous tumours — or carrier ideas that support AMR research tools."),
+                ("Lab + TGA-aware brief", "Validate shortlists with clear evidence limits before any market language."),
+                ("IP with counsel", "Filing checklist support — no grant promises."),
+            ],
+            "diseases": [
+                (
+                    "Melanoma &amp; cutaneous oncology",
+                    "High UV exposure makes melanoma a signature Australian burden; local groups are strong in immuno-oncology, neoadjuvant trials and biomarker work. Targeting / nano talks often involve cutaneous penetration and off-target risk. Conceptual only.",
+                ),
+                (
+                    "Antimicrobial resistance (AMR)",
+                    "AMR is a national priority across hospitals and One Health programmes. Research spans stewardship, rapid diagnostics and novel delivery of antimicrobials. AI can prioritise formulation or probe designs before wet-lab spend — not a claim of clinical efficacy.",
+                ),
+            ],
+            "closing": T(
+                "au",
+                "",
+                "",
+                "Here AI means narrowing options for a melanoma phenotype or an AMR research tool before wet-lab and TGA-aware briefs — same logic as the targeting toggle above.",
             ),
             "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>',
         },
         "sea": {
             "title": "Case study · Southeast Asia",
-            "desc": "AI-accelerated nano-targeting — ASEAN market context",
-            "h1": T("sea", "", "", "Case study: Biotech × AI"),
+            "desc": "AI screening for dengue and TB — ASEAN country-aware",
+            "h1": T("sea", "", "", "Case study: AI × ASEAN infectious-disease priorities"),
             "lead": T(
                 "sea",
                 "",
                 "",
-                "A Southeast Asia framing: use AI to narrow nano-targeting designs, then discuss country-specific market and partner pathways — with optional BTRDCC bridge when R&amp;D sits beside the commercial brief.",
+                "Built around dengue (and other arboviruses) plus tuberculosis — still among ASEAN’s heaviest infectious burdens — with AI narrowing candidates before country-specific market and partner packs.",
             ),
-            "why_label": T("sea", "", "", "Why it matters here"),
-            "why_h2": T("sea", "", "", "Design shortlists that travel with market briefs"),
+            "why_label": T("sea", "", "", "Why it matters in Southeast Asia"),
+            "why_h2": T("sea", "", "", "Shortlists that travel with country rules"),
             "why_p": T(
                 "sea",
                 "",
                 "",
-                "ASEAN partners need both a clear technical shortlist and country-aware rules for claims, import and pilots. AI can reduce candidate space; commercial packs still list travel, materials and compliance up front. Same screening logic BTRDCC explores — conceptual only.",
+                "Dengue outbreaks and TB programmes cut across ASEAN, but import, claim and pilot rules differ by country. AI can reduce antigen, diagnostic-probe or delivery candidates; commercial packs still list travel, materials and compliance up front. Optional BTRDCC bridge when R&amp;D sits beside the brief. Conceptual only.",
             ),
-            "ctx_label": T("sea", "", "", "Disease context (conceptual)"),
-            "ctx_h2": T("sea", "", "", "Haematologic malignancies as model systems"),
+            "ctx_label": T("sea", "", "", "ASEAN disease &amp; research focus"),
+            "ctx_h2": T("sea", "", "", "Dengue and tuberculosis"),
             "ctx_lead": T(
                 "sea",
                 "",
                 "",
-                "Leukemia and lymphoma are common conceptual models in immuno-oncology and targeted delivery. Educational overview only — not diagnosis, treatment advice, or a product claim.",
+                "Vector-borne disease and TB remain high-visibility public-health and research themes across Southeast Asia. Educational overview only — not diagnosis, treatment advice, or a product claim.",
+            ),
+            "canvas_aria": "Targeting simulation for infected vs healthy cells",
+            "legend_target": T("sea", "", "", "Infected"),
+            "legend_other": T("sea", "", "", "Healthy"),
+            "legend_nano": T("sea", "", "", "Nanoparticle"),
+            "toggle_on": T("sea", "", "", "Targeting: ON"),
+            "toggle_off": T("sea", "", "", "Targeting: OFF"),
+            "timeline": [
+                ("Surveillance &amp; assay signals", "Organise serotype, strain or sputum-linked signals inside written data scopes."),
+                ("AI shortlist", "Rank vaccine-antigen, diagnostic-probe or delivery motifs for dengue or TB research tools."),
+                ("Country-aware validation", "List which ASEAN markets the pilot can enter and what claims are off-limits."),
+                ("IP &amp; partner intro", "Jurisdiction checklist with counsel; optional BTRDCC when R&amp;D questions sit beside market talks."),
+            ],
+            "diseases": [
+                (
+                    "Dengue &amp; arboviral disease",
+                    "Dengue remains a major ASEAN outbreak disease with active vaccine, antiviral and vector-control research. AI can help prioritise antigen or diagnostic designs before wet-lab cycles. Conceptual only — not a vaccine or drug claim.",
+                ),
+                (
+                    "Tuberculosis (TB)",
+                    "TB still drives substantial morbidity in parts of Southeast Asia; research spans diagnostics, shorter regimens and drug-resistant disease. Targeting / nano discussions may involve granuloma delivery concepts — educational framing, not clinical advice.",
+                ),
+            ],
+            "closing": T(
+                "sea",
+                "",
+                "",
+                "Here AI means narrowing candidates for a dengue or TB research phenotype before country-aware packs — the same logic as the targeting toggle above.",
             ),
             "btrdcc": '<p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">About BTRDCC</a></p>',
         },
-    }[region]
-    c = copy
-    timeline = f'''
+    }
+    c = desks[region]
+
+    def tl_item(title, body: str) -> str:
+        # timeline titles/bodies may already be T() HTML or plain EN strings
+        if title.startswith("<"):
+            t_html, b_html = title, body
+        else:
+            t_html, b_html = f'<span class="en">{title}</span>', f'<span class="en">{body}</span>'
+        return f'''
               <div class="timeline-item">
-                <strong>{T(region, "數據層", "数据层", "Data layer")}</strong>
-                <p>{T(region, "整合與清洗生物／化學相關數據訊號。", "整合与清洗生物／化学相关数据信号。", "Integrate and clean biological / chemical signals.")}</p>
-              </div>
-              <div class="timeline-item">
-                <strong>{T(region, "AI 篩選", "AI 筛选", "AI screening")}</strong>
-                <p>{T(region, "縮小載體與標靶設計候選集。", "缩小载体与靶向设计候选集。", "Narrow carrier and targeting design candidates.")}</p>
-              </div>
-              <div class="timeline-item">
-                <strong>{T(region, "實驗驗證", "实验验证", "Lab validation")}</strong>
-                <p>{T(region, "集中資源驗證高潛力方案。", "集中资源验证高潜力方案。", "Focus wet-lab effort on high-potential options.")}</p>
-              </div>
-              <div class="timeline-item">
-                <strong>{T(region, "知識產權", "知识产权", "IP")}</strong>
-                <p>{T(region, "及時保護可商業化成果。", "及时保护可商业化成果。", "Protect commercialisable outcomes early.")}</p>
+                <strong>{t_html}</strong>
+                <p>{b_html}</p>
               </div>'''
-    disease = f'''
+
+    timeline = "".join(tl_item(a, b) for a, b in c["timeline"])
+
+    def disease_article(title, body) -> str:
+        if isinstance(title, str) and title.startswith("<"):
+            t_html, b_html = title, body
+        else:
+            t_html, b_html = f'<span class="en">{title}</span>', f'<span class="en">{body}</span>'
+        return f'''
           <article>
-            <h3>{T(region, "白血病（血癌）· Leukemia", "白血病（血癌）· Leukemia", "Leukemia (blood cancer)")}</h3>
-            <p>{T(
-                region,
-                "白血病是一組起源於造血組織的惡性克隆性疾病，常涉及骨髓與外周血中的異常白血球增殖。研究語境常關注細胞表面標誌、骨髓微環境以及可靶向的分子通路。",
-                "白血病是一组起源于造血组织的恶性克隆性疾病，常涉及骨髓与外周血中的异常白细胞增殖。研究语境常关注细胞表面标志、骨髓微环境以及可靶向的分子通路。",
-                "Leukemia is a group of clonal malignancies of haematopoietic tissue, often involving abnormal leukocyte proliferation in bone marrow and peripheral blood. Research contexts often focus on surface markers, the bone marrow microenvironment, and targetable pathways.",
-            )}</p>
-          </article>
-          <article>
-            <h3>{T(region, "淋巴瘤 · Lymphoma", "淋巴瘤 · Lymphoma", "Lymphoma")}</h3>
-            <p>{T(
-                region,
-                "淋巴瘤主要起源於淋巴系統的淋巴細胞惡性增生。標靶／奈米載體討論常涉及腫瘤相關抗原、組織滲透與脫靶風險等概念。",
-                "淋巴瘤主要起源于淋巴系统的淋巴细胞恶性增生。靶向／纳米载体讨论常涉及肿瘤相关抗原、组织渗透与脱靶风险等概念。",
-                "Lymphoma arises mainly from malignant lymphoid cells of the lymphatic system. Targeting / nano-carrier discussions often involve tumour-associated antigens, tissue penetration and off-target risk.",
-            )}</p>
+            <h3>{t_html}</h3>
+            <p>{b_html}</p>
           </article>'''
+
+    disease = "".join(disease_article(a, b) for a, b in c["diseases"])
     toggle = f'''
           <button type="button" class="btn btn-primary" id="targeting-toggle" aria-pressed="true">
-            <span data-mode="on">{T(region, "標靶：開", "靶向：开", "Targeting: ON")}</span>
-            <span data-mode="off" hidden>{T(region, "標靶：關", "靶向：关", "Targeting: OFF")}</span>
+            <span data-mode="on">{c["toggle_on"]}</span>
+            <span data-mode="off" hidden>{c["toggle_off"]}</span>
           </button>
           <div class="case-legend">
-            <span class="tumour">{T(region, "腫瘤細胞", "肿瘤细胞", "Tumour")}</span>
-            <span class="healthy">{T(region, "健康細胞", "健康细胞", "Healthy")}</span>
-            <span class="nano">{T(region, "納米粒子", "纳米粒子", "Nanoparticle")}</span>
+            <span class="tumour">{c["legend_target"]}</span>
+            <span class="healthy">{c["legend_other"]}</span>
+            <span class="nano">{c["legend_nano"]}</span>
           </div>'''
     main = f'''  <main>
     <section class="page-hero has-photo">
@@ -1263,7 +1427,7 @@ def build_case_study(region: str) -> str:
     </section>
     <section class="section section-dark" style="padding-top:0;padding-bottom:0">
       <div class="case-stage">
-        <canvas id="targeting-canvas" aria-label="Nano-targeting simulation"></canvas>
+        <canvas id="targeting-canvas" aria-label="{c["canvas_aria"]}"></canvas>
         <div class="case-stage-controls">
 {toggle}
         </div>
@@ -1295,12 +1459,7 @@ def build_case_study(region: str) -> str:
         </div>
         <div class="patent-summary reveal">{disease}
         </div>
-        <p class="reveal" style="margin-top:1.75rem;font-size:0.85rem;color:var(--ink-soft);max-width:70ch">{T(
-            region,
-            "AI 輔助設計在此語境的潛在價值，在於先縮小針對特定細胞表型或微環境特徵的載體／配體候選，再交由實驗驗證——與頁首動畫的「標靶開關」同一邏輯。",
-            "AI 辅助设计在此语境的潜在价值，在于先缩小针对特定细胞表型或微环境特征的载体／配体候选，再交由实验验证——与页首动画的「靶向开关」同一逻辑。",
-            "In this context, AI-assisted design can narrow carrier/ligand candidates for a given cell phenotype or microenvironment before wet-lab validation — the same logic as the targeting toggle above.",
-        )}</p>
+        <p class="reveal" style="margin-top:1.75rem;font-size:0.85rem;color:var(--ink-soft);max-width:70ch">{c["closing"]}</p>
       </div>
     </section>
   </main>'''
