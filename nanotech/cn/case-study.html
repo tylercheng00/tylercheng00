@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-region="cn">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("nanotech-lang");
+        var region = document.documentElement.getAttribute("data-region");
+        var lock = { us: "en", au: "en", sea: "en", cn: "zh-Hans" };
+        if (region && lock[region]) document.documentElement.lang = lock[region];
+        else if (lang === "en" || lang === "zh-Hant" || lang === "zh-Hans") document.documentElement.lang = lang;
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>案例 · 中国内地</title>
+  <meta name="description" content="生物科技与 AI：研发落地与市场路径" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="icon" href="../assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;min-height:36px">
+      <div class="topbar-entities">
+        <span class="zh-hans">纳米科研技术有限公司</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+        <nav class="region-bar" aria-label="Region">
+        <a href="../us/index.html" data-region-link="us"><span class="zh-hans">美国</span></a>
+        <a href="../hk/index.html" data-region-link="hk"><span class="zh-hans">香港</span></a>
+        <a href="../cn/index.html" data-region-link="cn" aria-current="page"><span class="zh-hans">中国（内地）</span></a>
+        <a href="../au/index.html" data-region-link="au"><span class="zh-hans">澳洲</span></a>
+        <a href="../sea/index.html" data-region-link="sea"><span class="zh-hans">东南亚</span></a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="zh-Hans" aria-pressed="true">简</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <img class="logo-mark" src="../assets/logo-mark.png" alt="" width="40" height="40" />
+        <span class="logo-text">
+          <strong><span class="zh-hans">纳米科研技术有限公司</span></strong>
+          <small><span class="zh-hans">生物科技 · 知识产权</span></small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu"><span></span></button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html"><span class="zh-hans">关于我们</span></a>
+        <a href="founder.html"><span class="zh-hans">创办人</span></a>
+        <a href="services.html"><span class="zh-hans">业务</span></a>
+        <a href="case-study.html" aria-current="page"><span class="zh-hans">案例</span></a>
+        <a href="../insights.html"><span class="zh-hans">洞察</span></a>
+        <a href="../patents.html"><span class="zh-hans">知识产权</span></a>
+        <a href="../monitor.html?lang=en"><span class="zh-hans">监测</span></a>
+        <a class="nav-cta" href="contact.html"><span class="zh-hans">联系我们</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero has-photo">
+      <div class="page-hero-photo" aria-hidden="true" style="background-image:url('../assets/media/biotech-lab.jpg')"></div>
+      <div class="container">
+        <nav class="region-bar" aria-label="Region">
+        <a href="../us/index.html" data-region-link="us"><span class="zh-hans">美国</span></a>
+        <a href="../hk/index.html" data-region-link="hk"><span class="zh-hans">香港</span></a>
+        <a href="../cn/index.html" data-region-link="cn" aria-current="page"><span class="zh-hans">中国（内地）</span></a>
+        <a href="../au/index.html" data-region-link="au"><span class="zh-hans">澳洲</span></a>
+        <a href="../sea/index.html" data-region-link="sea"><span class="zh-hans">东南亚</span></a>
+        </nav>
+        <div class="breadcrumb"><a href="index.html"><span class="zh-hans">首页</span></a> / <span class="zh-hans">案例</span></div>
+        <h1><span class="zh-hans">案例：生物科技 × AI</span></h1>
+        <p><span class="zh-hans">以人工智能加速纳米靶向设计与实验筛选——服务内地研发落地与大湾区市场路径讨论。</span></p>
+      </div>
+    </section>
+    <section class="section section-dark" style="padding-top:0;padding-bottom:0">
+      <div class="case-stage">
+        <canvas id="targeting-canvas" aria-label="Nano-targeting simulation"></canvas>
+        <div class="case-stage-controls">
+
+          <button type="button" class="btn btn-primary" id="targeting-toggle" aria-pressed="true">
+            <span data-mode="on"><span class="zh-hans">靶向：开</span></span>
+            <span data-mode="off" hidden><span class="zh-hans">靶向：关</span></span>
+          </button>
+          <div class="case-legend">
+            <span class="tumour"><span class="zh-hans">肿瘤细胞</span></span>
+            <span class="healthy"><span class="zh-hans">健康细胞</span></span>
+            <span class="nano"><span class="zh-hans">纳米粒子</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="photo-band reveal" style="background-image:url('../assets/media/lab-glassware.jpg')" aria-hidden="true"></section>
+    <section class="section">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="section-label"><span class="zh-hans">为什么重要</span></span>
+            <h2 class="section-title"><span class="zh-hans">从海量候选到可验证方案</span></h2>
+            <p class="section-lead"><span class="zh-hans">传统生物实验成本高、周期长。AI 可先分析生物数据、缩小纳米载体设计空间，再把最有潜力的方案交给实验室——并可与康纳科研技术（广州）有限公司等实体协同书面范围。这正是 BTRDCC 所探索的路径。</span></p>
+          </div>
+          <div class="reveal">
+            <div class="timeline">
+              <div class="timeline-item">
+                <strong><span class="zh-hans">数据层</span></strong>
+                <p><span class="zh-hans">整合与清洗生物／化学相关数据信号。</span></p>
+              </div>
+              <div class="timeline-item">
+                <strong><span class="zh-hans">AI 筛选</span></strong>
+                <p><span class="zh-hans">缩小载体与靶向设计候选集。</span></p>
+              </div>
+              <div class="timeline-item">
+                <strong><span class="zh-hans">实验验证</span></strong>
+                <p><span class="zh-hans">集中资源验证高潜力方案。</span></p>
+              </div>
+              <div class="timeline-item">
+                <strong><span class="zh-hans">知识产权</span></strong>
+                <p><span class="zh-hans">及时保护可商业化成果。</span></p>
+              </div>
+            </div>
+            <p style="margin-top:1.5rem"><a class="btn btn-dark" href="../btrdcc.html">了解 BTRDCC</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label"><span class="zh-hans">疾病语境（概念）</span></span>
+          <h2 class="section-title"><span class="zh-hans">血液肿瘤：白血病与淋巴瘤</span></h2>
+          <p class="section-lead"><span class="zh-hans">在肿瘤免疫与靶向载体研究中，血液系统恶性肿瘤常被用作模型语境。以下仅作科普／概念说明，不构成诊断、治疗建议或产品声称。</span></p>
+        </div>
+        <div class="patent-summary reveal">
+          <article>
+            <h3><span class="zh-hans">白血病（血癌）· Leukemia</span></h3>
+            <p><span class="zh-hans">白血病是一组起源于造血组织的恶性克隆性疾病，常涉及骨髓与外周血中的异常白细胞增殖。研究语境常关注细胞表面标志、骨髓微环境以及可靶向的分子通路。</span></p>
+          </article>
+          <article>
+            <h3><span class="zh-hans">淋巴瘤 · Lymphoma</span></h3>
+            <p><span class="zh-hans">淋巴瘤主要起源于淋巴系统的淋巴细胞恶性增生。靶向／纳米载体讨论常涉及肿瘤相关抗原、组织渗透与脱靶风险等概念。</span></p>
+          </article>
+        </div>
+        <p class="reveal" style="margin-top:1.75rem;font-size:0.85rem;color:var(--ink-soft);max-width:70ch"><span class="zh-hans">AI 辅助设计在此语境的潜在价值，在于先缩小针对特定细胞表型或微环境特征的载体／配体候选，再交由实验验证——与页首动画的「靶向开关」同一逻辑。</span></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong><span class="zh-hans">纳米科研技术有限公司</span></strong>
+          <p><span class="zh-hans">生物科技与知识产权平台。联络：tyler.cheng@alumni.ust.hk</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hans">地区站</span></h4>
+          <a href="../us/index.html" data-region-link="us"><span class="zh-hans">美国</span></a>
+          <a href="../hk/index.html" data-region-link="hk"><span class="zh-hans">香港</span></a>
+          <a href="../cn/index.html" data-region-link="cn"><span class="zh-hans">中国（内地）</span></a>
+          <a href="../au/index.html" data-region-link="au"><span class="zh-hans">澳洲</span></a>
+          <a href="../sea/index.html" data-region-link="sea"><span class="zh-hans">东南亚</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hans">业务与工具</span></h4>
+          <a href="../insights.html"><span class="zh-hans">生物科技洞察</span></a>
+          <a href="../patents.html"><span class="zh-hans">专利申请协助</span></a>
+          <a href="../chemical-testing.html"><span class="zh-hans">化学检测</span></a>
+          <a href="../gene-testing.html"><span class="zh-hans">基因检测服务</span></a>
+          <a href="../monitor.html?lang=en"><span class="zh-hans">健康监测台</span></a>
+          <a href="stem.html"><span class="zh-hans">教育合作</span></a>
+        </div>
+        <div class="footer-col">
+          <h4><span class="zh-hans">联络</span></h4>
+          <a href="mailto:tyler.cheng@alumni.ust.hk">tyler.cheng@alumni.ust.hk</a>
+          <a href="contact.html"><span class="zh-hans">联络表格</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="zh-hans">© 2026 纳米科研技术有限公司 · 康纳科研技术（广州）有限公司</span>
+      </div>
+      <p class="disclaimer"><span class="zh-hans">本网站仅作公司介绍，不含机密技术细节、临床数据或已获批医疗产品声明。</span></p>
+    </div>
+  </footer>
+  <script src="../js/region.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

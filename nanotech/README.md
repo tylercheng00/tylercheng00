@@ -20,12 +20,14 @@ Root [index.html](index.html) is the region gateway. Language toggle is separate
 - `about.html` — desk focus + group structure  
 - `services.html` — concrete workstreams  
 - `stem.html` — events, projects, career pathways (no school names)  
+- `case-study.html` — Biotech × AI case study with local desk framing  
 - `contact.html` — region-tagged enquiry  
 - `founder.html` — founder  
 
 **Shared (site root):**
 
-- `insights.html`, `patents.html` (patent application support), `chemical-testing.html`, `gene-testing.html`, `monitor.html`, `case-study.html`, `technology-transfer.html`, `btrdcc.html`  
+- `insights.html`, `patents.html` (patent application support), `chemical-testing.html`, `gene-testing.html`, `monitor.html` (opens in English by default), `technology-transfer.html`, `btrdcc.html`  
+- Root `case-study.html` redirects to the last regional desk (or Hong Kong)  
 - Legacy `stem-education*.html` redirect into the gateway / regional STEM pages  
 
 Regional desks emphasise local situation → pain points → how Nanotech helps (HK Science Park/GBA market; US domestic research &amp; frontier biotech; CN R&amp;D+market; AU TGA-aware; SEA ASEAN country rules). Logo tagline is non-geographic (`Biotech · IP`). Education pages follow local systems (HK DSE + IB/A-level; CN 高考; AU Years 7–12; US AP / college apps). STEM stays demoted on regional homes.
