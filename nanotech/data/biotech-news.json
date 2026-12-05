@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:23:49.905419Z",
+  "updatedAt": "2026-12-05T06:38:42.220902Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -261,20 +261,42 @@
       }
     },
     {
-      "id": "6b27912c2c9b36ac",
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "93e02becb4e76988",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "source": "Nature Biotechnology",
       "title": {
-        "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
+        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
       },
       "summary": {
-        "en": "Pulmonary delivery of methotrexate-loaded mesoporous silica nanocarriers coated with pegylated polyethyleneimine for lung cancer treatment"
+        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
       },
-      "url": "https://www.nature.com/articles/s41598-026-76705-4",
+      "url": "https://www.nature.com/articles/s41587-026-03351-6",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ffea1d7bad2a10ed",
+      "publishedAt": "2026-12-04T17:53:21Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Scientists discover fish from the 1800s still swimming in an American river"
+      },
+      "summary": {
+        "en": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",
@@ -337,28 +359,6 @@
         "en": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8953e1490a73aa80",
-      "publishedAt": "2026-11-23T10:45:53Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Mysterious new viruses reveal a missing link in evolution"
-      },
-      "summary": {
-        "en": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden capabilities far beyond simply…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
