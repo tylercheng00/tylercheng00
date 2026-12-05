@@ -1315,7 +1315,7 @@ def build_case_study(region: str) -> str:
 
 
 def case_study_gateway_redirect() -> str:
-    """Root case-study.html → last desk (or Hong Kong)."""
+    """Root case-study.html → last desk (or Hong Kong). No hardcoded HK meta-refresh."""
     return '''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1328,13 +1328,23 @@ def case_study_gateway_redirect() -> str:
       var r = null;
       try { r = localStorage.getItem("nanotech-region"); } catch (e) {}
       if (!ok[r]) r = "hk";
-      location.replace(r + "/case-study.html");
+      var target = r + "/case-study.html";
+      var meta = document.createElement("meta");
+      meta.httpEquiv = "refresh";
+      meta.content = "0;url=" + target;
+      document.head.appendChild(meta);
+      location.replace(target);
     })();
   </script>
-  <meta http-equiv="refresh" content="0;url=hk/case-study.html" />
 </head>
 <body>
-  <p><a href="hk/case-study.html">Continue to case study</a></p>
+  <p>Continue to case study:
+    <a href="us/case-study.html">US</a> ·
+    <a href="hk/case-study.html">HK</a> ·
+    <a href="cn/case-study.html">CN</a> ·
+    <a href="au/case-study.html">AU</a> ·
+    <a href="sea/case-study.html">SEA</a>
+  </p>
 </body>
 </html>
 '''
