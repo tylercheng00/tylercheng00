@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-12-06T06:25:08.006663Z",
+  "updatedAt": "2026-12-06T19:59:58.332182Z",
   "items": [
+    {
+      "id": "f7aa919019ae23e7",
+      "publishedAt": "2026-12-06T18:46:57Z",
+      "source": "STAT",
+      "title": {
+        "en": "Ebola relief supply workers killed in Congo armed attack, WHO chief says"
+      },
+      "summary": {
+        "en": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday."
+      },
+      "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a5347823fabb047d",
+      "publishedAt": "2026-12-06T18:39:07Z",
+      "source": "STAT",
+      "title": {
+        "en": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+      },
+      "summary": {
+        "en": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\""
+      },
+      "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3fc9c413d9943a3e",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing"
+      },
+      "summary": {
+        "en": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81822-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1c729d424d430ab4",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Phage therapy of XDR vancomycin-resistant Enterococcus faecalis (VRE) biofilms on clinically relevant surfaces and in chicken embryo model"
+      },
+      "summary": {
+        "en": "Phage therapy of XDR vancomycin-resistant Enterococcus faecalis (VRE) biofilms on clinically relevant surfaces and in chicken embryo model"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82932-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e13a00383dc3c285",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Antibacterial and antioxidant activities of Pinus brutia cone extracts prepared with different solvents and LC–MS/MS profiling of the methanol extract"
+      },
+      "summary": {
+        "en": "Antibacterial and antioxidant activities of Pinus brutia cone extracts prepared with different solvents and LC–MS/MS profiling of the methanol extract"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83699-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0f6792c4870a9b74",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Fungicide activity of isopyrazam and difenoconazole against Fusarium oxysporum and Colletotrichum spp. causing crown diseases of strawberry"
+      },
+      "summary": {
+        "en": "Fungicide activity of isopyrazam and difenoconazole against Fusarium oxysporum and Colletotrichum spp. causing crown diseases of strawberry"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83096-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b2b3b9283bccd121",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Antidiabetic and antioxidant potential of Oenocarpus bataua Mart: a metabolomic and in silico study"
+      },
+      "summary": {
+        "en": "Antidiabetic and antioxidant potential of Oenocarpus bataua Mart: a metabolomic and in silico study"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01279-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "afbf2bf08efe42c5",
+      "publishedAt": "2026-12-06T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Decoding semantics from natural speech production using human intracranial EEG"
+      },
+      "summary": {
+        "en": "Decoding semantics from natural speech production using human intracranial EEG"
+      },
+      "url": "https://www.nature.com/articles/s43856-026-02011-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "b6540cbd208242ce",
       "publishedAt": "2026-12-05T00:00:00Z",
@@ -2454,182 +2630,6 @@
         "en": "Identifying metabolic modulators of antibiotic efficacy through multi-environment genetic screening"
       },
       "url": "https://www.nature.com/articles/s44259-026-00304-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c6baf7fd6d406431",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Fabrication and characterization of allicin-containing PCL scaffolds via FDM-3D-printing for tissue engineering and regenerative medicine"
-      },
-      "summary": {
-        "en": "Fabrication and characterization of allicin-containing PCL scaffolds via FDM-3D-printing for tissue engineering and regenerative medicine"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82591-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a896182f1b930432",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Tracing the integrity of nucleic acids in aging seeds"
-      },
-      "summary": {
-        "en": "Tracing the integrity of nucleic acids in aging seeds"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82877-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0c9d3e7b143045be",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
-      },
-      "summary": {
-        "en": "Integrated transcriptome and metabolome analysis uncovers dynamic regulatory mechanisms underlying inflorescence development in Agropyron cristatum"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81953-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c1a6447acb0b3d4c",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Decontamination efficacy and surface integrity of titanium discs simulating dental implant surfaces treated with eggshell-derived biogenic air-polishing powder: an in vitro study"
-      },
-      "summary": {
-        "en": "Decontamination efficacy and surface integrity of titanium discs simulating dental implant surfaces treated with eggshell-derived biogenic air-polishing powder: an in vitro study"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82838-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fedebc93ce1a6758",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Lyophilized canine mesenchymal stromal cell secretome exhibits antimicrobial activity and immune-related molecular signatures"
-      },
-      "summary": {
-        "en": "Lyophilized canine mesenchymal stromal cell secretome exhibits antimicrobial activity and immune-related molecular signatures"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-75100-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cd993456444a795d",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A regenerative stem cell-derived matrix enhances nerve regeneration and vascular maturation during dermal wound repair in a preclinical diabetic model"
-      },
-      "summary": {
-        "en": "A regenerative stem cell-derived matrix enhances nerve regeneration and vascular maturation during dermal wound repair in a preclinical diabetic model"
-      },
-      "url": "https://www.nature.com/articles/s41536-026-00511-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fdf53e4d273d48bd",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Self-propelled nanoswimmers enrich extracellular vesicles from complex biospecimens"
-      },
-      "summary": {
-        "en": "Self-propelled nanoswimmers enrich extracellular vesicles from complex biospecimens"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80431-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "87a57cb9f302208b",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Off-the-shelf multilayer vascular grafts with damage-resistant hydrogel coatings incorporating integrin targeting"
-      },
-      "summary": {
-        "en": "Off-the-shelf multilayer vascular grafts with damage-resistant hydrogel coatings incorporating integrin targeting"
-      },
-      "url": "https://www.nature.com/articles/s44385-026-00107-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

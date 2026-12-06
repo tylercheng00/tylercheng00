@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:25:08.008647Z",
+  "updatedAt": "2026-12-06T19:59:58.334567Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -261,16 +261,16 @@
       }
     },
     {
-      "id": "b6540cbd208242ce",
-      "publishedAt": "2026-12-05T00:00:00Z",
+      "id": "3fc9c413d9943a3e",
+      "publishedAt": "2026-12-06T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "Impact of short-term frozen storage of canine fecal samples on in vitro fermentation characteristics of dietary fibers"
+        "en": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing"
       },
       "summary": {
-        "en": "Impact of short-term frozen storage of canine fecal samples on in vitro fermentation characteristics of dietary fibers"
+        "en": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing"
       },
-      "url": "https://www.nature.com/articles/s41598-026-83654-5",
+      "url": "https://www.nature.com/articles/s41598-026-81822-1",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
