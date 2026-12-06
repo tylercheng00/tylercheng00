@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:44:14.525478Z",
+  "updatedAt": "2026-12-06T06:25:08.008647Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -261,20 +261,20 @@
       }
     },
     {
-      "id": "93e02becb4e76988",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "source": "Nature Biotechnology",
+      "id": "b6540cbd208242ce",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
+        "en": "Impact of short-term frozen storage of canine fecal samples on in vitro fermentation characteristics of dietary fibers"
       },
       "summary": {
-        "en": "Modular mRNA-encoded helper proteins enhance DNA delivery"
+        "en": "Impact of short-term frozen storage of canine fecal samples on in vitro fermentation characteristics of dietary fibers"
       },
-      "url": "https://www.nature.com/articles/s41587-026-03351-6",
+      "url": "https://www.nature.com/articles/s41598-026-83654-5",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
