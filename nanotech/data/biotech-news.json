@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:50:53.007442Z",
+  "updatedAt": "2026-12-07T06:54:18.402866Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -18,6 +18,28 @@
     "fail fda-biologics: HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "id": "e9adec206f8a5b40",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
+      },
+      "summary": {
+        "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-79859-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "eb0d36384f736653",
       "publishedAt": "2026-12-04T18:59:07Z",
@@ -253,28 +275,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3fc9c413d9943a3e",
-      "publishedAt": "2026-12-06T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing"
-      },
-      "summary": {
-        "en": "Formulation and exploration of physicomechanical and biological properties of a dual-molecular-weight hyaluronic acid-based periodontal wound dressing"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81822-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",

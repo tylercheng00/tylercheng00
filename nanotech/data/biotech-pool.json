@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-06T22:50:53.005714Z",
+  "updatedAt": "2026-12-07T06:54:18.400651Z",
   "items": [
+    {
+      "id": "e9adec206f8a5b40",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
+      },
+      "summary": {
+        "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-79859-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "f7aa919019ae23e7",
       "publishedAt": "2026-12-06T18:46:57Z",
@@ -2608,28 +2630,6 @@
         "en": "Cells as single-molecule protein proximity networks"
       },
       "url": "https://www.nature.com/articles/s41592-026-03318-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b3a6edcd279bba19",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Identifying metabolic modulators of antibiotic efficacy through multi-environment genetic screening"
-      },
-      "summary": {
-        "en": "Identifying metabolic modulators of antibiotic efficacy through multi-environment genetic screening"
-      },
-      "url": "https://www.nature.com/articles/s44259-026-00304-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
