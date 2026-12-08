@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:30:20.311599Z",
+  "updatedAt": "2026-12-08T05:15:29.495241Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -15,7 +15,8 @@
   ],
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found"
+    "fail fda-biologics: HTTP Error 404: Not Found",
+    "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
     {
@@ -239,6 +240,28 @@
       }
     },
     {
+      "id": "be997141f3986d40",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation"
+      },
+      "summary": {
+        "en": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01145-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "4c84db68444d6e99",
       "publishedAt": "2026-12-07T09:35:53Z",
       "source": "ScienceDaily",
@@ -271,28 +294,6 @@
         "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
       },
       "url": "https://www.nature.com/articles/s41598-026-81988-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "93e1ac02c5a9db34",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Cracked — researchers solve the paradox of egg shells"
-      },
-      "summary": {
-        "en": "Cracked — researchers solve the paradox of egg shells"
-      },
-      "url": "https://www.nature.com/articles/d41586-026-03990-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
