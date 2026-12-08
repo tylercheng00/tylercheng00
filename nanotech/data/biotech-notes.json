@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-08T05:15:29.540715Z",
+  "updatedAt": "2026-12-08T17:51:04.321858Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-09": [
+      {
+        "id": "130af620fe846d12",
+        "publishedAt": "2026-12-08",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+        "title": {
+          "zh-Hant": "FDA demands safeguards before approving Cogent drug for rare disease",
+          "zh-Hans": "FDA demands safeguards before approving Cogent drug for rare disease",
+          "en": "FDA demands safeguards before approving Cogent drug for rare disease"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 8 日 的報導，題目是「FDA demands safeguards before approving Cogent drug for rare disease」。報導寫道：The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 8 日 的报道，题目是「FDA demands safeguards before approving Cogent drug for rare disease」。报道写道：The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 8 December: FDA demands safeguards before approving Cogent drug for rare disease. The report says: The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-09"
+      },
+      {
+        "id": "4e78f88d6c3c350a",
+        "publishedAt": "2026-12-08",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+        "title": {
+          "zh-Hant": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+          "zh-Hans": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+          "en": "An immune drugmaker starts up to take an ‘ambitious moonshot’"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 8 日 的報導，題目是「An immune drugmaker starts up to take an ‘ambitious moonshot’」。報導寫道：Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 8 日 的报道，题目是「An immune drugmaker starts up to take an ‘ambitious moonshot’」。报道写道：Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 8 December: An immune drugmaker starts up to take an ‘ambitious moonshot’. The report says: Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-09"
+      },
+      {
+        "id": "ae4b4774a69e3dd9",
+        "publishedAt": "2026-12-08",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+          "zh-Hans": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+          "en": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 8 日 的報導，題目是「Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen」。報導寫道：“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 8 日 的报道，题目是「Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen」。报道写道：“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 8 December: Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen. The report says: “On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-09"
+      },
+      {
+        "id": "0e261d18b0de95b3",
+        "publishedAt": "2026-12-08",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+          "zh-Hans": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+          "en": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 8 日 的報導，題目是「EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says」。報導寫道：A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 8 日 的报道，题目是「EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says」。报道写道：A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 8 December: EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says. The report says: A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-09"
+      },
+      {
+        "id": "562cd5d2bbf355f6",
+        "publishedAt": "2026-12-08",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
+        "title": {
+          "zh-Hant": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+          "zh-Hans": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+          "en": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 8 日 的報導，題目是「Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds」。報導寫道：Most seniors want Medicare to cover GLP-1s for weight loss. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 8 日 的报道，题目是「Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds」。报道写道：Most seniors want Medicare to cover GLP-1s for weight loss. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 8 December: Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds. The report says: Most seniors want Medicare to cover GLP-1s for weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-09"
+      }
+    ],
     "2026-12-08": [
       {
         "id": "1599f184fd49c6f3",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-06"
       }
-    ],
-    "2026-12-05": [
-      {
-        "id": "49558909ad52a517",
-        "publishedAt": "2026-12-04",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-          "zh-Hans": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-          "en": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。報導寫道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。报道写道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 4 December: Deaths of two young marathoners raise new research questions about rhabdomyolysis. The report says: After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-05"
-      },
-      {
-        "id": "bc944c574a583a3d",
-        "publishedAt": "2026-12-03",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
-        "title": {
-          "zh-Hant": "5 pharma policy fights to watch in the next Congress",
-          "zh-Hans": "5 pharma policy fights to watch in the next Congress",
-          "en": "5 pharma policy fights to watch in the next Congress"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「5 pharma policy fights to watch in the next Congress」。報導寫道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「5 pharma policy fights to watch in the next Congress」。报道写道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 3 December: 5 pharma policy fights to watch in the next Congress. The report says: Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-05"
-      },
-      {
-        "id": "78a758a69bb0acab",
-        "publishedAt": "2026-12-03",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-        "title": {
-          "zh-Hant": "Arrowhead details updated data for RNAi obesity drug",
-          "zh-Hans": "Arrowhead details updated data for RNAi obesity drug",
-          "en": "Arrowhead details updated data for RNAi obesity drug"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Arrowhead details updated data for RNAi obesity drug」。報導寫道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Arrowhead details updated data for RNAi obesity drug」。报道写道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 3 December: Arrowhead details updated data for RNAi obesity drug. The report says: The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-05"
-      },
-      {
-        "id": "7074c3204588cb04",
-        "publishedAt": "2026-12-03",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-        "title": {
-          "zh-Hant": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-          "zh-Hans": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-          "en": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。報導寫道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。报道写道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 3 December: Biogen’s closely watched lupus drug delivers mixed results in late-stage trials. The report says: The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-05"
-      },
-      {
-        "id": "2fe1e576593f47f9",
-        "publishedAt": "2026-12-03",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Rising health care costs are not affecting states equally",
-          "zh-Hans": "Rising health care costs are not affecting states equally",
-          "en": "Rising health care costs are not affecting states equally"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Rising health care costs are not affecting states equally」。報導寫道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Rising health care costs are not affecting states equally」。报道写道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-05"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "130af620fe846d12",
+      "publishedAt": "2026-12-08",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+      "title": {
+        "zh-Hant": "FDA demands safeguards before approving Cogent drug for rare disease",
+        "zh-Hans": "FDA demands safeguards before approving Cogent drug for rare disease",
+        "en": "FDA demands safeguards before approving Cogent drug for rare disease"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 8 日 的報導，題目是「FDA demands safeguards before approving Cogent drug for rare disease」。報導寫道：The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 8 日 的报道，题目是「FDA demands safeguards before approving Cogent drug for rare disease」。报道写道：The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 8 December: FDA demands safeguards before approving Cogent drug for rare disease. The report says: The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-09"
+    },
+    {
+      "id": "4e78f88d6c3c350a",
+      "publishedAt": "2026-12-08",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+      "title": {
+        "zh-Hant": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+        "zh-Hans": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+        "en": "An immune drugmaker starts up to take an ‘ambitious moonshot’"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 8 日 的報導，題目是「An immune drugmaker starts up to take an ‘ambitious moonshot’」。報導寫道：Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 8 日 的报道，题目是「An immune drugmaker starts up to take an ‘ambitious moonshot’」。报道写道：Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 8 December: An immune drugmaker starts up to take an ‘ambitious moonshot’. The report says: Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-09"
+    },
+    {
+      "id": "ae4b4774a69e3dd9",
+      "publishedAt": "2026-12-08",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+        "zh-Hans": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
+        "en": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 8 日 的報導，題目是「Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen」。報導寫道：“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 8 日 的报道，题目是「Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen」。报道写道：“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 8 December: Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen. The report says: “On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-09"
+    },
+    {
+      "id": "0e261d18b0de95b3",
+      "publishedAt": "2026-12-08",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+        "zh-Hans": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says",
+        "en": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 8 日 的報導，題目是「EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says」。報導寫道：A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 8 日 的报道，题目是「EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says」。报道写道：A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 8 December: EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says. The report says: A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-09"
+    },
+    {
+      "id": "562cd5d2bbf355f6",
+      "publishedAt": "2026-12-08",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
+      "title": {
+        "zh-Hant": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+        "zh-Hans": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+        "en": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 8 日 的報導，題目是「Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds」。報導寫道：Most seniors want Medicare to cover GLP-1s for weight loss. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 8 日 的报道，题目是「Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds」。报道写道：Most seniors want Medicare to cover GLP-1s for weight loss. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 8 December: Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds. The report says: Most seniors want Medicare to cover GLP-1s for weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-09"
+    },
     {
       "id": "1599f184fd49c6f3",
       "publishedAt": "2026-12-07",
@@ -610,91 +695,6 @@
         "en": "STAT, 4 December: Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding. The report says: “There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-06"
-    },
-    {
-      "id": "49558909ad52a517",
-      "publishedAt": "2026-12-04",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-        "zh-Hans": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-        "en": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。報導寫道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Deaths of two young marathoners raise new research questions about rhabdomyolysis」。报道写道：After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 4 December: Deaths of two young marathoners raise new research questions about rhabdomyolysis. The report says: After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-05"
-    },
-    {
-      "id": "bc944c574a583a3d",
-      "publishedAt": "2026-12-03",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
-      "title": {
-        "zh-Hant": "5 pharma policy fights to watch in the next Congress",
-        "zh-Hans": "5 pharma policy fights to watch in the next Congress",
-        "en": "5 pharma policy fights to watch in the next Congress"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「5 pharma policy fights to watch in the next Congress」。報導寫道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「5 pharma policy fights to watch in the next Congress」。报道写道：Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 3 December: 5 pharma policy fights to watch in the next Congress. The report says: Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-05"
-    },
-    {
-      "id": "78a758a69bb0acab",
-      "publishedAt": "2026-12-03",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-      "title": {
-        "zh-Hant": "Arrowhead details updated data for RNAi obesity drug",
-        "zh-Hans": "Arrowhead details updated data for RNAi obesity drug",
-        "en": "Arrowhead details updated data for RNAi obesity drug"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Arrowhead details updated data for RNAi obesity drug」。報導寫道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Arrowhead details updated data for RNAi obesity drug」。报道写道：The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 3 December: Arrowhead details updated data for RNAi obesity drug. The report says: The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-05"
-    },
-    {
-      "id": "7074c3204588cb04",
-      "publishedAt": "2026-12-03",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-      "title": {
-        "zh-Hant": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-        "zh-Hans": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
-        "en": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 3 日 的報導，題目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。報導寫道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 3 日 的报道，题目是「Biogen’s closely watched lupus drug delivers mixed results in late-stage trials」。报道写道：The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 3 December: Biogen’s closely watched lupus drug delivers mixed results in late-stage trials. The report says: The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-05"
-    },
-    {
-      "id": "2fe1e576593f47f9",
-      "publishedAt": "2026-12-03",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Rising health care costs are not affecting states equally",
-        "zh-Hans": "Rising health care costs are not affecting states equally",
-        "en": "Rising health care costs are not affecting states equally"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Rising health care costs are not affecting states equally」。報導寫道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Rising health care costs are not affecting states equally」。报道写道：Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-05"
     }
   ],
   "disclaimer": {

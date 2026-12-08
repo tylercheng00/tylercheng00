@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:15:29.495241Z",
+  "updatedAt": "2026-12-08T17:51:04.254083Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -15,10 +15,141 @@
   ],
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found",
-    "fail fierce-biotech: HTTP Error 403: Forbidden"
+    "fail fda-biologics: HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "id": "130af620fe846d12",
+      "publishedAt": "2026-12-08T13:32:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "FDA demands safeguards before approving Cogent drug for rare disease"
+      },
+      "summary": {
+        "en": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%."
+      },
+      "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "4e78f88d6c3c350a",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "An immune drugmaker starts up to take an ‘ambitious moonshot’"
+      },
+      "summary": {
+        "en": "Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life."
+      },
+      "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ae4b4774a69e3dd9",
+      "publishedAt": "2026-12-08T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
+      },
+      "summary": {
+        "en": "“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan."
+      },
+      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ae87fb8947f4bc86",
+      "publishedAt": "2026-12-08T00:25:16Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Four tiny molecular changes reveal a new way to rewire living cells"
+      },
+      "summary": {
+        "en": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c1e94108f4ca5307",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Protein nanocages enable programmable and targeted mRNA delivery"
+      },
+      "summary": {
+        "en": "Protein nanocages enable programmable and targeted mRNA delivery"
+      },
+      "url": "https://www.nature.com/articles/s41551-026-01849-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5b0a923b954b6bcc",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
+      },
+      "summary": {
+        "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
+      },
+      "url": "https://www.nature.com/articles/s41541-026-01616-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "1599f184fd49c6f3",
       "publishedAt": "2026-12-07T17:17:00Z",
@@ -86,28 +217,6 @@
       }
     },
     {
-      "id": "5f16be8907b6434c",
-      "publishedAt": "2026-12-07T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms"
-      },
-      "summary": {
-        "en": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business."
-      },
-      "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "e9adec206f8a5b40",
       "publishedAt": "2026-12-07T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -130,16 +239,16 @@
       }
     },
     {
-      "id": "eb0d36384f736653",
-      "publishedAt": "2026-12-04T18:59:07Z",
+      "id": "0e261d18b0de95b3",
+      "publishedAt": "2026-12-08T17:15:37Z",
       "source": "STAT",
       "title": {
-        "en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements"
+        "en": "EDS Society opposes reclassification of hypermobile Ehlers-Danlos, CEO says"
       },
       "summary": {
-        "en": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith."
+        "en": "A proposal to remove hEDS from the family of over a dozen Ehlers-Danlos syndromes has caused an uproar."
       },
-      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/08/eds-society-opposes-name-change-hypermobile-ehlers-danlos-syndrome/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -152,16 +261,16 @@
       }
     },
     {
-      "id": "731ba8317ac40ab7",
-      "publishedAt": "2026-12-04T17:17:37Z",
+      "id": "b0f6d375d477e83c",
+      "publishedAt": "2026-12-08T17:08:59Z",
       "source": "STAT",
       "title": {
-        "en": "STAT+: FDA approves first drug for CNS lymphoma"
+        "en": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund"
       },
       "summary": {
-        "en": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer."
+        "en": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund."
       },
-      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -174,20 +283,20 @@
       }
     },
     {
-      "id": "bcd858da16e6f829",
-      "publishedAt": "2026-12-04T16:09:00Z",
-      "source": "BioPharma Dive",
+      "id": "c6561d218d8b283b",
+      "publishedAt": "2026-12-08T13:42:23Z",
+      "source": "ScienceDaily",
       "title": {
-        "en": "The week in charts: the FDA’s revolving door"
+        "en": "Saturn’s icy moon may be making alien life easier to find"
       },
       "summary": {
-        "en": "The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks."
+        "en": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into…"
       },
-      "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
       "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",
@@ -196,64 +305,20 @@
       }
     },
     {
-      "id": "d32f50b06a7f2a33",
-      "publishedAt": "2026-12-04T14:10:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Google deepens clinical AI push with new open model for developers"
-      },
-      "summary": {
-        "en": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
-      },
-      "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cfcdfcbb775466c5",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
-      },
-      "summary": {
-        "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80573-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "be997141f3986d40",
+      "id": "8f77e9c5786d57a9",
       "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "source": "Nature Biotechnology",
       "title": {
-        "en": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation"
+        "en": "Building a better board"
       },
       "summary": {
-        "en": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation"
+        "en": "Building a better board"
       },
-      "url": "https://www.nature.com/articles/s41538-026-01145-3",
+      "url": "https://www.nature.com/articles/s41587-026-03425-5",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
@@ -284,28 +349,6 @@
       }
     },
     {
-      "id": "a9e47fcbe82878e8",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
-      },
-      "summary": {
-        "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81988-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ffea1d7bad2a10ed",
       "publishedAt": "2026-12-04T17:53:21Z",
       "source": "ScienceDaily",
@@ -316,50 +359,6 @@
         "en": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "eabe07a9422eb7a8",
-      "publishedAt": "2026-12-03T08:18:01Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Lab-grown human embryo models have a surprising problem"
-      },
-      "summary": {
-        "en": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bd8f509ba1dc7618",
-      "publishedAt": "2026-11-30T02:03:01Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature"
-      },
-      "summary": {
-        "en": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
