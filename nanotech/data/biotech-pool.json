@@ -1,6 +1,292 @@
 {
-  "updatedAt": "2026-12-07T06:54:18.400651Z",
+  "updatedAt": "2026-12-08T01:30:20.309124Z",
   "items": [
+    {
+      "id": "3f5f4200bebf8085",
+      "publishedAt": "2026-12-08T01:10:34Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Public health leaders approve new definition for measles-associated deaths"
+      },
+      "summary": {
+        "en": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact."
+      },
+      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3bb2d17c409131d2",
+      "publishedAt": "2026-12-07T19:44:35Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials"
+      },
+      "summary": {
+        "en": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects."
+      },
+      "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1599f184fd49c6f3",
+      "publishedAt": "2026-12-07T17:17:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
+      },
+      "summary": {
+        "en": "Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company."
+      },
+      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fa01167358bf789e",
+      "publishedAt": "2026-12-07T16:36:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
+      },
+      "summary": {
+        "en": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects."
+      },
+      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "645e070ee073c07c",
+      "publishedAt": "2026-12-07T15:07:50Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head"
+      },
+      "summary": {
+        "en": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound."
+      },
+      "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "50a36d2307465e57",
+      "publishedAt": "2026-12-07T13:23:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
+      },
+      "summary": {
+        "en": "The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer."
+      },
+      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a51a8cdce41bfce0",
+      "publishedAt": "2026-12-07T13:07:22Z",
+      "source": "STAT",
+      "title": {
+        "en": "DEA limits kratom derivatives nationally"
+      },
+      "summary": {
+        "en": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product."
+      },
+      "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b0a2d3a797e3e998",
+      "publishedAt": "2026-12-07T10:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Why a trial that is 90% powered can carry close to a 50% probability of success"
+      },
+      "summary": {
+        "en": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program."
+      },
+      "url": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "569af229ae2c0530",
+      "publishedAt": "2026-12-07T10:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes."
+      },
+      "summary": {
+        "en": "Missed doses aren't always on the patient. Often the culprit is how the drug is designed."
+      },
+      "url": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "11588e81e24ae3b9",
+      "publishedAt": "2026-12-07T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
+      },
+      "summary": {
+        "en": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier."
+      },
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5f16be8907b6434c",
+      "publishedAt": "2026-12-07T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms"
+      },
+      "summary": {
+        "en": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business."
+      },
+      "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "94caf740b537287e",
+      "publishedAt": "2026-12-07T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles"
+      },
+      "summary": {
+        "en": "“The federal government abdicated its responsibility” on measles, six governors write."
+      },
+      "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "45de18c81509e0f4",
+      "publishedAt": "2026-12-07T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Baby diapers are preventive care. Medicaid should cover them"
+      },
+      "summary": {
+        "en": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton."
+      },
+      "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "e9adec206f8a5b40",
       "publishedAt": "2026-12-07T00:00:00Z",
@@ -12,6 +298,226 @@
         "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
       },
       "url": "https://www.nature.com/articles/s41467-026-79859-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a9e47fcbe82878e8",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
+      },
+      "summary": {
+        "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81988-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "93e1ac02c5a9db34",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Cracked — researchers solve the paradox of egg shells"
+      },
+      "summary": {
+        "en": "Cracked — researchers solve the paradox of egg shells"
+      },
+      "url": "https://www.nature.com/articles/d41586-026-03990-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f7d00b768df22aa2",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality"
+      },
+      "summary": {
+        "en": "β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-79851-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "620160a596e2f98f",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Antiviral evaluation of Garcinia mangostana L.-Derived bioactive and α-mangostin derivatives against dengue virus serotype-2"
+      },
+      "summary": {
+        "en": "Antiviral evaluation of Garcinia mangostana L.-Derived bioactive and α-mangostin derivatives against dengue virus serotype-2"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83187-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "01798b9cb098796b",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Self-assembled nanoparticles inside mitochondria induce pyroptosis, stimulating antitumour immunity"
+      },
+      "summary": {
+        "en": "Self-assembled nanoparticles inside mitochondria induce pyroptosis, stimulating antitumour immunity"
+      },
+      "url": "https://www.nature.com/articles/s41565-026-02305-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "97f05ecbe6f62397",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Enhanced antibacterial chitosan/polyvinyl alcohol nanofibers through endolysin immobilization and cross-linking techniques for advanced wound dressings"
+      },
+      "summary": {
+        "en": "Enhanced antibacterial chitosan/polyvinyl alcohol nanofibers through endolysin immobilization and cross-linking techniques for advanced wound dressings"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83076-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5c3fb6c43b38d68e",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Combined application of calcium and plant growth-promoting microorganisms enhances drought tolerance in winter oilseed rape (Brassica napus L.)"
+      },
+      "summary": {
+        "en": "Combined application of calcium and plant growth-promoting microorganisms enhances drought tolerance in winter oilseed rape (Brassica napus L.)"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83439-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "61bb83e523d3b9e8",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Microscale cultivation devices to study early stages of biofilm formation: from single cells to multicellular aggregates"
+      },
+      "summary": {
+        "en": "Microscale cultivation devices to study early stages of biofilm formation: from single cells to multicellular aggregates"
+      },
+      "url": "https://www.nature.com/articles/s41522-026-01191-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7b62eccd5467d746",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Reprogramming orthogonal regulatory and metabolic systems for scalable production of secondary metabolites"
+      },
+      "summary": {
+        "en": "Reprogramming orthogonal regulatory and metabolic systems for scalable production of secondary metabolites"
+      },
+      "url": "https://www.nature.com/articles/s44286-026-00474-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1a95d586f9a96f24",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing"
+      },
+      "summary": {
+        "en": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03365-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -706,50 +1212,6 @@
       }
     },
     {
-      "id": "56cdd72c2fe6d39f",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Causality at scale with high-content CRISPR screening"
-      },
-      "summary": {
-        "en": "Causality at scale with high-content CRISPR screening"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03371-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "30c4341335d2df37",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
-      },
-      "summary": {
-        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80221-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "f424ff3f496e5a14",
       "publishedAt": "2026-12-04T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -848,6 +1310,50 @@
         "en": "Genotype-associated diversity and functional profiling of culturable root-associated microbes in chickpea"
       },
       "url": "https://www.nature.com/articles/s41598-026-82188-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "56cdd72c2fe6d39f",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Causality at scale with high-content CRISPR screening"
+      },
+      "summary": {
+        "en": "Causality at scale with high-content CRISPR screening"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03371-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "30c4341335d2df37",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
+      },
+      "summary": {
+        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80221-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2124,512 +2630,6 @@
         "en": "Towards large-scale genome editing"
       },
       "url": "https://www.nature.com/articles/s41586-026-11306-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9025f5ec000065d1",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "DeePEn: a depth sensitive benchmark for protein engineering"
-      },
-      "summary": {
-        "en": "DeePEn: a depth sensitive benchmark for protein engineering"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82792-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0e4581a6784e4bc9",
-      "publishedAt": "2026-12-01T23:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Dengue fever infections have jumped since 2000, new report shows"
-      },
-      "summary": {
-        "en": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend."
-      },
-      "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0a538968ce18d19d",
-      "publishedAt": "2026-12-01T22:31:54Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA"
-      },
-      "summary": {
-        "en": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA."
-      },
-      "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "092a23c8b0de51f1",
-      "publishedAt": "2026-12-01T21:18:38Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 12/10/2026"
-      },
-      "summary": {
-        "en": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)"
-      },
-      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5f9cab63c3fdba55",
-      "publishedAt": "2026-12-01T20:00:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Our new research shows there is a path out of distrust in public health"
-      },
-      "summary": {
-        "en": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison."
-      },
-      "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8cb8338a85a206fa",
-      "publishedAt": "2026-12-01T19:44:05Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’"
-      },
-      "summary": {
-        "en": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago."
-      },
-      "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a9778ec258ef5299",
-      "publishedAt": "2026-12-01T17:19:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal"
-      },
-      "summary": {
-        "en": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies."
-      },
-      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4ab807273c9b787d",
-      "publishedAt": "2026-12-01T17:16:15Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Withdrawn Guidances (Biologics)"
-      },
-      "summary": {
-        "en": "This page displays withdrawn CBER guidance documents"
-      },
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/withdrawn-guidances-biologics",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a3fa946ea44e6c51",
-      "publishedAt": "2026-12-01T17:13:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug"
-      },
-      "summary": {
-        "en": "The deal hands Shionogi full control of a medication U.S. regulators turned back in 2023 but has since come through in late-stage testing."
-      },
-      "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "94dffd0456852548",
-      "publishedAt": "2026-12-01T17:03:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner"
-      },
-      "summary": {
-        "en": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term."
-      },
-      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2aa929658b5c0b21",
-      "publishedAt": "2026-12-01T16:00:06Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Use of Serological Tests to Reduce the Risk of Transfusion-Transmitted Human T-Lymphotropic Virus Types I and II (HTLV-I/II)"
-      },
-      "summary": {
-        "en": "We, FDA, are providing you, blood collection establishments, with recommendations regarding the use of serological tests to reduce the risk of transmission of human T-lymphotropic virus type I (HTLV-I) and type II (HTLV-II), collectively referred to as HTLV-I/II, by blood and…"
-      },
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-serological-tests-reduce-risk-transfusion-transmitted-human-t-lymphotropic-virus-types-i-and-ii",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c5a49dba8526ce74",
-      "publishedAt": "2026-12-01T15:27:42Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: A profile of Judy Faulkner, and a new FDA leader"
-      },
-      "summary": {
-        "en": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems."
-      },
-      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c7d020176fc34a2e",
-      "publishedAt": "2026-12-01T14:11:26Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "What’s New for Biologics"
-      },
-      "summary": {
-        "en": "Latest news from the Center for Biologics Evaluation and Research"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/news-events-biologics/whats-new-biologics",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d3dc76d83e6bb1f1",
-      "publishedAt": "2026-12-01T14:09:06Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: FDA sees Candel’s prostate cancer data as insufficient"
-      },
-      "summary": {
-        "en": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why."
-      },
-      "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "19618cdcd50d8ee6",
-      "publishedAt": "2026-12-01T14:06:59Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Recently Issued Biologics Guidance Documents"
-      },
-      "summary": {
-        "en": "This page lists Recently Issued CBER and Cross-Center Guidance Documents."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/recently-issued-biologics-guidance-documents",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fd6e1cc2f225cece",
-      "publishedAt": "2026-12-01T14:04:01Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry"
-      },
-      "summary": {
-        "en": "We, FDA, are providing you, blood establishments that collect blood and blood components, with FDA’s revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively referred to as HTLV1) to reduce the risk of..."
-      },
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-testing-blood-donations-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "544e8fb34caffed7",
-      "publishedAt": "2026-12-01T11:48:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Biopharma layoffs are easing, but will it last?"
-      },
-      "summary": {
-        "en": "Funding challenges, interest rate uncertainty and rising competition from China could impact the sector’s layoff picture in the coming months."
-      },
-      "url": "https://www.biopharmadive.com/news/pharma-layoffs-biotech-drug-jobs-newmark/875940/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6497dfe4b00d5ad3",
-      "publishedAt": "2026-12-01T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Doctors in training have to get out of the classroom and into the living room"
-      },
-      "summary": {
-        "en": "“‘Community-engaged medical education’ is the way to train, and forge, a new kind of 21st-century doctor,” writes medical school dean Jeffrey Boscamp."
-      },
-      "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "256c930b4cf79c1f",
-      "publishedAt": "2026-12-01T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Epic Systems is the house that Judy Faulkner built. She intends to defend it"
-      },
-      "summary": {
-        "en": "Judith Faulker, the revered longtime CEO of Epic, has shepherded the electronic health records giant to industry dominance. Read a deep dive into how her singular focus has brought plenty…"
-      },
-      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cf90bd360417b9ef",
-      "publishedAt": "2026-12-01T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure"
-      },
-      "summary": {
-        "en": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them the closure they needed."
-      },
-      "url": "https://www.statnews.com/2026/12/01/cte-study-boston-university-diagnosis-living-people/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cc3266fbd1af4028",
-      "publishedAt": "2026-12-01T00:37:14Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
-      },
-      "summary": {
-        "en": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night"
-      },
-      "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "953adf4dd33de906",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Top ten news stories in 2026"
-      },
-      "summary": {
-        "en": "Top ten news stories in 2026"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03404-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9a96181a45bae713",
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Cells as single-molecule protein proximity networks"
-      },
-      "summary": {
-        "en": "Cells as single-molecule protein proximity networks"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03318-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

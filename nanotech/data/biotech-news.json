@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:54:18.402866Z",
+  "updatedAt": "2026-12-08T01:30:20.311599Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -18,6 +18,94 @@
     "fail fda-biologics: HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "id": "1599f184fd49c6f3",
+      "publishedAt": "2026-12-07T17:17:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
+      },
+      "summary": {
+        "en": "Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company."
+      },
+      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "50a36d2307465e57",
+      "publishedAt": "2026-12-07T13:23:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
+      },
+      "summary": {
+        "en": "The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer."
+      },
+      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "11588e81e24ae3b9",
+      "publishedAt": "2026-12-07T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
+      },
+      "summary": {
+        "en": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier."
+      },
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5f16be8907b6434c",
+      "publishedAt": "2026-12-07T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms"
+      },
+      "summary": {
+        "en": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business."
+      },
+      "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "e9adec206f8a5b40",
       "publishedAt": "2026-12-07T00:00:00Z",
@@ -85,28 +173,6 @@
       }
     },
     {
-      "id": "d79f59ddd821d4dc",
-      "publishedAt": "2026-12-04T17:11:38Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus"
-      },
-      "summary": {
-        "en": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants."
-      },
-      "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "bcd858da16e6f829",
       "publishedAt": "2026-12-04T16:09:00Z",
       "source": "BioPharma Dive",
@@ -129,28 +195,6 @@
       }
     },
     {
-      "id": "6499899f2664621a",
-      "publishedAt": "2026-12-04T14:25:39Z",
-      "source": "STAT",
-      "title": {
-        "en": "Gearing up for the first FDA-approved psychedelics"
-      },
-      "summary": {
-        "en": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?"
-      },
-      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "d32f50b06a7f2a33",
       "publishedAt": "2026-12-04T14:10:00Z",
       "source": "BioPharma Dive",
@@ -161,28 +205,6 @@
         "en": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools."
       },
       "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "82a81b94ccb6cea0",
-      "publishedAt": "2026-12-04T12:41:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
-      },
-      "summary": {
-        "en": "New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health."
-      },
-      "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
@@ -217,16 +239,38 @@
       }
     },
     {
-      "id": "56cdd72c2fe6d39f",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "4c84db68444d6e99",
+      "publishedAt": "2026-12-07T09:35:53Z",
+      "source": "ScienceDaily",
       "title": {
-        "en": "Causality at scale with high-content CRISPR screening"
+        "en": "A natural antibiotic disarms a deadly fungus without killing it"
       },
       "summary": {
-        "en": "Causality at scale with high-content CRISPR screening"
+        "en": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less…"
       },
-      "url": "https://www.nature.com/articles/s41592-026-03371-9",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a9e47fcbe82878e8",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
+      },
+      "summary": {
+        "en": "Outdoor cultivation of microalgal photogranules for hydroponic effluent recycling and resource recovery"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81988-8",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -239,42 +283,20 @@
       }
     },
     {
-      "id": "30c4341335d2df37",
-      "publishedAt": "2026-12-04T00:00:00Z",
+      "id": "93e1ac02c5a9db34",
+      "publishedAt": "2026-12-07T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
+        "en": "Cracked — researchers solve the paradox of egg shells"
       },
       "summary": {
-        "en": "pH-driven dynamics and mechanisms of LNP-mediated siRNA delivery"
+        "en": "Cracked — researchers solve the paradox of egg shells"
       },
-      "url": "https://www.nature.com/articles/s41467-026-80221-4",
+      "url": "https://www.nature.com/articles/d41586-026-03990-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bc944c574a583a3d",
-      "publishedAt": "2026-12-03T15:39:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "5 pharma policy fights to watch in the next Congress"
-      },
-      "summary": {
-        "en": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here’s what’s ahead for the new majority’s legislative efforts."
-      },
-      "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -337,28 +359,6 @@
         "en": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cf675863745eb75d",
-      "publishedAt": "2026-11-27T01:05:56Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "These bizarre prehistoric mammals may have been misunderstood for 150 years"
-      },
-      "summary": {
-        "en": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",

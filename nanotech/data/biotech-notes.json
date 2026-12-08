@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-07T06:54:18.456462Z",
+  "updatedAt": "2026-12-08T01:30:20.377040Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-08": [
+      {
+        "id": "1599f184fd49c6f3",
+        "publishedAt": "2026-12-07",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+        "title": {
+          "zh-Hant": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+          "zh-Hans": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+          "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。報導寫道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。报道写道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 7 December: Ultragenyx’s founding CEO to depart, lead new gene therapy startup. The report says: Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-08"
+      },
+      {
+        "id": "50a36d2307465e57",
+        "publishedAt": "2026-12-07",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+        "title": {
+          "zh-Hant": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+          "zh-Hans": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+          "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。報導寫道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。报道写道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 7 December: AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’. The report says: The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-08"
+      },
+      {
+        "id": "11588e81e24ae3b9",
+        "publishedAt": "2026-12-07",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+          "zh-Hans": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+          "en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。報導寫道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。报道写道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 7 December: Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors. The report says: “I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-08"
+      },
+      {
+        "id": "fa01167358bf789e",
+        "publishedAt": "2026-12-07",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+        "title": {
+          "zh-Hant": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+          "zh-Hans": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+          "en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。報導寫道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。报道写道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 7 December: Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial. The report says: Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-08"
+      },
+      {
+        "id": "a51a8cdce41bfce0",
+        "publishedAt": "2026-12-07",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "DEA limits kratom derivatives nationally",
+          "zh-Hans": "DEA limits kratom derivatives nationally",
+          "en": "DEA limits kratom derivatives nationally"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「DEA limits kratom derivatives nationally」。報導寫道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「DEA limits kratom derivatives nationally」。报道写道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 7 December: DEA limits kratom derivatives nationally. The report says: Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-08"
+      }
+    ],
     "2026-12-07": [
       {
         "id": "f7aa919019ae23e7",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-05"
       }
-    ],
-    "2026-12-04": [
-      {
-        "id": "e677851c40a07339",
-        "publishedAt": "2026-12-03",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-          "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-          "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-04"
-      },
-      {
-        "id": "fd05b6d97041bcee",
-        "publishedAt": "2026-12-03",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Medical schools must build climate change into the curriculum",
-          "zh-Hans": "Opinion: Medical schools must build climate change into the curriculum",
-          "en": "Opinion: Medical schools must build climate change into the curriculum"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: Medical schools must build climate change into the curriculum」。報導寫道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: Medical schools must build climate change into the curriculum」。报道写道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 3 December: Opinion: Medical schools must build climate change into the curriculum. The report says: “Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-04"
-      },
-      {
-        "id": "512c8797124219c2",
-        "publishedAt": "2026-12-03",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Required training in pain and addiction treatment is being dropped for medical residents",
-          "zh-Hans": "Required training in pain and addiction treatment is being dropped for medical residents",
-          "en": "Required training in pain and addiction treatment is being dropped for medical residents"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Required training in pain and addiction treatment is being dropped for medical residents」。報導寫道：A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Required training in pain and addiction treatment is being dropped for medical residents」。报道写道：A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 3 December: Required training in pain and addiction treatment is being dropped for medical residents. The report says: A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-04"
-      },
-      {
-        "id": "9533dccc612e1135",
-        "publishedAt": "2026-12-02",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "CDC director says agency will release plan to regain U.S. measles elimination status",
-          "zh-Hans": "CDC director says agency will release plan to regain U.S. measles elimination status",
-          "en": "CDC director says agency will release plan to regain U.S. measles elimination status"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「CDC director says agency will release plan to regain U.S. measles elimination status」。報導寫道：The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「CDC director says agency will release plan to regain U.S. measles elimination status」。报道写道：The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 2 December: CDC director says agency will release plan to regain U.S. measles elimination status. The report says: The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-04"
-      },
-      {
-        "id": "6721448b0215321d",
-        "publishedAt": "2026-12-02",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Kennedy’s definition of ultra-processed foods is here at last",
-          "zh-Hans": "Kennedy’s definition of ultra-processed foods is here at last",
-          "en": "Kennedy’s definition of ultra-processed foods is here at last"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Kennedy’s definition of ultra-processed foods is here at last」。報導寫道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Kennedy’s definition of ultra-processed foods is here at last」。报道写道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 2 December: Kennedy’s definition of ultra-processed foods is here at last. The report says: After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-04"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "1599f184fd49c6f3",
+      "publishedAt": "2026-12-07",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+      "title": {
+        "zh-Hant": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+        "zh-Hans": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
+        "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。報導寫道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。报道写道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 7 December: Ultragenyx’s founding CEO to depart, lead new gene therapy startup. The report says: Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-08"
+    },
+    {
+      "id": "50a36d2307465e57",
+      "publishedAt": "2026-12-07",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "title": {
+        "zh-Hant": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+        "zh-Hans": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
+        "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。報導寫道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。报道写道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 7 December: AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’. The report says: The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-08"
+    },
+    {
+      "id": "11588e81e24ae3b9",
+      "publishedAt": "2026-12-07",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+        "zh-Hans": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+        "en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。報導寫道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。报道写道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 7 December: Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors. The report says: “I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-08"
+    },
+    {
+      "id": "fa01167358bf789e",
+      "publishedAt": "2026-12-07",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "title": {
+        "zh-Hant": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+        "zh-Hans": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+        "en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。報導寫道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。报道写道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 7 December: Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial. The report says: Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-08"
+    },
+    {
+      "id": "a51a8cdce41bfce0",
+      "publishedAt": "2026-12-07",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "DEA limits kratom derivatives nationally",
+        "zh-Hans": "DEA limits kratom derivatives nationally",
+        "en": "DEA limits kratom derivatives nationally"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「DEA limits kratom derivatives nationally」。報導寫道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「DEA limits kratom derivatives nationally」。报道写道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 7 December: DEA limits kratom derivatives nationally. The report says: Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-08"
+    },
     {
       "id": "f7aa919019ae23e7",
       "publishedAt": "2026-12-06",
@@ -610,91 +695,6 @@
         "en": "STAT, 3 December: Rising health care costs are not affecting states equally. The report says: Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-05"
-    },
-    {
-      "id": "e677851c40a07339",
-      "publishedAt": "2026-12-03",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-        "zh-Hans": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
-        "en": "Opinion: It’s too early to declare victory against the Trump administration’s war on science"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。報導寫道：“The absence of a complete takeover of U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: It’s too early to declare victory against the Trump administration’s war on science」。报道写道：“The absence of a complete takeover of U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 3 December: Opinion: It’s too early to declare victory against the Trump administration’s war on science. The report says: “The absence of a complete takeover of U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-04"
-    },
-    {
-      "id": "fd05b6d97041bcee",
-      "publishedAt": "2026-12-03",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Medical schools must build climate change into the curriculum",
-        "zh-Hans": "Opinion: Medical schools must build climate change into the curriculum",
-        "en": "Opinion: Medical schools must build climate change into the curriculum"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Opinion: Medical schools must build climate change into the curriculum」。報導寫道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Opinion: Medical schools must build climate change into the curriculum」。报道写道：“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 3 December: Opinion: Medical schools must build climate change into the curriculum. The report says: “Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-04"
-    },
-    {
-      "id": "512c8797124219c2",
-      "publishedAt": "2026-12-03",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Required training in pain and addiction treatment is being dropped for medical residents",
-        "zh-Hans": "Required training in pain and addiction treatment is being dropped for medical residents",
-        "en": "Required training in pain and addiction treatment is being dropped for medical residents"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 3 日 的報導，題目是「Required training in pain and addiction treatment is being dropped for medical residents」。報導寫道：A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 3 日 的报道，题目是「Required training in pain and addiction treatment is being dropped for medical residents」。报道写道：A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 3 December: Required training in pain and addiction treatment is being dropped for medical residents. The report says: A decade after asking every medical resident to be taught to recognize substance use disorders, an accreditor is pulling back. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-04"
-    },
-    {
-      "id": "9533dccc612e1135",
-      "publishedAt": "2026-12-02",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "CDC director says agency will release plan to regain U.S. measles elimination status",
-        "zh-Hans": "CDC director says agency will release plan to regain U.S. measles elimination status",
-        "en": "CDC director says agency will release plan to regain U.S. measles elimination status"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「CDC director says agency will release plan to regain U.S. measles elimination status」。報導寫道：The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「CDC director says agency will release plan to regain U.S. measles elimination status」。报道写道：The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 2 December: CDC director says agency will release plan to regain U.S. measles elimination status. The report says: The CDC director said the agency would soon release a plan aimed at regaining measles elimination status in the United States. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-04"
-    },
-    {
-      "id": "6721448b0215321d",
-      "publishedAt": "2026-12-02",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Kennedy’s definition of ultra-processed foods is here at last",
-        "zh-Hans": "Kennedy’s definition of ultra-processed foods is here at last",
-        "en": "Kennedy’s definition of ultra-processed foods is here at last"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 2 日 的報導，題目是「Kennedy’s definition of ultra-processed foods is here at last」。報導寫道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 2 日 的报道，题目是「Kennedy’s definition of ultra-processed foods is here at last」。报道写道：After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 2 December: Kennedy’s definition of ultra-processed foods is here at last. The report says: After false starts and fierce opposition from the food industry, the Trump administration released the federal government’s first-ever definition of ultra-processed foods. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-04"
     }
   ],
   "disclaimer": {
