@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:58:11.158008Z",
+  "updatedAt": "2026-12-09T03:25:08.305337Z",
   "items": [
     {
       "id": "bea7e2656346151d",
@@ -574,28 +574,6 @@
       }
     },
     {
-      "id": "8707bebc2c9b26ea",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Engineering rice starch with mulberry leaf xenobiotics for postprandial glycemic management and microbiota modulation"
-      },
-      "summary": {
-        "en": "Engineering rice starch with mulberry leaf xenobiotics for postprandial glycemic management and microbiota modulation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01268-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "f86d04c706f2e82a",
       "publishedAt": "2026-12-08T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -650,6 +628,28 @@
         "en": "Modeling of 17β-estradiol biodegradation by gram positive bacteria in two-phase partitioning bioreactor"
       },
       "url": "https://www.nature.com/articles/s41598-026-80411-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8707bebc2c9b26ea",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Engineering rice starch with mulberry leaf xenobiotics for postprandial glycemic management and microbiota modulation"
+      },
+      "summary": {
+        "en": "Engineering rice starch with mulberry leaf xenobiotics for postprandial glycemic management and microbiota modulation"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01268-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
