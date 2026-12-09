@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-09T03:25:08.370057Z",
+  "updatedAt": "2026-12-09T20:11:24.582263Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-10": [
+      {
+        "id": "07c4a9f7cc26eb0f",
+        "publishedAt": "2026-12-09",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+        "title": {
+          "zh-Hant": "A gene therapy biotech debuts with a MASH-targeting treatment",
+          "zh-Hans": "A gene therapy biotech debuts with a MASH-targeting treatment",
+          "en": "A gene therapy biotech debuts with a MASH-targeting treatment"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「A gene therapy biotech debuts with a MASH-targeting treatment」。報導寫道：Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「A gene therapy biotech debuts with a MASH-targeting treatment」。报道写道：Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 9 December: A gene therapy biotech debuts with a MASH-targeting treatment. The report says: Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "19a3031612c579e1",
+        "publishedAt": "2026-12-09",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+          "zh-Hans": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+          "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。報導寫道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。报道写道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 9 December: Opinion: Cancer patients don’t have time for treatments that don’t work. The report says: Cancer patients don’t have time for treatments that don’t work, write Amanda G. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "21c202bcfcc4a8e9",
+        "publishedAt": "2026-12-09",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+          "zh-Hans": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+          "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。報導寫道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。报道写道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 9 December: Opinion: I tried to use AI to organize my way out of postpartum anxiety. The report says: “The tool that started as my guide became the toxic friend,” Josephine Mora writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "f4632f19b2f08f87",
+        "publishedAt": "2026-12-09",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+        "title": {
+          "zh-Hant": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+          "zh-Hans": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+          "en": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。報導寫道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。报道写道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 9 December: Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs. The report says: Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "1e01a73ce76e6a16",
+        "publishedAt": "2026-12-09",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+        "title": {
+          "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      }
+    ],
     "2026-12-09": [
       {
         "id": "130af620fe846d12",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-07"
       }
-    ],
-    "2026-12-06": [
-      {
-        "id": "d32f50b06a7f2a33",
-        "publishedAt": "2026-12-04",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-        "title": {
-          "zh-Hant": "Google deepens clinical AI push with new open model for developers",
-          "zh-Hans": "Google deepens clinical AI push with new open model for developers",
-          "en": "Google deepens clinical AI push with new open model for developers"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Google deepens clinical AI push with new open model for developers」。報導寫道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Google deepens clinical AI push with new open model for developers」。报道写道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 4 December: Google deepens clinical AI push with new open model for developers. The report says: Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-06"
-      },
-      {
-        "id": "82a81b94ccb6cea0",
-        "publishedAt": "2026-12-04",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-        "title": {
-          "zh-Hant": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-          "zh-Hans": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-          "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。報導寫道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。报道写道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 4 December: Vaxcyte data sparks investor angst; Ardelyx cuts staff. The report says: New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-06"
-      },
-      {
-        "id": "0eb55a35f7fc87b9",
-        "publishedAt": "2026-12-04",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-          "zh-Hans": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-          "en": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。報導寫道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。报道写道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 4 December: Hypermobile Ehlers-Danlos is getting a new name, and patients are furious. The report says: Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-06"
-      },
-      {
-        "id": "a47d922bab89d71e",
-        "publishedAt": "2026-12-04",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "New NIH proposal would get research in public much earlier",
-          "zh-Hans": "New NIH proposal would get research in public much earlier",
-          "en": "New NIH proposal would get research in public much earlier"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「New NIH proposal would get research in public much earlier」。報導寫道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「New NIH proposal would get research in public much earlier」。报道写道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 4 December: New NIH proposal would get research in public much earlier. The report says: NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-06"
-      },
-      {
-        "id": "86eb1391d5b99eb4",
-        "publishedAt": "2026-12-04",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-          "zh-Hans": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-          "en": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。報導寫道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。报道写道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 4 December: Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding. The report says: “There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-06"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "07c4a9f7cc26eb0f",
+      "publishedAt": "2026-12-09",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+      "title": {
+        "zh-Hant": "A gene therapy biotech debuts with a MASH-targeting treatment",
+        "zh-Hans": "A gene therapy biotech debuts with a MASH-targeting treatment",
+        "en": "A gene therapy biotech debuts with a MASH-targeting treatment"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「A gene therapy biotech debuts with a MASH-targeting treatment」。報導寫道：Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「A gene therapy biotech debuts with a MASH-targeting treatment」。报道写道：Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 9 December: A gene therapy biotech debuts with a MASH-targeting treatment. The report says: Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "19a3031612c579e1",
+      "publishedAt": "2026-12-09",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+        "zh-Hans": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+        "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。報導寫道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。报道写道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 9 December: Opinion: Cancer patients don’t have time for treatments that don’t work. The report says: Cancer patients don’t have time for treatments that don’t work, write Amanda G. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "21c202bcfcc4a8e9",
+      "publishedAt": "2026-12-09",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+        "zh-Hans": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+        "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。報導寫道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。报道写道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 9 December: Opinion: I tried to use AI to organize my way out of postpartum anxiety. The report says: “The tool that started as my guide became the toxic friend,” Josephine Mora writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "f4632f19b2f08f87",
+      "publishedAt": "2026-12-09",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+      "title": {
+        "zh-Hant": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+        "zh-Hans": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+        "en": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。報導寫道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。报道写道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 9 December: Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs. The report says: Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "1e01a73ce76e6a16",
+      "publishedAt": "2026-12-09",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "title": {
+        "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
     {
       "id": "130af620fe846d12",
       "publishedAt": "2026-12-08",
@@ -610,91 +695,6 @@
         "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
       },
       "day": "2026-12-07"
-    },
-    {
-      "id": "d32f50b06a7f2a33",
-      "publishedAt": "2026-12-04",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-      "title": {
-        "zh-Hant": "Google deepens clinical AI push with new open model for developers",
-        "zh-Hans": "Google deepens clinical AI push with new open model for developers",
-        "en": "Google deepens clinical AI push with new open model for developers"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Google deepens clinical AI push with new open model for developers」。報導寫道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Google deepens clinical AI push with new open model for developers」。报道写道：Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 4 December: Google deepens clinical AI push with new open model for developers. The report says: Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-06"
-    },
-    {
-      "id": "82a81b94ccb6cea0",
-      "publishedAt": "2026-12-04",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-      "title": {
-        "zh-Hant": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-        "zh-Hans": "Vaxcyte data sparks investor angst; Ardelyx cuts staff",
-        "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。報導寫道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「Vaxcyte data sparks investor angst; Ardelyx cuts staff」。报道写道：New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 4 December: Vaxcyte data sparks investor angst; Ardelyx cuts staff. The report says: New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-06"
-    },
-    {
-      "id": "0eb55a35f7fc87b9",
-      "publishedAt": "2026-12-04",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-        "zh-Hans": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-        "en": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。報導寫道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Hypermobile Ehlers-Danlos is getting a new name, and patients are furious」。报道写道：Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 4 December: Hypermobile Ehlers-Danlos is getting a new name, and patients are furious. The report says: Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-06"
-    },
-    {
-      "id": "a47d922bab89d71e",
-      "publishedAt": "2026-12-04",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "New NIH proposal would get research in public much earlier",
-        "zh-Hans": "New NIH proposal would get research in public much earlier",
-        "en": "New NIH proposal would get research in public much earlier"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「New NIH proposal would get research in public much earlier」。報導寫道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「New NIH proposal would get research in public much earlier」。报道写道：NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 4 December: New NIH proposal would get research in public much earlier. The report says: NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers: Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-06"
-    },
-    {
-      "id": "86eb1391d5b99eb4",
-      "publishedAt": "2026-12-04",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-        "zh-Hans": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
-        "en": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。報導寫道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding」。报道写道：“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 4 December: Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding. The report says: “There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-06"
     }
   ],
   "disclaimer": {

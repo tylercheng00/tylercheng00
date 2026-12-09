@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:25:08.308281Z",
+  "updatedAt": "2026-12-09T20:11:24.520166Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -20,20 +20,218 @@
   ],
   "items": [
     {
-      "id": "fce4e258cae61cf1",
-      "publishedAt": "2026-12-08T22:12:45Z",
-      "source": "STAT",
+      "id": "07c4a9f7cc26eb0f",
+      "publishedAt": "2026-12-09T14:32:00Z",
+      "source": "BioPharma Dive",
       "title": {
-        "en": "STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’"
+        "en": "A gene therapy biotech debuts with a MASH-targeting treatment"
       },
       "summary": {
-        "en": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray."
+        "en": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies."
       },
-      "url": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
+      "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e416ccf60aecedc8",
+      "publishedAt": "2026-12-09T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’"
+      },
+      "summary": {
+        "en": "The FDA is ramping up regulation of AI. Now it has its first deputy commissioner of technology to oversee those efforts."
+      },
+      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "19a3031612c579e1",
+      "publishedAt": "2026-12-09T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
+      },
+      "summary": {
+        "en": "Cancer patients don’t have time for treatments that don’t work, write Amanda G. Paulovich, Janet Woodcock, and Charles W. Drescher."
+      },
+      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "21c202bcfcc4a8e9",
+      "publishedAt": "2026-12-09T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
+      },
+      "summary": {
+        "en": "“The tool that started as my guide became the toxic friend,” Josephine Mora writes."
+      },
+      "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c4ca548b3610e544",
+      "publishedAt": "2026-12-09T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot"
+      },
+      "summary": {
+        "en": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients."
+      },
+      "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f4632f19b2f08f87",
+      "publishedAt": "2026-12-09T08:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs"
+      },
+      "summary": {
+        "en": "Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets."
+      },
+      "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e5df96f987fe2247",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "FDA probes tumor links to Zolgensma gene therapy"
+      },
+      "summary": {
+        "en": "FDA probes tumor links to Zolgensma gene therapy"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03413-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "271520b267fa6ae2",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Biotech news from around the world"
+      },
+      "summary": {
+        "en": "Biotech news from around the world"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03407-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bfabc529185e25e0",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
+      },
+      "summary": {
+        "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03421-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c65125d54f9c43eb",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "First plasmid DNA immunotherapy gets FDA nod"
+      },
+      "summary": {
+        "en": "First plasmid DNA immunotherapy gets FDA nod"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03412-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
@@ -86,28 +284,6 @@
       }
     },
     {
-      "id": "ae4b4774a69e3dd9",
-      "publishedAt": "2026-12-08T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
-      },
-      "summary": {
-        "en": "“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan."
-      },
-      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ae87fb8947f4bc86",
       "publishedAt": "2026-12-08T00:25:16Z",
       "source": "ScienceDaily",
@@ -130,160 +306,6 @@
       }
     },
     {
-      "id": "c1e94108f4ca5307",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Protein nanocages enable programmable and targeted mRNA delivery"
-      },
-      "summary": {
-        "en": "Protein nanocages enable programmable and targeted mRNA delivery"
-      },
-      "url": "https://www.nature.com/articles/s41551-026-01849-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5b0a923b954b6bcc",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
-      },
-      "summary": {
-        "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
-      },
-      "url": "https://www.nature.com/articles/s41541-026-01616-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1599f184fd49c6f3",
-      "publishedAt": "2026-12-07T17:17:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
-      },
-      "summary": {
-        "en": "Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company."
-      },
-      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "50a36d2307465e57",
-      "publishedAt": "2026-12-07T13:23:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
-      },
-      "summary": {
-        "en": "The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer."
-      },
-      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e9adec206f8a5b40",
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
-      },
-      "summary": {
-        "en": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79859-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "054c43d833afcd77",
-      "publishedAt": "2026-12-08T22:43:44Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: House’s government funding bill would curb White House effort to control research grants"
-      },
-      "summary": {
-        "en": "Science advocates have become concerned that an extension of the ban would fall by the wayside."
-      },
-      "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "473f597ad5e9b725",
-      "publishedAt": "2026-12-08T20:14:21Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one"
-      },
-      "summary": {
-        "en": "Why Sweden thinks the U.K.'s deal on drug prices with the U.S. could backfire."
-      },
-      "url": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "c6561d218d8b283b",
       "publishedAt": "2026-12-08T13:42:23Z",
       "source": "ScienceDaily",
@@ -298,28 +320,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8f77e9c5786d57a9",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Building a better board"
-      },
-      "summary": {
-        "en": "Building a better board"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03425-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
