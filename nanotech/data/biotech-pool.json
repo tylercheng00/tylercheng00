@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-09T20:11:24.517717Z",
+  "updatedAt": "2026-12-10T06:20:16.884737Z",
   "items": [
+    {
+      "id": "28a32d92422e3132",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Long-term cryostorage induces transcriptomic remodelling, extracellular matrix alterations and oxidative stress in fibroblasts and their impact on SCNT derived embryos"
+      },
+      "summary": {
+        "en": "Long-term cryostorage induces transcriptomic remodelling, extracellular matrix alterations and oxidative stress in fibroblasts and their impact on SCNT derived embryos"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83216-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3cb32cf36b4d98eb",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Uncovering stress-tolerant transcription factors via targeted sRNA inhibition profiling in a methane-utilizing chassis"
+      },
+      "summary": {
+        "en": "Uncovering stress-tolerant transcription factors via targeted sRNA inhibition profiling in a methane-utilizing chassis"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11511-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "0379b1f26807de1f",
       "publishedAt": "2026-12-09T19:49:21Z",
@@ -46,11 +90,11 @@
       }
     },
     {
-      "id": "7e72190d000b169d",
+      "id": "7c5133739705c7ac",
       "publishedAt": "2026-12-09T18:51:57Z",
       "source": "STAT",
       "title": {
-        "en": "STAT+: Novartis CEO says deaths in CAR-T trials unlikely due to drug manufacturing process"
+        "en": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process"
       },
       "summary": {
         "en": "Novartis believes three deaths that occurred in studies of its CAR-T therapy for autoimmune conditions were not due to the treatment’s manufacturing process, as has been theorized."
@@ -2586,50 +2630,6 @@
         "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
       },
       "url": "https://www.nature.com/articles/s41467-026-80573-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f424ff3f496e5a14",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Continuous production of cultivated fish biomass using a bovine plasma-derived serum substitute"
-      },
-      "summary": {
-        "en": "Continuous production of cultivated fish biomass using a bovine plasma-derived serum substitute"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79863-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "85e97b2d0bbeff10",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Physicochemical and rheological properties of fortified cocoa milk containing prebiotic lactulose and stevia for individuals with dysphagia"
-      },
-      "summary": {
-        "en": "Physicochemical and rheological properties of fortified cocoa milk containing prebiotic lactulose and stevia for individuals with dysphagia"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82126-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
