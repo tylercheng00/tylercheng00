@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:20:16.887179Z",
+  "updatedAt": "2026-12-10T13:35:21.163570Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,72 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "ae9083487869c092",
+      "publishedAt": "2026-12-10T12:46:39Z",
+      "source": "STAT",
+      "title": {
+        "en": "How AI could reshape IVF treatments"
+      },
+      "summary": {
+        "en": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF."
+      },
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a3c434ec3ff72e92",
+      "publishedAt": "2026-12-10T11:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: A nontraditional outlook for biotech in 2027"
+      },
+      "summary": {
+        "en": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027."
+      },
+      "url": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1e01a73ce76e6a16",
+      "publishedAt": "2026-12-09T16:24:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+      },
+      "summary": {
+        "en": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday."
+      },
+      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "07c4a9f7cc26eb0f",
       "publishedAt": "2026-12-09T14:32:00Z",
@@ -74,50 +140,6 @@
         "en": "Cancer patients don’t have time for treatments that don’t work, write Amanda G. Paulovich, Janet Woodcock, and Charles W. Drescher."
       },
       "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "21c202bcfcc4a8e9",
-      "publishedAt": "2026-12-09T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
-      },
-      "summary": {
-        "en": "“The tool that started as my guide became the toxic friend,” Josephine Mora writes."
-      },
-      "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c4ca548b3610e544",
-      "publishedAt": "2026-12-09T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot"
-      },
-      "summary": {
-        "en": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients."
-      },
-      "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -250,28 +272,6 @@
         "en": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%."
       },
       "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4e78f88d6c3c350a",
-      "publishedAt": "2026-12-08T11:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "An immune drugmaker starts up to take an ‘ambitious moonshot’"
-      },
-      "summary": {
-        "en": "Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life."
-      },
-      "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",

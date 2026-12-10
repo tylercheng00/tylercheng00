@@ -1,12 +1,46 @@
 {
   "day": "2026-12-10",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-10T06:20:16.955167Z",
+  "updatedAt": "2026-12-10T13:35:21.209351Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-10": [
+      {
+        "id": "ae9083487869c092",
+        "publishedAt": "2026-12-10",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "How AI could reshape IVF treatments",
+          "zh-Hans": "How AI could reshape IVF treatments",
+          "en": "How AI could reshape IVF treatments"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 10 日 的報導，題目是「How AI could reshape IVF treatments」。報導寫道：For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「How AI could reshape IVF treatments」。报道写道：For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 10 December: How AI could reshape IVF treatments. The report says: For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "1e01a73ce76e6a16",
+        "publishedAt": "2026-12-09",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+        "title": {
+          "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
       {
         "id": "07c4a9f7cc26eb0f",
         "publishedAt": "2026-12-09",
@@ -42,23 +76,6 @@
         "day": "2026-12-10"
       },
       {
-        "id": "21c202bcfcc4a8e9",
-        "publishedAt": "2026-12-09",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-          "zh-Hans": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-          "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。報導寫道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。报道写道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 9 December: Opinion: I tried to use AI to organize my way out of postpartum anxiety. The report says: “The tool that started as my guide became the toxic friend,” Josephine Mora writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-10"
-      },
-      {
         "id": "f4632f19b2f08f87",
         "publishedAt": "2026-12-09",
         "source": "BioPharma Dive",
@@ -72,23 +89,6 @@
           "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。報導寫道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。报道写道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 9 December: Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs. The report says: Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-10"
-      },
-      {
-        "id": "1e01a73ce76e6a16",
-        "publishedAt": "2026-12-09",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-        "title": {
-          "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-10"
       }
@@ -357,6 +357,40 @@
   },
   "articles": [
     {
+      "id": "ae9083487869c092",
+      "publishedAt": "2026-12-10",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "How AI could reshape IVF treatments",
+        "zh-Hans": "How AI could reshape IVF treatments",
+        "en": "How AI could reshape IVF treatments"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 10 日 的報導，題目是「How AI could reshape IVF treatments」。報導寫道：For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「How AI could reshape IVF treatments」。报道写道：For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 10 December: How AI could reshape IVF treatments. The report says: For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "1e01a73ce76e6a16",
+      "publishedAt": "2026-12-09",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "title": {
+        "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
       "id": "07c4a9f7cc26eb0f",
       "publishedAt": "2026-12-09",
       "source": "BioPharma Dive",
@@ -391,23 +425,6 @@
       "day": "2026-12-10"
     },
     {
-      "id": "21c202bcfcc4a8e9",
-      "publishedAt": "2026-12-09",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-        "zh-Hans": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-        "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。報導寫道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。报道写道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 9 December: Opinion: I tried to use AI to organize my way out of postpartum anxiety. The report says: “The tool that started as my guide became the toxic friend,” Josephine Mora writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-10"
-    },
-    {
       "id": "f4632f19b2f08f87",
       "publishedAt": "2026-12-09",
       "source": "BioPharma Dive",
@@ -421,23 +438,6 @@
         "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。報導寫道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。报道写道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 9 December: Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs. The report says: Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-10"
-    },
-    {
-      "id": "1e01a73ce76e6a16",
-      "publishedAt": "2026-12-09",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-      "title": {
-        "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-        "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-10"
     },

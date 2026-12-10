@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-10T06:20:16.884737Z",
+  "updatedAt": "2026-12-10T13:35:21.161764Z",
   "items": [
+    {
+      "id": "ae9083487869c092",
+      "publishedAt": "2026-12-10T12:46:39Z",
+      "source": "STAT",
+      "title": {
+        "en": "How AI could reshape IVF treatments"
+      },
+      "summary": {
+        "en": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF."
+      },
+      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a3c434ec3ff72e92",
+      "publishedAt": "2026-12-10T11:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: A nontraditional outlook for biotech in 2027"
+      },
+      "summary": {
+        "en": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027."
+      },
+      "url": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "34b44f230e906401",
+      "publishedAt": "2026-12-10T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: A chronic pain condition upended my life. It also made me lose the plot"
+      },
+      "summary": {
+        "en": "Chronic pain upended my life. So why was it such a hard story to tell?"
+      },
+      "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "13b2be1b4d8ace1b",
+      "publishedAt": "2026-12-10T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community"
+      },
+      "summary": {
+        "en": "Advocates for people with Down syndrome are hopeful that recent successes in Alzheimer's drug research could lead to new therapies for the community."
+      },
+      "url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0c6709345c081efd",
+      "publishedAt": "2026-12-10T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine"
+      },
+      "summary": {
+        "en": "Are B.S./M.D. programs a \"golden ticket\" — or a trap?"
+      },
+      "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "97cd137483748f63",
+      "publishedAt": "2026-12-10T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming"
+      },
+      "summary": {
+        "en": "Scientists have grown mouse embryos from fertilization through the stage of development when organs begin forming entirely outside the uterus"
+      },
+      "url": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "28a32d92422e3132",
       "publishedAt": "2026-12-10T00:00:00Z",
@@ -24,6 +156,28 @@
       }
     },
     {
+      "id": "a4e9e892b041a1d1",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "New protocols for rapid pathogen identification directly from positive blood culture bottles or after a short-term culture: a preliminary report"
+      },
+      "summary": {
+        "en": "New protocols for rapid pathogen identification directly from positive blood culture bottles or after a short-term culture: a preliminary report"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82677-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "3cb32cf36b4d98eb",
       "publishedAt": "2026-12-10T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -34,6 +188,50 @@
         "en": "Uncovering stress-tolerant transcription factors via targeted sRNA inhibition profiling in a methane-utilizing chassis"
       },
       "url": "https://www.nature.com/articles/s42003-026-11511-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "73ccc3b67d3b6878",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "UHPLC-HRMS/MS-based untargeted metabolomics and biochemometrics analysis revealed cytotoxic metabolites from the bark of Dovyalis abyssinica (A.Rich.) Warb"
+      },
+      "summary": {
+        "en": "UHPLC-HRMS/MS-based untargeted metabolomics and biochemometrics analysis revealed cytotoxic metabolites from the bark of Dovyalis abyssinica (A.Rich.) Warb"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83700-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "63e6f2e1b15a2c02",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD"
+      },
+      "summary": {
+        "en": "Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11333-2",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -141,7 +339,7 @@
         "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
       },
       "summary": {
-        "en": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday."
+        "en": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday."
       },
       "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
       "linkLabel": {
@@ -332,16 +530,16 @@
       }
     },
     {
-      "id": "c4ca548b3610e544",
+      "id": "398f93f6d6ee8db2",
       "publishedAt": "2026-12-09T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot"
+        "en": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?"
       },
       "summary": {
-        "en": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients."
+        "en": "NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science."
       },
-      "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -354,16 +552,16 @@
       }
     },
     {
-      "id": "398f93f6d6ee8db2",
+      "id": "c4ca548b3610e544",
       "publishedAt": "2026-12-09T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?"
+        "en": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot"
       },
       "summary": {
-        "en": "NIH Director Jay Bhattacharya wants agency-funded researchers to publish their work on preprint servers. Some experts worry about the impact on trust in science."
+        "en": "Smart ring maker Oura is the latest company to join a federal “moonshot” project to develop AI tools to treat heart failure patients."
       },
-      "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -2436,204 +2634,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a47d922bab89d71e",
-      "publishedAt": "2026-12-04T13:16:31Z",
-      "source": "STAT",
-      "title": {
-        "en": "New NIH proposal would get research in public much earlier"
-      },
-      "summary": {
-        "en": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:"
-      },
-      "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "82a81b94ccb6cea0",
-      "publishedAt": "2026-12-04T12:41:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Vaxcyte data sparks investor angst; Ardelyx cuts staff"
-      },
-      "summary": {
-        "en": "New results indicated Pfizer’s next-generation pneumococcal vaccine might have an edge over Vaxcyte’s in infants. Elsewhere, Incyte is eyeing a label expansion and GSK is testing whether Shingrix might protect heart health."
-      },
-      "url": "https://www.biopharmadive.com/news/vaxcyte-infant-ardelyx-layoffs-gsk-shingrix-incyte-ozempic/876220/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "7f1a01dfc47291f3",
-      "publishedAt": "2026-12-04T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory"
-      },
-      "summary": {
-        "en": "Psychedelics treatments may soon get a nod from the FDA. What happens next?"
-      },
-      "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fce647cfac962694",
-      "publishedAt": "2026-12-04T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants"
-      },
-      "summary": {
-        "en": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts"
-      },
-      "url": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "86eb1391d5b99eb4",
-      "publishedAt": "2026-12-04T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding"
-      },
-      "summary": {
-        "en": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder."
-      },
-      "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "05cca2d07bee7d99",
-      "publishedAt": "2026-12-04T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: I’m an ICU physician. This flu season is particularly devastating"
-      },
-      "summary": {
-        "en": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season."
-      },
-      "url": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "010bd7585bfbb491",
-      "publishedAt": "2026-12-04T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement"
-      },
-      "summary": {
-        "en": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts."
-      },
-      "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "49558909ad52a517",
-      "publishedAt": "2026-12-04T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
-      },
-      "summary": {
-        "en": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis."
-      },
-      "url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cfcdfcbb775466c5",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
-      },
-      "summary": {
-        "en": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80573-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
