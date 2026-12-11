@@ -235,7 +235,13 @@ def draft_note(item: dict) -> dict | None:
     }
 
 
-NOTE_SKIP = re.compile(r"^STAT\+|webinar|workshop|roundtable|town hall|podcast|newsletter|grand rounds|student|license application|device application|approvals$|guidance documents|primary care", re.I)
+NOTE_SKIP = re.compile(
+    r"^STAT\+|webinar|workshop|roundtable|town hall|podcast|newsletter|grand rounds|"
+    r"student|license application|device application|approvals$|guidance documents|"
+    r"primary care|biologics procedures|SOPPs?|what.?s new for biologics|"
+    r"voluntary lot withdrawal",
+    re.I,
+)
 
 
 def draft_from_feed(day: str, used: set[str] | None = None, allow_future: bool = False) -> list[dict]:

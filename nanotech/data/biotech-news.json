@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:35:21.163570Z",
+  "updatedAt": "2026-12-11T07:17:38.934546Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -14,11 +14,53 @@
     "pubmed-eutils"
   ],
   "errors": [
-    "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "1975a03714ddcc9b",
+      "publishedAt": "2026-12-10T16:58:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results"
+      },
+      "summary": {
+        "en": "Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing."
+      },
+      "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3b668e10cc77b202",
+      "publishedAt": "2026-12-10T13:52:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal"
+      },
+      "summary": {
+        "en": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance."
+      },
+      "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "ae9083487869c092",
       "publishedAt": "2026-12-10T12:46:39Z",
@@ -42,42 +84,20 @@
       }
     },
     {
-      "id": "a3c434ec3ff72e92",
-      "publishedAt": "2026-12-10T11:30:00Z",
-      "source": "STAT",
+      "id": "d5349c4adf374865",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "STAT+: A nontraditional outlook for biotech in 2027"
+        "en": "Deep learning-assisted engineering of cyst(e)inase to enhance catalytic efficiency and alleviate osteoarthritic inflammation"
       },
       "summary": {
-        "en": "2026 was a weird and challenging year for biotech. Stability might be the best antidote for 2027."
+        "en": "Deep learning-assisted engineering of cyst(e)inase to enhance catalytic efficiency and alleviate osteoarthritic inflammation"
       },
-      "url": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
+      "url": "https://www.nature.com/articles/s42003-026-11425-z",
       "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1e01a73ce76e6a16",
-      "publishedAt": "2026-12-09T16:24:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
-      },
-      "summary": {
-        "en": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday."
-      },
-      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -100,50 +120,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e416ccf60aecedc8",
-      "publishedAt": "2026-12-09T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’"
-      },
-      "summary": {
-        "en": "The FDA is ramping up regulation of AI. Now it has its first deputy commissioner of technology to oversee those efforts."
-      },
-      "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "19a3031612c579e1",
-      "publishedAt": "2026-12-09T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
-      },
-      "summary": {
-        "en": "Cancer patients don’t have time for treatments that don’t work, write Amanda G. Paulovich, Janet Woodcock, and Charles W. Drescher."
-      },
-      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -240,20 +216,20 @@
       }
     },
     {
-      "id": "c65125d54f9c43eb",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
+      "id": "f614dd0a9859b539",
+      "publishedAt": "2026-12-08T18:09:31Z",
+      "source": "FDA biologics",
       "title": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
+        "en": "VARIVAX"
       },
       "summary": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
+        "en": "Product approval information for Varicella Virus Vaccine Live also known as Varivax."
       },
-      "url": "https://www.nature.com/articles/s41587-026-03412-w",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -262,20 +238,42 @@
       }
     },
     {
-      "id": "130af620fe846d12",
-      "publishedAt": "2026-12-08T13:32:00Z",
-      "source": "BioPharma Dive",
+      "id": "dfb07263cd518a02",
+      "publishedAt": "2026-12-08T15:05:51Z",
+      "source": "FDA biologics",
       "title": {
-        "en": "FDA demands safeguards before approving Cogent drug for rare disease"
+        "en": "FDA Rare Disease Innovation Hub"
       },
       "summary": {
-        "en": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%."
+        "en": "FDA created the Rare Disease Innovation Hub (the Hub) to serve as a point of collaboration and connectivity between CBER and CDER with the goal of ultimately improving outcomes for patients."
       },
-      "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+      "url": "http://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/fda-rare-disease-innovation-hub",
       "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c1b70a5f3a0d779c",
+      "publishedAt": "2026-12-08T12:54:21Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework"
+      },
+      "summary": {
+        "en": "FDA's bold new initiative — the Rare Disease Framework Initiative — to transform the agency’s approach to reviewing rare disease therapies and, ultimately, provide quicker access to more treatments."
+      },
+      "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -298,6 +296,138 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "eaf443fba21462a3",
+      "publishedAt": "2026-12-07T19:56:40Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "ProQuad"
+      },
+      "summary": {
+        "en": "The Approval Letter and Approved Final Draft Labeling for Merck's Efficacy Supplement for Measles, Mumps, Rubella, and Varicella Vaccine, Live, (ProQuad®), to include concomitant administration with hepatitis A vaccine (VAQTA®) and/or pneumococcal conjugate vaccine (Prevnar®)…"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c7263ea8703c3bec",
+      "publishedAt": "2026-12-03T16:11:03Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer"
+      },
+      "summary": {
+        "en": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e38194a61f2658be",
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
+      },
+      "summary": {
+        "en": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines."
+      },
+      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a225be4095dbf2ba",
+      "publishedAt": "2026-12-10T11:35:19Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "A popular superfood could help fight vitamin B12 deficiency"
+      },
+      "summary": {
+        "en": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "34b44f230e906401",
+      "publishedAt": "2026-12-10T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: A chronic pain condition upended my life. It also made me lose the plot"
+      },
+      "summary": {
+        "en": "Chronic pain upended my life. So why was it such a hard story to tell?"
+      },
+      "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0c6709345c081efd",
+      "publishedAt": "2026-12-10T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine"
+      },
+      "summary": {
+        "en": "Are B.S./M.D. programs a \"golden ticket\" — or a trap?"
+      },
+      "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -338,28 +468,6 @@
         "en": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ffea1d7bad2a10ed",
-      "publishedAt": "2026-12-04T17:53:21Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists discover fish from the 1800s still swimming in an American river"
-      },
-      "summary": {
-        "en": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
