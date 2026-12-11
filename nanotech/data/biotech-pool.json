@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-11T08:08:36.324127Z",
+  "updatedAt": "2026-12-11T08:58:59.581022Z",
   "items": [
-    {
-      "id": "0ef6de03658a934d",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation"
-      },
-      "summary": {
-        "en": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01252-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
     {
       "id": "f83773d1b866b1eb",
       "publishedAt": "2026-12-11T00:00:00Z",
@@ -46,16 +24,16 @@
       }
     },
     {
-      "id": "8b0b0b51a81d0a9f",
+      "id": "0adf0585735c94a1",
       "publishedAt": "2026-12-11T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
+        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
       },
       "summary": {
-        "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
+        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
       },
-      "url": "https://www.nature.com/articles/s41467-026-80209-0",
+      "url": "https://www.nature.com/articles/s41598-026-83070-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -68,16 +46,38 @@
       }
     },
     {
-      "id": "0adf0585735c94a1",
+      "id": "0ef6de03658a934d",
       "publishedAt": "2026-12-11T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
+        "en": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation"
       },
       "summary": {
-        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
+        "en": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation"
       },
-      "url": "https://www.nature.com/articles/s41598-026-83070-9",
+      "url": "https://www.nature.com/articles/s41538-026-01252-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8b0b0b51a81d0a9f",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
+      },
+      "summary": {
+        "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80209-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
