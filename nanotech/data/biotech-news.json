@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:17:38.934546Z",
+  "updatedAt": "2026-12-11T07:17:54.211084Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -14,6 +14,8 @@
     "pubmed-eutils"
   ],
   "errors": [
+    "fail fda-press: HTTP Error 404: Not Found",
+    "fail fda-biologics: HTTP Error 404: Not Found",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
@@ -216,72 +218,6 @@
       }
     },
     {
-      "id": "f614dd0a9859b539",
-      "publishedAt": "2026-12-08T18:09:31Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "VARIVAX"
-      },
-      "summary": {
-        "en": "Product approval information for Varicella Virus Vaccine Live also known as Varivax."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/varivax",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "dfb07263cd518a02",
-      "publishedAt": "2026-12-08T15:05:51Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA Rare Disease Innovation Hub"
-      },
-      "summary": {
-        "en": "FDA created the Rare Disease Innovation Hub (the Hub) to serve as a point of collaboration and connectivity between CBER and CDER with the goal of ultimately improving outcomes for patients."
-      },
-      "url": "http://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/fda-rare-disease-innovation-hub",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c1b70a5f3a0d779c",
-      "publishedAt": "2026-12-08T12:54:21Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework"
-      },
-      "summary": {
-        "en": "FDA's bold new initiative — the Rare Disease Framework Initiative — to transform the agency’s approach to reviewing rare disease therapies and, ultimately, provide quicker access to more treatments."
-      },
-      "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ae87fb8947f4bc86",
       "publishedAt": "2026-12-08T00:25:16Z",
       "source": "ScienceDaily",
@@ -296,50 +232,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "eaf443fba21462a3",
-      "publishedAt": "2026-12-07T19:56:40Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "ProQuad"
-      },
-      "summary": {
-        "en": "The Approval Letter and Approved Final Draft Labeling for Merck's Efficacy Supplement for Measles, Mumps, Rubella, and Varicella Vaccine, Live, (ProQuad®), to include concomitant administration with hepatitis A vaccine (VAQTA®) and/or pneumococcal conjugate vaccine (Prevnar®)…"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c7263ea8703c3bec",
-      "publishedAt": "2026-12-03T16:11:03Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer"
-      },
-      "summary": {
-        "en": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
