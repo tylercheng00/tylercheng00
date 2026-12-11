@@ -90,9 +90,11 @@ FEEDS = [
 
 # Feed dates often mark "updated today" on old pages. Skip those, and newsletter roundups.
 SKIP_TITLES = re.compile(
-    r"meeting announcement|data files|pharmalittle|we.?re reading about|"
+    r"^STAT\+|meeting announcement|data files|pharmalittle|we.?re reading about|"
     r"support team|advisory committee|drugs@fda|author correction|"
-    r"\bprea\b|in this edition|list of |webinar|workshop|roundtable|town hall",
+    r"\bprea\b|in this edition|list of |webinar|workshop|roundtable|town hall|"
+    r"biologics procedures|SOPPs?|what.?s new for biologics|voluntary lot withdrawal|"
+    r"guidance documents|approvals$",
     re.I,
 )
 

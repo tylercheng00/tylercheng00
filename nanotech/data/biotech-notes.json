@@ -1,12 +1,46 @@
 {
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-10T13:35:21.209351Z",
+  "updatedAt": "2026-12-11T07:17:54.271166Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-10": [
+    "2026-12-11": [
+      {
+        "id": "1975a03714ddcc9b",
+        "publishedAt": "2026-12-10",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+        "title": {
+          "zh-Hant": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+          "zh-Hans": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+          "en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Voyager shelves tau-targeting Alzheimer’s drug following disappointing results」。報導寫道：Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Voyager shelves tau-targeting Alzheimer’s drug following disappointing results」。报道写道：Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 10 December: Voyager shelves tau-targeting Alzheimer’s drug following disappointing results. The report says: Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-11"
+      },
+      {
+        "id": "3b668e10cc77b202",
+        "publishedAt": "2026-12-10",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+        "title": {
+          "zh-Hant": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "zh-Hans": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+          "en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Dianthus challenges Argenx; Cytokinetics sinks on partnership deal」。報導寫道：New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Dianthus challenges Argenx; Cytokinetics sinks on partnership deal」。报道写道：New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 10 December: Dianthus challenges Argenx; Cytokinetics sinks on partnership deal. The report says: New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-11"
+      },
       {
         "id": "ae9083487869c092",
         "publishedAt": "2026-12-10",
@@ -22,22 +56,58 @@
           "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「How AI could reshape IVF treatments」。报道写道：For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 10 December: How AI could reshape IVF treatments. The report says: For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-10"
+        "day": "2026-12-11"
       },
       {
-        "id": "1e01a73ce76e6a16",
-        "publishedAt": "2026-12-09",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+        "id": "e38194a61f2658be",
+        "publishedAt": "2026-12-10",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-          "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+          "zh-Hant": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+          "zh-Hans": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+          "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 12 月 10 日 的報導，題目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。報導寫道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。报道写道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 10 December: Preventing heart disease means acting across a lifetime, guidelines say in a major shift. The report says: Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-11"
+      },
+      {
+        "id": "15f1c9169d34949e",
+        "publishedAt": "2026-12-10",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
+        "title": {
+          "zh-Hant": "Procleix Plasmodium Assay",
+          "zh-Hans": "Procleix Plasmodium Assay",
+          "en": "Procleix Plasmodium Assay"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 10 日 的報導，題目是「Procleix Plasmodium Assay」。報導寫道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 10 日 的报道，题目是「Procleix Plasmodium Assay」。报道写道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 10 December: Procleix Plasmodium Assay. The report says: The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-11"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "id": "0a024c6821acb935",
+        "publishedAt": "2026-12-10",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+        "title": {
+          "zh-Hant": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+          "zh-Hans": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+          "en": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。報導寫道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。报道写道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 10 December: Bristol to buy Halia for $1.8B in bid for a better blood disease drug. The report says: Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-10"
       },
@@ -59,23 +129,6 @@
         "day": "2026-12-10"
       },
       {
-        "id": "19a3031612c579e1",
-        "publishedAt": "2026-12-09",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-          "zh-Hans": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-          "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。報導寫道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。报道写道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 9 December: Opinion: Cancer patients don’t have time for treatments that don’t work. The report says: Cancer patients don’t have time for treatments that don’t work, write Amanda G. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-10"
-      },
-      {
         "id": "f4632f19b2f08f87",
         "publishedAt": "2026-12-09",
         "source": "BioPharma Dive",
@@ -89,6 +142,40 @@
           "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。報導寫道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。报道写道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 9 December: Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs. The report says: Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "1e01a73ce76e6a16",
+        "publishedAt": "2026-12-09",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+        "title": {
+          "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+          "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-10"
+      },
+      {
+        "id": "977a65d1c3c2feda",
+        "publishedAt": "2026-12-09",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+          "zh-Hans": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+          "en": "Earlier measles vaccination recommended for infants traveling near outbreaks"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Earlier measles vaccination recommended for infants traveling near outbreaks」。報導寫道：Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Earlier measles vaccination recommended for infants traveling near outbreaks」。报道写道：Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 9 December: Earlier measles vaccination recommended for infants traveling near outbreaks. The report says: Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-10"
       }
@@ -266,96 +353,43 @@
         },
         "day": "2026-12-08"
       }
-    ],
-    "2026-12-07": [
-      {
-        "id": "f7aa919019ae23e7",
-        "publishedAt": "2026-12-06",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "zh-Hans": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-          "en": "Ebola relief supply workers killed in Congo armed attack, WHO chief says"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 6 日 的報導，題目是「Ebola relief supply workers killed in Congo armed attack, WHO chief says」。報導寫道：Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 6 日 的报道，题目是「Ebola relief supply workers killed in Congo armed attack, WHO chief says」。报道写道：Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 6 December: Ebola relief supply workers killed in Congo armed attack, WHO chief says. The report says: Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-07"
-      },
-      {
-        "id": "a5347823fabb047d",
-        "publishedAt": "2026-12-06",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-          "zh-Hans": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-          "en": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 6 日 的報導，題目是「Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO」。報導寫道：Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\" 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 6 日 的报道，题目是「Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO」。报道写道：Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\" 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 6 December: Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO. The report says: Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\" Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-07"
-      },
-      {
-        "id": "eb0d36384f736653",
-        "publishedAt": "2026-12-04",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-          "zh-Hans": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-          "en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。報導寫道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。报道写道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 4 December: Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements. The report says: The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-07"
-      },
-      {
-        "id": "bcd858da16e6f829",
-        "publishedAt": "2026-12-04",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-        "title": {
-          "zh-Hant": "The week in charts: the FDA’s revolving door",
-          "zh-Hans": "The week in charts: the FDA’s revolving door",
-          "en": "The week in charts: the FDA’s revolving door"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「The week in charts: the FDA’s revolving door」。報導寫道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「The week in charts: the FDA’s revolving door」。报道写道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 4 December: The week in charts: the FDA’s revolving door. The report says: The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-07"
-      },
-      {
-        "id": "6499899f2664621a",
-        "publishedAt": "2026-12-04",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Gearing up for the first FDA-approved psychedelics",
-          "zh-Hans": "Gearing up for the first FDA-approved psychedelics",
-          "en": "Gearing up for the first FDA-approved psychedelics"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Gearing up for the first FDA-approved psychedelics」。報導寫道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Gearing up for the first FDA-approved psychedelics」。报道写道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        },
-        "day": "2026-12-07"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "1975a03714ddcc9b",
+      "publishedAt": "2026-12-10",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "title": {
+        "zh-Hant": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+        "zh-Hans": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+        "en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Voyager shelves tau-targeting Alzheimer’s drug following disappointing results」。報導寫道：Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Voyager shelves tau-targeting Alzheimer’s drug following disappointing results」。报道写道：Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 10 December: Voyager shelves tau-targeting Alzheimer’s drug following disappointing results. The report says: Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-11"
+    },
+    {
+      "id": "3b668e10cc77b202",
+      "publishedAt": "2026-12-10",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+      "title": {
+        "zh-Hant": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+        "zh-Hans": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+        "en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Dianthus challenges Argenx; Cytokinetics sinks on partnership deal」。報導寫道：New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Dianthus challenges Argenx; Cytokinetics sinks on partnership deal」。报道写道：New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 10 December: Dianthus challenges Argenx; Cytokinetics sinks on partnership deal. The report says: New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-11"
+    },
     {
       "id": "ae9083487869c092",
       "publishedAt": "2026-12-10",
@@ -371,22 +405,56 @@
         "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「How AI could reshape IVF treatments」。报道写道：For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 10 December: How AI could reshape IVF treatments. The report says: For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-10"
+      "day": "2026-12-11"
     },
     {
-      "id": "1e01a73ce76e6a16",
-      "publishedAt": "2026-12-09",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "id": "e38194a61f2658be",
+      "publishedAt": "2026-12-10",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-        "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+        "zh-Hant": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+        "zh-Hans": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+        "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 10 日 的報導，題目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。報導寫道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。报道写道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 10 December: Preventing heart disease means acting across a lifetime, guidelines say in a major shift. The report says: Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-11"
+    },
+    {
+      "id": "15f1c9169d34949e",
+      "publishedAt": "2026-12-10",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
+      "title": {
+        "zh-Hant": "Procleix Plasmodium Assay",
+        "zh-Hans": "Procleix Plasmodium Assay",
+        "en": "Procleix Plasmodium Assay"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 10 日 的報導，題目是「Procleix Plasmodium Assay」。報導寫道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 10 日 的报道，题目是「Procleix Plasmodium Assay」。报道写道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 10 December: Procleix Plasmodium Assay. The report says: The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-11"
+    },
+    {
+      "id": "0a024c6821acb935",
+      "publishedAt": "2026-12-10",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+      "title": {
+        "zh-Hant": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+        "zh-Hans": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+        "en": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。報導寫道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。报道写道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 10 December: Bristol to buy Halia for $1.8B in bid for a better blood disease drug. The report says: Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-10"
     },
@@ -408,23 +476,6 @@
       "day": "2026-12-10"
     },
     {
-      "id": "19a3031612c579e1",
-      "publishedAt": "2026-12-09",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-        "zh-Hans": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-        "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。報導寫道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。报道写道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 9 December: Opinion: Cancer patients don’t have time for treatments that don’t work. The report says: Cancer patients don’t have time for treatments that don’t work, write Amanda G. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-10"
-    },
-    {
       "id": "f4632f19b2f08f87",
       "publishedAt": "2026-12-09",
       "source": "BioPharma Dive",
@@ -438,6 +489,40 @@
         "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。報導寫道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs」。报道写道：Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 9 December: Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs. The report says: Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "1e01a73ce76e6a16",
+      "publishedAt": "2026-12-09",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "title": {
+        "zh-Hant": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "zh-Hans": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+        "en": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 9 日 的報導，題目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。報導寫道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Sanofi cuts down drug pipeline in an ‘R&D reset’」。报道写道：The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-10"
+    },
+    {
+      "id": "977a65d1c3c2feda",
+      "publishedAt": "2026-12-09",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+        "zh-Hans": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+        "en": "Earlier measles vaccination recommended for infants traveling near outbreaks"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Earlier measles vaccination recommended for infants traveling near outbreaks」。報導寫道：Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Earlier measles vaccination recommended for infants traveling near outbreaks」。报道写道：Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 9 December: Earlier measles vaccination recommended for infants traveling near outbreaks. The report says: Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-10"
     },
@@ -610,91 +695,6 @@
         "en": "STAT, 7 December: DEA limits kratom derivatives nationally. The report says: Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-08"
-    },
-    {
-      "id": "f7aa919019ae23e7",
-      "publishedAt": "2026-12-06",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-        "zh-Hans": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-        "en": "Ebola relief supply workers killed in Congo armed attack, WHO chief says"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 6 日 的報導，題目是「Ebola relief supply workers killed in Congo armed attack, WHO chief says」。報導寫道：Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 6 日 的报道，题目是「Ebola relief supply workers killed in Congo armed attack, WHO chief says」。报道写道：Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 6 December: Ebola relief supply workers killed in Congo armed attack, WHO chief says. The report says: Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-07"
-    },
-    {
-      "id": "a5347823fabb047d",
-      "publishedAt": "2026-12-06",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-        "zh-Hans": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-        "en": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 6 日 的報導，題目是「Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO」。報導寫道：Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\" 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 6 日 的报道，题目是「Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO」。报道写道：Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\" 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 6 December: Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO. The report says: Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\" Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-07"
-    },
-    {
-      "id": "eb0d36384f736653",
-      "publishedAt": "2026-12-04",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-        "zh-Hans": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-        "en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。報導寫道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements」。报道写道：The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 4 December: Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements. The report says: The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-07"
-    },
-    {
-      "id": "bcd858da16e6f829",
-      "publishedAt": "2026-12-04",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-      "title": {
-        "zh-Hant": "The week in charts: the FDA’s revolving door",
-        "zh-Hans": "The week in charts: the FDA’s revolving door",
-        "en": "The week in charts: the FDA’s revolving door"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 4 日 的報導，題目是「The week in charts: the FDA’s revolving door」。報導寫道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 4 日 的报道，题目是「The week in charts: the FDA’s revolving door」。报道写道：The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 4 December: The week in charts: the FDA’s revolving door. The report says: The latest installment in BioPharma Dive’s visualization-focused series examines the unprecedented level of turnover within the FDA’s highest ranks. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-07"
-    },
-    {
-      "id": "6499899f2664621a",
-      "publishedAt": "2026-12-04",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Gearing up for the first FDA-approved psychedelics",
-        "zh-Hans": "Gearing up for the first FDA-approved psychedelics",
-        "en": "Gearing up for the first FDA-approved psychedelics"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 4 日 的報導，題目是「Gearing up for the first FDA-approved psychedelics」。報導寫道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-        "zh-Hans": "STAT 在 12 月 4 日 的报道，题目是「Gearing up for the first FDA-approved psychedelics」。报道写道：On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-        "en": "STAT, 4 December: Gearing up for the first FDA-approved psychedelics. The report says: On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-      },
-      "day": "2026-12-07"
     }
   ],
   "disclaimer": {
