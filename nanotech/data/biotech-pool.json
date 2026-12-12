@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-12T05:24:14.505917Z",
+  "updatedAt": "2026-12-12T08:18:40.935904Z",
   "items": [
+    {
+      "id": "a670f89a9f01a8a4",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Spirulina platensis extract as a biogenic redox mediator for enhanced microbial fuel cell performance"
+      },
+      "summary": {
+        "en": "Spirulina platensis extract as a biogenic redox mediator for enhanced microbial fuel cell performance"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76077-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "b3e6e82f0df773ea",
       "publishedAt": "2026-12-12T00:00:00Z",
@@ -2608,28 +2630,6 @@
         "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
       },
       "url": "https://www.nature.com/articles/s41541-026-01616-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d5a5ac24f9fd0472",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "New device compensates for vagus nerve dysfunction in diabetes mellitus"
-      },
-      "summary": {
-        "en": "New device compensates for vagus nerve dysfunction in diabetes mellitus"
-      },
-      "url": "https://www.nature.com/articles/s41574-026-01346-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
