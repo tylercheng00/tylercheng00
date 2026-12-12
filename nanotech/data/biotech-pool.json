@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-12T08:18:40.935904Z",
+  "updatedAt": "2026-12-12T21:45:56.705849Z",
   "items": [
+    {
+      "id": "edd5c721d4943125",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
+      },
+      "summary": {
+        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
+      },
+      "url": "https://www.nature.com/articles/s44259-026-00293-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ea8913d6e3c404b8",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Combining microbial community succession to explore dynamic changes of organic acids and flavonoids during citrus whole fruit fermentation"
+      },
+      "summary": {
+        "en": "Combining microbial community succession to explore dynamic changes of organic acids and flavonoids during citrus whole fruit fermentation"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01240-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "87d45a43d821314e",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis"
+      },
+      "summary": {
+        "en": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-79960-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bf201374d5bbde8f",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Genome-scale metabolic reconstruction of Bos taurus and multi-omics analysis of Hanwoo muscle satellite cells to advance cultured meat production"
+      },
+      "summary": {
+        "en": "Genome-scale metabolic reconstruction of Bos taurus and multi-omics analysis of Hanwoo muscle satellite cells to advance cultured meat production"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01266-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "a670f89a9f01a8a4",
       "publishedAt": "2026-12-12T00:00:00Z",
@@ -24,6 +112,72 @@
       }
     },
     {
+      "id": "fba0eb99548024ac",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Taxonomic diversity and membrane-disruptive antibacterial activity of endophytic fungi isolated from Neocarya macrophylla against multidrug-resistant gram-negative bacteria"
+      },
+      "summary": {
+        "en": "Taxonomic diversity and membrane-disruptive antibacterial activity of endophytic fungi isolated from Neocarya macrophylla against multidrug-resistant gram-negative bacteria"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82751-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2a44c36f900d8d44",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Blue light-cured thiol-ene fish gelatin as a tunable hydrogel platform for periodontitis therapy"
+      },
+      "summary": {
+        "en": "Blue light-cured thiol-ene fish gelatin as a tunable hydrogel platform for periodontitis therapy"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82045-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "60059e78093fa61b",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "The vetiver genome reveals the biosynthesis of its signature fragrance"
+      },
+      "summary": {
+        "en": "The vetiver genome reveals the biosynthesis of its signature fragrance"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80813-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "b3e6e82f0df773ea",
       "publishedAt": "2026-12-12T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -34,6 +188,72 @@
         "en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation"
       },
       "url": "https://www.nature.com/articles/s41598-026-70797-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ef12a017082b276e",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Orally dissolving pH-responsive films based on nitrogen-doped carbon nanoflowers from golden berry shells and carboxymethyl holocellulose"
+      },
+      "summary": {
+        "en": "Orally dissolving pH-responsive films based on nitrogen-doped carbon nanoflowers from golden berry shells and carboxymethyl holocellulose"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-78700-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9b971adbb8d557c9",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A mutated JASON homologue is associated with extensive spontaneous polyploidization in Hydrangea macrophylla"
+      },
+      "summary": {
+        "en": "A mutated JASON homologue is associated with extensive spontaneous polyploidization in Hydrangea macrophylla"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83619-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2e3e9d5fee0dbb7c",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Sustainable enhancement of onion (Allium cepa) by inoculation with Nostoc punctiforme and Chlorella pyrenoidosa extract"
+      },
+      "summary": {
+        "en": "Sustainable enhancement of onion (Allium cepa) by inoculation with Nostoc punctiforme and Chlorella pyrenoidosa extract"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77389-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -1674,28 +1894,6 @@
       }
     },
     {
-      "id": "a80ace7b0c17721c",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer"
-      },
-      "summary": {
-        "en": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79469-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "22d4dd0aa0bd2c67",
       "publishedAt": "2026-12-09T00:00:00Z",
       "source": "Nature Biotechnology",
@@ -1754,6 +1952,28 @@
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
         "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a80ace7b0c17721c",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer"
+      },
+      "summary": {
+        "en": "Single-cell multi-omic whole genome sequencing and chromatin accessibility profiling reveals genome-epigenome coevolution in colorectal cancer"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-79469-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2414,226 +2634,6 @@
         "en": "Read on FDA biologics",
         "zh-Hant": "前往 FDA biologics",
         "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d94d13633ced6f51",
-      "publishedAt": "2026-12-08T12:51:41Z",
-      "source": "STAT",
-      "title": {
-        "en": "How age can shape your reaction to the measles"
-      },
-      "summary": {
-        "en": "Since the start of the year, there have been nearly 7,000 cases of measles — triple the number in 2025 — and at least 12 deaths. Learn more:"
-      },
-      "url": "https://www.statnews.com/2026/12/08/health-news-how-age-can-shape-your-reaction-to-measles/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4e78f88d6c3c350a",
-      "publishedAt": "2026-12-08T11:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "An immune drugmaker starts up to take an ‘ambitious moonshot’"
-      },
-      "summary": {
-        "en": "Epana is using an AI-centric approach to unearth precise immune disease treatments with “curative” potential, rather than leaving patients on therapy for life."
-      },
-      "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ae4b4774a69e3dd9",
-      "publishedAt": "2026-12-08T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
-      },
-      "summary": {
-        "en": "“On July 1, 2015, my own lymphocytes — 148 billion of them — were returned to me,” writes Patient 4095, aka Celine Ryan."
-      },
-      "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b35430366dfbfe54",
-      "publishedAt": "2026-12-08T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Who gets to say no to genetically modified mosquitoes?"
-      },
-      "summary": {
-        "en": "Some fear new pest control technologies. Others want the protection from mosquito-borne illness. Who gets to decide?"
-      },
-      "url": "https://www.statnews.com/2026/12/08/genetically-modified-mosquitoes-ticks-public-health-trump-executive-order/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "afbedb48a6bd6f9f",
-      "publishedAt": "2026-12-08T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: MAHA nonprofit gets $1 million from rural health fund — with help from Dr. Oz"
-      },
-      "summary": {
-        "en": "MAHA Center, which has not previously done direct public health work, received federal funds to overhaul hospital food in West Virginia."
-      },
-      "url": "https://www.statnews.com/2026/12/08/maha-center-grant-west-virginia-hospital-food-rfk-jr-nonprofit/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "86537454e286602e",
-      "publishedAt": "2026-12-08T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call"
-      },
-      "summary": {
-        "en": "With a small but growing population of doctors licensed to practice across multiple U.S. states, Hawaii has become a telehealth hotspot."
-      },
-      "url": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3f5f4200bebf8085",
-      "publishedAt": "2026-12-08T01:10:34Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Public health leaders approve new definition for measles-associated deaths"
-      },
-      "summary": {
-        "en": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact."
-      },
-      "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ae87fb8947f4bc86",
-      "publishedAt": "2026-12-08T00:25:16Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Four tiny molecular changes reveal a new way to rewire living cells"
-      },
-      "summary": {
-        "en": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c1e94108f4ca5307",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Protein nanocages enable programmable and targeted mRNA delivery"
-      },
-      "summary": {
-        "en": "Protein nanocages enable programmable and targeted mRNA delivery"
-      },
-      "url": "https://www.nature.com/articles/s41551-026-01849-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5b0a923b954b6bcc",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
-      },
-      "summary": {
-        "en": "Multiepitope mRNA vaccine against Fasciola hepatica confers T-cell-mediated protection in mice"
-      },
-      "url": "https://www.nature.com/articles/s41541-026-01616-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",

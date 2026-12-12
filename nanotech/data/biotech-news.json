@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:18:40.938707Z",
+  "updatedAt": "2026-12-12T21:45:56.707984Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,28 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "edd5c721d4943125",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
+      },
+      "summary": {
+        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
+      },
+      "url": "https://www.nature.com/articles/s44259-026-00293-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "215d0dbb8cc1b81e",
       "publishedAt": "2026-12-11T17:12:00Z",
@@ -184,28 +206,6 @@
         "en": "FDA probes tumor links to Zolgensma gene therapy"
       },
       "url": "https://www.nature.com/articles/s41587-026-03413-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "271520b267fa6ae2",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Biotech news from around the world"
-      },
-      "summary": {
-        "en": "Biotech news from around the world"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03407-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
