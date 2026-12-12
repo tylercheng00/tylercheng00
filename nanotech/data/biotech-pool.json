@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T08:58:59.581022Z",
+  "updatedAt": "2026-12-12T05:24:14.505917Z",
   "items": [
     {
-      "id": "f83773d1b866b1eb",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "id": "b3e6e82f0df773ea",
+      "publishedAt": "2026-12-12T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets"
+        "en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation"
       },
       "summary": {
-        "en": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets"
+        "en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation"
       },
-      "url": "https://www.nature.com/articles/s41598-026-79539-2",
+      "url": "https://www.nature.com/articles/s41598-026-70797-8",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -24,16 +24,236 @@
       }
     },
     {
-      "id": "0adf0585735c94a1",
+      "id": "f2bbc7dc3b58b761",
+      "publishedAt": "2026-12-11T19:36:43Z",
+      "source": "STAT",
+      "title": {
+        "en": "CDC measles death tally now matches what’s been reported by states"
+      },
+      "summary": {
+        "en": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll."
+      },
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "215d0dbb8cc1b81e",
+      "publishedAt": "2026-12-11T17:12:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
+      },
+      "summary": {
+        "en": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
+      },
+      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5f24982606b2ecad",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
+      },
+      "summary": {
+        "en": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan."
+      },
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "470b3dd6cc957522",
+      "publishedAt": "2026-12-11T12:47:37Z",
+      "source": "STAT",
+      "title": {
+        "en": "CMS delays consequential rule on trans youth care"
+      },
+      "summary": {
+        "en": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027."
+      },
+      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "487e0684e759d0f8",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "This week in charts: the year in biotech M&A and IPOs"
+      },
+      "summary": {
+        "en": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector’s downturn."
+      },
+      "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a3dbaf7c870297be",
+      "publishedAt": "2026-12-11T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?"
+      },
+      "summary": {
+        "en": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science."
+      },
+      "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "18a80d6b469b6dbd",
+      "publishedAt": "2026-12-11T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients"
+      },
+      "summary": {
+        "en": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS."
+      },
+      "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "aa3c7dc399761feb",
+      "publishedAt": "2026-12-11T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures"
+      },
+      "summary": {
+        "en": "“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin."
+      },
+      "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a54eb1a66161bea3",
+      "publishedAt": "2026-12-11T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "The new villain in GTA 6 is health care"
+      },
+      "summary": {
+        "en": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system."
+      },
+      "url": "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6ce23264e836bc89",
       "publishedAt": "2026-12-11T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
+        "en": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking"
       },
       "summary": {
-        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
+        "en": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking"
       },
-      "url": "https://www.nature.com/articles/s41598-026-83070-9",
+      "url": "https://www.nature.com/articles/s41565-026-02355-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c010aabc383ac1ad",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Foliar application of zinc oxide nanoparticles enhances salinity tolerance and rosmarinic acid accumulation in hyssop (Hyssopus officinalis L.)"
+      },
+      "summary": {
+        "en": "Foliar application of zinc oxide nanoparticles enhances salinity tolerance and rosmarinic acid accumulation in hyssop (Hyssopus officinalis L.)"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77561-y",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -68,6 +288,94 @@
       }
     },
     {
+      "id": "e881191bd79e47a8",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "An affordable and simple method for isolation of biopolymers from agarose or polyacrylamide gels suitable for downstream applications"
+      },
+      "summary": {
+        "en": "An affordable and simple method for isolation of biopolymers from agarose or polyacrylamide gels suitable for downstream applications"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84218-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f83773d1b866b1eb",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets"
+      },
+      "summary": {
+        "en": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-79539-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e740a7d972898412",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes"
+      },
+      "summary": {
+        "en": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes"
+      },
+      "url": "https://www.nature.com/articles/s41551-026-01833-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fbe4097ece08c559",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Structural and biophysical characterization of human cerebroside sulfotransferase catalytic domain"
+      },
+      "summary": {
+        "en": "Structural and biophysical characterization of human cerebroside sulfotransferase catalytic domain"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76748-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "8b0b0b51a81d0a9f",
       "publishedAt": "2026-12-11T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -78,6 +386,94 @@
         "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
       },
       "url": "https://www.nature.com/articles/s41467-026-80209-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8eb1b382e55ee5d5",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Waste-to-wealth approach for vanadium pentaoxide nanoparticles possessing antibacterial activity, photoluminescence potential and photocatalytic dye degradation study"
+      },
+      "summary": {
+        "en": "Waste-to-wealth approach for vanadium pentaoxide nanoparticles possessing antibacterial activity, photoluminescence potential and photocatalytic dye degradation study"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76720-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2398cc55a483e117",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Lipid matrix and emulsifier film jointly control the in vitro lipolysis of vitamin D3-loaded emulsions"
+      },
+      "summary": {
+        "en": "Lipid matrix and emulsifier film jointly control the in vitro lipolysis of vitamin D3-loaded emulsions"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82721-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6ea82c02dfbb225c",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Penkin kinetic ensemble model prioritizes robust targets for penicillin overproduction in Penicillium rubens"
+      },
+      "summary": {
+        "en": "Penkin kinetic ensemble model prioritizes robust targets for penicillin overproduction in Penicillium rubens"
+      },
+      "url": "https://www.nature.com/articles/s41540-026-00865-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0adf0585735c94a1",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
+      },
+      "summary": {
+        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83070-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -1278,50 +1674,6 @@
       }
     },
     {
-      "id": "68c0534d41b850c2",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice"
-      },
-      "summary": {
-        "en": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice"
-      },
-      "url": "https://www.nature.com/articles/s41586-026-11131-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bea7e2656346151d",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Iron doping modulates anti-cancer properties of Mn3O4 nanocrystals against lymphoma to reinforce oxidative stress"
-      },
-      "summary": {
-        "en": "Iron doping modulates anti-cancer properties of Mn3O4 nanocrystals against lymphoma to reinforce oxidative stress"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82559-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "22d4dd0aa0bd2c67",
       "publishedAt": "2026-12-09T00:00:00Z",
       "source": "Nature Biotechnology",
@@ -1442,6 +1794,50 @@
         "en": "K-mer-based identification of candidate genes for key agronomic traits in spinach"
       },
       "url": "https://www.nature.com/articles/s41598-026-82432-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "68c0534d41b850c2",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice"
+      },
+      "summary": {
+        "en": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice"
+      },
+      "url": "https://www.nature.com/articles/s41586-026-11131-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bea7e2656346151d",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Iron doping modulates anti-cancer properties of Mn3O4 nanocrystals against lymphoma to reinforce oxidative stress"
+      },
+      "summary": {
+        "en": "Iron doping modulates anti-cancer properties of Mn3O4 nanocrystals against lymphoma to reinforce oxidative stress"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82559-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2238,402 +2634,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "63d490082963c399",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Development and in vitro evaluation of resveratrol-loaded silver nanoparticles against HepG2 hepatocellular carcinoma cells"
-      },
-      "summary": {
-        "en": "Development and in vitro evaluation of resveratrol-loaded silver nanoparticles against HepG2 hepatocellular carcinoma cells"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82841-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "be997141f3986d40",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation"
-      },
-      "summary": {
-        "en": "Extracellular vesicles from Weizmannia coagulans act as metabolite-based nanocarriers targeting insulin signaling for longevity regulation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01145-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8707bebc2c9b26ea",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Engineering rice starch with mulberry leaf xenobiotics for postprandial glycemic management and microbiota modulation"
-      },
-      "summary": {
-        "en": "Engineering rice starch with mulberry leaf xenobiotics for postprandial glycemic management and microbiota modulation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01268-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f20174ab2a0c450f",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing"
-      },
-      "summary": {
-        "en": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03367-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f86d04c706f2e82a",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma"
-      },
-      "summary": {
-        "en": "Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82625-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bb28364bde59779c",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots"
-      },
-      "summary": {
-        "en": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots"
-      },
-      "url": "https://www.nature.com/articles/s44182-026-00121-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "25bb4aa86313ade5",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Modeling of 17β-estradiol biodegradation by gram positive bacteria in two-phase partitioning bioreactor"
-      },
-      "summary": {
-        "en": "Modeling of 17β-estradiol biodegradation by gram positive bacteria in two-phase partitioning bioreactor"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-80411-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8f77e9c5786d57a9",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Building a better board"
-      },
-      "summary": {
-        "en": "Building a better board"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03425-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "eaf443fba21462a3",
-      "publishedAt": "2026-12-07T19:56:40Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "ProQuad"
-      },
-      "summary": {
-        "en": "The Approval Letter and Approved Final Draft Labeling for Merck's Efficacy Supplement for Measles, Mumps, Rubella, and Varicella Vaccine, Live, (ProQuad®), to include concomitant administration with hepatitis A vaccine (VAQTA®) and/or pneumococcal conjugate vaccine (Prevnar®)…"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/vaccines/proquad",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3bb2d17c409131d2",
-      "publishedAt": "2026-12-07T19:44:35Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials"
-      },
-      "summary": {
-        "en": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects."
-      },
-      "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "da99952add870197",
-      "publishedAt": "2026-12-07T19:10:09Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Estar Technologies Ltd - 716831 - 11/04/2026"
-      },
-      "summary": {
-        "en": "Investigational Device Exemptions (IDE)/Premarket Approval Application (PMA) Adulterated Device"
-      },
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-11042026",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e198f677107a1bd6",
-      "publishedAt": "2026-12-07T19:07:43Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Estar Technologies Ltd - 716831 - 04/22/2026"
-      },
-      "summary": {
-        "en": "Investigational Device Exemptions (IDE)/Premarket Approval Application (PMA) Adulterated Device"
-      },
-      "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/estar-technologies-ltd-716831-04222026",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1599f184fd49c6f3",
-      "publishedAt": "2026-12-07T17:17:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
-      },
-      "summary": {
-        "en": "Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company."
-      },
-      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fa01167358bf789e",
-      "publishedAt": "2026-12-07T16:36:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
-      },
-      "summary": {
-        "en": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects."
-      },
-      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "645e070ee073c07c",
-      "publishedAt": "2026-12-07T15:07:50Z",
-      "source": "STAT",
-      "title": {
-        "en": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head"
-      },
-      "summary": {
-        "en": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound."
-      },
-      "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "50a36d2307465e57",
-      "publishedAt": "2026-12-07T13:23:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
-      },
-      "summary": {
-        "en": "The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer."
-      },
-      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a51a8cdce41bfce0",
-      "publishedAt": "2026-12-07T13:07:22Z",
-      "source": "STAT",
-      "title": {
-        "en": "DEA limits kratom derivatives nationally"
-      },
-      "summary": {
-        "en": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product."
-      },
-      "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "569af229ae2c0530",
-      "publishedAt": "2026-12-07T10:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes."
-      },
-      "summary": {
-        "en": "Missed doses aren't always on the patient. Often the culprit is how the drug is designed."
-      },
-      "url": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",

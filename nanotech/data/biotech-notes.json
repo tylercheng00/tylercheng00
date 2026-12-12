@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-11T08:58:59.631987Z",
+  "updatedAt": "2026-12-12T05:24:14.571867Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-12": [
+      {
+        "id": "215d0dbb8cc1b81e",
+        "publishedAt": "2026-12-11",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+        "title": {
+          "zh-Hant": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+          "zh-Hans": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+          "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。報導寫道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。报道写道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 11 December: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The report says: The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-12"
+      },
+      {
+        "id": "5f24982606b2ecad",
+        "publishedAt": "2026-12-11",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+          "zh-Hans": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+          "en": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。報導寫道：What does the future hold for Novartis after recent setbacks? 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。报道写道：What does the future hold for Novartis after recent setbacks? 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 11 December: A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future. The report says: What does the future hold for Novartis after recent setbacks? Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-12"
+      },
+      {
+        "id": "487e0684e759d0f8",
+        "publishedAt": "2026-12-11",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+        "title": {
+          "zh-Hant": "This week in charts: the year in biotech M&A and IPOs",
+          "zh-Hans": "This week in charts: the year in biotech M&A and IPOs",
+          "en": "This week in charts: the year in biotech M&A and IPOs"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「This week in charts: the year in biotech M&A and IPOs」。報導寫道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「This week in charts: the year in biotech M&A and IPOs」。报道写道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 11 December: This week in charts: the year in biotech M&A and IPOs. The report says: Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-12"
+      },
+      {
+        "id": "f2bbc7dc3b58b761",
+        "publishedAt": "2026-12-11",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "CDC measles death tally now matches what’s been reported by states",
+          "zh-Hans": "CDC measles death tally now matches what’s been reported by states",
+          "en": "CDC measles death tally now matches what’s been reported by states"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CDC measles death tally now matches what’s been reported by states」。報導寫道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CDC measles death tally now matches what’s been reported by states」。报道写道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 11 December: CDC measles death tally now matches what’s been reported by states. The report says: The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-12"
+      },
+      {
+        "id": "470b3dd6cc957522",
+        "publishedAt": "2026-12-11",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "CMS delays consequential rule on trans youth care",
+          "zh-Hans": "CMS delays consequential rule on trans youth care",
+          "en": "CMS delays consequential rule on trans youth care"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CMS delays consequential rule on trans youth care」。報導寫道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CMS delays consequential rule on trans youth care」。报道写道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 11 December: CMS delays consequential rule on trans youth care. The report says: CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-12"
+      }
+    ],
     "2026-12-11": [
       {
         "id": "1975a03714ddcc9b",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-09"
       }
-    ],
-    "2026-12-08": [
-      {
-        "id": "1599f184fd49c6f3",
-        "publishedAt": "2026-12-07",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
-        "title": {
-          "zh-Hant": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-          "zh-Hans": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-          "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。報導寫道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。报道写道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 7 December: Ultragenyx’s founding CEO to depart, lead new gene therapy startup. The report says: Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-08"
-      },
-      {
-        "id": "50a36d2307465e57",
-        "publishedAt": "2026-12-07",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-        "title": {
-          "zh-Hant": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
-          "zh-Hans": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
-          "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。報導寫道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。报道写道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 7 December: AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’. The report says: The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-08"
-      },
-      {
-        "id": "11588e81e24ae3b9",
-        "publishedAt": "2026-12-07",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-          "zh-Hans": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-          "en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。報導寫道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。报道写道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 7 December: Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors. The report says: “I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-08"
-      },
-      {
-        "id": "fa01167358bf789e",
-        "publishedAt": "2026-12-07",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-        "title": {
-          "zh-Hant": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-          "zh-Hans": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-          "en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。報導寫道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。报道写道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 7 December: Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial. The report says: Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-08"
-      },
-      {
-        "id": "a51a8cdce41bfce0",
-        "publishedAt": "2026-12-07",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "DEA limits kratom derivatives nationally",
-          "zh-Hans": "DEA limits kratom derivatives nationally",
-          "en": "DEA limits kratom derivatives nationally"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「DEA limits kratom derivatives nationally」。報導寫道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「DEA limits kratom derivatives nationally」。报道写道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 7 December: DEA limits kratom derivatives nationally. The report says: Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-08"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "215d0dbb8cc1b81e",
+      "publishedAt": "2026-12-11",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+      "title": {
+        "zh-Hant": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+        "zh-Hans": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。報導寫道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。报道写道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 11 December: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The report says: The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-12"
+    },
+    {
+      "id": "5f24982606b2ecad",
+      "publishedAt": "2026-12-11",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+        "zh-Hans": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+        "en": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。報導寫道：What does the future hold for Novartis after recent setbacks? 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。报道写道：What does the future hold for Novartis after recent setbacks? 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 11 December: A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future. The report says: What does the future hold for Novartis after recent setbacks? Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-12"
+    },
+    {
+      "id": "487e0684e759d0f8",
+      "publishedAt": "2026-12-11",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+      "title": {
+        "zh-Hant": "This week in charts: the year in biotech M&A and IPOs",
+        "zh-Hans": "This week in charts: the year in biotech M&A and IPOs",
+        "en": "This week in charts: the year in biotech M&A and IPOs"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「This week in charts: the year in biotech M&A and IPOs」。報導寫道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「This week in charts: the year in biotech M&A and IPOs」。报道写道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 11 December: This week in charts: the year in biotech M&A and IPOs. The report says: Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-12"
+    },
+    {
+      "id": "f2bbc7dc3b58b761",
+      "publishedAt": "2026-12-11",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "CDC measles death tally now matches what’s been reported by states",
+        "zh-Hans": "CDC measles death tally now matches what’s been reported by states",
+        "en": "CDC measles death tally now matches what’s been reported by states"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CDC measles death tally now matches what’s been reported by states」。報導寫道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CDC measles death tally now matches what’s been reported by states」。报道写道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 11 December: CDC measles death tally now matches what’s been reported by states. The report says: The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-12"
+    },
+    {
+      "id": "470b3dd6cc957522",
+      "publishedAt": "2026-12-11",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "CMS delays consequential rule on trans youth care",
+        "zh-Hans": "CMS delays consequential rule on trans youth care",
+        "en": "CMS delays consequential rule on trans youth care"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CMS delays consequential rule on trans youth care」。報導寫道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CMS delays consequential rule on trans youth care」。报道写道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 11 December: CMS delays consequential rule on trans youth care. The report says: CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-12"
+    },
     {
       "id": "1975a03714ddcc9b",
       "publishedAt": "2026-12-10",
@@ -610,91 +695,6 @@
         "en": "BioPharma Dive, 8 December: Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds. The report says: Most seniors want Medicare to cover GLP-1s for weight loss. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-09"
-    },
-    {
-      "id": "1599f184fd49c6f3",
-      "publishedAt": "2026-12-07",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
-      "title": {
-        "zh-Hant": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-        "zh-Hans": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-        "en": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。報導寫道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Ultragenyx’s founding CEO to depart, lead new gene therapy startup」。报道写道：Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 7 December: Ultragenyx’s founding CEO to depart, lead new gene therapy startup. The report says: Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the company. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-08"
-    },
-    {
-      "id": "50a36d2307465e57",
-      "publishedAt": "2026-12-07",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
-      "title": {
-        "zh-Hant": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
-        "zh-Hans": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
-        "en": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。報導寫道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’」。报道写道：The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 7 December: AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’. The report says: The FDA has called for an “independent assessment” of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-08"
-    },
-    {
-      "id": "11588e81e24ae3b9",
-      "publishedAt": "2026-12-07",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-        "zh-Hans": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-        "en": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。報導寫道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors」。报道写道：“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 7 December: Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors. The report says: “I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-08"
-    },
-    {
-      "id": "fa01167358bf789e",
-      "publishedAt": "2026-12-07",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "title": {
-        "zh-Hant": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-        "zh-Hans": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-        "en": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 7 日 的報導，題目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。報導寫道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 7 日 的报道，题目是「Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial」。报道写道：Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 7 December: Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial. The report says: Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-08"
-    },
-    {
-      "id": "a51a8cdce41bfce0",
-      "publishedAt": "2026-12-07",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "DEA limits kratom derivatives nationally",
-        "zh-Hans": "DEA limits kratom derivatives nationally",
-        "en": "DEA limits kratom derivatives nationally"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 7 日 的報導，題目是「DEA limits kratom derivatives nationally」。報導寫道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 7 日 的报道，题目是「DEA limits kratom derivatives nationally」。报道写道：Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 7 December: DEA limits kratom derivatives nationally. The report says: Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-08"
     }
   ],
   "disclaimer": {

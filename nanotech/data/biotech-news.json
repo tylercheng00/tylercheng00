@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:58:59.582840Z",
+  "updatedAt": "2026-12-12T05:24:14.508398Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,94 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "215d0dbb8cc1b81e",
+      "publishedAt": "2026-12-11T17:12:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
+      },
+      "summary": {
+        "en": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
+      },
+      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5f24982606b2ecad",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
+      },
+      "summary": {
+        "en": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan."
+      },
+      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "487e0684e759d0f8",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "This week in charts: the year in biotech M&A and IPOs"
+      },
+      "summary": {
+        "en": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector’s downturn."
+      },
+      "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6ce23264e836bc89",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking"
+      },
+      "summary": {
+        "en": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking"
+      },
+      "url": "https://www.nature.com/articles/s41565-026-02355-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "1975a03714ddcc9b",
       "publishedAt": "2026-12-10T16:58:00Z",
@@ -64,28 +152,6 @@
       }
     },
     {
-      "id": "ae9083487869c092",
-      "publishedAt": "2026-12-10T12:46:39Z",
-      "source": "STAT",
-      "title": {
-        "en": "How AI could reshape IVF treatments"
-      },
-      "summary": {
-        "en": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF."
-      },
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "d5349c4adf374865",
       "publishedAt": "2026-12-10T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -100,50 +166,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "07c4a9f7cc26eb0f",
-      "publishedAt": "2026-12-09T14:32:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "A gene therapy biotech debuts with a MASH-targeting treatment"
-      },
-      "summary": {
-        "en": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies."
-      },
-      "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f4632f19b2f08f87",
-      "publishedAt": "2026-12-09T08:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs"
-      },
-      "summary": {
-        "en": "Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets."
-      },
-      "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -196,28 +218,6 @@
       }
     },
     {
-      "id": "bfabc529185e25e0",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
-      },
-      "summary": {
-        "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03421-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ae87fb8947f4bc86",
       "publishedAt": "2026-12-08T00:25:16Z",
       "source": "ScienceDaily",
@@ -240,16 +240,60 @@
       }
     },
     {
-      "id": "e38194a61f2658be",
-      "publishedAt": "2026-12-10T19:00:00Z",
+      "id": "f2bbc7dc3b58b761",
+      "publishedAt": "2026-12-11T19:36:43Z",
       "source": "STAT",
       "title": {
-        "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
+        "en": "CDC measles death tally now matches what’s been reported by states"
       },
       "summary": {
-        "en": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines."
+        "en": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll."
       },
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "470b3dd6cc957522",
+      "publishedAt": "2026-12-11T12:47:37Z",
+      "source": "STAT",
+      "title": {
+        "en": "CMS delays consequential rule on trans youth care"
+      },
+      "summary": {
+        "en": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027."
+      },
+      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a3dbaf7c870297be",
+      "publishedAt": "2026-12-11T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?"
+      },
+      "summary": {
+        "en": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science."
+      },
+      "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -276,50 +320,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "34b44f230e906401",
-      "publishedAt": "2026-12-10T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: A chronic pain condition upended my life. It also made me lose the plot"
-      },
-      "summary": {
-        "en": "Chronic pain upended my life. So why was it such a hard story to tell?"
-      },
-      "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0c6709345c081efd",
-      "publishedAt": "2026-12-10T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine"
-      },
-      "summary": {
-        "en": "Are B.S./M.D. programs a \"golden ticket\" — or a trap?"
-      },
-      "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
