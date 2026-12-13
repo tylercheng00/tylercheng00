@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-13T06:32:11.253238Z",
+  "updatedAt": "2026-12-13T12:14:03.184187Z",
   "items": [
+    {
+      "id": "42e521656eae3c80",
+      "publishedAt": "2026-12-13T02:00:44Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
+      },
+      "summary": {
+        "en": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "711fe91e3a6c0fe1",
+      "publishedAt": "2026-12-13T00:55:40Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "A forgotten part of the female body may hold clues to infertility and cancer"
+      },
+      "summary": {
+        "en": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "edd5c721d4943125",
       "publishedAt": "2026-12-12T00:00:00Z",
@@ -2590,50 +2634,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "130af620fe846d12",
-      "publishedAt": "2026-12-08T13:32:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "FDA demands safeguards before approving Cogent drug for rare disease"
-      },
-      "summary": {
-        "en": "The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%."
-      },
-      "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c1b70a5f3a0d779c",
-      "publishedAt": "2026-12-08T12:54:21Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework"
-      },
-      "summary": {
-        "en": "FDA's bold new initiative — the Rare Disease Framework Initiative — to transform the agency’s approach to reviewing rare disease therapies and, ultimately, provide quicker access to more treatments."
-      },
-      "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
