@@ -90,11 +90,25 @@ FEEDS = [
 
 # Feed dates often mark "updated today" on old pages. Skip those, and newsletter roundups.
 SKIP_TITLES = re.compile(
-    r"^STAT\+|meeting announcement|data files|pharmalittle|we.?re reading about|"
+    r"STAT\+|meeting announcement|data files|pharmalittle|we.?re reading about|"
     r"support team|advisory committee|drugs@fda|author correction|"
     r"\bprea\b|in this edition|list of |webinar|workshop|roundtable|town hall|"
+    r"podcast|readout loud|"
     r"biologics procedures|SOPPs?|what.?s new for biologics|voluntary lot withdrawal|"
-    r"guidance documents|approvals$",
+    r"guidance documents|approvals$|"
+    r"patient listening session|rare disease innovation hub|"
+    r"cber-regulated products|data standards catalog|"
+    r"product approval information|biosimilar product information|"
+    r"-\s*\d{5,}\s*-\s*\d{2}/\d{2}/\d{4}",
+    re.I,
+)
+SKIP_URLS = re.compile(
+    r"podcast|patient-listening-session|rare-disease-innovation-hub|"
+    r"cber-regulated-products|data-standards-catalog|"
+    r"inspections-compliance-enforcement|"
+    r"/vaccines-blood-biologics/vaccines/|"
+    r"biosimilar-product-information|"
+    r"whats-new-biologics|voluntary-lot|biologics-procedures",
     re.I,
 )
 
@@ -470,6 +484,8 @@ def main() -> int:
         title = it.get("title") or ""
         if SKIP_TITLES.search(title) or SKIP_TITLES.search(it.get("summary") or ""):
             return True
+        if SKIP_URLS.search(it.get("url") or ""):
+            return True
         # Newsletter roundups list several topics in one headline.
         if title.count(",") >= 2:
             return True
@@ -545,6 +561,8 @@ def main() -> int:
             age = age_days(old)
             if age is None or age > MAX_AGE_DAYS:
                 continue
+            if is_skipped({"title": (old.get("title") or {}).get("en", "") if isinstance(old.get("title"), dict) else old.get("title"), "summary": (old.get("summary") or {}).get("en", "") if isinstance(old.get("summary"), dict) else old.get("summary"), "url": old.get("url")}):
+                continue
             oid = old.get("id") or item_id(old.get("url", ""), (old.get("title") or {}).get("en", ""))
             if any(s["id"] == oid for s in selected):
                 continue
@@ -563,6 +581,10 @@ def main() -> int:
             for old in json.loads(POOL.read_text(encoding="utf-8")).get("items", []):
                 key = re.sub(r"[?#].*$", "", old.get("url", "")).rstrip("/").lower()
                 age = age_days(old)
+                old_title = (old.get("title") or {}).get("en", "") if isinstance(old.get("title"), dict) else (old.get("title") or "")
+                old_summary = (old.get("summary") or {}).get("en", "") if isinstance(old.get("summary"), dict) else (old.get("summary") or "")
+                if is_skipped({"title": old_title, "summary": old_summary, "url": old.get("url")}):
+                    continue
                 if key and key not in pool and age is not None and age <= POOL_KEEP_DAYS:
                     pool[key] = old
         except Exception:
