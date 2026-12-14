@@ -1,63 +1,99 @@
 {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-13T12:14:03.233530Z",
+  "updatedAt": "2026-12-14T04:56:11.859855Z",
   "perDay": 5,
   "historyDays": 4,
-  "origin": "wire",
+  "origin": "desk",
   "days": {
+    "2026-12-14": [
+      {
+        "id": "kindosys-pdcd-2026-12-11",
+        "publishedAt": "2026-12-11",
+        "source": "FDA",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+        "title": {
+          "zh-Hant": "PDCD 第一個藥是口服二氯乙酸，證據不只來自一項隨機試驗",
+          "zh-Hans": "PDCD 第一个药是口服二氯乙酸，证据不只来自一项随机试验",
+          "en": "The first PDCD drug is oral dichloroacetate, and the evidence is not one trial alone"
+        },
+        "body": {
+          "zh-Hant": "FDA 12 月 11 日批了 Kindosys（sodium dichloroacetate），給原發性丙酮酸脫氫酶複合體缺乏症，這是該病第一個獲批治療。藥是口服溶液，也可經胃管給。開始前要做基因檢測，因為代謝影響劑量。療效材料包括隨機安慰劑對照試驗 NCT02616484、回顧性自然史，以及擴大使用計畫的數據。FDA 寫：與配對的未治療病人比較，用藥者在 3.5 年期間死亡風險約降低 83%。這是生存分析，不是把整份批准都寫成單一隨機試驗終點。常見不良反應有呼吸道感染、震顫、腹瀉。說明書還寫了周圍神經病變和酮酸中毒，動物研究顯示懷孕期間用藥對胎兒發育有害。指定包括 Fast Track、孤兒藥、罕見兒科疾病和優先審評。獲批方是 Saol Therapeutics。稿件沒有把這次稱為加速批准。",
+          "zh-Hans": "FDA 12 月 11 日批了 Kindosys（sodium dichloroacetate），给原发性丙酮酸脱氢酶复合体缺乏症，这是该病第一个获批治疗。药是口服溶液，也可经胃管给。开始前要做基因检测，因为代谢影响剂量。疗效材料包括随机安慰剂对照试验 NCT02616484、回顾性自然史，以及扩大使用计划的数据。FDA 写：与配对的未治疗病人比较，用药者在 3.5 年期间死亡风险约降低 83%。这是生存分析，不是把整份批准都写成单一随机试验终点。常见不良反应有呼吸道感染、震颤、腹泻。说明书还写了周围神经病变和酮酸中毒，动物研究显示怀孕期间用药对胎儿发育有害。指定包括 Fast Track、孤儿药、罕见儿科疾病和优先审评。获批方是 Saol Therapeutics。稿件没有把这次称为加速批准。",
+          "en": "On 11 December the FDA approved Kindosys (sodium dichloroacetate) for primary pyruvate dehydrogenase complex deficiency, the first approved treatment for that disease. It is an oral solution and can also go through a feeding tube. A genetic test comes first, because metabolism changes the dose. The evidence package is a randomised placebo-controlled trial, NCT02616484, plus a retrospective natural-history study and Expanded Access data. The FDA says that, against matched untreated patients, treated patients had about an 83% lower risk of death over 3.5 years. That is a survival analysis, not a claim that the whole approval rests on one randomised endpoint. Common adverse reactions include respiratory infection, tremor and diarrhoea. The label also flags peripheral neuropathy and ketoacidosis, and animal studies showed fetal harm in pregnancy. The drug had Fast Track, orphan, rare pediatric disease and priority review designations. The approval went to Saol Therapeutics. The release does not call this an accelerated approval."
+        },
+        "day": "2026-12-14"
+      },
+      {
+        "id": "cas12a2-ptrdna-2026-12-13",
+        "publishedAt": "2026-12-13",
+        "source": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-80421-y",
+        "title": {
+          "zh-Hant": "Cas12a2 先切腫瘤 PDK1 mRNA，再放出 PD-L1 siRNA",
+          "zh-Hans": "Cas12a2 先切肿瘤 PDK1 mRNA，再放出 PD-L1 siRNA",
+          "en": "Cas12a2 cuts tumour PDK1 mRNA first, then releases PD-L1 siRNA"
+        },
+        "body": {
+          "zh-Hant": "Nature Communications 12 月 13 日刊出上海團隊的 ptrDNA：DNA 納米籠裡同時放 PD-L1 siRNA 和 CRISPR/Cas12a2。腫瘤裡較高的 PDK1 mRNA 被 Cas12a2 認出後，順式切開這段 mRNA，反式再切開納米籠，把裡面的 PD-L1 siRNA 放出來。論文寫的是原位 4T1 乳腺癌生長和晚期 4T1 肺轉移都受到抑制，機制寫成代謝加免疫。數據停在小鼠腫瘤模型。沒有人體劑量，也沒有人體療效。下一題是這種 mRNA 觸發的釋放，在人的腫瘤裡是否同樣只在 PDK1 高的地方打開。",
+          "zh-Hans": "Nature Communications 12 月 13 日刊出上海团队的 ptrDNA：DNA 纳米笼里同时放 PD-L1 siRNA 和 CRISPR/Cas12a2。肿瘤里较高的 PDK1 mRNA 被 Cas12a2 认出后，顺式切开这段 mRNA，反式再切开纳米笼，把里面的 PD-L1 siRNA 放出来。论文写的是原位 4T1 乳腺癌生长和晚期 4T1 肺转移都受到抑制，机制写成代谢加免疫。数据停在小鼠肿瘤模型。没有人体剂量，也没有人体疗效。下一题是这种 mRNA 触发的释放，在人的肿瘤里是否同样只在 PDK1 高的地方打开。",
+          "en": "Nature Communications on 13 December, from a Shanghai group: ptrDNA, a DNA nanocage loaded with PD-L1 siRNA and CRISPR/Cas12a2. Cas12a2 recognises the higher PDK1 mRNA in tumour cells, cuts that mRNA in cis, then cuts the cage in trans and releases the PD-L1 siRNA. The paper reports suppressed growth of orthotopic 4T1 breast tumours and of late-stage 4T1 lung metastasis, framed as combined metabolic and immune control. The data stop at mouse tumour models. There is no human dose and no human efficacy. The next question is whether an mRNA-triggered release stays that selective in human tumours."
+        },
+        "day": "2026-12-14"
+      },
+      {
+        "id": "mitpd-pdl1-2026-12-13",
+        "publishedAt": "2026-12-13",
+        "source": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-80382-2",
+        "title": {
+          "zh-Hant": "PD-L1 膜上和細胞內一起降解，數字停在小鼠",
+          "zh-Hans": "PD-L1 膜上和细胞内一起降解，数字停在小鼠",
+          "en": "Membrane and intracellular PD-L1 degraded together, in mice"
+        },
+        "body": {
+          "zh-Hant": "Nature Communications 12 月 13 日，郎饒團隊的 miTPD：把針對 PD-L1 的 PROTAC 裝進 pH 可激活的脂質體，再和表面帶 PD-1 的細胞來源納米囊泡融合。膜上的 PD-L1 被 PD-1 拉進溶酶體先降解；內體和溶酶體的酸再把 PROTAC 放到胞質，繼續降解細胞內 PD-L1。小鼠黑色素瘤裡，膜上和胞內 PD-L1 都下降，抗腫瘤免疫增強，動物存活延長。改成 CAR 版本後，論文寫顱內膠質瘤的 PD-L1 下降，並在小鼠膠質母細胞瘤模型裡有 40% 活過 80 天。這仍是小鼠數據。檢查點抗體失敗，有一部分是胞內蛋白又回到膜上；這篇處理的是那個回流，不是已經可以給人用的降解藥。",
+          "zh-Hans": "Nature Communications 12 月 13 日，郎饶团队的 miTPD：把针对 PD-L1 的 PROTAC 装进 pH 可激活的脂质体，再和表面带 PD-1 的细胞来源纳米囊泡融合。膜上的 PD-L1 被 PD-1 拉进溶酶体先降解；内体和溶酶体的酸再把 PROTAC 放到胞质，继续降解细胞内 PD-L1。小鼠黑色素瘤里，膜上和胞内 PD-L1 都下降，抗肿瘤免疫增强，动物存活延长。改成 CAR 版本后，论文写颅内胶质瘤的 PD-L1 下降，并在小鼠胶质母细胞瘤模型里有 40% 活过 80 天。这仍是小鼠数据。检查点抗体失败，有一部分是胞内蛋白又回到膜上；这篇处理的是那个回流，不是已经可以给人用的降解药。",
+          "en": "Nature Communications on 13 December, from Lang Rao’s group: miTPD. A PD-L1 PROTAC is loaded into pH-activatable liposomes, which are then fused with cell-derived nanovesicles that display PD-1. PD-1 engagement sends membrane PD-L1 into lysosomes first. Endolysosomal acid then releases the PROTAC into the cytosol to degrade intracellular PD-L1. In mouse melanoma models the paper reports lower membrane and intracellular PD-L1, stronger antitumour immunity and longer survival. A CAR-modified version is reported to lower PD-L1 in intracranial tumours, with 40% survival beyond 80 days in a mouse glioblastoma model. Those figures are still mouse data. Checkpoint antibodies fail in part because intracellular protein returns to the membrane. This paper is aimed at that recycling. It is not a degrader ready for people."
+        },
+        "day": "2026-12-14"
+      },
+      {
+        "id": "crispr-saureus-2026-12-12",
+        "publishedAt": "2026-12-12",
+        "source": "npj Antimicrobials and Resistance",
+        "url": "https://www.nature.com/articles/s44259-026-00293-6",
+        "title": {
+          "zh-Hant": "金葡菌的 CRISPR 抗菌，殺傷數字來自體外",
+          "zh-Hans": "金葡菌的 CRISPR 抗菌，杀伤数字来自体外",
+          "en": "The S. aureus CRISPR kill counts are still in vitro"
+        },
+        "body": {
+          "zh-Hant": "npj Antimicrobials and Resistance 12 月 12 日，田納西大學團隊把 CRISPR-Cas 做成針對金黃色葡萄球菌的序列特異性抗菌劑。他們篩了 20 個必需基因和防禦基因的嚮導 RNA，裝進類噬菌體顆粒遞送。單嚮導設計相對非靶向對照，最多做到約 4-log10 的活菌下降；多重靶向裡最好的設計是 4.7-log10。論文寫必需基因和防禦基因一起打，例如 rpoB 加 lexA，對多株臨床 MRSA 和生物膜都比對照抗生素更有效。作者申報了臨時專利。這些是體外和配方數據。沒有病人，也沒有臨床感染終點。",
+          "zh-Hans": "npj Antimicrobials and Resistance 12 月 12 日，田纳西大学团队把 CRISPR-Cas 做成针对金黄色葡萄球菌的序列特异性抗菌剂。他们筛了 20 个必需基因和防御基因的向导 RNA，装进类噬菌体颗粒递送。单向导设计相对非靶向对照，最多做到约 4-log10 的活菌下降；多重靶向里最好的设计是 4.7-log10。论文写必需基因和防御基因一起打，例如 rpoB 加 lexA，对多株临床 MRSA 和生物膜都比对照抗生素更有效。作者申报了临时专利。这些是体外和配方数据。没有病人，也没有临床感染终点。",
+          "en": "npj Antimicrobials and Resistance on 12 December, from the University of Tennessee: CRISPR-Cas antimicrobials aimed at Staphylococcus aureus. The group screened guide RNAs for twenty essential and defensive genes and packaged the systems in phage-like particles. Single-guide designs reached up to about a 4-log10 drop in viability versus a non-targeting control. The best multiplexed design reached a 4.7-log10 reduction. Cotargets such as rpoB and lexA are reported to kill diverse clinical MRSA isolates and to work in biofilms better than the comparator antibiotics. The authors disclose a provisional patent. These are laboratory and formulation results. No patients were treated, and there is no clinical infection endpoint."
+        },
+        "day": "2026-12-14"
+      },
+      {
+        "id": "feptac-vim-2026-12-11",
+        "publishedAt": "2026-12-11",
+        "source": "Nature Nanotechnology",
+        "url": "https://www.nature.com/articles/s41565-026-02355-2",
+        "title": {
+          "zh-Hant": "氟肽納米粒降解胞外蛋白，腫瘤消退寫在小鼠裡",
+          "zh-Hans": "氟肽纳米粒降解胞外蛋白，肿瘤消退写在小鼠里",
+          "en": "A fluoropeptide nanoparticle degrades extracellular proteins in mice"
+        },
+        "body": {
+          "zh-Hant": "Nature Nanotechnology 12 月 11 日刊出 FEPTAC：氟肽自組裝成納米粒，靠吸附的抗體抓住胞外蛋白或膜蛋白，再送去降解。氟介導的作用讓顆粒帶上富含波形蛋白的蛋白冠，從而走波形蛋白依賴的自噬溶酶體路徑，並加強溶酶體酸化。雙靶向設計被寫成可以同時降解多個蛋白，在轉移性和免疫原性弱的小鼠腫瘤模型裡恢復 T 細胞殺傷，並出現持久的腫瘤消退。論文自己把轉化潛力寫進去了。現有圖和摘要停在細胞和小鼠，包括 A549、NCI-H1975 和 B16F10。沒有人體給藥。蛋白冠在血清裡會變，小鼠腫瘤消退不能直接寫成臨床遞送平台。",
+          "zh-Hans": "Nature Nanotechnology 12 月 11 日刊出 FEPTAC：氟肽自组装成纳米粒，靠吸附的抗体抓住胞外蛋白或膜蛋白，再送去降解。氟介导的作用让颗粒带上富含波形蛋白的蛋白冠，从而走波形蛋白依赖的自噬溶酶体路径，并加强溶酶体酸化。双靶向设计被写成可以同时降解多个蛋白，在转移性和免疫原性弱的小鼠肿瘤模型里恢复 T 细胞杀伤，并出现持久的肿瘤消退。论文自己把转化潜力写进去了。现有图和摘要停在细胞和小鼠，包括 A549、NCI-H1975 和 B16F10。没有人体给药。蛋白冠在血清里会变，小鼠肿瘤消退不能直接写成临床递送平台。",
+          "en": "Nature Nanotechnology on 11 December describes FEPTAC: fluoropeptides self-assemble into nanoparticles that capture extracellular or membrane proteins with adsorbed antibodies and send them for degradation. Fluorine-mediated interactions give the particle a vimentin-rich corona, which routes it through vimentin-dependent autolysosomal trafficking and increases lysosomal acidification. Dual-target designs are reported to degrade more than one protein, restore T-cell killing and produce durable tumour regression in metastatic and poorly immunogenic mouse tumour models. The paper itself claims translational potential. The figures and abstract stop at cells and mice, including A549, NCI-H1975 and B16F10. Nobody has been dosed. A serum protein corona can change, so mouse tumour regression is not yet a clinical delivery platform."
+        },
+        "day": "2026-12-14"
+      }
+    ],
     "2026-12-13": [
-      {
-        "id": "215d0dbb8cc1b81e",
-        "publishedAt": "2026-12-11",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-        "title": {
-          "zh-Hant": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-          "zh-Hans": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-          "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。報導寫道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。报道写道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 11 December: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The report says: The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
-      {
-        "id": "5f24982606b2ecad",
-        "publishedAt": "2026-12-11",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-          "zh-Hans": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-          "en": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。報導寫道：What does the future hold for Novartis after recent setbacks? 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。报道写道：What does the future hold for Novartis after recent setbacks? 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 11 December: A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future. The report says: What does the future hold for Novartis after recent setbacks? Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
-      {
-        "id": "487e0684e759d0f8",
-        "publishedAt": "2026-12-11",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
-        "title": {
-          "zh-Hant": "This week in charts: the year in biotech M&A and IPOs",
-          "zh-Hans": "This week in charts: the year in biotech M&A and IPOs",
-          "en": "This week in charts: the year in biotech M&A and IPOs"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「This week in charts: the year in biotech M&A and IPOs」。報導寫道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「This week in charts: the year in biotech M&A and IPOs」。报道写道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 11 December: This week in charts: the year in biotech M&A and IPOs. The report says: Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
       {
         "id": "f2bbc7dc3b58b761",
         "publishedAt": "2026-12-11",
@@ -91,9 +127,7 @@
           "en": "STAT, 11 December: CMS delays consequential rule on trans youth care. The report says: CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-13"
-      }
-    ],
-    "2026-12-12": [
+      },
       {
         "id": "a3dbaf7c870297be",
         "publishedAt": "2026-12-11",
@@ -109,7 +143,7 @@
           "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?」。报道写道：Some two dozen groups have formed with the goal of forging a plan for the next era of American science. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 11 December: Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?. The report says: Some two dozen groups have formed with the goal of forging a plan for the next era of American science. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-12"
+        "day": "2026-12-13"
       },
       {
         "id": "18a80d6b469b6dbd",
@@ -126,7 +160,7 @@
           "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients」。报道写道：A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 11 December: Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients. The report says: A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-12"
+        "day": "2026-12-13"
       },
       {
         "id": "aa3c7dc399761feb",
@@ -143,8 +177,10 @@
           "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures」。报道写道：“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 11 December: Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures. The report says: “What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-12"
-      },
+        "day": "2026-12-13"
+      }
+    ],
+    "2026-12-12": [
       {
         "id": "1975a03714ddcc9b",
         "publishedAt": "2026-12-10",
@@ -178,9 +214,7 @@
           "en": "BioPharma Dive, 10 December: Dianthus challenges Argenx; Cytokinetics sinks on partnership deal. The report says: New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-12"
-      }
-    ],
-    "2026-12-11": [
+      },
       {
         "id": "15f1c9169d34949e",
         "publishedAt": "2026-12-10",
@@ -196,7 +230,7 @@
           "zh-Hans": "FDA biologics 在 12 月 10 日 的报道，题目是「Procleix Plasmodium Assay」。报道写道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 10 December: Procleix Plasmodium Assay. The report says: The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-11"
+        "day": "2026-12-12"
       },
       {
         "id": "e38194a61f2658be",
@@ -213,7 +247,7 @@
           "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。报道写道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 10 December: Preventing heart disease means acting across a lifetime, guidelines say in a major shift. The report says: Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-11"
+        "day": "2026-12-12"
       },
       {
         "id": "0a024c6821acb935",
@@ -230,8 +264,10 @@
           "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。报道写道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 10 December: Bristol to buy Halia for $1.8B in bid for a better blood disease drug. The report says: Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-11"
-      },
+        "day": "2026-12-12"
+      }
+    ],
+    "2026-12-11": [
       {
         "id": "ae9083487869c092",
         "publishedAt": "2026-12-10",
@@ -265,9 +301,7 @@
           "en": "BioPharma Dive, 9 December: Sanofi cuts down drug pipeline in an ‘R&D reset’. The report says: The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-11"
-      }
-    ],
-    "2026-12-10": [
+      },
       {
         "id": "977a65d1c3c2feda",
         "publishedAt": "2026-12-09",
@@ -283,7 +317,7 @@
           "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Earlier measles vaccination recommended for infants traveling near outbreaks」。报道写道：Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 9 December: Earlier measles vaccination recommended for infants traveling near outbreaks. The report says: Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-10"
+        "day": "2026-12-11"
       },
       {
         "id": "07c4a9f7cc26eb0f",
@@ -300,7 +334,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「A gene therapy biotech debuts with a MASH-targeting treatment」。报道写道：Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 9 December: A gene therapy biotech debuts with a MASH-targeting treatment. The report says: Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-10"
+        "day": "2026-12-11"
       },
       {
         "id": "176b78818754757e",
@@ -317,95 +351,95 @@
           "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal」。报道写道：The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 9 December: Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal. The report says: The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-10"
-      },
-      {
-        "id": "19a3031612c579e1",
-        "publishedAt": "2026-12-09",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-          "zh-Hans": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-          "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。報導寫道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。报道写道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 9 December: Opinion: Cancer patients don’t have time for treatments that don’t work. The report says: Cancer patients don’t have time for treatments that don’t work, write Amanda G. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-10"
-      },
-      {
-        "id": "21c202bcfcc4a8e9",
-        "publishedAt": "2026-12-09",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-          "zh-Hans": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-          "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。報導寫道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。报道写道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 9 December: Opinion: I tried to use AI to organize my way out of postpartum anxiety. The report says: “The tool that started as my guide became the toxic friend,” Josephine Mora writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-10"
+        "day": "2026-12-11"
       }
     ]
   },
   "articles": [
     {
-      "id": "215d0dbb8cc1b81e",
+      "id": "kindosys-pdcd-2026-12-11",
       "publishedAt": "2026-12-11",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+      "source": "FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
       "title": {
-        "zh-Hant": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-        "zh-Hans": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
+        "zh-Hant": "PDCD 第一個藥是口服二氯乙酸，證據不只來自一項隨機試驗",
+        "zh-Hans": "PDCD 第一个药是口服二氯乙酸，证据不只来自一项随机试验",
+        "en": "The first PDCD drug is oral dichloroacetate, and the evidence is not one trial alone"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。報導寫道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。报道写道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 11 December: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The report says: The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "FDA 12 月 11 日批了 Kindosys（sodium dichloroacetate），給原發性丙酮酸脫氫酶複合體缺乏症，這是該病第一個獲批治療。藥是口服溶液，也可經胃管給。開始前要做基因檢測，因為代謝影響劑量。療效材料包括隨機安慰劑對照試驗 NCT02616484、回顧性自然史，以及擴大使用計畫的數據。FDA 寫：與配對的未治療病人比較，用藥者在 3.5 年期間死亡風險約降低 83%。這是生存分析，不是把整份批准都寫成單一隨機試驗終點。常見不良反應有呼吸道感染、震顫、腹瀉。說明書還寫了周圍神經病變和酮酸中毒，動物研究顯示懷孕期間用藥對胎兒發育有害。指定包括 Fast Track、孤兒藥、罕見兒科疾病和優先審評。獲批方是 Saol Therapeutics。稿件沒有把這次稱為加速批准。",
+        "zh-Hans": "FDA 12 月 11 日批了 Kindosys（sodium dichloroacetate），给原发性丙酮酸脱氢酶复合体缺乏症，这是该病第一个获批治疗。药是口服溶液，也可经胃管给。开始前要做基因检测，因为代谢影响剂量。疗效材料包括随机安慰剂对照试验 NCT02616484、回顾性自然史，以及扩大使用计划的数据。FDA 写：与配对的未治疗病人比较，用药者在 3.5 年期间死亡风险约降低 83%。这是生存分析，不是把整份批准都写成单一随机试验终点。常见不良反应有呼吸道感染、震颤、腹泻。说明书还写了周围神经病变和酮酸中毒，动物研究显示怀孕期间用药对胎儿发育有害。指定包括 Fast Track、孤儿药、罕见儿科疾病和优先审评。获批方是 Saol Therapeutics。稿件没有把这次称为加速批准。",
+        "en": "On 11 December the FDA approved Kindosys (sodium dichloroacetate) for primary pyruvate dehydrogenase complex deficiency, the first approved treatment for that disease. It is an oral solution and can also go through a feeding tube. A genetic test comes first, because metabolism changes the dose. The evidence package is a randomised placebo-controlled trial, NCT02616484, plus a retrospective natural-history study and Expanded Access data. The FDA says that, against matched untreated patients, treated patients had about an 83% lower risk of death over 3.5 years. That is a survival analysis, not a claim that the whole approval rests on one randomised endpoint. Common adverse reactions include respiratory infection, tremor and diarrhoea. The label also flags peripheral neuropathy and ketoacidosis, and animal studies showed fetal harm in pregnancy. The drug had Fast Track, orphan, rare pediatric disease and priority review designations. The approval went to Saol Therapeutics. The release does not call this an accelerated approval."
       },
-      "day": "2026-12-13"
+      "day": "2026-12-14"
     },
     {
-      "id": "5f24982606b2ecad",
-      "publishedAt": "2026-12-11",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "id": "cas12a2-ptrdna-2026-12-13",
+      "publishedAt": "2026-12-13",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80421-y",
       "title": {
-        "zh-Hant": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-        "zh-Hans": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-        "en": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
+        "zh-Hant": "Cas12a2 先切腫瘤 PDK1 mRNA，再放出 PD-L1 siRNA",
+        "zh-Hans": "Cas12a2 先切肿瘤 PDK1 mRNA，再放出 PD-L1 siRNA",
+        "en": "Cas12a2 cuts tumour PDK1 mRNA first, then releases PD-L1 siRNA"
       },
       "body": {
-        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。報導寫道：What does the future hold for Novartis after recent setbacks? 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future」。报道写道：What does the future hold for Novartis after recent setbacks? 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 11 December: A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future. The report says: What does the future hold for Novartis after recent setbacks? Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "Nature Communications 12 月 13 日刊出上海團隊的 ptrDNA：DNA 納米籠裡同時放 PD-L1 siRNA 和 CRISPR/Cas12a2。腫瘤裡較高的 PDK1 mRNA 被 Cas12a2 認出後，順式切開這段 mRNA，反式再切開納米籠，把裡面的 PD-L1 siRNA 放出來。論文寫的是原位 4T1 乳腺癌生長和晚期 4T1 肺轉移都受到抑制，機制寫成代謝加免疫。數據停在小鼠腫瘤模型。沒有人體劑量，也沒有人體療效。下一題是這種 mRNA 觸發的釋放，在人的腫瘤裡是否同樣只在 PDK1 高的地方打開。",
+        "zh-Hans": "Nature Communications 12 月 13 日刊出上海团队的 ptrDNA：DNA 纳米笼里同时放 PD-L1 siRNA 和 CRISPR/Cas12a2。肿瘤里较高的 PDK1 mRNA 被 Cas12a2 认出后，顺式切开这段 mRNA，反式再切开纳米笼，把里面的 PD-L1 siRNA 放出来。论文写的是原位 4T1 乳腺癌生长和晚期 4T1 肺转移都受到抑制，机制写成代谢加免疫。数据停在小鼠肿瘤模型。没有人体剂量，也没有人体疗效。下一题是这种 mRNA 触发的释放，在人的肿瘤里是否同样只在 PDK1 高的地方打开。",
+        "en": "Nature Communications on 13 December, from a Shanghai group: ptrDNA, a DNA nanocage loaded with PD-L1 siRNA and CRISPR/Cas12a2. Cas12a2 recognises the higher PDK1 mRNA in tumour cells, cuts that mRNA in cis, then cuts the cage in trans and releases the PD-L1 siRNA. The paper reports suppressed growth of orthotopic 4T1 breast tumours and of late-stage 4T1 lung metastasis, framed as combined metabolic and immune control. The data stop at mouse tumour models. There is no human dose and no human efficacy. The next question is whether an mRNA-triggered release stays that selective in human tumours."
       },
-      "day": "2026-12-13"
+      "day": "2026-12-14"
     },
     {
-      "id": "487e0684e759d0f8",
-      "publishedAt": "2026-12-11",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+      "id": "mitpd-pdl1-2026-12-13",
+      "publishedAt": "2026-12-13",
+      "source": "Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-80382-2",
       "title": {
-        "zh-Hant": "This week in charts: the year in biotech M&A and IPOs",
-        "zh-Hans": "This week in charts: the year in biotech M&A and IPOs",
-        "en": "This week in charts: the year in biotech M&A and IPOs"
+        "zh-Hant": "PD-L1 膜上和細胞內一起降解，數字停在小鼠",
+        "zh-Hans": "PD-L1 膜上和细胞内一起降解，数字停在小鼠",
+        "en": "Membrane and intracellular PD-L1 degraded together, in mice"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「This week in charts: the year in biotech M&A and IPOs」。報導寫道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「This week in charts: the year in biotech M&A and IPOs」。报道写道：Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 11 December: This week in charts: the year in biotech M&A and IPOs. The report says: Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "Nature Communications 12 月 13 日，郎饒團隊的 miTPD：把針對 PD-L1 的 PROTAC 裝進 pH 可激活的脂質體，再和表面帶 PD-1 的細胞來源納米囊泡融合。膜上的 PD-L1 被 PD-1 拉進溶酶體先降解；內體和溶酶體的酸再把 PROTAC 放到胞質，繼續降解細胞內 PD-L1。小鼠黑色素瘤裡，膜上和胞內 PD-L1 都下降，抗腫瘤免疫增強，動物存活延長。改成 CAR 版本後，論文寫顱內膠質瘤的 PD-L1 下降，並在小鼠膠質母細胞瘤模型裡有 40% 活過 80 天。這仍是小鼠數據。檢查點抗體失敗，有一部分是胞內蛋白又回到膜上；這篇處理的是那個回流，不是已經可以給人用的降解藥。",
+        "zh-Hans": "Nature Communications 12 月 13 日，郎饶团队的 miTPD：把针对 PD-L1 的 PROTAC 装进 pH 可激活的脂质体，再和表面带 PD-1 的细胞来源纳米囊泡融合。膜上的 PD-L1 被 PD-1 拉进溶酶体先降解；内体和溶酶体的酸再把 PROTAC 放到胞质，继续降解细胞内 PD-L1。小鼠黑色素瘤里，膜上和胞内 PD-L1 都下降，抗肿瘤免疫增强，动物存活延长。改成 CAR 版本后，论文写颅内胶质瘤的 PD-L1 下降，并在小鼠胶质母细胞瘤模型里有 40% 活过 80 天。这仍是小鼠数据。检查点抗体失败，有一部分是胞内蛋白又回到膜上；这篇处理的是那个回流，不是已经可以给人用的降解药。",
+        "en": "Nature Communications on 13 December, from Lang Rao’s group: miTPD. A PD-L1 PROTAC is loaded into pH-activatable liposomes, which are then fused with cell-derived nanovesicles that display PD-1. PD-1 engagement sends membrane PD-L1 into lysosomes first. Endolysosomal acid then releases the PROTAC into the cytosol to degrade intracellular PD-L1. In mouse melanoma models the paper reports lower membrane and intracellular PD-L1, stronger antitumour immunity and longer survival. A CAR-modified version is reported to lower PD-L1 in intracranial tumours, with 40% survival beyond 80 days in a mouse glioblastoma model. Those figures are still mouse data. Checkpoint antibodies fail in part because intracellular protein returns to the membrane. This paper is aimed at that recycling. It is not a degrader ready for people."
       },
-      "day": "2026-12-13"
+      "day": "2026-12-14"
+    },
+    {
+      "id": "crispr-saureus-2026-12-12",
+      "publishedAt": "2026-12-12",
+      "source": "npj Antimicrobials and Resistance",
+      "url": "https://www.nature.com/articles/s44259-026-00293-6",
+      "title": {
+        "zh-Hant": "金葡菌的 CRISPR 抗菌，殺傷數字來自體外",
+        "zh-Hans": "金葡菌的 CRISPR 抗菌，杀伤数字来自体外",
+        "en": "The S. aureus CRISPR kill counts are still in vitro"
+      },
+      "body": {
+        "zh-Hant": "npj Antimicrobials and Resistance 12 月 12 日，田納西大學團隊把 CRISPR-Cas 做成針對金黃色葡萄球菌的序列特異性抗菌劑。他們篩了 20 個必需基因和防禦基因的嚮導 RNA，裝進類噬菌體顆粒遞送。單嚮導設計相對非靶向對照，最多做到約 4-log10 的活菌下降；多重靶向裡最好的設計是 4.7-log10。論文寫必需基因和防禦基因一起打，例如 rpoB 加 lexA，對多株臨床 MRSA 和生物膜都比對照抗生素更有效。作者申報了臨時專利。這些是體外和配方數據。沒有病人，也沒有臨床感染終點。",
+        "zh-Hans": "npj Antimicrobials and Resistance 12 月 12 日，田纳西大学团队把 CRISPR-Cas 做成针对金黄色葡萄球菌的序列特异性抗菌剂。他们筛了 20 个必需基因和防御基因的向导 RNA，装进类噬菌体颗粒递送。单向导设计相对非靶向对照，最多做到约 4-log10 的活菌下降；多重靶向里最好的设计是 4.7-log10。论文写必需基因和防御基因一起打，例如 rpoB 加 lexA，对多株临床 MRSA 和生物膜都比对照抗生素更有效。作者申报了临时专利。这些是体外和配方数据。没有病人，也没有临床感染终点。",
+        "en": "npj Antimicrobials and Resistance on 12 December, from the University of Tennessee: CRISPR-Cas antimicrobials aimed at Staphylococcus aureus. The group screened guide RNAs for twenty essential and defensive genes and packaged the systems in phage-like particles. Single-guide designs reached up to about a 4-log10 drop in viability versus a non-targeting control. The best multiplexed design reached a 4.7-log10 reduction. Cotargets such as rpoB and lexA are reported to kill diverse clinical MRSA isolates and to work in biofilms better than the comparator antibiotics. The authors disclose a provisional patent. These are laboratory and formulation results. No patients were treated, and there is no clinical infection endpoint."
+      },
+      "day": "2026-12-14"
+    },
+    {
+      "id": "feptac-vim-2026-12-11",
+      "publishedAt": "2026-12-11",
+      "source": "Nature Nanotechnology",
+      "url": "https://www.nature.com/articles/s41565-026-02355-2",
+      "title": {
+        "zh-Hant": "氟肽納米粒降解胞外蛋白，腫瘤消退寫在小鼠裡",
+        "zh-Hans": "氟肽纳米粒降解胞外蛋白，肿瘤消退写在小鼠里",
+        "en": "A fluoropeptide nanoparticle degrades extracellular proteins in mice"
+      },
+      "body": {
+        "zh-Hant": "Nature Nanotechnology 12 月 11 日刊出 FEPTAC：氟肽自組裝成納米粒，靠吸附的抗體抓住胞外蛋白或膜蛋白，再送去降解。氟介導的作用讓顆粒帶上富含波形蛋白的蛋白冠，從而走波形蛋白依賴的自噬溶酶體路徑，並加強溶酶體酸化。雙靶向設計被寫成可以同時降解多個蛋白，在轉移性和免疫原性弱的小鼠腫瘤模型裡恢復 T 細胞殺傷，並出現持久的腫瘤消退。論文自己把轉化潛力寫進去了。現有圖和摘要停在細胞和小鼠，包括 A549、NCI-H1975 和 B16F10。沒有人體給藥。蛋白冠在血清裡會變，小鼠腫瘤消退不能直接寫成臨床遞送平台。",
+        "zh-Hans": "Nature Nanotechnology 12 月 11 日刊出 FEPTAC：氟肽自组装成纳米粒，靠吸附的抗体抓住胞外蛋白或膜蛋白，再送去降解。氟介导的作用让颗粒带上富含波形蛋白的蛋白冠，从而走波形蛋白依赖的自噬溶酶体路径，并加强溶酶体酸化。双靶向设计被写成可以同时降解多个蛋白，在转移性和免疫原性弱的小鼠肿瘤模型里恢复 T 细胞杀伤，并出现持久的肿瘤消退。论文自己把转化潜力写进去了。现有图和摘要停在细胞和小鼠，包括 A549、NCI-H1975 和 B16F10。没有人体给药。蛋白冠在血清里会变，小鼠肿瘤消退不能直接写成临床递送平台。",
+        "en": "Nature Nanotechnology on 11 December describes FEPTAC: fluoropeptides self-assemble into nanoparticles that capture extracellular or membrane proteins with adsorbed antibodies and send them for degradation. Fluorine-mediated interactions give the particle a vimentin-rich corona, which routes it through vimentin-dependent autolysosomal trafficking and increases lysosomal acidification. Dual-target designs are reported to degrade more than one protein, restore T-cell killing and produce durable tumour regression in metastatic and poorly immunogenic mouse tumour models. The paper itself claims translational potential. The figures and abstract stop at cells and mice, including A549, NCI-H1975 and B16F10. Nobody has been dosed. A serum protein corona can change, so mouse tumour regression is not yet a clinical delivery platform."
+      },
+      "day": "2026-12-14"
     },
     {
       "id": "f2bbc7dc3b58b761",
@@ -456,7 +490,7 @@
         "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?」。报道写道：Some two dozen groups have formed with the goal of forging a plan for the next era of American science. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 11 December: Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?. The report says: Some two dozen groups have formed with the goal of forging a plan for the next era of American science. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-12"
+      "day": "2026-12-13"
     },
     {
       "id": "18a80d6b469b6dbd",
@@ -473,7 +507,7 @@
         "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients」。报道写道：A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 11 December: Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients. The report says: A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-12"
+      "day": "2026-12-13"
     },
     {
       "id": "aa3c7dc399761feb",
@@ -490,7 +524,7 @@
         "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures」。报道写道：“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 11 December: Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures. The report says: “What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-12"
+      "day": "2026-12-13"
     },
     {
       "id": "1975a03714ddcc9b",
@@ -541,7 +575,7 @@
         "zh-Hans": "FDA biologics 在 12 月 10 日 的报道，题目是「Procleix Plasmodium Assay」。报道写道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "FDA biologics, 10 December: Procleix Plasmodium Assay. The report says: The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-11"
+      "day": "2026-12-12"
     },
     {
       "id": "e38194a61f2658be",
@@ -558,7 +592,7 @@
         "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。报道写道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 10 December: Preventing heart disease means acting across a lifetime, guidelines say in a major shift. The report says: Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-11"
+      "day": "2026-12-12"
     },
     {
       "id": "0a024c6821acb935",
@@ -575,7 +609,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。报道写道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 10 December: Bristol to buy Halia for $1.8B in bid for a better blood disease drug. The report says: Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-11"
+      "day": "2026-12-12"
     },
     {
       "id": "ae9083487869c092",
@@ -626,7 +660,7 @@
         "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Earlier measles vaccination recommended for infants traveling near outbreaks」。报道写道：Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 9 December: Earlier measles vaccination recommended for infants traveling near outbreaks. The report says: Citing increased risks of measles exposure during travel, the American Academy of Pediatrics advises earlier MMR vaccination for infants. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-10"
+      "day": "2026-12-11"
     },
     {
       "id": "07c4a9f7cc26eb0f",
@@ -643,7 +677,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「A gene therapy biotech debuts with a MASH-targeting treatment」。报道写道：Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 9 December: A gene therapy biotech debuts with a MASH-targeting treatment. The report says: Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-10"
+      "day": "2026-12-11"
     },
     {
       "id": "176b78818754757e",
@@ -660,41 +694,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 9 日 的报道，题目是「Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal」。报道写道：The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 9 December: Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal. The report says: The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-10"
-    },
-    {
-      "id": "19a3031612c579e1",
-      "publishedAt": "2026-12-09",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-        "zh-Hans": "Opinion: Cancer patients don’t have time for treatments that don’t work",
-        "en": "Opinion: Cancer patients don’t have time for treatments that don’t work"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。報導寫道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: Cancer patients don’t have time for treatments that don’t work」。报道写道：Cancer patients don’t have time for treatments that don’t work, write Amanda G. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 9 December: Opinion: Cancer patients don’t have time for treatments that don’t work. The report says: Cancer patients don’t have time for treatments that don’t work, write Amanda G. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-10"
-    },
-    {
-      "id": "21c202bcfcc4a8e9",
-      "publishedAt": "2026-12-09",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-        "zh-Hans": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
-        "en": "Opinion: I tried to use AI to organize my way out of postpartum anxiety"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 9 日 的報導，題目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。報導寫道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 9 日 的报道，题目是「Opinion: I tried to use AI to organize my way out of postpartum anxiety」。报道写道：“The tool that started as my guide became the toxic friend,” Josephine Mora writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 9 December: Opinion: I tried to use AI to organize my way out of postpartum anxiety. The report says: “The tool that started as my guide became the toxic friend,” Josephine Mora writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-10"
+      "day": "2026-12-11"
     }
   ],
   "disclaimer": {

@@ -108,7 +108,89 @@ DESK: dict[str, list[dict]] = {
                 "en": "Scientific Reports on 23 November, from Han-Chung Wu's group: a tetravalent dengue mRNA-LNP. Asparagine 8 on the envelope protein is switched to arginine (N8R), the ionisable lipid is AS-CL-28, and the four mRNAs are mixed 4:1:4:4 so DENV2 does not dominate the response. In passive-protection tests the N8R change added protection across serotypes. Dengue vaccines fail when cross-reactive, weakly neutralising antibodies help the virus into cells. This paper is about ratio and one epitope. The data stop at animals and transferred serum. That is not a clinically balanced vaccine.",
             },
         },
-    ]
+    ],
+    "2026-12-14": [
+        {
+            "id": "kindosys-pdcd-2026-12-11",
+            "publishedAt": "2026-12-11",
+            "source": "FDA",
+            "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+            "title": {
+                "zh-Hant": "PDCD 第一個藥是口服二氯乙酸，證據不只來自一項隨機試驗",
+                "zh-Hans": "PDCD 第一个药是口服二氯乙酸，证据不只来自一项随机试验",
+                "en": "The first PDCD drug is oral dichloroacetate, and the evidence is not one trial alone",
+            },
+            "body": {
+                "zh-Hant": "FDA 12 月 11 日批了 Kindosys（sodium dichloroacetate），給原發性丙酮酸脫氫酶複合體缺乏症，這是該病第一個獲批治療。藥是口服溶液，也可經胃管給。開始前要做基因檢測，因為代謝影響劑量。療效材料包括隨機安慰劑對照試驗 NCT02616484、回顧性自然史，以及擴大使用計畫的數據。FDA 寫：與配對的未治療病人比較，用藥者在 3.5 年期間死亡風險約降低 83%。這是生存分析，不是把整份批准都寫成單一隨機試驗終點。常見不良反應有呼吸道感染、震顫、腹瀉。說明書還寫了周圍神經病變和酮酸中毒，動物研究顯示懷孕期間用藥對胎兒發育有害。指定包括 Fast Track、孤兒藥、罕見兒科疾病和優先審評。獲批方是 Saol Therapeutics。稿件沒有把這次稱為加速批准。",
+                "zh-Hans": "FDA 12 月 11 日批了 Kindosys（sodium dichloroacetate），给原发性丙酮酸脱氢酶复合体缺乏症，这是该病第一个获批治疗。药是口服溶液，也可经胃管给。开始前要做基因检测，因为代谢影响剂量。疗效材料包括随机安慰剂对照试验 NCT02616484、回顾性自然史，以及扩大使用计划的数据。FDA 写：与配对的未治疗病人比较，用药者在 3.5 年期间死亡风险约降低 83%。这是生存分析，不是把整份批准都写成单一随机试验终点。常见不良反应有呼吸道感染、震颤、腹泻。说明书还写了周围神经病变和酮酸中毒，动物研究显示怀孕期间用药对胎儿发育有害。指定包括 Fast Track、孤儿药、罕见儿科疾病和优先审评。获批方是 Saol Therapeutics。稿件没有把这次称为加速批准。",
+                "en": "On 11 December the FDA approved Kindosys (sodium dichloroacetate) for primary pyruvate dehydrogenase complex deficiency, the first approved treatment for that disease. It is an oral solution and can also go through a feeding tube. A genetic test comes first, because metabolism changes the dose. The evidence package is a randomised placebo-controlled trial, NCT02616484, plus a retrospective natural-history study and Expanded Access data. The FDA says that, against matched untreated patients, treated patients had about an 83% lower risk of death over 3.5 years. That is a survival analysis, not a claim that the whole approval rests on one randomised endpoint. Common adverse reactions include respiratory infection, tremor and diarrhoea. The label also flags peripheral neuropathy and ketoacidosis, and animal studies showed fetal harm in pregnancy. The drug had Fast Track, orphan, rare pediatric disease and priority review designations. The approval went to Saol Therapeutics. The release does not call this an accelerated approval.",
+            },
+        },
+        {
+            "id": "cas12a2-ptrdna-2026-12-13",
+            "publishedAt": "2026-12-13",
+            "source": "Nature Communications",
+            "url": "https://www.nature.com/articles/s41467-026-80421-y",
+            "title": {
+                "zh-Hant": "Cas12a2 先切腫瘤 PDK1 mRNA，再放出 PD-L1 siRNA",
+                "zh-Hans": "Cas12a2 先切肿瘤 PDK1 mRNA，再放出 PD-L1 siRNA",
+                "en": "Cas12a2 cuts tumour PDK1 mRNA first, then releases PD-L1 siRNA",
+            },
+            "body": {
+                "zh-Hant": "Nature Communications 12 月 13 日刊出上海團隊的 ptrDNA：DNA 納米籠裡同時放 PD-L1 siRNA 和 CRISPR/Cas12a2。腫瘤裡較高的 PDK1 mRNA 被 Cas12a2 認出後，順式切開這段 mRNA，反式再切開納米籠，把裡面的 PD-L1 siRNA 放出來。論文寫的是原位 4T1 乳腺癌生長和晚期 4T1 肺轉移都受到抑制，機制寫成代謝加免疫。數據停在小鼠腫瘤模型。沒有人體劑量，也沒有人體療效。下一題是這種 mRNA 觸發的釋放，在人的腫瘤裡是否同樣只在 PDK1 高的地方打開。",
+                "zh-Hans": "Nature Communications 12 月 13 日刊出上海团队的 ptrDNA：DNA 纳米笼里同时放 PD-L1 siRNA 和 CRISPR/Cas12a2。肿瘤里较高的 PDK1 mRNA 被 Cas12a2 认出后，顺式切开这段 mRNA，反式再切开纳米笼，把里面的 PD-L1 siRNA 放出来。论文写的是原位 4T1 乳腺癌生长和晚期 4T1 肺转移都受到抑制，机制写成代谢加免疫。数据停在小鼠肿瘤模型。没有人体剂量，也没有人体疗效。下一题是这种 mRNA 触发的释放，在人的肿瘤里是否同样只在 PDK1 高的地方打开。",
+                "en": "Nature Communications on 13 December, from a Shanghai group: ptrDNA, a DNA nanocage loaded with PD-L1 siRNA and CRISPR/Cas12a2. Cas12a2 recognises the higher PDK1 mRNA in tumour cells, cuts that mRNA in cis, then cuts the cage in trans and releases the PD-L1 siRNA. The paper reports suppressed growth of orthotopic 4T1 breast tumours and of late-stage 4T1 lung metastasis, framed as combined metabolic and immune control. The data stop at mouse tumour models. There is no human dose and no human efficacy. The next question is whether an mRNA-triggered release stays that selective in human tumours.",
+            },
+        },
+        {
+            "id": "mitpd-pdl1-2026-12-13",
+            "publishedAt": "2026-12-13",
+            "source": "Nature Communications",
+            "url": "https://www.nature.com/articles/s41467-026-80382-2",
+            "title": {
+                "zh-Hant": "PD-L1 膜上和細胞內一起降解，數字停在小鼠",
+                "zh-Hans": "PD-L1 膜上和细胞内一起降解，数字停在小鼠",
+                "en": "Membrane and intracellular PD-L1 degraded together, in mice",
+            },
+            "body": {
+                "zh-Hant": "Nature Communications 12 月 13 日，郎饒團隊的 miTPD：把針對 PD-L1 的 PROTAC 裝進 pH 可激活的脂質體，再和表面帶 PD-1 的細胞來源納米囊泡融合。膜上的 PD-L1 被 PD-1 拉進溶酶體先降解；內體和溶酶體的酸再把 PROTAC 放到胞質，繼續降解細胞內 PD-L1。小鼠黑色素瘤裡，膜上和胞內 PD-L1 都下降，抗腫瘤免疫增強，動物存活延長。改成 CAR 版本後，論文寫顱內膠質瘤的 PD-L1 下降，並在小鼠膠質母細胞瘤模型裡有 40% 活過 80 天。這仍是小鼠數據。檢查點抗體失敗，有一部分是胞內蛋白又回到膜上；這篇處理的是那個回流，不是已經可以給人用的降解藥。",
+                "zh-Hans": "Nature Communications 12 月 13 日，郎饶团队的 miTPD：把针对 PD-L1 的 PROTAC 装进 pH 可激活的脂质体，再和表面带 PD-1 的细胞来源纳米囊泡融合。膜上的 PD-L1 被 PD-1 拉进溶酶体先降解；内体和溶酶体的酸再把 PROTAC 放到胞质，继续降解细胞内 PD-L1。小鼠黑色素瘤里，膜上和胞内 PD-L1 都下降，抗肿瘤免疫增强，动物存活延长。改成 CAR 版本后，论文写颅内胶质瘤的 PD-L1 下降，并在小鼠胶质母细胞瘤模型里有 40% 活过 80 天。这仍是小鼠数据。检查点抗体失败，有一部分是胞内蛋白又回到膜上；这篇处理的是那个回流，不是已经可以给人用的降解药。",
+                "en": "Nature Communications on 13 December, from Lang Rao’s group: miTPD. A PD-L1 PROTAC is loaded into pH-activatable liposomes, which are then fused with cell-derived nanovesicles that display PD-1. PD-1 engagement sends membrane PD-L1 into lysosomes first. Endolysosomal acid then releases the PROTAC into the cytosol to degrade intracellular PD-L1. In mouse melanoma models the paper reports lower membrane and intracellular PD-L1, stronger antitumour immunity and longer survival. A CAR-modified version is reported to lower PD-L1 in intracranial tumours, with 40% survival beyond 80 days in a mouse glioblastoma model. Those figures are still mouse data. Checkpoint antibodies fail in part because intracellular protein returns to the membrane. This paper is aimed at that recycling. It is not a degrader ready for people.",
+            },
+        },
+        {
+            "id": "crispr-saureus-2026-12-12",
+            "publishedAt": "2026-12-12",
+            "source": "npj Antimicrobials and Resistance",
+            "url": "https://www.nature.com/articles/s44259-026-00293-6",
+            "title": {
+                "zh-Hant": "金葡菌的 CRISPR 抗菌，殺傷數字來自體外",
+                "zh-Hans": "金葡菌的 CRISPR 抗菌，杀伤数字来自体外",
+                "en": "The S. aureus CRISPR kill counts are still in vitro",
+            },
+            "body": {
+                "zh-Hant": "npj Antimicrobials and Resistance 12 月 12 日，田納西大學團隊把 CRISPR-Cas 做成針對金黃色葡萄球菌的序列特異性抗菌劑。他們篩了 20 個必需基因和防禦基因的嚮導 RNA，裝進類噬菌體顆粒遞送。單嚮導設計相對非靶向對照，最多做到約 4-log10 的活菌下降；多重靶向裡最好的設計是 4.7-log10。論文寫必需基因和防禦基因一起打，例如 rpoB 加 lexA，對多株臨床 MRSA 和生物膜都比對照抗生素更有效。作者申報了臨時專利。這些是體外和配方數據。沒有病人，也沒有臨床感染終點。",
+                "zh-Hans": "npj Antimicrobials and Resistance 12 月 12 日，田纳西大学团队把 CRISPR-Cas 做成针对金黄色葡萄球菌的序列特异性抗菌剂。他们筛了 20 个必需基因和防御基因的向导 RNA，装进类噬菌体颗粒递送。单向导设计相对非靶向对照，最多做到约 4-log10 的活菌下降；多重靶向里最好的设计是 4.7-log10。论文写必需基因和防御基因一起打，例如 rpoB 加 lexA，对多株临床 MRSA 和生物膜都比对照抗生素更有效。作者申报了临时专利。这些是体外和配方数据。没有病人，也没有临床感染终点。",
+                "en": "npj Antimicrobials and Resistance on 12 December, from the University of Tennessee: CRISPR-Cas antimicrobials aimed at Staphylococcus aureus. The group screened guide RNAs for twenty essential and defensive genes and packaged the systems in phage-like particles. Single-guide designs reached up to about a 4-log10 drop in viability versus a non-targeting control. The best multiplexed design reached a 4.7-log10 reduction. Cotargets such as rpoB and lexA are reported to kill diverse clinical MRSA isolates and to work in biofilms better than the comparator antibiotics. The authors disclose a provisional patent. These are laboratory and formulation results. No patients were treated, and there is no clinical infection endpoint.",
+            },
+        },
+        {
+            "id": "feptac-vim-2026-12-11",
+            "publishedAt": "2026-12-11",
+            "source": "Nature Nanotechnology",
+            "url": "https://www.nature.com/articles/s41565-026-02355-2",
+            "title": {
+                "zh-Hant": "氟肽納米粒降解胞外蛋白，腫瘤消退寫在小鼠裡",
+                "zh-Hans": "氟肽纳米粒降解胞外蛋白，肿瘤消退写在小鼠里",
+                "en": "A fluoropeptide nanoparticle degrades extracellular proteins in mice",
+            },
+            "body": {
+                "zh-Hant": "Nature Nanotechnology 12 月 11 日刊出 FEPTAC：氟肽自組裝成納米粒，靠吸附的抗體抓住胞外蛋白或膜蛋白，再送去降解。氟介導的作用讓顆粒帶上富含波形蛋白的蛋白冠，從而走波形蛋白依賴的自噬溶酶體路徑，並加強溶酶體酸化。雙靶向設計被寫成可以同時降解多個蛋白，在轉移性和免疫原性弱的小鼠腫瘤模型裡恢復 T 細胞殺傷，並出現持久的腫瘤消退。論文自己把轉化潛力寫進去了。現有圖和摘要停在細胞和小鼠，包括 A549、NCI-H1975 和 B16F10。沒有人體給藥。蛋白冠在血清裡會變，小鼠腫瘤消退不能直接寫成臨床遞送平台。",
+                "zh-Hans": "Nature Nanotechnology 12 月 11 日刊出 FEPTAC：氟肽自组装成纳米粒，靠吸附的抗体抓住胞外蛋白或膜蛋白，再送去降解。氟介导的作用让颗粒带上富含波形蛋白的蛋白冠，从而走波形蛋白依赖的自噬溶酶体路径，并加强溶酶体酸化。双靶向设计被写成可以同时降解多个蛋白，在转移性和免疫原性弱的小鼠肿瘤模型里恢复 T 细胞杀伤，并出现持久的肿瘤消退。论文自己把转化潜力写进去了。现有图和摘要停在细胞和小鼠，包括 A549、NCI-H1975 和 B16F10。没有人体给药。蛋白冠在血清里会变，小鼠肿瘤消退不能直接写成临床递送平台。",
+                "en": "Nature Nanotechnology on 11 December describes FEPTAC: fluoropeptides self-assemble into nanoparticles that capture extracellular or membrane proteins with adsorbed antibodies and send them for degradation. Fluorine-mediated interactions give the particle a vimentin-rich corona, which routes it through vimentin-dependent autolysosomal trafficking and increases lysosomal acidification. Dual-target designs are reported to degrade more than one protein, restore T-cell killing and produce durable tumour regression in metastatic and poorly immunogenic mouse tumour models. The paper itself claims translational potential. The figures and abstract stop at cells and mice, including A549, NCI-H1975 and B16F10. Nobody has been dosed. A serum protein corona can change, so mouse tumour regression is not yet a clinical delivery platform.",
+            },
+        },
+    ],
 }
 
 
@@ -236,12 +318,34 @@ def draft_note(item: dict) -> dict | None:
 
 
 NOTE_SKIP = re.compile(
-    r"^STAT\+|webinar|workshop|roundtable|town hall|podcast|newsletter|grand rounds|"
+    r"STAT\+|webinar|workshop|roundtable|town hall|podcast|newsletter|grand rounds|"
     r"student|license application|device application|approvals$|guidance documents|"
     r"primary care|biologics procedures|SOPPs?|what.?s new for biologics|"
-    r"voluntary lot withdrawal",
+    r"voluntary lot withdrawal|readout loud|patient listening session|"
+    r"rare disease innovation hub|cber-regulated products|data standards catalog|"
+    r"product approval information|biosimilar product information|"
+    r"-\s*\d{5,}\s*-\s*\d{2}/\d{2}/\d{4}",
     re.I,
 )
+NOTE_SKIP_URL = re.compile(
+    r"podcast|patient-listening-session|rare-disease-innovation-hub|"
+    r"cber-regulated-products|data-standards-catalog|"
+    r"inspections-compliance-enforcement|"
+    r"/vaccines-blood-biologics/vaccines/|"
+    r"biosimilar-product-information|"
+    r"whats-new-biologics|voluntary-lot|biologics-procedures",
+    re.I,
+)
+
+
+def note_ok(note: dict) -> bool:
+    title = en_text(note.get("title"))
+    url = note.get("url") or ""
+    if NOTE_SKIP.search(title):
+        return False
+    if NOTE_SKIP_URL.search(url):
+        return False
+    return True
 
 
 def draft_from_feed(day: str, used: set[str] | None = None, allow_future: bool = False) -> list[dict]:
@@ -258,7 +362,7 @@ def draft_from_feed(day: str, used: set[str] | None = None, allow_future: bool =
         delta = (today - published).days
         if delta < (-1 if allow_future else 0) or delta > 12:
             continue
-        if NOTE_SKIP.search(en_text(item.get("title"))):
+        if not note_ok(item):
             continue
         penalty = 100 if "sciencedaily" in (item.get("source") or "").lower() else 0
         ranked.append((delta + penalty, item))
@@ -309,7 +413,7 @@ def main() -> int:
     # take what is left that was already published by then.
     for offset in range(HISTORY_DAYS):
         d = (today - timedelta(days=offset)).isoformat()
-        stored = [n for n in previous.get(d, []) if not NOTE_SKIP.search(en_text(n.get("title")))]
+        stored = [n for n in previous.get(d, []) if note_ok(n)]
         if d in DESK:
             notes = DESK[d]
         elif offset > 0 and len(stored) >= NOTES_PER_DAY and not any(url_key(n.get("url", "")) in used for n in stored):
