@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:55:54.755834Z",
+  "updatedAt": "2026-12-14T04:56:11.800637Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -14,6 +14,8 @@
     "pubmed-eutils"
   ],
   "errors": [
+    "fail fda-press: HTTP Error 404: Not Found",
+    "fail fda-biologics: HTTP Error 404: Not Found",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
@@ -120,28 +122,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "43be30c83817ef8c",
-      "publishedAt": "2026-12-11T22:29:40Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency"
-      },
-      "summary": {
-        "en": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
@@ -260,28 +240,6 @@
       }
     },
     {
-      "id": "c1b70a5f3a0d779c",
-      "publishedAt": "2026-12-08T12:54:21Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "A Rare Convergence: Why the Time is Now for FDA’s New Rare Disease Framework"
-      },
-      "summary": {
-        "en": "FDA's bold new initiative — the Rare Disease Framework Initiative — to transform the agency’s approach to reviewing rare disease therapies and, ultimately, provide quicker access to more treatments."
-      },
-      "url": "http://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ae87fb8947f4bc86",
       "publishedAt": "2026-12-08T00:25:16Z",
       "source": "ScienceDaily",
@@ -296,28 +254,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c7263ea8703c3bec",
-      "publishedAt": "2026-12-03T16:11:03Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer"
-      },
-      "summary": {
-        "en": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
@@ -406,28 +342,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "15f1c9169d34949e",
-      "publishedAt": "2026-12-10T21:37:58Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Procleix Plasmodium Assay"
-      },
-      "summary": {
-        "en": "The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
