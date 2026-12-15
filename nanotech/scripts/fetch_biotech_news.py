@@ -96,19 +96,22 @@ SKIP_TITLES = re.compile(
     r"podcast|readout loud|"
     r"biologics procedures|SOPPs?|what.?s new for biologics|voluntary lot withdrawal|"
     r"guidance documents|approvals$|"
-    r"patient listening session|rare disease innovation hub|"
+    r"patient listening session|rare disease innovation hub|rare diseases at fda|"
     r"cber-regulated products|data standards catalog|"
     r"product approval information|biosimilar product information|"
+    r"this week in charts|biotech news from around the world|"
     r"-\s*\d{5,}\s*-\s*\d{2}/\d{2}/\d{4}",
     re.I,
 )
 SKIP_URLS = re.compile(
     r"podcast|patient-listening-session|rare-disease-innovation-hub|"
+    r"/patients/rare-diseases|"
     r"cber-regulated-products|data-standards-catalog|"
     r"inspections-compliance-enforcement|"
     r"/vaccines-blood-biologics/vaccines/|"
     r"biosimilar-product-information|"
-    r"whats-new-biologics|voluntary-lot|biologics-procedures",
+    r"whats-new-biologics|voluntary-lot|biologics-procedures|"
+    r"/spons/",
     re.I,
 )
 
