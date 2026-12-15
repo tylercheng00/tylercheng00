@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-15T07:10:31.612438Z",
+  "updatedAt": "2026-12-15T09:42:25.340689Z",
   "items": [
+    {
+      "id": "41eba9a73ff8d1dd",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "An rGO-FET-based aptasensor for quantification of the Streptococcus agalactiae"
+      },
+      "summary": {
+        "en": "An rGO-FET-based aptasensor for quantification of the Streptococcus agalactiae"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84089-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "c8c2b0669b546ac5",
       "publishedAt": "2026-12-15T00:00:00Z",
