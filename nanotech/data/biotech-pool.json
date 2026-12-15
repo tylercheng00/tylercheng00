@@ -1,6 +1,270 @@
 {
-  "updatedAt": "2026-12-14T07:27:57.948304Z",
+  "updatedAt": "2026-12-15T07:09:22.147050Z",
   "items": [
+    {
+      "id": "c8c2b0669b546ac5",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A programmable CbAgo-mediated platform for multiplexed microRNA detection"
+      },
+      "summary": {
+        "en": "A programmable CbAgo-mediated platform for multiplexed microRNA detection"
+      },
+      "url": "https://www.nature.com/articles/s44328-026-00125-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1b846a40a7d62bf9",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Regenerative potential of dental pulp-derived neural crest stem cells loaded on zinc-substituted hydroxyapatite scaffolds in mouse craniofacial bone defect models"
+      },
+      "summary": {
+        "en": "Regenerative potential of dental pulp-derived neural crest stem cells loaded on zinc-substituted hydroxyapatite scaffolds in mouse craniofacial bone defect models"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77861-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e0389c3e4a3fdd99",
+      "publishedAt": "2026-12-14T22:32:01Z",
+      "source": "STAT",
+      "title": {
+        "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
+      },
+      "summary": {
+        "en": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned."
+      },
+      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "df7f3af71ce1c403",
+      "publishedAt": "2026-12-14T20:05:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
+      },
+      "summary": {
+        "en": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
+      },
+      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c465283ad7da4f79",
+      "publishedAt": "2026-12-14T17:35:19Z",
+      "source": "STAT",
+      "title": {
+        "en": "Ohio reports first measles death in decades, in Wayne County"
+      },
+      "summary": {
+        "en": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland."
+      },
+      "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "00efb4b61d3eb7cf",
+      "publishedAt": "2026-12-14T17:13:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Cabaletta halts testing of autoimmune cell therapy after patient death"
+      },
+      "summary": {
+        "en": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns."
+      },
+      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bdbbe1e4e898596f",
+      "publishedAt": "2026-12-14T16:34:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study"
+      },
+      "summary": {
+        "en": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting."
+      },
+      "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c900e77e00f3985b",
+      "publishedAt": "2026-12-14T14:17:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor"
+      },
+      "summary": {
+        "en": "Some analysts came away from ASH skeptical a Gilead drug can compete with the leading multiple myeloma cell therapy. Meanwhile, a few emerging medicines could change how myelofibrosis is treated."
+      },
+      "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e8de2396d9e1a716",
+      "publishedAt": "2026-12-14T12:49:25Z",
+      "source": "STAT",
+      "title": {
+        "en": "What does it mean to be ‘cured’ of a cancer?"
+      },
+      "summary": {
+        "en": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical…"
+      },
+      "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "34231d7d7638e692",
+      "publishedAt": "2026-12-14T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?"
+      },
+      "summary": {
+        "en": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?"
+      },
+      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8879fa916b58d647",
+      "publishedAt": "2026-12-14T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong"
+      },
+      "summary": {
+        "en": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia."
+      },
+      "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7359d3499e3b4c38",
+      "publishedAt": "2026-12-14T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored"
+      },
+      "summary": {
+        "en": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart."
+      },
+      "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "f0ffb26ef020a9d8",
       "publishedAt": "2026-12-14T00:00:00Z",
@@ -12,6 +276,314 @@
         "en": "Rewiring of nitrogen metabolism supports guanidine production in engineered Synechocystis sp. PCC 6803"
       },
       "url": "https://www.nature.com/articles/s42003-026-11571-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f2bdcead798f29bd",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments"
+      },
+      "summary": {
+        "en": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01255-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0de58323eaae8247",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Territorial characterization of fermented foods informed by microbiota composition"
+      },
+      "summary": {
+        "en": "Territorial characterization of fermented foods informed by microbiota composition"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01260-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5bc7301929c54f31",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management"
+      },
+      "summary": {
+        "en": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80057-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "223cf3c19893bc82",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Targeted lysC T311I modification in Corynebacterium glutamicum and preliminary assessment of ninhydrin-derived L-lysine-equivalent accumulation"
+      },
+      "summary": {
+        "en": "Targeted lysC T311I modification in Corynebacterium glutamicum and preliminary assessment of ninhydrin-derived L-lysine-equivalent accumulation"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83199-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "442f0b3da6482c88",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "RNAGenesis: a generative foundation model for functional RNA therapeutics"
+      },
+      "summary": {
+        "en": "RNAGenesis: a generative foundation model for functional RNA therapeutics"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80093-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "290e2e882f1b4678",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Spatially resolved multicompartmental responses in a sebocyte spheroid-integrated skin microphysiological system"
+      },
+      "summary": {
+        "en": "Spatially resolved multicompartmental responses in a sebocyte spheroid-integrated skin microphysiological system"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80845-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "637680979a343e6b",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Readable is not enough: large language models should anchor information on male infertility to clinical guidelines"
+      },
+      "summary": {
+        "en": "Readable is not enough: large language models should anchor information on male infertility to clinical guidelines"
+      },
+      "url": "https://www.nature.com/articles/s41443-026-01402-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "562305e2dc3d99ee",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Polyphenol and diterpenoid accumulation and associated gene expression in Salvia atropatana hairy root cultures"
+      },
+      "summary": {
+        "en": "Polyphenol and diterpenoid accumulation and associated gene expression in Salvia atropatana hairy root cultures"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84507-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0b1fe515a7c64fdb",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "An automated microfluidic platform for rapid drug screening with patient derived microtumour clusters"
+      },
+      "summary": {
+        "en": "An automated microfluidic platform for rapid drug screening with patient derived microtumour clusters"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80359-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "22ced57bb0c51f9c",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Soil and root endophytic bacteria application in oil palm seedling improves plant vegetative and soil phosphorus availability"
+      },
+      "summary": {
+        "en": "Soil and root endophytic bacteria application in oil palm seedling improves plant vegetative and soil phosphorus availability"
+      },
+      "url": "https://www.nature.com/articles/s44264-026-00206-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7dc4f5e69a41d499",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Aldehyde-scavenging nanogels for alcohol detoxification and protection from chronic liver injury"
+      },
+      "summary": {
+        "en": "Aldehyde-scavenging nanogels for alcohol detoxification and protection from chronic liver injury"
+      },
+      "url": "https://www.nature.com/articles/s41551-026-01852-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d7250c2eeef01033",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Phytoequivalency and in vitro bioactivity of Ziziphus species revealed by UHPLC MS and GC MS metabolomics"
+      },
+      "summary": {
+        "en": "Phytoequivalency and in vitro bioactivity of Ziziphus species revealed by UHPLC MS and GC MS metabolomics"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-78962-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a947127811c05d53",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Selectively actuated contactless magnetic pump"
+      },
+      "summary": {
+        "en": "Selectively actuated contactless magnetic pump"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-76702-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e46c200df078495d",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "High resolution imaging enables in vivo evaluation of biodegradable biomaterials in peripheral nerve repair"
+      },
+      "summary": {
+        "en": "High resolution imaging enables in vivo evaluation of biodegradable biomaterials in peripheral nerve repair"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83908-2",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -222,28 +794,6 @@
       }
     },
     {
-      "id": "edd5c721d4943125",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
-      },
-      "summary": {
-        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
-      },
-      "url": "https://www.nature.com/articles/s44259-026-00293-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ea8913d6e3c404b8",
       "publishedAt": "2026-12-12T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -276,6 +826,28 @@
         "en": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis"
       },
       "url": "https://www.nature.com/articles/s41467-026-79960-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "edd5c721d4943125",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
+      },
+      "summary": {
+        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
+      },
+      "url": "https://www.nature.com/articles/s44259-026-00293-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -566,28 +1138,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "487e0684e759d0f8",
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "This week in charts: the year in biotech M&A and IPOs"
-      },
-      "summary": {
-        "en": "Spending on company acquisitions surged to seven-year highs in 2026, even with a second-half slowdown. Meanwhile, patience paid off for the startups who waited out the sector’s downturn."
-      },
-      "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -1574,28 +2124,6 @@
         "en": "FDA probes tumor links to Zolgensma gene therapy"
       },
       "url": "https://www.nature.com/articles/s41587-026-03413-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "271520b267fa6ae2",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Biotech news from around the world"
-      },
-      "summary": {
-        "en": "Biotech news from around the world"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03407-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",

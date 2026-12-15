@@ -191,6 +191,88 @@ DESK: dict[str, list[dict]] = {
             },
         },
     ],
+    "2026-12-15": [
+        {
+            "id": "zolgensma-tumor-probe-2026-12-09",
+            "publishedAt": "2026-12-09",
+            "source": "Nature Biotechnology",
+            "url": "https://www.nature.com/articles/s41587-026-03413-9",
+            "title": {
+                "zh-Hant": "Zolgensma 的腫瘤信號，FDA 在查插入致癌",
+                "zh-Hans": "Zolgensma 的肿瘤信号，FDA 在查插入致癌",
+                "en": "FDA is probing tumour cases after Zolgensma, not recalling it",
+            },
+            "body": {
+                "zh-Hant": "Nature Biotechnology 12 月 9 日簡訊：FDA 正在評估接受過 Novartis 脊髓性肌萎縮症基因治療 Zolgensma（onasemnogene abeparvovec-xioi）的兒童腫瘤個案。公司已向全球回報約 9 例可能惡性腫瘤，分母是約 6,000 名接受過這款 AAV9 療法的病人。藥 2019 年獲批，給兩歲以下 SMA，把功能性 SMN1 送進運動神經元。焦點是插入致癌：病毒載體意外插入宿主基因組後，是否促成惡性病。這是安全性審查，不是撤市。病例數相對用藥人數要一起讀，也還不能直接寫成因果已定。",
+                "zh-Hans": "Nature Biotechnology 12 月 9 日简讯：FDA 正在评估接受过 Novartis 脊髓性肌萎缩症基因治疗 Zolgensma（onasemnogene abeparvovec-xioi）的儿童肿瘤个案。公司已向全球回报约 9 例可能恶性肿瘤，分母是约 6,000 名接受过这款 AAV9 疗法的病人。药 2019 年获批，给两岁以下 SMA，把功能性 SMN1 送进运动神经元。焦点是插入致癌：病毒载体意外插入宿主基因组后，是否促成恶性病。这是安全性审查，不是撤市。病例数相对用药人数要一起读，也还不能直接写成因果已定。",
+                "en": "Nature Biotechnology on 9 December: the FDA is evaluating tumour cases in children previously treated with Novartis’s SMA gene therapy Zolgensma (onasemnogene abeparvovec-xioi). Novartis has reported about nine potential malignancies globally among roughly 6,000 patients who received the AAV9 therapy. The drug was approved in 2019 for SMA under age two and delivers a functional SMN1 gene via AAV9. The concern named in the brief is insertional oncogenesis. This is a safety probe, not a withdrawal. Nine cases against thousands treated still have to be read as a numerator and a denominator, and causality is not settled in the brief.",
+            },
+        },
+        {
+            "id": "youngev-mrna-2026-12-09",
+            "publishedAt": "2026-12-09",
+            "source": "Nature",
+            "url": "https://www.nature.com/articles/s41586-026-11131-0",
+            "title": {
+                "zh-Hant": "年輕供體巨噬外泌體，把老年小鼠的 mRNA 疫苗反應拉回來",
+                "zh-Hans": "年轻供体巨噬外泌体，把老年小鼠的 mRNA 疫苗反应拉回来",
+                "en": "Young-donor macrophage EVs lift aged-mouse mRNA vaccine responses",
+            },
+            "body": {
+                "zh-Hant": "Nature 12 月 9 日，Mitchell 團隊：從年輕供體脂多醣激活巨噬細胞分離的小細胞外囊泡（YoungEV），能短暫改善老年樹突狀細胞的抗原呈遞、共刺激、IL-12p70 和遷移，從而增強老年小鼠對 mRNA–LNP 的體液和細胞免疫。AgedEV 做不到同樣效果。論文還寫 YoungEV 提高 SARS-CoV-2 疫苗反應，並改善治療性腫瘤 mRNA 疫苗在老年小鼠裡的效果；人體部分停在老年供體單核來源樹突狀細胞的體外實驗。機制指向囊泡相關 eNAMPT 和 NAD。數據主體是小鼠和體外。還沒有人體接種終點。",
+                "zh-Hans": "Nature 12 月 9 日，Mitchell 团队：从年轻供体脂多糖激活巨噬细胞分离的小细胞外囊泡（YoungEV），能短暂改善老年树突状细胞的抗原呈递、共刺激、IL-12p70 和迁移，从而增强老年小鼠对 mRNA–LNP 的体液和细胞免疫。AgedEV 做不到同样效果。论文还写 YoungEV 提高 SARS-CoV-2 疫苗反应，并改善治疗性肿瘤 mRNA 疫苗在老年小鼠里的效果；人体部分停在老年供体单核来源树突状细胞的体外实验。机制指向囊泡相关 eNAMPT 和 NAD。数据主体是小鼠和体外。还没有人体接种终点。",
+                "en": "Nature on 9 December, from Michael Mitchell’s group: small extracellular vesicles from LPS-activated young-donor macrophages (YoungEV) transiently improve antigen presentation, co-stimulation, IL-12p70 and migration in aged dendritic cells, and thereby strengthen humoral and cellular responses to mRNA–LNP vaccination in aged mice. Matched aged-donor EVs do not. The paper also reports better SARS-CoV-2 vaccine readouts and stronger therapeutic tumour mRNA vaccination in aged mice. The human piece stops at older-adult monocyte-derived DCs in vitro. EV-associated eNAMPT and NAD support are part of the mechanism claim. The efficacy data are mouse and cell work. There is no human vaccination endpoint.",
+            },
+        },
+        {
+            "id": "voyager-vy7523-2026-12-10",
+            "publishedAt": "2026-12-10",
+            "source": "BioPharma Dive",
+            "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+            "title": {
+                "zh-Hant": "Voyager 停掉 tau 抗體，下一支是剛進人體的基因沉默",
+                "zh-Hans": "Voyager 停掉 tau 抗体，下一支是刚进人体的基因沉默",
+                "en": "Voyager drops its tau antibody; the next shot is a gene silencer",
+            },
+            "body": {
+                "zh-Hant": "BioPharma Dive 12 月 10 日：Voyager 中止阿爾茨海默病候選藥 VY7523。這是一支針對 tau 的抗體，中期試驗沒有減慢腦內 tau 病變生長。安全性寫成沒有出現類澱粉相關影像異常那種腦腫脹。公司把注意力轉到剛開始人體試驗的基因治療：用自家載體把基因沉默藥物送進腦，一期最多收約 18 名突變驅動病人。Leerink 分析師把抗體失敗讀成「抗體可能不是打 tau 的合適模態」。停掉的是抗體線，不是整個公司的阿茲海默計畫。股價當日大跌是市場反應，不是療效數據本身。",
+                "zh-Hans": "BioPharma Dive 12 月 10 日：Voyager 中止阿尔茨海默病候选药 VY7523。这是一支针对 tau 的抗体，中期试验没有减慢脑内 tau 病变生长。安全性写成没有出现类淀粉相关影像异常那种脑肿胀。公司把注意力转到刚开始人体试验的基因治疗：用自家载体把基因沉默药物送进脑，一期最多收约 18 名突变驱动病人。Leerink 分析师把抗体失败读成「抗体可能不是打 tau 的合适模态」。停掉的是抗体线，不是整个公司的阿尔茨海默计划。股价当日大跌是市场反应，不是疗效数据本身。",
+                "en": "BioPharma Dive on 10 December: Voyager is ending VY7523, its tau-directed Alzheimer’s antibody, after a mid-stage study failed to slow growth of tau lesions. The drug was described as safe, without the brain-swelling signal linked to amyloid antibodies. Attention shifts to a gene-silencing Alzheimer’s candidate just entering human testing, delivered with Voyager’s own brain-going vector, in a Phase 1 that may enrol up to about 18 people with mutation-driven disease. A Leerink note reads the failure as evidence that antibodies may be the wrong modality against tau. The antibody line is gone; the Alzheimer’s programme is not. The share-price drop is a market reaction, not an efficacy readout of the gene therapy.",
+            },
+        },
+        {
+            "id": "taxol-biosynthesis-2026-12-12",
+            "publishedAt": "2026-12-12",
+            "source": "Nature Chemical Biology",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+            "title": {
+                "zh-Hant": "紫杉醇完整生合成路徑寫出來了，菸草裡做出可比含量",
+                "zh-Hans": "紫杉醇完整生合成路径写出来了，烟草里做出可比含量",
+                "en": "A full paclitaxel pathway, with taxol titres in engineered tobacco",
+            },
+            "body": {
+                "zh-Hant": "哥本哈根大學團隊在 Nature Chemical Biology 報告完整的紫杉醇（paclitaxel / taxol）生合成路徑，並把二十多個紅豆杉基因轉進 Nicotiana benthamiana，證明菸草裡可以逐步跑完整條路徑，產量寫成接近紅豆杉樹皮的天然水平。ScienceDaily 12 月 12 日轉述這篇。實用意義是之後可用植物或酵母發酵取代冗長半合成。作者自己說下一步是把基因穩定整合進去，才能談溫室規模；現在還要每次導入。這不是臨床新適應症，也不是已經便宜的藥廠工藝。路徑圖有了，規模化還沒有。",
+                "zh-Hans": "哥本哈根大学团队在 Nature Chemical Biology 报告完整的紫杉醇（paclitaxel / taxol）生合成路径，并把二十多个红豆杉基因转进 Nicotiana benthamiana，证明烟草里可以逐步跑完整条路径，产量写成接近红豆杉树皮的天然水平。ScienceDaily 12 月 12 日转述这篇。实用意义是之后可用植物或酵母发酵取代冗长半合成。作者自己说下一步是把基因稳定整合进去，才能谈温室规模；现在还要每次导入。这不是临床新适应症，也不是已经便宜的药厂工艺。路径图有了，规模化还没有。",
+                "en": "A University of Copenhagen group reports in Nature Chemical Biology the complete biosynthetic pathway to paclitaxel (taxol) and shows that moving more than twenty yew genes into Nicotiana benthamiana can run the pathway step by step, with titres described as comparable to natural yew bark. ScienceDaily summarised the paper on 12 December. The practical claim is a route to plant or yeast production instead of long semi-synthesis. The authors say stable genomic integration is still required before greenhouse-scale work; the current tobacco system needs the genes introduced each time. This is not a new clinical indication and not a cheap commercial process yet. The blueprint exists. Scale does not.",
+            },
+        },
+        {
+            "id": "superb-seq-2026-12-09",
+            "publishedAt": "2026-12-09",
+            "source": "Nature Biotechnology",
+            "url": "https://www.nature.com/articles/s41587-026-03421-9",
+            "title": {
+                "zh-Hant": "Superb-seq 直接量單細胞 Cas9 編輯，不再只靠嚮導推斷",
+                "zh-Hans": "Superb-seq 直接量单细胞 Cas9 编辑，不再只靠向导推断",
+                "en": "Superb-seq measures single-cell Cas9 edits, not just the guide",
+            },
+            "body": {
+                "zh-Hant": "Nature Biotechnology 12 月 9 日研究亮點介紹 Lorenzini 等人在 Nature Methods 的 Superb-seq：高通量 CRISPR 擾動實驗裡，脫靶編輯會搞亂解釋，但編輯結果過去多半從嚮導 RNA 推斷。方法是用 Cas9 核糖核蛋白編輯細胞，再以無同源插入標上噬菌體 T7 啟動子；固定細胞後做 T7 原位轉錄，並和內源轉錄本一起做組合式單細胞 RNA-seq，軟體再量化每個細胞的 Cas9 編輯及其轉錄組。這是方法學短訊，不是治療論文。它回答的是「這個細胞到底被改到哪」，不是「這個編輯能不能治病」。",
+                "zh-Hans": "Nature Biotechnology 12 月 9 日研究亮点介绍 Lorenzini 等人在 Nature Methods 的 Superb-seq：高通量 CRISPR 扰动实验里，脱靶编辑会搞乱解释，但编辑结果过去多半从向导 RNA 推断。方法是用 Cas9 核糖核蛋白编辑细胞，再以无同源插入标上噬菌体 T7 启动子；固定细胞后做 T7 原位转录，并和内源转录本一起做组合式单细胞 RNA-seq，软件再量化每个细胞的 Cas9 编辑及其转录组。这是方法学短讯，不是治疗论文。它回答的是「这个细胞到底被改到哪」，不是「这个编辑能不能治病」。",
+                "en": "Nature Biotechnology on 9 December highlights Superb-seq, from Lorenzini and colleagues in Nature Methods. Off-target edits can confound high-throughput CRISPR perturbation studies, but editing outcomes are usually inferred from the guide RNA. Superb-seq edits cells with a Cas9 ribonucleoprotein, labels them by homology-free insertion of a phage T7 promoter, then runs T7 in situ transcription on fixed cells and sequences those transcripts with endogenous RNA by combinatorial single-cell RNA-seq. Software quantifies per-cell Cas9 edits and the linked transcriptome. This is a methods note, not a therapy paper. It answers which edits landed in which cell. It does not answer whether an edit treats disease.",
+            },
+        },
+    ],
 }
 
 
@@ -322,18 +404,22 @@ NOTE_SKIP = re.compile(
     r"student|license application|device application|approvals$|guidance documents|"
     r"primary care|biologics procedures|SOPPs?|what.?s new for biologics|"
     r"voluntary lot withdrawal|readout loud|patient listening session|"
-    r"rare disease innovation hub|cber-regulated products|data standards catalog|"
+    r"rare disease innovation hub|rare diseases at fda|"
+    r"cber-regulated products|data standards catalog|"
     r"product approval information|biosimilar product information|"
+    r"this week in charts|biotech news from around the world|"
     r"-\s*\d{5,}\s*-\s*\d{2}/\d{2}/\d{4}",
     re.I,
 )
 NOTE_SKIP_URL = re.compile(
     r"podcast|patient-listening-session|rare-disease-innovation-hub|"
+    r"/patients/rare-diseases|"
     r"cber-regulated-products|data-standards-catalog|"
     r"inspections-compliance-enforcement|"
     r"/vaccines-blood-biologics/vaccines/|"
     r"biosimilar-product-information|"
-    r"whats-new-biologics|voluntary-lot|biologics-procedures",
+    r"whats-new-biologics|voluntary-lot|biologics-procedures|"
+    r"/spons/",
     re.I,
 )
 
