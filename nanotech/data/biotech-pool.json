@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-16T05:40:51.055859Z",
+  "updatedAt": "2026-12-16T07:44:01.053616Z",
   "items": [
+    {
+      "id": "c54d1a944fd18391",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids"
+      },
+      "summary": {
+        "en": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80432-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5ba54d3698d80af4",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multivariate screening and multi-scale structural characterization of starch digestion resistance among diverse yam (Dioscorea spp.) accessions"
+      },
+      "summary": {
+        "en": "Multivariate screening and multi-scale structural characterization of starch digestion resistance among diverse yam (Dioscorea spp.) accessions"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-79022-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "76eb974d606d4c96",
       "publishedAt": "2026-12-16T00:00:00Z",
@@ -2586,50 +2630,6 @@
         "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
       },
       "url": "https://www.nature.com/articles/s41587-026-03421-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c65125d54f9c43eb",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
-      },
-      "summary": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03412-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "22d4dd0aa0bd2c67",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Plant-root-inspired bioadhesives for fixing blood vessels"
-      },
-      "summary": {
-        "en": "Plant-root-inspired bioadhesives for fixing blood vessels"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03419-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
