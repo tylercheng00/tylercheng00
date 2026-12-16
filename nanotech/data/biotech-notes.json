@@ -1,12 +1,46 @@
 {
   "day": "2026-12-17",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-16T23:09:23.822284Z",
+  "updatedAt": "2026-12-16T23:50:54.030131Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-17": [
+      {
+        "id": "667db29a9daf4621",
+        "publishedAt": "2026-12-16",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
+        "title": {
+          "zh-Hant": "Cellular & Gene Therapy Guidances",
+          "zh-Hans": "Cellular & Gene Therapy Guidances",
+          "en": "Cellular & Gene Therapy Guidances"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Cellular & Gene Therapy Guidances」。報導寫道：This page contains a listing of cellular and gene therapy guidances. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Cellular & Gene Therapy Guidances」。报道写道：This page contains a listing of cellular and gene therapy guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 16 December: Cellular & Gene Therapy Guidances. The report says: This page contains a listing of cellular and gene therapy guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
+      {
+        "id": "9b4373b2d4ac7c01",
+        "publishedAt": "2026-12-16",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+        "title": {
+          "zh-Hant": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+          "zh-Hans": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+          "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。報導寫道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。报道写道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 16 December: Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits. The report says: The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
       {
         "id": "a7897d0986aad608",
         "publishedAt": "2026-12-16",
@@ -25,6 +59,23 @@
         "day": "2026-12-17"
       },
       {
+        "id": "d98913e8edcb030a",
+        "publishedAt": "2026-12-16",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
+        "title": {
+          "zh-Hant": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry",
+          "zh-Hans": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry",
+          "en": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry」。報導寫道：This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry」。报道写道：This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 16 December: Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry. The report says: This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
+      {
         "id": "6f8e674b31cb0daa",
         "publishedAt": "2026-12-16",
         "source": "BioPharma Dive",
@@ -38,57 +89,6 @@
           "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。報導寫道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。报道写道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 16 December: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns. The report says: An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-17"
-      },
-      {
-        "id": "65c69885af8c1000",
-        "publishedAt": "2026-12-16",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-          "zh-Hans": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-          "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。報導寫道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。报道写道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 16 December: Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it. The report says: “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-17"
-      },
-      {
-        "id": "f453314c9d3918ff",
-        "publishedAt": "2026-12-16",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: What my OCD taught me about doctoring in the age of AI",
-          "zh-Hans": "Opinion: What my OCD taught me about doctoring in the age of AI",
-          "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: What my OCD taught me about doctoring in the age of AI」。報導寫道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: What my OCD taught me about doctoring in the age of AI」。报道写道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 16 December: Opinion: What my OCD taught me about doctoring in the age of AI. The report says: “Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-17"
-      },
-      {
-        "id": "0ee92cb4f688cab4",
-        "publishedAt": "2026-12-16",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-        "title": {
-          "zh-Hant": "GSK gains COPD drug in buyout of stealthy startup",
-          "zh-Hans": "GSK gains COPD drug in buyout of stealthy startup",
-          "en": "GSK gains COPD drug in buyout of stealthy startup"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「GSK gains COPD drug in buyout of stealthy startup」。報導寫道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-17"
       }
@@ -357,6 +357,40 @@
   },
   "articles": [
     {
+      "id": "667db29a9daf4621",
+      "publishedAt": "2026-12-16",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
+      "title": {
+        "zh-Hant": "Cellular & Gene Therapy Guidances",
+        "zh-Hans": "Cellular & Gene Therapy Guidances",
+        "en": "Cellular & Gene Therapy Guidances"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Cellular & Gene Therapy Guidances」。報導寫道：This page contains a listing of cellular and gene therapy guidances. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Cellular & Gene Therapy Guidances」。报道写道：This page contains a listing of cellular and gene therapy guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 16 December: Cellular & Gene Therapy Guidances. The report says: This page contains a listing of cellular and gene therapy guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
+      "id": "9b4373b2d4ac7c01",
+      "publishedAt": "2026-12-16",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+      "title": {
+        "zh-Hant": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+        "zh-Hans": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+        "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。報導寫道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。报道写道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 16 December: Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits. The report says: The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
       "id": "a7897d0986aad608",
       "publishedAt": "2026-12-16",
       "source": "BioPharma Dive",
@@ -374,6 +408,23 @@
       "day": "2026-12-17"
     },
     {
+      "id": "d98913e8edcb030a",
+      "publishedAt": "2026-12-16",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
+      "title": {
+        "zh-Hant": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry",
+        "zh-Hans": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry",
+        "en": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry」。報導寫道：This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry」。报道写道：This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 16 December: Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry. The report says: This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
       "id": "6f8e674b31cb0daa",
       "publishedAt": "2026-12-16",
       "source": "BioPharma Dive",
@@ -387,57 +438,6 @@
         "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。報導寫道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。报道写道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 16 December: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns. The report says: An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-17"
-    },
-    {
-      "id": "65c69885af8c1000",
-      "publishedAt": "2026-12-16",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-        "zh-Hans": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-        "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。報導寫道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。报道写道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 16 December: Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it. The report says: “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-17"
-    },
-    {
-      "id": "f453314c9d3918ff",
-      "publishedAt": "2026-12-16",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: What my OCD taught me about doctoring in the age of AI",
-        "zh-Hans": "Opinion: What my OCD taught me about doctoring in the age of AI",
-        "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: What my OCD taught me about doctoring in the age of AI」。報導寫道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: What my OCD taught me about doctoring in the age of AI」。报道写道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 16 December: Opinion: What my OCD taught me about doctoring in the age of AI. The report says: “Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-17"
-    },
-    {
-      "id": "0ee92cb4f688cab4",
-      "publishedAt": "2026-12-16",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-      "title": {
-        "zh-Hant": "GSK gains COPD drug in buyout of stealthy startup",
-        "zh-Hans": "GSK gains COPD drug in buyout of stealthy startup",
-        "en": "GSK gains COPD drug in buyout of stealthy startup"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「GSK gains COPD drug in buyout of stealthy startup」。報導寫道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-17"
     },

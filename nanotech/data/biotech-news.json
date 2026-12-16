@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:09:23.756861Z",
+  "updatedAt": "2026-12-16T23:50:53.979386Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -14,11 +14,53 @@
     "pubmed-eutils"
   ],
   "errors": [
-    "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "667db29a9daf4621",
+      "publishedAt": "2026-12-16T20:07:43Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Cellular & Gene Therapy Guidances"
+      },
+      "summary": {
+        "en": "This page contains a listing of cellular and gene therapy guidances."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9b4373b2d4ac7c01",
+      "publishedAt": "2026-12-16T19:41:39Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
+      },
+      "summary": {
+        "en": "The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "a7897d0986aad608",
       "publishedAt": "2026-12-16T16:27:35Z",
@@ -42,6 +84,28 @@
       }
     },
     {
+      "id": "d98913e8edcb030a",
+      "publishedAt": "2026-12-16T15:20:34Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry"
+      },
+      "summary": {
+        "en": "This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product."
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "6f8e674b31cb0daa",
       "publishedAt": "2026-12-16T15:13:00Z",
       "source": "BioPharma Dive",
@@ -56,6 +120,28 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9fb1106dd26579a3",
+      "publishedAt": "2026-12-16T12:55:10Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Do Not Use In Vitro Diagnostic (IVD) Blood Collection Tubes to Prepare Blood or Blood Components for Patient Reinjection: FDA Safety Communication"
+      },
+      "summary": {
+        "en": "The U.S. Food and Drug Administration (FDA) is warning health care providers not to use in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/do-not-use-in-vitro-diagnostic-ivd-blood-collection-tubes-prepare-blood-or-blood-components-patient",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -100,6 +186,50 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "393bd0310c383185",
+      "publishedAt": "2026-12-15T16:37:40Z",
+      "source": "FDA",
+      "title": {
+        "en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
+      },
+      "summary": {
+        "en": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "18f613e29c58b4d9",
+      "publishedAt": "2026-12-15T14:52:27Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+      },
+      "summary": {
+        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
@@ -166,6 +296,28 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "43be30c83817ef8c",
+      "publishedAt": "2026-12-11T22:29:40Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency"
+      },
+      "summary": {
+        "en": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
@@ -250,116 +402,6 @@
         "en": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0ee92cb4f688cab4",
-      "publishedAt": "2026-12-16T21:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "GSK gains COPD drug in buyout of stealthy startup"
-      },
-      "summary": {
-        "en": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
-      },
-      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e8db96421821ea81",
-      "publishedAt": "2026-12-16T20:00:54Z",
-      "source": "STAT",
-      "title": {
-        "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
-      },
-      "summary": {
-        "en": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome."
-      },
-      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b4367bc4c9e5b851",
-      "publishedAt": "2026-12-16T17:14:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Alkermes pops on new data for sleep drug"
-      },
-      "summary": {
-        "en": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
-      },
-      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cd5ef8820d107f9d",
-      "publishedAt": "2026-12-16T12:52:53Z",
-      "source": "STAT",
-      "title": {
-        "en": "Senate hearing puts pressure on whole-leaf kratom"
-      },
-      "summary": {
-        "en": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI."
-      },
-      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "31dbe4b7e59d7c38",
-      "publishedAt": "2026-12-16T12:50:50Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists make healthier bread using an ingredient we usually throw away"
-      },
-      "summary": {
-        "en": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",

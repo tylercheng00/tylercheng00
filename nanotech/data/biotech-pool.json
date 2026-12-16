@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:09:23.754479Z",
+  "updatedAt": "2026-12-16T23:50:53.977614Z",
   "items": [
     {
       "id": "0ee92cb4f688cab4",
@@ -24,6 +24,28 @@
       }
     },
     {
+      "id": "667db29a9daf4621",
+      "publishedAt": "2026-12-16T20:07:43Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Cellular & Gene Therapy Guidances"
+      },
+      "summary": {
+        "en": "This page contains a listing of cellular and gene therapy guidances."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "e8db96421821ea81",
       "publishedAt": "2026-12-16T20:00:54Z",
       "source": "STAT",
@@ -38,6 +60,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9b4373b2d4ac7c01",
+      "publishedAt": "2026-12-16T19:41:39Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
+      },
+      "summary": {
+        "en": "The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -112,6 +156,28 @@
       }
     },
     {
+      "id": "d98913e8edcb030a",
+      "publishedAt": "2026-12-16T15:20:34Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry"
+      },
+      "summary": {
+        "en": "This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product."
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "6f8e674b31cb0daa",
       "publishedAt": "2026-12-16T15:13:00Z",
       "source": "BioPharma Dive",
@@ -126,6 +192,50 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ed22f6c9b5cb801f",
+      "publishedAt": "2026-12-16T12:56:27Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "2026 Safety and Availability Communications"
+      },
+      "summary": {
+        "en": "Listing of 2026 Safety and Availability Communications"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2026-safety-and-availability-communications",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9fb1106dd26579a3",
+      "publishedAt": "2026-12-16T12:55:10Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Do Not Use In Vitro Diagnostic (IVD) Blood Collection Tubes to Prepare Blood or Blood Components for Patient Reinjection: FDA Safety Communication"
+      },
+      "summary": {
+        "en": "The U.S. Food and Drug Administration (FDA) is warning health care providers not to use in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/do-not-use-in-vitro-diagnostic-ivd-blood-collection-tubes-prepare-blood-or-blood-components-patient",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -706,6 +816,28 @@
       }
     },
     {
+      "id": "ead7f6f6b0508001",
+      "publishedAt": "2026-12-15T18:57:49Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 01/28/2027"
+      },
+      "summary": {
+        "en": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)"
+      },
+      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "6042d9b034d6bf9f",
       "publishedAt": "2026-12-15T16:57:00Z",
       "source": "BioPharma Dive",
@@ -728,6 +860,28 @@
       }
     },
     {
+      "id": "393bd0310c383185",
+      "publishedAt": "2026-12-15T16:37:40Z",
+      "source": "FDA",
+      "title": {
+        "en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
+      },
+      "summary": {
+        "en": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "cfbdcef6d237b709",
       "publishedAt": "2026-12-15T15:24:11Z",
       "source": "STAT",
@@ -742,6 +896,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "18f613e29c58b4d9",
+      "publishedAt": "2026-12-15T14:52:27Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+      },
+      "summary": {
+        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2458,182 +2634,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8b0b0b51a81d0a9f",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
-      },
-      "summary": {
-        "en": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80209-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8eb1b382e55ee5d5",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Waste-to-wealth approach for vanadium pentaoxide nanoparticles possessing antibacterial activity, photoluminescence potential and photocatalytic dye degradation study"
-      },
-      "summary": {
-        "en": "Waste-to-wealth approach for vanadium pentaoxide nanoparticles possessing antibacterial activity, photoluminescence potential and photocatalytic dye degradation study"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-76720-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2398cc55a483e117",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Lipid matrix and emulsifier film jointly control the in vitro lipolysis of vitamin D3-loaded emulsions"
-      },
-      "summary": {
-        "en": "Lipid matrix and emulsifier film jointly control the in vitro lipolysis of vitamin D3-loaded emulsions"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82721-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6ea82c02dfbb225c",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Penkin kinetic ensemble model prioritizes robust targets for penicillin overproduction in Penicillium rubens"
-      },
-      "summary": {
-        "en": "Penkin kinetic ensemble model prioritizes robust targets for penicillin overproduction in Penicillium rubens"
-      },
-      "url": "https://www.nature.com/articles/s41540-026-00865-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0adf0585735c94a1",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
-      },
-      "summary": {
-        "en": "On the quest to deorphanize yersiniabactin-type metallophore diversity in underexplored proteobacteria: a case study of a cryptic arc gene cluster"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83070-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "15f1c9169d34949e",
-      "publishedAt": "2026-12-10T21:37:58Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Procleix Plasmodium Assay"
-      },
-      "summary": {
-        "en": "The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e38194a61f2658be",
-      "publishedAt": "2026-12-10T19:00:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
-      },
-      "summary": {
-        "en": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines."
-      },
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1975a03714ddcc9b",
-      "publishedAt": "2026-12-10T16:58:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results"
-      },
-      "summary": {
-        "en": "Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing."
-      },
-      "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
