@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:50:17.734996Z",
+  "updatedAt": "2026-12-16T23:09:23.756861Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -49,7 +49,7 @@
         "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
       },
       "summary": {
-        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors."
       },
       "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
       "linkLabel": {
@@ -262,6 +262,72 @@
       }
     },
     {
+      "id": "0ee92cb4f688cab4",
+      "publishedAt": "2026-12-16T21:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "GSK gains COPD drug in buyout of stealthy startup"
+      },
+      "summary": {
+        "en": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
+      },
+      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e8db96421821ea81",
+      "publishedAt": "2026-12-16T20:00:54Z",
+      "source": "STAT",
+      "title": {
+        "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
+      },
+      "summary": {
+        "en": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome."
+      },
+      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b4367bc4c9e5b851",
+      "publishedAt": "2026-12-16T17:14:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Alkermes pops on new data for sleep drug"
+      },
+      "summary": {
+        "en": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
+      },
+      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "cd5ef8820d107f9d",
       "publishedAt": "2026-12-16T12:52:53Z",
       "source": "STAT",
@@ -298,72 +364,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6042d9b034d6bf9f",
-      "publishedAt": "2026-12-15T16:57:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
-      },
-      "summary": {
-        "en": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease."
-      },
-      "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cfbdcef6d237b709",
-      "publishedAt": "2026-12-15T15:24:11Z",
-      "source": "STAT",
-      "title": {
-        "en": "Congress bans disability discrimination in organ transplants"
-      },
-      "summary": {
-        "en": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant."
-      },
-      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "df7f3af71ce1c403",
-      "publishedAt": "2026-12-14T20:05:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
-      },
-      "summary": {
-        "en": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
-      },
-      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",

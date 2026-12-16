@@ -1,7 +1,7 @@
 {
   "day": "2026-12-17",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-16T16:50:17.784458Z",
+  "updatedAt": "2026-12-16T23:09:23.822284Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
@@ -76,19 +76,19 @@
         "day": "2026-12-17"
       },
       {
-        "id": "cd5ef8820d107f9d",
+        "id": "0ee92cb4f688cab4",
         "publishedAt": "2026-12-16",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
         "title": {
-          "zh-Hant": "Senate hearing puts pressure on whole-leaf kratom",
-          "zh-Hans": "Senate hearing puts pressure on whole-leaf kratom",
-          "en": "Senate hearing puts pressure on whole-leaf kratom"
+          "zh-Hant": "GSK gains COPD drug in buyout of stealthy startup",
+          "zh-Hans": "GSK gains COPD drug in buyout of stealthy startup",
+          "en": "GSK gains COPD drug in buyout of stealthy startup"
         },
         "body": {
-          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Senate hearing puts pressure on whole-leaf kratom」。報導寫道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Senate hearing puts pressure on whole-leaf kratom」。报道写道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 16 December: Senate hearing puts pressure on whole-leaf kratom. The report says: Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「GSK gains COPD drug in buyout of stealthy startup」。報導寫道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-17"
       }
@@ -425,19 +425,19 @@
       "day": "2026-12-17"
     },
     {
-      "id": "cd5ef8820d107f9d",
+      "id": "0ee92cb4f688cab4",
       "publishedAt": "2026-12-16",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
       "title": {
-        "zh-Hant": "Senate hearing puts pressure on whole-leaf kratom",
-        "zh-Hans": "Senate hearing puts pressure on whole-leaf kratom",
-        "en": "Senate hearing puts pressure on whole-leaf kratom"
+        "zh-Hant": "GSK gains COPD drug in buyout of stealthy startup",
+        "zh-Hans": "GSK gains COPD drug in buyout of stealthy startup",
+        "en": "GSK gains COPD drug in buyout of stealthy startup"
       },
       "body": {
-        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Senate hearing puts pressure on whole-leaf kratom」。報導寫道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Senate hearing puts pressure on whole-leaf kratom」。报道写道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 16 December: Senate hearing puts pressure on whole-leaf kratom. The report says: Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「GSK gains COPD drug in buyout of stealthy startup」。報導寫道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-17"
     },

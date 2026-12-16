@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-16T16:50:17.733304Z",
+  "updatedAt": "2026-12-16T23:09:23.754479Z",
   "items": [
+    {
+      "id": "0ee92cb4f688cab4",
+      "publishedAt": "2026-12-16T21:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "GSK gains COPD drug in buyout of stealthy startup"
+      },
+      "summary": {
+        "en": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
+      },
+      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e8db96421821ea81",
+      "publishedAt": "2026-12-16T20:00:54Z",
+      "source": "STAT",
+      "title": {
+        "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
+      },
+      "summary": {
+        "en": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome."
+      },
+      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b4367bc4c9e5b851",
+      "publishedAt": "2026-12-16T17:14:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Alkermes pops on new data for sleep drug"
+      },
+      "summary": {
+        "en": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
+      },
+      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f7572ecf3aa98ba1",
+      "publishedAt": "2026-12-16T16:50:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Xenon bounces back with surprise win in depression study"
+      },
+      "summary": {
+        "en": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future."
+      },
+      "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "a7897d0986aad608",
       "publishedAt": "2026-12-16T16:27:35Z",
@@ -31,7 +119,7 @@
         "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
       },
       "summary": {
-        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors."
       },
       "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
       "linkLabel": {
@@ -320,6 +408,28 @@
         "en": "Exploring the brewing potential of olive-derived Pichia isolates for non-alcoholic beer with distinct volatile and sensory profiles"
       },
       "url": "https://www.nature.com/articles/s41598-026-81907-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "86be779072f1534e",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Purification and antibacterial activity study of antimicrobial peptide ZY4 based on self-cleavage technology"
+      },
+      "summary": {
+        "en": "Purification and antibacterial activity study of antimicrobial peptide ZY4 based on self-cleavage technology"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84329-x",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2524,116 +2634,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0a024c6821acb935",
-      "publishedAt": "2026-12-10T16:04:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug"
-      },
-      "summary": {
-        "en": "Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes."
-      },
-      "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3b668e10cc77b202",
-      "publishedAt": "2026-12-10T13:52:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal"
-      },
-      "summary": {
-        "en": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance."
-      },
-      "url": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ae9083487869c092",
-      "publishedAt": "2026-12-10T12:46:39Z",
-      "source": "STAT",
-      "title": {
-        "en": "How AI could reshape IVF treatments"
-      },
-      "summary": {
-        "en": "For the first time, an automated system (called BAIBYS) that combines AI and robotics was able to independently select the right sperm to inject into eggs for IVF."
-      },
-      "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "34b44f230e906401",
-      "publishedAt": "2026-12-10T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: A chronic pain condition upended my life. It also made me lose the plot"
-      },
-      "summary": {
-        "en": "Chronic pain upended my life. So why was it such a hard story to tell?"
-      },
-      "url": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d5349c4adf374865",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Deep learning-assisted engineering of cyst(e)inase to enhance catalytic efficiency and alleviate osteoarthritic inflammation"
-      },
-      "summary": {
-        "en": "Deep learning-assisted engineering of cyst(e)inase to enhance catalytic efficiency and alleviate osteoarthritic inflammation"
-      },
-      "url": "https://www.nature.com/articles/s42003-026-11425-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
