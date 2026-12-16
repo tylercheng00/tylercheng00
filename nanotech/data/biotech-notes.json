@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-15T12:53:19.555811Z",
+  "updatedAt": "2026-12-16T05:40:51.132247Z",
   "perDay": 5,
   "historyDays": 4,
-  "origin": "desk",
+  "origin": "wire",
   "days": {
+    "2026-12-16": [
+      {
+        "id": "6042d9b034d6bf9f",
+        "publishedAt": "2026-12-15",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+        "title": {
+          "zh-Hant": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+          "zh-Hans": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+          "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 15 日 的報導，題目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。報導寫道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
+          "zh-Hans": "BioPharma Dive 在 12 月 15 日 的报道，题目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。报道写道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
+          "en": "BioPharma Dive, 15 December: Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study. The report says: While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
+        },
+        "day": "2026-12-16"
+      },
+      {
+        "id": "cfbdcef6d237b709",
+        "publishedAt": "2026-12-15",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Congress bans disability discrimination in organ transplants",
+          "zh-Hans": "Congress bans disability discrimination in organ transplants",
+          "en": "Congress bans disability discrimination in organ transplants"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Congress bans disability discrimination in organ transplants」。報導寫道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Congress bans disability discrimination in organ transplants」。报道写道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 15 December: Congress bans disability discrimination in organ transplants. The report says: Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-16"
+      },
+      {
+        "id": "ea8889d228dbcf34",
+        "publishedAt": "2026-12-15",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Medical school should split into physician and surgery tracks",
+          "zh-Hans": "Opinion: Medical school should split into physician and surgery tracks",
+          "en": "Opinion: Medical school should split into physician and surgery tracks"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medical school should split into physician and surgery tracks」。報導寫道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medical school should split into physician and surgery tracks」。报道写道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 15 December: Opinion: Medical school should split into physician and surgery tracks. The report says: \"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-16"
+      },
+      {
+        "id": "4a98c8d7f365304f",
+        "publishedAt": "2026-12-15",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+          "zh-Hans": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+          "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。報導寫道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。报道写道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 15 December: Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan. The report says: The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-16"
+      },
+      {
+        "id": "e0389c3e4a3fdd99",
+        "publishedAt": "2026-12-14",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+          "zh-Hans": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+          "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 14 日 的報導，題目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。報導寫道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 14 日 的报道，题目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。报道写道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 14 December: Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap. The report says: Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-16"
+      }
+    ],
     "2026-12-15": [
       {
         "id": "zolgensma-tumor-probe-2026-12-09",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-13"
       }
-    ],
-    "2026-12-12": [
-      {
-        "id": "43be30c83817ef8c",
-        "publishedAt": "2026-12-11",
-        "source": "FDA",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-        "title": {
-          "zh-Hant": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-          "zh-Hans": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-          "en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency"
-        },
-        "body": {
-          "zh-Hant": "FDA 在 12 月 11 日 的報導，題目是「FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency」。報導寫道：The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "FDA 在 12 月 11 日 的报道，题目是「FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency」。报道写道：The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "FDA, 11 December: FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency. The report says: The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        },
-        "day": "2026-12-12"
-      },
-      {
-        "id": "215d0dbb8cc1b81e",
-        "publishedAt": "2026-12-11",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-        "title": {
-          "zh-Hant": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-          "zh-Hans": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-          "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。報導寫道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。报道写道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 11 December: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The report says: The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-12"
-      },
-      {
-        "id": "15f1c9169d34949e",
-        "publishedAt": "2026-12-10",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
-        "title": {
-          "zh-Hant": "Procleix Plasmodium Assay",
-          "zh-Hans": "Procleix Plasmodium Assay",
-          "en": "Procleix Plasmodium Assay"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 10 日 的報導，題目是「Procleix Plasmodium Assay」。報導寫道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 10 日 的报道，题目是「Procleix Plasmodium Assay」。报道写道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 10 December: Procleix Plasmodium Assay. The report says: The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-12"
-      },
-      {
-        "id": "e38194a61f2658be",
-        "publishedAt": "2026-12-10",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-          "zh-Hans": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-          "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 10 日 的報導，題目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。報導寫道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。报道写道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 10 December: Preventing heart disease means acting across a lifetime, guidelines say in a major shift. The report says: Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-12"
-      },
-      {
-        "id": "0a024c6821acb935",
-        "publishedAt": "2026-12-10",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-        "title": {
-          "zh-Hant": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-          "zh-Hans": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-          "en": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。報導寫道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。报道写道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 10 December: Bristol to buy Halia for $1.8B in bid for a better blood disease drug. The report says: Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-12"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "6042d9b034d6bf9f",
+      "publishedAt": "2026-12-15",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+      "title": {
+        "zh-Hant": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+        "zh-Hans": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+        "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 15 日 的報導，題目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。報導寫道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
+        "zh-Hans": "BioPharma Dive 在 12 月 15 日 的报道，题目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。报道写道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
+        "en": "BioPharma Dive, 15 December: Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study. The report says: While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
+      },
+      "day": "2026-12-16"
+    },
+    {
+      "id": "cfbdcef6d237b709",
+      "publishedAt": "2026-12-15",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Congress bans disability discrimination in organ transplants",
+        "zh-Hans": "Congress bans disability discrimination in organ transplants",
+        "en": "Congress bans disability discrimination in organ transplants"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Congress bans disability discrimination in organ transplants」。報導寫道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Congress bans disability discrimination in organ transplants」。报道写道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 15 December: Congress bans disability discrimination in organ transplants. The report says: Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-16"
+    },
+    {
+      "id": "ea8889d228dbcf34",
+      "publishedAt": "2026-12-15",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Medical school should split into physician and surgery tracks",
+        "zh-Hans": "Opinion: Medical school should split into physician and surgery tracks",
+        "en": "Opinion: Medical school should split into physician and surgery tracks"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medical school should split into physician and surgery tracks」。報導寫道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medical school should split into physician and surgery tracks」。报道写道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 15 December: Opinion: Medical school should split into physician and surgery tracks. The report says: \"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-16"
+    },
+    {
+      "id": "4a98c8d7f365304f",
+      "publishedAt": "2026-12-15",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+        "zh-Hans": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+        "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。報導寫道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。报道写道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 15 December: Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan. The report says: The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-16"
+    },
+    {
+      "id": "e0389c3e4a3fdd99",
+      "publishedAt": "2026-12-14",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+        "zh-Hans": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+        "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 14 日 的報導，題目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。報導寫道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 14 日 的报道，题目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。报道写道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 14 December: Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap. The report says: Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-16"
+    },
     {
       "id": "zolgensma-tumor-probe-2026-12-09",
       "publishedAt": "2026-12-09",
@@ -610,91 +695,6 @@
         "en": "STAT, 11 December: Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures. The report says: “What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-13"
-    },
-    {
-      "id": "43be30c83817ef8c",
-      "publishedAt": "2026-12-11",
-      "source": "FDA",
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "title": {
-        "zh-Hant": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-        "zh-Hans": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
-        "en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency"
-      },
-      "body": {
-        "zh-Hant": "FDA 在 12 月 11 日 的報導，題目是「FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency」。報導寫道：The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-        "zh-Hans": "FDA 在 12 月 11 日 的报道，题目是「FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency」。报道写道：The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-        "en": "FDA, 11 December: FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency. The report says: The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-      },
-      "day": "2026-12-12"
-    },
-    {
-      "id": "215d0dbb8cc1b81e",
-      "publishedAt": "2026-12-11",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-      "title": {
-        "zh-Hant": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-        "zh-Hans": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 11 日 的報導，題目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。報導寫道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 11 日 的报道，题目是「OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO」。报道写道：The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 11 December: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO. The report says: The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-12"
-    },
-    {
-      "id": "15f1c9169d34949e",
-      "publishedAt": "2026-12-10",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/procleix-plasmodium-assay",
-      "title": {
-        "zh-Hant": "Procleix Plasmodium Assay",
-        "zh-Hans": "Procleix Plasmodium Assay",
-        "en": "Procleix Plasmodium Assay"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 10 日 的報導，題目是「Procleix Plasmodium Assay」。報導寫道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 10 日 的报道，题目是「Procleix Plasmodium Assay」。报道写道：The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 10 December: Procleix Plasmodium Assay. The report says: The Procleix Plasmodium Assay is a qualitative in vitro nucleic acid amplification test for the detection of RNA from Plasmodium species in whole blood specimens. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-12"
-    },
-    {
-      "id": "e38194a61f2658be",
-      "publishedAt": "2026-12-10",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-        "zh-Hans": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-        "en": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 10 日 的報導，題目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。報導寫道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 10 日 的报道，题目是「Preventing heart disease means acting across a lifetime, guidelines say in a major shift」。报道写道：Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 10 December: Preventing heart disease means acting across a lifetime, guidelines say in a major shift. The report says: Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-12"
-    },
-    {
-      "id": "0a024c6821acb935",
-      "publishedAt": "2026-12-10",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-      "title": {
-        "zh-Hant": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-        "zh-Hans": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-        "en": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 10 日 的報導，題目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。報導寫道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 10 日 的报道，题目是「Bristol to buy Halia for $1.8B in bid for a better blood disease drug」。报道写道：Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 10 December: Bristol to buy Halia for $1.8B in bid for a better blood disease drug. The report says: Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-12"
     }
   ],
   "disclaimer": {

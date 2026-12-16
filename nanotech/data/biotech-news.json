@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:53:19.486949Z",
+  "updatedAt": "2026-12-16T05:40:51.058649Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -20,20 +20,20 @@
   ],
   "items": [
     {
-      "id": "e8de2396d9e1a716",
-      "publishedAt": "2026-12-14T12:49:25Z",
-      "source": "STAT",
+      "id": "93db238e67e85580",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "What does it mean to be ‘cured’ of a cancer?"
+        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
       },
       "summary": {
-        "en": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical…"
+        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
       },
-      "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss",
+      "url": "https://www.nature.com/articles/s41598-026-83401-w",
       "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -42,20 +42,20 @@
       }
     },
     {
-      "id": "34231d7d7638e692",
-      "publishedAt": "2026-12-14T09:30:00Z",
-      "source": "STAT",
+      "id": "e50f0308fe8a5f16",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?"
+        "en": "CRISPR was meant to transform medicine. What’s holding it back?"
       },
       "summary": {
-        "en": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?"
+        "en": "CRISPR was meant to transform medicine. What’s holding it back?"
       },
-      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
       "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -100,50 +100,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5e733436f15c10cf",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Sequential degradation and controlled release of dual genes via CRISPR/Cas12a2 for synergistic tumor therapy"
-      },
-      "summary": {
-        "en": "Sequential degradation and controlled release of dual genes via CRISPR/Cas12a2 for synergistic tumor therapy"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80421-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e6b7e835eba7664e",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Simultaneous degradation of transmembrane and intracellular checkpoint proteins potentiates cancer immunotherapy"
-      },
-      "summary": {
-        "en": "Simultaneous degradation of transmembrane and intracellular checkpoint proteins potentiates cancer immunotherapy"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80382-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -240,6 +196,94 @@
       }
     },
     {
+      "id": "6042d9b034d6bf9f",
+      "publishedAt": "2026-12-15T16:57:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
+      },
+      "summary": {
+        "en": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease."
+      },
+      "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cfbdcef6d237b709",
+      "publishedAt": "2026-12-15T15:24:11Z",
+      "source": "STAT",
+      "title": {
+        "en": "Congress bans disability discrimination in organ transplants"
+      },
+      "summary": {
+        "en": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant."
+      },
+      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ea8889d228dbcf34",
+      "publishedAt": "2026-12-15T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Medical school should split into physician and surgery tracks"
+      },
+      "summary": {
+        "en": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\""
+      },
+      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "4a98c8d7f365304f",
+      "publishedAt": "2026-12-15T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
+      },
+      "summary": {
+        "en": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes."
+      },
+      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "b5a29f90d542af27",
       "publishedAt": "2026-12-15T03:49:38Z",
       "source": "ScienceDaily",
@@ -284,11 +328,11 @@
       }
     },
     {
-      "id": "0ec8e8fc93cd5e20",
+      "id": "df7f3af71ce1c403",
       "publishedAt": "2026-12-14T20:05:00Z",
       "source": "BioPharma Dive",
       "title": {
-        "en": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing"
+        "en": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
       },
       "summary": {
         "en": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
@@ -298,28 +342,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c465283ad7da4f79",
-      "publishedAt": "2026-12-14T17:35:19Z",
-      "source": "STAT",
-      "title": {
-        "en": "Ohio reports first measles death in decades, in Wayne County"
-      },
-      "summary": {
-        "en": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland."
-      },
-      "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -338,28 +360,6 @@
         "en": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns."
       },
       "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bdbbe1e4e898596f",
-      "publishedAt": "2026-12-14T16:34:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study"
-      },
-      "summary": {
-        "en": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting."
-      },
-      "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
