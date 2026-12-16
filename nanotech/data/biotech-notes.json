@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-16T07:44:01.099710Z",
+  "updatedAt": "2026-12-16T16:50:17.784458Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-17": [
+      {
+        "id": "a7897d0986aad608",
+        "publishedAt": "2026-12-16",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+        "title": {
+          "zh-Hant": "Adicet cuts staff, gives up on autoimmune cell therapy",
+          "zh-Hans": "Adicet cuts staff, gives up on autoimmune cell therapy",
+          "en": "Adicet cuts staff, gives up on autoimmune cell therapy"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Adicet cuts staff, gives up on autoimmune cell therapy」。報導寫道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Adicet cuts staff, gives up on autoimmune cell therapy」。报道写道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 16 December: Adicet cuts staff, gives up on autoimmune cell therapy. The report says: Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
+      {
+        "id": "6f8e674b31cb0daa",
+        "publishedAt": "2026-12-16",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+        "title": {
+          "zh-Hant": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+          "zh-Hans": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+          "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。報導寫道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。报道写道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 16 December: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns. The report says: An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
+      {
+        "id": "65c69885af8c1000",
+        "publishedAt": "2026-12-16",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+          "zh-Hans": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+          "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。報導寫道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。报道写道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 16 December: Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it. The report says: “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
+      {
+        "id": "f453314c9d3918ff",
+        "publishedAt": "2026-12-16",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: What my OCD taught me about doctoring in the age of AI",
+          "zh-Hans": "Opinion: What my OCD taught me about doctoring in the age of AI",
+          "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: What my OCD taught me about doctoring in the age of AI」。報導寫道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: What my OCD taught me about doctoring in the age of AI」。报道写道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 16 December: Opinion: What my OCD taught me about doctoring in the age of AI. The report says: “Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      },
+      {
+        "id": "cd5ef8820d107f9d",
+        "publishedAt": "2026-12-16",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Senate hearing puts pressure on whole-leaf kratom",
+          "zh-Hans": "Senate hearing puts pressure on whole-leaf kratom",
+          "en": "Senate hearing puts pressure on whole-leaf kratom"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Senate hearing puts pressure on whole-leaf kratom」。報導寫道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Senate hearing puts pressure on whole-leaf kratom」。报道写道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 16 December: Senate hearing puts pressure on whole-leaf kratom. The report says: Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-17"
+      }
+    ],
     "2026-12-16": [
       {
         "id": "6042d9b034d6bf9f",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-14"
       }
-    ],
-    "2026-12-13": [
-      {
-        "id": "f2bbc7dc3b58b761",
-        "publishedAt": "2026-12-11",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "CDC measles death tally now matches what’s been reported by states",
-          "zh-Hans": "CDC measles death tally now matches what’s been reported by states",
-          "en": "CDC measles death tally now matches what’s been reported by states"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CDC measles death tally now matches what’s been reported by states」。報導寫道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CDC measles death tally now matches what’s been reported by states」。报道写道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 11 December: CDC measles death tally now matches what’s been reported by states. The report says: The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
-      {
-        "id": "470b3dd6cc957522",
-        "publishedAt": "2026-12-11",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "CMS delays consequential rule on trans youth care",
-          "zh-Hans": "CMS delays consequential rule on trans youth care",
-          "en": "CMS delays consequential rule on trans youth care"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CMS delays consequential rule on trans youth care」。報導寫道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CMS delays consequential rule on trans youth care」。报道写道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 11 December: CMS delays consequential rule on trans youth care. The report says: CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
-      {
-        "id": "a3dbaf7c870297be",
-        "publishedAt": "2026-12-11",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
-          "zh-Hans": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
-          "en": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?」。報導寫道：Some two dozen groups have formed with the goal of forging a plan for the next era of American science. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?」。报道写道：Some two dozen groups have formed with the goal of forging a plan for the next era of American science. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 11 December: Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?. The report says: Some two dozen groups have formed with the goal of forging a plan for the next era of American science. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
-      {
-        "id": "18a80d6b469b6dbd",
-        "publishedAt": "2026-12-11",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
-          "zh-Hans": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
-          "en": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients」。報導寫道：A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients」。报道写道：A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 11 December: Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients. The report says: A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      },
-      {
-        "id": "aa3c7dc399761feb",
-        "publishedAt": "2026-12-11",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
-          "zh-Hans": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
-          "en": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures」。報導寫道：“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures」。报道写道：“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 11 December: Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures. The report says: “What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-13"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "a7897d0986aad608",
+      "publishedAt": "2026-12-16",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "title": {
+        "zh-Hant": "Adicet cuts staff, gives up on autoimmune cell therapy",
+        "zh-Hans": "Adicet cuts staff, gives up on autoimmune cell therapy",
+        "en": "Adicet cuts staff, gives up on autoimmune cell therapy"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Adicet cuts staff, gives up on autoimmune cell therapy」。報導寫道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Adicet cuts staff, gives up on autoimmune cell therapy」。报道写道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 16 December: Adicet cuts staff, gives up on autoimmune cell therapy. The report says: Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
+      "id": "6f8e674b31cb0daa",
+      "publishedAt": "2026-12-16",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+      "title": {
+        "zh-Hant": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+        "zh-Hans": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+        "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。報導寫道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。报道写道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 16 December: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns. The report says: An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
+      "id": "65c69885af8c1000",
+      "publishedAt": "2026-12-16",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+        "zh-Hans": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+        "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。報導寫道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it」。报道写道：“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 16 December: Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it. The report says: “Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
+      "id": "f453314c9d3918ff",
+      "publishedAt": "2026-12-16",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: What my OCD taught me about doctoring in the age of AI",
+        "zh-Hans": "Opinion: What my OCD taught me about doctoring in the age of AI",
+        "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Opinion: What my OCD taught me about doctoring in the age of AI」。報導寫道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Opinion: What my OCD taught me about doctoring in the age of AI」。报道写道：“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 16 December: Opinion: What my OCD taught me about doctoring in the age of AI. The report says: “Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.” Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
+    {
+      "id": "cd5ef8820d107f9d",
+      "publishedAt": "2026-12-16",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Senate hearing puts pressure on whole-leaf kratom",
+        "zh-Hans": "Senate hearing puts pressure on whole-leaf kratom",
+        "en": "Senate hearing puts pressure on whole-leaf kratom"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「Senate hearing puts pressure on whole-leaf kratom」。報導寫道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「Senate hearing puts pressure on whole-leaf kratom」。报道写道：Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 16 December: Senate hearing puts pressure on whole-leaf kratom. The report says: Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-17"
+    },
     {
       "id": "6042d9b034d6bf9f",
       "publishedAt": "2026-12-15",
@@ -610,91 +695,6 @@
         "en": "Nature Nanotechnology on 11 December describes FEPTAC: fluoropeptides self-assemble into nanoparticles that capture extracellular or membrane proteins with adsorbed antibodies and send them for degradation. Fluorine-mediated interactions give the particle a vimentin-rich corona, which routes it through vimentin-dependent autolysosomal trafficking and increases lysosomal acidification. Dual-target designs are reported to degrade more than one protein, restore T-cell killing and produce durable tumour regression in metastatic and poorly immunogenic mouse tumour models. The paper itself claims translational potential. The figures and abstract stop at cells and mice, including A549, NCI-H1975 and B16F10. Nobody has been dosed. A serum protein corona can change, so mouse tumour regression is not yet a clinical delivery platform."
       },
       "day": "2026-12-14"
-    },
-    {
-      "id": "f2bbc7dc3b58b761",
-      "publishedAt": "2026-12-11",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "CDC measles death tally now matches what’s been reported by states",
-        "zh-Hans": "CDC measles death tally now matches what’s been reported by states",
-        "en": "CDC measles death tally now matches what’s been reported by states"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CDC measles death tally now matches what’s been reported by states」。報導寫道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CDC measles death tally now matches what’s been reported by states」。报道写道：The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 11 December: CDC measles death tally now matches what’s been reported by states. The report says: The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-13"
-    },
-    {
-      "id": "470b3dd6cc957522",
-      "publishedAt": "2026-12-11",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "CMS delays consequential rule on trans youth care",
-        "zh-Hans": "CMS delays consequential rule on trans youth care",
-        "en": "CMS delays consequential rule on trans youth care"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「CMS delays consequential rule on trans youth care」。報導寫道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「CMS delays consequential rule on trans youth care」。报道写道：CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 11 December: CMS delays consequential rule on trans youth care. The report says: CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-13"
-    },
-    {
-      "id": "a3dbaf7c870297be",
-      "publishedAt": "2026-12-11",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
-        "zh-Hans": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
-        "en": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?」。報導寫道：Some two dozen groups have formed with the goal of forging a plan for the next era of American science. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?」。报道写道：Some two dozen groups have formed with the goal of forging a plan for the next era of American science. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 11 December: Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?. The report says: Some two dozen groups have formed with the goal of forging a plan for the next era of American science. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-13"
-    },
-    {
-      "id": "18a80d6b469b6dbd",
-      "publishedAt": "2026-12-11",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
-        "zh-Hans": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
-        "en": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients」。報導寫道：A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients」。报道写道：A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 11 December: Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients. The report says: A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-13"
-    },
-    {
-      "id": "aa3c7dc399761feb",
-      "publishedAt": "2026-12-11",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
-        "zh-Hans": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
-        "en": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 11 日 的報導，題目是「Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures」。報導寫道：“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 11 日 的报道，题目是「Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures」。报道写道：“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 11 December: Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures. The report says: “What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-13"
     }
   ],
   "disclaimer": {

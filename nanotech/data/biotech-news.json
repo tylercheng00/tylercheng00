@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:44:01.054890Z",
+  "updatedAt": "2026-12-16T16:50:17.734996Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -20,6 +20,94 @@
   ],
   "items": [
     {
+      "id": "a7897d0986aad608",
+      "publishedAt": "2026-12-16T16:27:35Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Adicet cuts staff, gives up on autoimmune cell therapy"
+      },
+      "summary": {
+        "en": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic."
+      },
+      "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6f8e674b31cb0daa",
+      "publishedAt": "2026-12-16T15:13:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
+      },
+      "summary": {
+        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+      },
+      "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "65c69885af8c1000",
+      "publishedAt": "2026-12-16T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
+      },
+      "summary": {
+        "en": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health."
+      },
+      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f453314c9d3918ff",
+      "publishedAt": "2026-12-16T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
+      },
+      "summary": {
+        "en": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”"
+      },
+      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "93db238e67e85580",
       "publishedAt": "2026-12-15T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -30,28 +118,6 @@
         "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
       },
       "url": "https://www.nature.com/articles/s41598-026-83401-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e50f0308fe8a5f16",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "CRISPR was meant to transform medicine. What’s holding it back?"
-      },
-      "summary": {
-        "en": "CRISPR was meant to transform medicine. What’s holding it back?"
-      },
-      "url": "https://www.nature.com/articles/d41586-026-04036-5",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -108,28 +174,6 @@
       }
     },
     {
-      "id": "215d0dbb8cc1b81e",
-      "publishedAt": "2026-12-11T17:12:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
-      },
-      "summary": {
-        "en": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
-      },
-      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "e5df96f987fe2247",
       "publishedAt": "2026-12-09T00:00:00Z",
       "source": "Nature Biotechnology",
@@ -174,6 +218,28 @@
       }
     },
     {
+      "id": "c65125d54f9c43eb",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "First plasmid DNA immunotherapy gets FDA nod"
+      },
+      "summary": {
+        "en": "First plasmid DNA immunotherapy gets FDA nod"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03412-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "ae87fb8947f4bc86",
       "publishedAt": "2026-12-08T00:25:16Z",
       "source": "ScienceDaily",
@@ -184,6 +250,50 @@
         "en": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cd5ef8820d107f9d",
+      "publishedAt": "2026-12-16T12:52:53Z",
+      "source": "STAT",
+      "title": {
+        "en": "Senate hearing puts pressure on whole-leaf kratom"
+      },
+      "summary": {
+        "en": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI."
+      },
+      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "31dbe4b7e59d7c38",
+      "publishedAt": "2026-12-16T12:50:50Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Scientists make healthier bread using an ingredient we usually throw away"
+      },
+      "summary": {
+        "en": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
@@ -240,94 +350,6 @@
       }
     },
     {
-      "id": "ea8889d228dbcf34",
-      "publishedAt": "2026-12-15T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Medical school should split into physician and surgery tracks"
-      },
-      "summary": {
-        "en": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\""
-      },
-      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4a98c8d7f365304f",
-      "publishedAt": "2026-12-15T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
-      },
-      "summary": {
-        "en": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes."
-      },
-      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b5a29f90d542af27",
-      "publishedAt": "2026-12-15T03:49:38Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life"
-      },
-      "summary": {
-        "en": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e0389c3e4a3fdd99",
-      "publishedAt": "2026-12-14T22:32:01Z",
-      "source": "STAT",
-      "title": {
-        "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
-      },
-      "summary": {
-        "en": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned."
-      },
-      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "df7f3af71ce1c403",
       "publishedAt": "2026-12-14T20:05:00Z",
       "source": "BioPharma Dive",
@@ -338,28 +360,6 @@
         "en": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
       },
       "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "00efb4b61d3eb7cf",
-      "publishedAt": "2026-12-14T17:13:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Cabaletta halts testing of autoimmune cell therapy after patient death"
-      },
-      "summary": {
-        "en": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns."
-      },
-      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
