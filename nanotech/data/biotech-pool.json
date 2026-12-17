@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-16T23:50:53.977614Z",
+  "updatedAt": "2026-12-17T05:01:20.150554Z",
   "items": [
+    {
+      "id": "2ac30866bdc898db",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans"
+      },
+      "summary": {
+        "en": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83808-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "0ee92cb4f688cab4",
       "publishedAt": "2026-12-16T21:00:00Z",
@@ -2608,28 +2630,6 @@
         "en": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes"
       },
       "url": "https://www.nature.com/articles/s41551-026-01833-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fbe4097ece08c559",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Structural and biophysical characterization of human cerebroside sulfotransferase catalytic domain"
-      },
-      "summary": {
-        "en": "Structural and biophysical characterization of human cerebroside sulfotransferase catalytic domain"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-76748-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
