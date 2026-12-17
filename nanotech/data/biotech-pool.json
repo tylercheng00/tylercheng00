@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-17T05:01:20.150554Z",
+  "updatedAt": "2026-12-17T12:35:35.345493Z",
   "items": [
+    {
+      "id": "168d2dc1d8276439",
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
+      },
+      "summary": {
+        "en": "When it comes to family medicine, “medical schools have a messaging problem.”"
+      },
+      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3e5535f8005a02f9",
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
+      },
+      "summary": {
+        "en": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland."
+      },
+      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1c5a3ee1de6d1d3f",
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "How health insurers built a system that ensures they come out ahead"
+      },
+      "summary": {
+        "en": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts."
+      },
+      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "880f2ca8a63bad79",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
+      },
+      "summary": {
+        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
+      },
+      "url": "https://www.nature.com/articles/s41541-026-01626-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "2ac30866bdc898db",
       "publishedAt": "2026-12-17T00:00:00Z",
@@ -12,6 +100,72 @@
         "en": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans"
       },
       "url": "https://www.nature.com/articles/s41598-026-83808-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3f9d0c10d84f8684",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Retinas, robots and rainforests: experts explain a year of remarkable science"
+      },
+      "summary": {
+        "en": "Retinas, robots and rainforests: experts explain a year of remarkable science"
+      },
+      "url": "https://www.nature.com/articles/d41586-026-03860-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "323fd621c4b0cb41",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing"
+      },
+      "summary": {
+        "en": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03353-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0e426cb3a5ff0135",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A gel-top model for characterizing mesenchymal features of glioblastoma cells"
+      },
+      "summary": {
+        "en": "A gel-top model for characterizing mesenchymal features of glioblastoma cells"
+      },
+      "url": "https://www.nature.com/articles/s43246-026-01438-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -992,28 +1146,6 @@
       }
     },
     {
-      "id": "93db238e67e85580",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
-      },
-      "summary": {
-        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83401-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "014886839f512aa7",
       "publishedAt": "2026-12-15T00:00:00Z",
       "source": "Nature Biotechnology",
@@ -1046,6 +1178,28 @@
         "en": "Additive-free lyophilization of balloon flower root-derived nanovesicles for long-term stable and bioactive wound therapeutics"
       },
       "url": "https://www.nature.com/articles/s41598-026-83729-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "93db238e67e85580",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
+      },
+      "summary": {
+        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83401-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2480,160 +2634,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a54eb1a66161bea3",
-      "publishedAt": "2026-12-11T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "The new villain in GTA 6 is health care"
-      },
-      "summary": {
-        "en": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system."
-      },
-      "url": "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6ce23264e836bc89",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking"
-      },
-      "summary": {
-        "en": "A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking"
-      },
-      "url": "https://www.nature.com/articles/s41565-026-02355-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c010aabc383ac1ad",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Foliar application of zinc oxide nanoparticles enhances salinity tolerance and rosmarinic acid accumulation in hyssop (Hyssopus officinalis L.)"
-      },
-      "summary": {
-        "en": "Foliar application of zinc oxide nanoparticles enhances salinity tolerance and rosmarinic acid accumulation in hyssop (Hyssopus officinalis L.)"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-77561-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0ef6de03658a934d",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation"
-      },
-      "summary": {
-        "en": "Effects of fresh and naturally fermented taro (poi) on Caco-2 epithelial responses and microbial composition and short-chain fatty acids during in vitro colonic fermentation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01252-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e881191bd79e47a8",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "An affordable and simple method for isolation of biopolymers from agarose or polyacrylamide gels suitable for downstream applications"
-      },
-      "summary": {
-        "en": "An affordable and simple method for isolation of biopolymers from agarose or polyacrylamide gels suitable for downstream applications"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84218-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f83773d1b866b1eb",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets"
-      },
-      "summary": {
-        "en": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-79539-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e740a7d972898412",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes"
-      },
-      "summary": {
-        "en": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes"
-      },
-      "url": "https://www.nature.com/articles/s41551-026-01833-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",

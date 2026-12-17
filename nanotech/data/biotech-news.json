@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:01:20.152723Z",
+  "updatedAt": "2026-12-17T12:35:35.347895Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,28 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "880f2ca8a63bad79",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
+      },
+      "summary": {
+        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
+      },
+      "url": "https://www.nature.com/articles/s41541-026-01626-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "a7897d0986aad608",
       "publishedAt": "2026-12-16T16:27:35Z",
@@ -100,28 +122,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "93db238e67e85580",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
-      },
-      "summary": {
-        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83401-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -262,6 +262,50 @@
       }
     },
     {
+      "id": "168d2dc1d8276439",
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
+      },
+      "summary": {
+        "en": "When it comes to family medicine, “medical schools have a messaging problem.”"
+      },
+      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3e5535f8005a02f9",
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
+      },
+      "summary": {
+        "en": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland."
+      },
+      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "0ee92cb4f688cab4",
       "publishedAt": "2026-12-16T21:00:00Z",
       "source": "BioPharma Dive",
@@ -284,28 +328,6 @@
       }
     },
     {
-      "id": "e8db96421821ea81",
-      "publishedAt": "2026-12-16T20:00:54Z",
-      "source": "STAT",
-      "title": {
-        "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
-      },
-      "summary": {
-        "en": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome."
-      },
-      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "b4367bc4c9e5b851",
       "publishedAt": "2026-12-16T17:14:00Z",
       "source": "BioPharma Dive",
@@ -320,28 +342,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cd5ef8820d107f9d",
-      "publishedAt": "2026-12-16T12:52:53Z",
-      "source": "STAT",
-      "title": {
-        "en": "Senate hearing puts pressure on whole-leaf kratom"
-      },
-      "summary": {
-        "en": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI."
-      },
-      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
