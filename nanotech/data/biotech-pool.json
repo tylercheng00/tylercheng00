@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:40:15.847233Z",
+  "updatedAt": "2026-12-17T21:52:36.763255Z",
   "items": [
     {
       "id": "975b0e97c61ae3ed",
@@ -134,6 +134,50 @@
       }
     },
     {
+      "id": "b4ccdca13b19ae7c",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Optimization of bloodstain removal from cotton using a protease–lipase formulation from Yarrowia lipolytica"
+      },
+      "summary": {
+        "en": "Optimization of bloodstain removal from cotton using a protease–lipase formulation from Yarrowia lipolytica"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-80745-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1fd52b12aa8a9c75",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Dye-decorated agar-based mini robots with reversible optical propulsion capability: proof of concept"
+      },
+      "summary": {
+        "en": "Dye-decorated agar-based mini robots with reversible optical propulsion capability: proof of concept"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84072-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "2ac30866bdc898db",
       "publishedAt": "2026-12-17T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -178,6 +222,50 @@
       }
     },
     {
+      "id": "a08ad57cd9dd4bd4",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Improving tissue engineered vascular graft performance using an experimental-computational approach"
+      },
+      "summary": {
+        "en": "Improving tissue engineered vascular graft performance using an experimental-computational approach"
+      },
+      "url": "https://www.nature.com/articles/s41536-026-00530-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "dbac37e818632ebf",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste"
+      },
+      "summary": {
+        "en": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01366-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "323fd621c4b0cb41",
       "publishedAt": "2026-12-17T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -210,6 +298,28 @@
         "en": "A gel-top model for characterizing mesenchymal features of glioblastoma cells"
       },
       "url": "https://www.nature.com/articles/s43246-026-01438-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "04e4783b10810656",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Standardizing in vitro amyloid-β1–42 toxicity assessment: the impact of peptide aggregation, neuronal differentiation and viability readout"
+      },
+      "summary": {
+        "en": "Standardizing in vitro amyloid-β1–42 toxicity assessment: the impact of peptide aggregation, neuronal differentiation and viability readout"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84803-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2524,116 +2634,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "43be30c83817ef8c",
-      "publishedAt": "2026-12-11T22:29:40Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency"
-      },
-      "summary": {
-        "en": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f2bbc7dc3b58b761",
-      "publishedAt": "2026-12-11T19:36:43Z",
-      "source": "STAT",
-      "title": {
-        "en": "CDC measles death tally now matches what’s been reported by states"
-      },
-      "summary": {
-        "en": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll."
-      },
-      "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "215d0dbb8cc1b81e",
-      "publishedAt": "2026-12-11T17:12:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
-      },
-      "summary": {
-        "en": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
-      },
-      "url": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "470b3dd6cc957522",
-      "publishedAt": "2026-12-11T12:47:37Z",
-      "source": "STAT",
-      "title": {
-        "en": "CMS delays consequential rule on trans youth care"
-      },
-      "summary": {
-        "en": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027."
-      },
-      "url": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a3dbaf7c870297be",
-      "publishedAt": "2026-12-11T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?"
-      },
-      "summary": {
-        "en": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science."
-      },
-      "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
