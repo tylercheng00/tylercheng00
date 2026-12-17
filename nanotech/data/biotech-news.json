@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:35:35.347895Z",
+  "updatedAt": "2026-12-17T20:40:15.848800Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,28 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "975b0e97c61ae3ed",
+      "publishedAt": "2026-12-17T17:13:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
+      },
+      "summary": {
+        "en": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices."
+      },
+      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "880f2ca8a63bad79",
       "publishedAt": "2026-12-17T00:00:00Z",
@@ -78,50 +100,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "65c69885af8c1000",
-      "publishedAt": "2026-12-16T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
-      },
-      "summary": {
-        "en": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health."
-      },
-      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f453314c9d3918ff",
-      "publishedAt": "2026-12-16T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
-      },
-      "summary": {
-        "en": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”"
-      },
-      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -262,6 +240,50 @@
       }
     },
     {
+      "id": "49b97087c78a3fa7",
+      "publishedAt": "2026-12-17T13:22:36Z",
+      "source": "STAT",
+      "title": {
+        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
+      },
+      "summary": {
+        "en": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds."
+      },
+      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ade201e84101f7c7",
+      "publishedAt": "2026-12-17T12:15:25Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
+      },
+      "summary": {
+        "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "168d2dc1d8276439",
       "publishedAt": "2026-12-17T09:30:00Z",
       "source": "STAT",
@@ -306,6 +328,28 @@
       }
     },
     {
+      "id": "1c5a3ee1de6d1d3f",
+      "publishedAt": "2026-12-17T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "How health insurers built a system that ensures they come out ahead"
+      },
+      "summary": {
+        "en": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts."
+      },
+      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "0ee92cb4f688cab4",
       "publishedAt": "2026-12-16T21:00:00Z",
       "source": "BioPharma Dive",
@@ -320,50 +364,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b4367bc4c9e5b851",
-      "publishedAt": "2026-12-16T17:14:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Alkermes pops on new data for sleep drug"
-      },
-      "summary": {
-        "en": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
-      },
-      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "31dbe4b7e59d7c38",
-      "publishedAt": "2026-12-16T12:50:50Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists make healthier bread using an ingredient we usually throw away"
-      },
-      "summary": {
-        "en": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",

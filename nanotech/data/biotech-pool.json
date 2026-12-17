@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-17T12:35:35.345493Z",
+  "updatedAt": "2026-12-17T20:40:15.847233Z",
   "items": [
+    {
+      "id": "975b0e97c61ae3ed",
+      "publishedAt": "2026-12-17T17:13:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
+      },
+      "summary": {
+        "en": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices."
+      },
+      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "49b97087c78a3fa7",
+      "publishedAt": "2026-12-17T13:22:36Z",
+      "source": "STAT",
+      "title": {
+        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
+      },
+      "summary": {
+        "en": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds."
+      },
+      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "168d2dc1d8276439",
       "publishedAt": "2026-12-17T09:30:00Z",
@@ -2586,50 +2630,6 @@
         "en": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science."
       },
       "url": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "18a80d6b469b6dbd",
-      "publishedAt": "2026-12-11T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients"
-      },
-      "summary": {
-        "en": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS."
-      },
-      "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "aa3c7dc399761feb",
-      "publishedAt": "2026-12-11T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures"
-      },
-      "summary": {
-        "en": "“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin."
-      },
-      "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
