@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-18T04:28:07.202167Z",
+  "updatedAt": "2026-12-18T12:11:22.006191Z",
   "items": [
+    {
+      "id": "5d0a12dcdcee777f",
+      "publishedAt": "2026-12-18T11:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
+      },
+      "summary": {
+        "en": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround."
+      },
+      "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2954665b5af68bd0",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
+      },
+      "summary": {
+        "en": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes."
+      },
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f21329e835c48674",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "‘We have to fly off island for radiation and chemotherapy’"
+      },
+      "summary": {
+        "en": "HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Honolulu serves as a medical…"
+      },
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "22e286c773cf7233",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
+      },
+      "summary": {
+        "en": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief."
+      },
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "17d4fce4b94a1c58",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
+      },
+      "summary": {
+        "en": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion."
+      },
+      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9fc422f5ddee188d",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics"
+      },
+      "summary": {
+        "en": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81234-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "07f2b3b3a86c2d95",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat"
+      },
+      "summary": {
+        "en": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80013-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "1404f99ca16cb603",
       "publishedAt": "2026-12-18T00:00:00Z",
@@ -12,6 +166,28 @@
         "en": "Engineering a male-specific fluorescent reporter using doublesex alternative splicing in the Mediterranean fruit fly"
       },
       "url": "https://www.nature.com/articles/s41598-026-84157-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2a873f5a02189df4",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Comparative phytochemical characterization, biological activities and ex vivo skin permeation of Lathyrus latifolius extracts from parent plants and in vitro shoot cultures"
+      },
+      "summary": {
+        "en": "Comparative phytochemical characterization, biological activities and ex vivo skin permeation of Lathyrus latifolius extracts from parent plants and in vitro shoot cultures"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83560-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -56,6 +232,28 @@
         "en": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents"
       },
       "url": "https://www.nature.com/articles/s41598-026-84691-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7e428a08278e2d4a",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three"
+      },
+      "summary": {
+        "en": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81117-z",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -122,6 +320,28 @@
         "en": "Nematicidal activity of Artemisia annua and Melia azedarach extract and their essential oil nanoemulsions on citrus nematode, Tylenchulus semipentrans"
       },
       "url": "https://www.nature.com/articles/s41598-026-84827-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9aa4c03b280eb947",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment"
+      },
+      "summary": {
+        "en": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81139-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2410,226 +2630,6 @@
         "en": "Enhanced effects of coumarin incorporated into bacterial nanocellulose on wound healing in a full-thickness skin wound rat model"
       },
       "url": "https://www.nature.com/articles/s41598-026-84333-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "17b94f5bc6c946e1",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "DNA damage driven viability loss and transcriptional reprogramming in Chinese hamster ovary cell perfusion culture"
-      },
-      "summary": {
-        "en": "DNA damage driven viability loss and transcriptional reprogramming in Chinese hamster ovary cell perfusion culture"
-      },
-      "url": "https://www.nature.com/articles/s42003-026-11539-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "aeb872afae4f09ba",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Modulating the aroma profile of light-fermented sour tea via co-fermentation with floral and fruity botanicals"
-      },
-      "summary": {
-        "en": "Modulating the aroma profile of light-fermented sour tea via co-fermentation with floral and fruity botanicals"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01262-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b91c4075441e68d8",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Mechanized production drives microbial metabolism toward enhanced flavor and reduced biogenic amine accumulation in Hongqu"
-      },
-      "summary": {
-        "en": "Mechanized production drives microbial metabolism toward enhanced flavor and reduced biogenic amine accumulation in Hongqu"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01312-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6e6dd1d3c70c72ca",
-      "publishedAt": "2026-12-13T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Optimizing anti-virulence metabolites in sweet basil (Ocimum basilicum L.): tissue culture and integrative metabolomics"
-      },
-      "summary": {
-        "en": "Optimizing anti-virulence metabolites in sweet basil (Ocimum basilicum L.): tissue culture and integrative metabolomics"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-75964-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ea8913d6e3c404b8",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Combining microbial community succession to explore dynamic changes of organic acids and flavonoids during citrus whole fruit fermentation"
-      },
-      "summary": {
-        "en": "Combining microbial community succession to explore dynamic changes of organic acids and flavonoids during citrus whole fruit fermentation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01240-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "87d45a43d821314e",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis"
-      },
-      "summary": {
-        "en": "Leveraging lignocellulosic biomass as photocatalysts to promote plant photosynthesis"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79960-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "edd5c721d4943125",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
-      },
-      "summary": {
-        "en": "Synergistic CRISPR-Cas antimicrobials through essential and defensive gene cotargeting in Staphylococcus aureus"
-      },
-      "url": "https://www.nature.com/articles/s44259-026-00293-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bf201374d5bbde8f",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Genome-scale metabolic reconstruction of Bos taurus and multi-omics analysis of Hanwoo muscle satellite cells to advance cultured meat production"
-      },
-      "summary": {
-        "en": "Genome-scale metabolic reconstruction of Bos taurus and multi-omics analysis of Hanwoo muscle satellite cells to advance cultured meat production"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01266-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a670f89a9f01a8a4",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Spirulina platensis extract as a biogenic redox mediator for enhanced microbial fuel cell performance"
-      },
-      "summary": {
-        "en": "Spirulina platensis extract as a biogenic redox mediator for enhanced microbial fuel cell performance"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-76077-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "fba0eb99548024ac",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Taxonomic diversity and membrane-disruptive antibacterial activity of endophytic fungi isolated from Neocarya macrophylla against multidrug-resistant gram-negative bacteria"
-      },
-      "summary": {
-        "en": "Taxonomic diversity and membrane-disruptive antibacterial activity of endophytic fungi isolated from Neocarya macrophylla against multidrug-resistant gram-negative bacteria"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82751-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

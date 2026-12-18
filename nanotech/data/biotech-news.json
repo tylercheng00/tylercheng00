@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:28:07.204068Z",
+  "updatedAt": "2026-12-18T12:11:22.045977Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,94 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "2954665b5af68bd0",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
+      },
+      "summary": {
+        "en": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes."
+      },
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f21329e835c48674",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "‘We have to fly off island for radiation and chemotherapy’"
+      },
+      "summary": {
+        "en": "HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Honolulu serves as a medical…"
+      },
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "22e286c773cf7233",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
+      },
+      "summary": {
+        "en": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief."
+      },
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "17d4fce4b94a1c58",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
+      },
+      "summary": {
+        "en": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion."
+      },
+      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "975b0e97c61ae3ed",
       "publishedAt": "2026-12-17T17:13:00Z",
@@ -240,20 +328,20 @@
       }
     },
     {
-      "id": "49b97087c78a3fa7",
-      "publishedAt": "2026-12-17T13:22:36Z",
-      "source": "STAT",
+      "id": "5d0a12dcdcee777f",
+      "publishedAt": "2026-12-18T11:00:00Z",
+      "source": "BioPharma Dive",
       "title": {
-        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
+        "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
       },
       "summary": {
-        "en": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds."
+        "en": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround."
       },
-      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
       "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -276,94 +364,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "168d2dc1d8276439",
-      "publishedAt": "2026-12-17T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-      },
-      "summary": {
-        "en": "When it comes to family medicine, “medical schools have a messaging problem.”"
-      },
-      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3e5535f8005a02f9",
-      "publishedAt": "2026-12-17T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-      },
-      "summary": {
-        "en": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland."
-      },
-      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1c5a3ee1de6d1d3f",
-      "publishedAt": "2026-12-17T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "How health insurers built a system that ensures they come out ahead"
-      },
-      "summary": {
-        "en": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts."
-      },
-      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0ee92cb4f688cab4",
-      "publishedAt": "2026-12-16T21:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "GSK gains COPD drug in buyout of stealthy startup"
-      },
-      "summary": {
-        "en": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
-      },
-      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",

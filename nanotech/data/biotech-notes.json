@@ -1,94 +1,94 @@
 {
   "day": "2026-12-18",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-18T04:28:07.271886Z",
+  "updatedAt": "2026-12-18T12:11:22.205461Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-18": [
       {
-        "id": "975b0e97c61ae3ed",
-        "publishedAt": "2026-12-17",
+        "id": "2954665b5af68bd0",
+        "publishedAt": "2026-12-18",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+          "zh-Hans": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+          "en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。報導寫道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "f21329e835c48674",
+        "publishedAt": "2026-12-18",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "‘We have to fly off island for radiation and chemotherapy’",
+          "zh-Hans": "‘We have to fly off island for radiation and chemotherapy’",
+          "en": "‘We have to fly off island for radiation and chemotherapy’"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「‘We have to fly off island for radiation and chemotherapy’」。報導寫道：HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "22e286c773cf7233",
+        "publishedAt": "2026-12-18",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+          "zh-Hans": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+          "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。報導寫道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+          "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "17d4fce4b94a1c58",
+        "publishedAt": "2026-12-18",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+          "zh-Hans": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+          "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。報導寫道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "5d0a12dcdcee777f",
+        "publishedAt": "2026-12-18",
         "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+        "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
         "title": {
-          "zh-Hant": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-          "zh-Hans": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-          "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
+          "zh-Hant": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+          "zh-Hans": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+          "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 17 日 的報導，題目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。報導寫道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "49b97087c78a3fa7",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "When is Tamiflu actually effective? New research puts antiviral to test",
-          "zh-Hans": "When is Tamiflu actually effective? New research puts antiviral to test",
-          "en": "When is Tamiflu actually effective? New research puts antiviral to test"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「When is Tamiflu actually effective? New research puts antiviral to test」。報導寫道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "168d2dc1d8276439",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-          "zh-Hans": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-          "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。報導寫道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "3e5535f8005a02f9",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-          "zh-Hans": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-          "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。報導寫道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "1c5a3ee1de6d1d3f",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "How health insurers built a system that ensures they come out ahead",
-          "zh-Hans": "How health insurers built a system that ensures they come out ahead",
-          "en": "How health insurers built a system that ensures they come out ahead"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「How health insurers built a system that ensures they come out ahead」。報導寫道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。報導寫道：Genmab’s revenue is mostly based on royalties. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-18"
       }
@@ -357,87 +357,87 @@
   },
   "articles": [
     {
-      "id": "975b0e97c61ae3ed",
-      "publishedAt": "2026-12-17",
+      "id": "2954665b5af68bd0",
+      "publishedAt": "2026-12-18",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+        "zh-Hans": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+        "en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。報導寫道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "f21329e835c48674",
+      "publishedAt": "2026-12-18",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "‘We have to fly off island for radiation and chemotherapy’",
+        "zh-Hans": "‘We have to fly off island for radiation and chemotherapy’",
+        "en": "‘We have to fly off island for radiation and chemotherapy’"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「‘We have to fly off island for radiation and chemotherapy’」。報導寫道：HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "22e286c773cf7233",
+      "publishedAt": "2026-12-18",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+        "zh-Hans": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+        "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。報導寫道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+        "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "17d4fce4b94a1c58",
+      "publishedAt": "2026-12-18",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+        "zh-Hans": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+        "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。報導寫道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "5d0a12dcdcee777f",
+      "publishedAt": "2026-12-18",
       "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
       "title": {
-        "zh-Hant": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-        "zh-Hans": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-        "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
+        "zh-Hant": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+        "zh-Hans": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+        "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 17 日 的報導，題目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。報導寫道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "49b97087c78a3fa7",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "When is Tamiflu actually effective? New research puts antiviral to test",
-        "zh-Hans": "When is Tamiflu actually effective? New research puts antiviral to test",
-        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「When is Tamiflu actually effective? New research puts antiviral to test」。報導寫道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "168d2dc1d8276439",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-        "zh-Hans": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。報導寫道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "3e5535f8005a02f9",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-        "zh-Hans": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。報導寫道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "1c5a3ee1de6d1d3f",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "How health insurers built a system that ensures they come out ahead",
-        "zh-Hans": "How health insurers built a system that ensures they come out ahead",
-        "en": "How health insurers built a system that ensures they come out ahead"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「How health insurers built a system that ensures they come out ahead」。報導寫道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。報導寫道：Genmab’s revenue is mostly based on royalties. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-18"
     },
