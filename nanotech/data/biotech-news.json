@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:11:22.045977Z",
+  "updatedAt": "2026-12-18T20:40:03.594084Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -14,11 +14,55 @@
     "pubmed-eutils"
   ],
   "errors": [
-    "fail fda-press: HTTP Error 404: Not Found",
-    "fail fda-biologics: HTTP Error 404: Not Found",
+    "fail fda-press: HTTP Error 401: Unauthorized",
+    "fail fda-biologics: HTTP Error 401: Unauthorized",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "d4b5c079e7bd0b8e",
+      "publishedAt": "2026-12-18T16:53:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Novo to undercut Lilly on price with new obesity drug"
+      },
+      "summary": {
+        "en": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share."
+      },
+      "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3f2ff16dc2014a96",
+      "publishedAt": "2026-12-18T15:13:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Tenaya to offload gene therapy work; EyePoint cuts more staff"
+      },
+      "summary": {
+        "en": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax."
+      },
+      "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "2954665b5af68bd0",
       "publishedAt": "2026-12-18T09:30:00Z",
@@ -49,7 +93,7 @@
         "en": "‘We have to fly off island for radiation and chemotherapy’"
       },
       "summary": {
-        "en": "HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Honolulu serves as a medical…"
+        "en": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories."
       },
       "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
       "linkLabel": {
@@ -100,6 +144,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3003eb8317f394c3",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures"
+      },
+      "summary": {
+        "en": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81144-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -162,28 +228,6 @@
         "en": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic."
       },
       "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6f8e674b31cb0daa",
-      "publishedAt": "2026-12-16T15:13:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
-      },
-      "summary": {
-        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors."
-      },
-      "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
@@ -284,28 +328,6 @@
       }
     },
     {
-      "id": "c65125d54f9c43eb",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
-      },
-      "summary": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03412-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ae87fb8947f4bc86",
       "publishedAt": "2026-12-08T00:25:16Z",
       "source": "ScienceDaily",
@@ -320,28 +342,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5d0a12dcdcee777f",
-      "publishedAt": "2026-12-18T11:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
-      },
-      "summary": {
-        "en": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround."
-      },
-      "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
