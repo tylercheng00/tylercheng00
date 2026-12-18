@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-17T21:52:36.763255Z",
+  "updatedAt": "2026-12-18T04:28:07.202167Z",
   "items": [
+    {
+      "id": "1404f99ca16cb603",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Engineering a male-specific fluorescent reporter using doublesex alternative splicing in the Mediterranean fruit fly"
+      },
+      "summary": {
+        "en": "Engineering a male-specific fluorescent reporter using doublesex alternative splicing in the Mediterranean fruit fly"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84157-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "250c9585e5791b5a",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "The lectin-like protein HvAb1 is a key component in the underwater adhesion of Hydra"
+      },
+      "summary": {
+        "en": "The lectin-like protein HvAb1 is a key component in the underwater adhesion of Hydra"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84761-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3730bcd397686ccc",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents"
+      },
+      "summary": {
+        "en": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84691-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "23c58ef14cbe5143",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "The Artemis I mission reshaped seed amino acid composition and post-flight plant growth in a genotype-dependent manner"
+      },
+      "summary": {
+        "en": "The Artemis I mission reshaped seed amino acid composition and post-flight plant growth in a genotype-dependent manner"
+      },
+      "url": "https://www.nature.com/articles/s41526-026-00693-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "de2313899f796480",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A context-aware single-cell proteomics analysis pipeline"
+      },
+      "summary": {
+        "en": "A context-aware single-cell proteomics analysis pipeline"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81115-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a0e6f2ffa0eb83d6",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Nematicidal activity of Artemisia annua and Melia azedarach extract and their essential oil nanoemulsions on citrus nematode, Tylenchulus semipentrans"
+      },
+      "summary": {
+        "en": "Nematicidal activity of Artemisia annua and Melia azedarach extract and their essential oil nanoemulsions on citrus nematode, Tylenchulus semipentrans"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84827-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "975b0e97c61ae3ed",
       "publishedAt": "2026-12-17T17:13:00Z",
@@ -2498,138 +2630,6 @@
         "en": "Taxonomic diversity and membrane-disruptive antibacterial activity of endophytic fungi isolated from Neocarya macrophylla against multidrug-resistant gram-negative bacteria"
       },
       "url": "https://www.nature.com/articles/s41598-026-82751-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2a44c36f900d8d44",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Blue light-cured thiol-ene fish gelatin as a tunable hydrogel platform for periodontitis therapy"
-      },
-      "summary": {
-        "en": "Blue light-cured thiol-ene fish gelatin as a tunable hydrogel platform for periodontitis therapy"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82045-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "60059e78093fa61b",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "The vetiver genome reveals the biosynthesis of its signature fragrance"
-      },
-      "summary": {
-        "en": "The vetiver genome reveals the biosynthesis of its signature fragrance"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80813-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b3e6e82f0df773ea",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation"
-      },
-      "summary": {
-        "en": "Pumpkin seed meal reduces methane emissions and modulates in vitro ruminal fermentation"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-70797-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ef12a017082b276e",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Orally dissolving pH-responsive films based on nitrogen-doped carbon nanoflowers from golden berry shells and carboxymethyl holocellulose"
-      },
-      "summary": {
-        "en": "Orally dissolving pH-responsive films based on nitrogen-doped carbon nanoflowers from golden berry shells and carboxymethyl holocellulose"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-78700-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9b971adbb8d557c9",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A mutated JASON homologue is associated with extensive spontaneous polyploidization in Hydrangea macrophylla"
-      },
-      "summary": {
-        "en": "A mutated JASON homologue is associated with extensive spontaneous polyploidization in Hydrangea macrophylla"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83619-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2e3e9d5fee0dbb7c",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Sustainable enhancement of onion (Allium cepa) by inoculation with Nostoc punctiforme and Chlorella pyrenoidosa extract"
-      },
-      "summary": {
-        "en": "Sustainable enhancement of onion (Allium cepa) by inoculation with Nostoc punctiforme and Chlorella pyrenoidosa extract"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-77389-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
