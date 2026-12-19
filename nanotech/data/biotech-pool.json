@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-19T04:21:57.862307Z",
+  "updatedAt": "2026-12-19T11:38:23.195281Z",
   "items": [
+    {
+      "id": "79b4a918822c6023",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly"
+      },
+      "summary": {
+        "en": "DNAzyme chimera-catalyzed interpeptides’ dityrosine bonding for customized DNA/Peptide assembly"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80068-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "79edc0db46ac68f4",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Alginate–chitosan–fructooligosaccharide composite beads for probiotic survival and stability"
+      },
+      "summary": {
+        "en": "Alginate–chitosan–fructooligosaccharide composite beads for probiotic survival and stability"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81784-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "872f8fb18fba29af",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "PLOP-FISH-based cytogenomic characterization of Triticum species and subspecies with complementary phenotypic characterization"
+      },
+      "summary": {
+        "en": "PLOP-FISH-based cytogenomic characterization of Triticum species and subspecies with complementary phenotypic characterization"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-83603-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1705b91829dba707",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss"
+      },
+      "summary": {
+        "en": "Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss"
+      },
+      "url": "https://www.nature.com/articles/s41536-026-00526-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "b8e461ada7ebdd73",
       "publishedAt": "2026-12-19T00:00:00Z",
@@ -12,6 +100,50 @@
         "en": "Multifunctional surface integrity and biological behavior of µ-EDM-induced SLM printed Ti-alloy"
       },
       "url": "https://www.nature.com/articles/s41598-026-84588-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e3edf7f3bfe21f3f",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Hydrophobically modified chitosan nanocarriers for co-delivery of amoxicillin and lansoprazole against Helicobacter pylori"
+      },
+      "summary": {
+        "en": "Hydrophobically modified chitosan nanocarriers for co-delivery of amoxicillin and lansoprazole against Helicobacter pylori"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84694-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a8ef3d91dfd9c38b",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Modified pea protein-iota carrageenan interactions for developing pea protein-based emulsion gels"
+      },
+      "summary": {
+        "en": "Modified pea protein-iota carrageenan interactions for developing pea protein-based emulsion gels"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84956-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -750,28 +882,6 @@
       }
     },
     {
-      "id": "880f2ca8a63bad79",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
-      },
-      "summary": {
-        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
-      },
-      "url": "https://www.nature.com/articles/s41541-026-01626-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "b4ccdca13b19ae7c",
       "publishedAt": "2026-12-17T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -826,6 +936,28 @@
         "en": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans"
       },
       "url": "https://www.nature.com/articles/s41598-026-83808-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "880f2ca8a63bad79",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
+      },
+      "summary": {
+        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
+      },
+      "url": "https://www.nature.com/articles/s41541-026-01626-2",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2498,138 +2630,6 @@
         "en": "Rewiring of nitrogen metabolism supports guanidine production in engineered Synechocystis sp. PCC 6803"
       },
       "url": "https://www.nature.com/articles/s42003-026-11571-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f2bdcead798f29bd",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments"
-      },
-      "summary": {
-        "en": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01255-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0de58323eaae8247",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Territorial characterization of fermented foods informed by microbiota composition"
-      },
-      "summary": {
-        "en": "Territorial characterization of fermented foods informed by microbiota composition"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01260-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5bc7301929c54f31",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management"
-      },
-      "summary": {
-        "en": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80057-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "223cf3c19893bc82",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Targeted lysC T311I modification in Corynebacterium glutamicum and preliminary assessment of ninhydrin-derived L-lysine-equivalent accumulation"
-      },
-      "summary": {
-        "en": "Targeted lysC T311I modification in Corynebacterium glutamicum and preliminary assessment of ninhydrin-derived L-lysine-equivalent accumulation"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83199-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "442f0b3da6482c88",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "RNAGenesis: a generative foundation model for functional RNA therapeutics"
-      },
-      "summary": {
-        "en": "RNAGenesis: a generative foundation model for functional RNA therapeutics"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80093-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "290e2e882f1b4678",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Spatially resolved multicompartmental responses in a sebocyte spheroid-integrated skin microphysiological system"
-      },
-      "summary": {
-        "en": "Spatially resolved multicompartmental responses in a sebocyte spheroid-integrated skin microphysiological system"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80845-6",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

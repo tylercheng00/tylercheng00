@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:21:57.864777Z",
+  "updatedAt": "2026-12-19T11:38:23.196731Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -196,28 +196,6 @@
       }
     },
     {
-      "id": "880f2ca8a63bad79",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
-      },
-      "summary": {
-        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
-      },
-      "url": "https://www.nature.com/articles/s41541-026-01626-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "a7897d0986aad608",
       "publishedAt": "2026-12-16T16:27:35Z",
       "source": "BioPharma Dive",
@@ -316,6 +294,28 @@
         "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
       },
       "url": "https://www.nature.com/articles/s41587-026-03421-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c65125d54f9c43eb",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "First plasmid DNA immunotherapy gets FDA nod"
+      },
+      "summary": {
+        "en": "First plasmid DNA immunotherapy gets FDA nod"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03412-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
