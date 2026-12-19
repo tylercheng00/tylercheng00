@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-18T21:41:19.352327Z",
+  "updatedAt": "2026-12-19T04:21:57.862307Z",
   "items": [
+    {
+      "id": "b8e461ada7ebdd73",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multifunctional surface integrity and biological behavior of µ-EDM-induced SLM printed Ti-alloy"
+      },
+      "summary": {
+        "en": "Multifunctional surface integrity and biological behavior of µ-EDM-induced SLM printed Ti-alloy"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84588-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "d4b5c079e7bd0b8e",
       "publishedAt": "2026-12-18T16:53:00Z",
@@ -452,6 +474,28 @@
         "en": "Functionalized magnetic bentonite nanocomposite as a support for diaphorase immobilization in biocatalytic applications"
       },
       "url": "https://www.nature.com/articles/s41598-026-84675-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "9fe883232ff27efb",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization"
+      },
+      "summary": {
+        "en": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84927-9",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2586,50 +2630,6 @@
         "en": "Spatially resolved multicompartmental responses in a sebocyte spheroid-integrated skin microphysiological system"
       },
       "url": "https://www.nature.com/articles/s41467-026-80845-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "637680979a343e6b",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Readable is not enough: large language models should anchor information on male infertility to clinical guidelines"
-      },
-      "summary": {
-        "en": "Readable is not enough: large language models should anchor information on male infertility to clinical guidelines"
-      },
-      "url": "https://www.nature.com/articles/s41443-026-01402-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "562305e2dc3d99ee",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Polyphenol and diterpenoid accumulation and associated gene expression in Salvia atropatana hairy root cultures"
-      },
-      "summary": {
-        "en": "Polyphenol and diterpenoid accumulation and associated gene expression in Salvia atropatana hairy root cultures"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84507-x",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
