@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:40:27.074809Z",
+  "updatedAt": "2026-12-19T19:54:28.405006Z",
   "items": [
     {
       "id": "cd4b2f8cd6ecc6d7",
@@ -122,6 +122,28 @@
         "en": "Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss"
       },
       "url": "https://www.nature.com/articles/s41536-026-00526-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e43c0c4a6b3e4d5e",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
+      },
+      "summary": {
+        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84717-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2608,28 +2630,6 @@
         "en": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical…"
       },
       "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "34231d7d7638e692",
-      "publishedAt": "2026-12-14T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?"
-      },
-      "summary": {
-        "en": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?"
-      },
-      "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
