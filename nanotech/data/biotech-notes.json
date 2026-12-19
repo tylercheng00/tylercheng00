@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-19T11:38:23.242345Z",
+  "updatedAt": "2026-12-19T16:40:27.131300Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-19": [
+    "2026-12-20": [
       {
         "id": "d4b5c079e7bd0b8e",
         "publishedAt": "2026-12-18",
@@ -22,7 +22,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Novo to undercut Lilly on price with new obesity drug」。报道写道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
           "en": "BioPharma Dive, 18 December: Novo to undercut Lilly on price with new obesity drug. The report says: Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "3f2ff16dc2014a96",
@@ -39,7 +39,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
           "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "2954665b5af68bd0",
@@ -56,7 +56,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "f21329e835c48674",
@@ -73,7 +73,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "22e286c773cf7233",
@@ -90,10 +90,10 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
           "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       }
     ],
-    "2026-12-18": [
+    "2026-12-19": [
       {
         "id": "17d4fce4b94a1c58",
         "publishedAt": "2026-12-18",
@@ -109,7 +109,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "d8ec3398592a9053",
@@ -126,7 +126,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「CDC director announces some laid-off employees are returning to agency」。报道写道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: CDC director announces some laid-off employees are returning to agency. The report says: The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "b015a414a41f6f67",
@@ -143,7 +143,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。报道写道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: JAMA expresses concern over ‘Havana syndrome’ investigations. The report says: Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "5d0a12dcdcee777f",
@@ -160,7 +160,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "2aa265139b01720d",
@@ -176,6 +176,93 @@
           "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。報導寫道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。报道写道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-19"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "id": "975b0e97c61ae3ed",
+        "publishedAt": "2026-12-17",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+        "title": {
+          "zh-Hant": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+          "zh-Hans": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+          "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 17 日 的報導，題目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。報導寫道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "49b97087c78a3fa7",
+        "publishedAt": "2026-12-17",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "When is Tamiflu actually effective? New research puts antiviral to test",
+          "zh-Hans": "When is Tamiflu actually effective? New research puts antiviral to test",
+          "en": "When is Tamiflu actually effective? New research puts antiviral to test"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「When is Tamiflu actually effective? New research puts antiviral to test」。報導寫道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "168d2dc1d8276439",
+        "publishedAt": "2026-12-17",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+          "zh-Hans": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+          "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。報導寫道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "3e5535f8005a02f9",
+        "publishedAt": "2026-12-17",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+          "zh-Hans": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+          "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。報導寫道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
+      },
+      {
+        "id": "1c5a3ee1de6d1d3f",
+        "publishedAt": "2026-12-17",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "How health insurers built a system that ensures they come out ahead",
+          "zh-Hans": "How health insurers built a system that ensures they come out ahead",
+          "en": "How health insurers built a system that ensures they come out ahead"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「How health insurers built a system that ensures they come out ahead」。報導寫道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-18"
       }
@@ -266,93 +353,6 @@
         },
         "day": "2026-12-17"
       }
-    ],
-    "2026-12-16": [
-      {
-        "id": "6042d9b034d6bf9f",
-        "publishedAt": "2026-12-15",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-        "title": {
-          "zh-Hant": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-          "zh-Hans": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-          "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 15 日 的報導，題目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。報導寫道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
-          "zh-Hans": "BioPharma Dive 在 12 月 15 日 的报道，题目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。报道写道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
-          "en": "BioPharma Dive, 15 December: Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study. The report says: While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
-        },
-        "day": "2026-12-16"
-      },
-      {
-        "id": "cfbdcef6d237b709",
-        "publishedAt": "2026-12-15",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Congress bans disability discrimination in organ transplants",
-          "zh-Hans": "Congress bans disability discrimination in organ transplants",
-          "en": "Congress bans disability discrimination in organ transplants"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Congress bans disability discrimination in organ transplants」。報導寫道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Congress bans disability discrimination in organ transplants」。报道写道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 15 December: Congress bans disability discrimination in organ transplants. The report says: Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-16"
-      },
-      {
-        "id": "ea8889d228dbcf34",
-        "publishedAt": "2026-12-15",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Medical school should split into physician and surgery tracks",
-          "zh-Hans": "Opinion: Medical school should split into physician and surgery tracks",
-          "en": "Opinion: Medical school should split into physician and surgery tracks"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medical school should split into physician and surgery tracks」。報導寫道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medical school should split into physician and surgery tracks」。报道写道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 15 December: Opinion: Medical school should split into physician and surgery tracks. The report says: \"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-16"
-      },
-      {
-        "id": "4a98c8d7f365304f",
-        "publishedAt": "2026-12-15",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-          "zh-Hans": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-          "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。報導寫道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。报道写道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 15 December: Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan. The report says: The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-16"
-      },
-      {
-        "id": "e0389c3e4a3fdd99",
-        "publishedAt": "2026-12-14",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-          "zh-Hans": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-          "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 14 日 的報導，題目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。報導寫道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 14 日 的报道，题目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。报道写道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 14 December: Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap. The report says: Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-16"
-      }
     ]
   },
   "articles": [
@@ -371,7 +371,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Novo to undercut Lilly on price with new obesity drug」。报道写道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "BioPharma Dive, 18 December: Novo to undercut Lilly on price with new obesity drug. The report says: Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "3f2ff16dc2014a96",
@@ -388,7 +388,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
         "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "2954665b5af68bd0",
@@ -405,7 +405,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "f21329e835c48674",
@@ -422,7 +422,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "22e286c773cf7233",
@@ -439,7 +439,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
         "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "17d4fce4b94a1c58",
@@ -456,7 +456,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "d8ec3398592a9053",
@@ -473,7 +473,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「CDC director announces some laid-off employees are returning to agency」。报道写道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: CDC director announces some laid-off employees are returning to agency. The report says: The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "b015a414a41f6f67",
@@ -490,7 +490,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。报道写道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: JAMA expresses concern over ‘Havana syndrome’ investigations. The report says: Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "5d0a12dcdcee777f",
@@ -507,7 +507,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "2aa265139b01720d",
@@ -523,6 +523,91 @@
         "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。報導寫道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。报道写道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-19"
+    },
+    {
+      "id": "975b0e97c61ae3ed",
+      "publishedAt": "2026-12-17",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "title": {
+        "zh-Hant": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+        "zh-Hans": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+        "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 17 日 的報導，題目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。報導寫道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "49b97087c78a3fa7",
+      "publishedAt": "2026-12-17",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "When is Tamiflu actually effective? New research puts antiviral to test",
+        "zh-Hans": "When is Tamiflu actually effective? New research puts antiviral to test",
+        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「When is Tamiflu actually effective? New research puts antiviral to test」。報導寫道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "168d2dc1d8276439",
+      "publishedAt": "2026-12-17",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+        "zh-Hans": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。報導寫道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "3e5535f8005a02f9",
+      "publishedAt": "2026-12-17",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+        "zh-Hans": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。報導寫道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
+    },
+    {
+      "id": "1c5a3ee1de6d1d3f",
+      "publishedAt": "2026-12-17",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "How health insurers built a system that ensures they come out ahead",
+        "zh-Hans": "How health insurers built a system that ensures they come out ahead",
+        "en": "How health insurers built a system that ensures they come out ahead"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「How health insurers built a system that ensures they come out ahead」。報導寫道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-18"
     },
@@ -610,91 +695,6 @@
         "en": "STAT, 16 December: After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos. The report says: After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-17"
-    },
-    {
-      "id": "6042d9b034d6bf9f",
-      "publishedAt": "2026-12-15",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-      "title": {
-        "zh-Hant": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-        "zh-Hans": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-        "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 15 日 的報導，題目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。報導寫道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
-        "zh-Hans": "BioPharma Dive 在 12 月 15 日 的报道，题目是「Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study」。报道写道：While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
-        "en": "BioPharma Dive, 15 December: Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study. The report says: While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
-      },
-      "day": "2026-12-16"
-    },
-    {
-      "id": "cfbdcef6d237b709",
-      "publishedAt": "2026-12-15",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Congress bans disability discrimination in organ transplants",
-        "zh-Hans": "Congress bans disability discrimination in organ transplants",
-        "en": "Congress bans disability discrimination in organ transplants"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Congress bans disability discrimination in organ transplants」。報導寫道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Congress bans disability discrimination in organ transplants」。报道写道：Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 15 December: Congress bans disability discrimination in organ transplants. The report says: Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-16"
-    },
-    {
-      "id": "ea8889d228dbcf34",
-      "publishedAt": "2026-12-15",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Medical school should split into physician and surgery tracks",
-        "zh-Hans": "Opinion: Medical school should split into physician and surgery tracks",
-        "en": "Opinion: Medical school should split into physician and surgery tracks"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medical school should split into physician and surgery tracks」。報導寫道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medical school should split into physician and surgery tracks」。报道写道：\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 15 December: Opinion: Medical school should split into physician and surgery tracks. The report says: \"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\" Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-16"
-    },
-    {
-      "id": "4a98c8d7f365304f",
-      "publishedAt": "2026-12-15",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-        "zh-Hans": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-        "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 15 日 的報導，題目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。報導寫道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 15 日 的报道，题目是「Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan」。报道写道：The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 15 December: Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan. The report says: The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-16"
-    },
-    {
-      "id": "e0389c3e4a3fdd99",
-      "publishedAt": "2026-12-14",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-        "zh-Hans": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-        "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 14 日 的報導，題目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。報導寫道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 14 日 的报道，题目是「Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap」。报道写道：Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 14 December: Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap. The report says: Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-16"
     }
   ],
   "disclaimer": {
