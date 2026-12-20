@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-20T11:46:15.036818Z",
+  "updatedAt": "2026-12-20T16:58:45.342232Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-20": [
+    "2026-12-21": [
       {
         "id": "d4b5c079e7bd0b8e",
         "publishedAt": "2026-12-18",
@@ -22,7 +22,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Novo to undercut Lilly on price with new obesity drug」。报道写道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
           "en": "BioPharma Dive, 18 December: Novo to undercut Lilly on price with new obesity drug. The report says: Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
         },
-        "day": "2026-12-20"
+        "day": "2026-12-21"
       },
       {
         "id": "3f2ff16dc2014a96",
@@ -39,7 +39,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
           "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
         },
-        "day": "2026-12-20"
+        "day": "2026-12-21"
       },
       {
         "id": "2954665b5af68bd0",
@@ -56,7 +56,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-20"
+        "day": "2026-12-21"
       },
       {
         "id": "f21329e835c48674",
@@ -73,7 +73,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-20"
+        "day": "2026-12-21"
       },
       {
         "id": "22e286c773cf7233",
@@ -90,10 +90,10 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
           "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
         },
-        "day": "2026-12-20"
+        "day": "2026-12-21"
       }
     ],
-    "2026-12-19": [
+    "2026-12-20": [
       {
         "id": "17d4fce4b94a1c58",
         "publishedAt": "2026-12-18",
@@ -109,7 +109,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "d8ec3398592a9053",
@@ -126,7 +126,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「CDC director announces some laid-off employees are returning to agency」。报道写道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: CDC director announces some laid-off employees are returning to agency. The report says: The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "b015a414a41f6f67",
@@ -143,7 +143,7 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。报道写道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: JAMA expresses concern over ‘Havana syndrome’ investigations. The report says: Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "5d0a12dcdcee777f",
@@ -160,7 +160,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       },
       {
         "id": "2aa265139b01720d",
@@ -177,10 +177,10 @@
           "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。报道写道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-19"
+        "day": "2026-12-20"
       }
     ],
-    "2026-12-18": [
+    "2026-12-19": [
       {
         "id": "975b0e97c61ae3ed",
         "publishedAt": "2026-12-17",
@@ -196,7 +196,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "49b97087c78a3fa7",
@@ -213,7 +213,7 @@
           "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "168d2dc1d8276439",
@@ -230,7 +230,7 @@
           "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "3e5535f8005a02f9",
@@ -247,7 +247,7 @@
           "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       },
       {
         "id": "1c5a3ee1de6d1d3f",
@@ -264,10 +264,10 @@
           "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-18"
+        "day": "2026-12-19"
       }
     ],
-    "2026-12-17": [
+    "2026-12-18": [
       {
         "id": "a7897d0986aad608",
         "publishedAt": "2026-12-16",
@@ -283,24 +283,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Adicet cuts staff, gives up on autoimmune cell therapy」。报道写道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 16 December: Adicet cuts staff, gives up on autoimmune cell therapy. The report says: Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-17"
-      },
-      {
-        "id": "6f8e674b31cb0daa",
-        "publishedAt": "2026-12-16",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
-        "title": {
-          "zh-Hant": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-          "zh-Hans": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-          "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。報導寫道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。报道写道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 16 December: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns. The report says: An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-17"
+        "day": "2026-12-18"
       },
       {
         "id": "0ee92cb4f688cab4",
@@ -317,7 +300,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-17"
+        "day": "2026-12-18"
       },
       {
         "id": "667db29a9daf4621",
@@ -334,7 +317,7 @@
           "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Cellular & Gene Therapy Guidances」。报道写道：This page contains a listing of cellular and gene therapy guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 16 December: Cellular & Gene Therapy Guidances. The report says: This page contains a listing of cellular and gene therapy guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-17"
+        "day": "2026-12-18"
       },
       {
         "id": "e8db96421821ea81",
@@ -351,7 +334,24 @@
           "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos」。报道写道：After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 16 December: After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos. The report says: After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-17"
+        "day": "2026-12-18"
+      },
+      {
+        "id": "9b4373b2d4ac7c01",
+        "publishedAt": "2026-12-16",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+        "title": {
+          "zh-Hant": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+          "zh-Hans": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+          "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。報導寫道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。报道写道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 16 December: Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits. The report says: The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-18"
       }
     ]
   },
@@ -371,7 +371,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Novo to undercut Lilly on price with new obesity drug」。报道写道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "BioPharma Dive, 18 December: Novo to undercut Lilly on price with new obesity drug. The report says: Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
       },
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     },
     {
       "id": "3f2ff16dc2014a96",
@@ -388,7 +388,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
         "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
       },
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     },
     {
       "id": "2954665b5af68bd0",
@@ -405,7 +405,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     },
     {
       "id": "f21329e835c48674",
@@ -422,7 +422,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     },
     {
       "id": "22e286c773cf7233",
@@ -439,7 +439,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
         "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
       },
-      "day": "2026-12-20"
+      "day": "2026-12-21"
     },
     {
       "id": "17d4fce4b94a1c58",
@@ -456,7 +456,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "d8ec3398592a9053",
@@ -473,7 +473,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「CDC director announces some laid-off employees are returning to agency」。报道写道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: CDC director announces some laid-off employees are returning to agency. The report says: The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "b015a414a41f6f67",
@@ -490,7 +490,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。报道写道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: JAMA expresses concern over ‘Havana syndrome’ investigations. The report says: Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "5d0a12dcdcee777f",
@@ -507,7 +507,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "2aa265139b01720d",
@@ -524,7 +524,7 @@
         "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。报道写道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-19"
+      "day": "2026-12-20"
     },
     {
       "id": "975b0e97c61ae3ed",
@@ -541,7 +541,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "49b97087c78a3fa7",
@@ -558,7 +558,7 @@
         "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "168d2dc1d8276439",
@@ -575,7 +575,7 @@
         "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "3e5535f8005a02f9",
@@ -592,7 +592,7 @@
         "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "1c5a3ee1de6d1d3f",
@@ -609,7 +609,7 @@
         "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-18"
+      "day": "2026-12-19"
     },
     {
       "id": "a7897d0986aad608",
@@ -626,24 +626,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Adicet cuts staff, gives up on autoimmune cell therapy」。报道写道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 16 December: Adicet cuts staff, gives up on autoimmune cell therapy. The report says: Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-17"
-    },
-    {
-      "id": "6f8e674b31cb0daa",
-      "publishedAt": "2026-12-16",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
-      "title": {
-        "zh-Hant": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-        "zh-Hans": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-        "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。報導寫道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns」。报道写道：An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 16 December: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns. The report says: An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-17"
+      "day": "2026-12-18"
     },
     {
       "id": "0ee92cb4f688cab4",
@@ -660,7 +643,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-17"
+      "day": "2026-12-18"
     },
     {
       "id": "667db29a9daf4621",
@@ -677,7 +660,7 @@
         "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Cellular & Gene Therapy Guidances」。报道写道：This page contains a listing of cellular and gene therapy guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "FDA biologics, 16 December: Cellular & Gene Therapy Guidances. The report says: This page contains a listing of cellular and gene therapy guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-17"
+      "day": "2026-12-18"
     },
     {
       "id": "e8db96421821ea81",
@@ -694,7 +677,24 @@
         "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos」。报道写道：After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 16 December: After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos. The report says: After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-17"
+      "day": "2026-12-18"
+    },
+    {
+      "id": "9b4373b2d4ac7c01",
+      "publishedAt": "2026-12-16",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
+      "title": {
+        "zh-Hant": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+        "zh-Hans": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
+        "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。報導寫道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。报道写道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 16 December: Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits. The report says: The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-18"
     }
   ],
   "disclaimer": {

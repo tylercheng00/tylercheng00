@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:46:14.970793Z",
+  "updatedAt": "2026-12-20T16:58:45.250561Z",
   "items": [
     {
       "id": "914e9fdfa9f17384",
@@ -56,6 +56,72 @@
         "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
       },
       "url": "https://www.nature.com/articles/s41467-026-80874-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5210940b9f280c3a",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Decoding the RNAi machinery of Ampelomyces mycoparasites and their plant pathogenic and mycoparasitic relatives"
+      },
+      "summary": {
+        "en": "Decoding the RNAi machinery of Ampelomyces mycoparasites and their plant pathogenic and mycoparasitic relatives"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84955-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "528ef0c6be5d4f04",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multiplexed hormone immunoassays for women’s health on a regenerable silicon photonic chip"
+      },
+      "summary": {
+        "en": "Multiplexed hormone immunoassays for women’s health on a regenerable silicon photonic chip"
+      },
+      "url": "https://www.nature.com/articles/s44328-026-00123-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3aa3a3f4e76b2fce",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Analysis of chlorophyll fluorescence characteristics in F1 cultivar and inbred lines derived from octoploid strawberry (Fragaria × ananassa Duch.)"
+      },
+      "summary": {
+        "en": "Analysis of chlorophyll fluorescence characteristics in F1 cultivar and inbred lines derived from octoploid strawberry (Fragaria × ananassa Duch.)"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85155-x",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2568,72 +2634,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "df7f3af71ce1c403",
-      "publishedAt": "2026-12-14T20:05:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing"
-      },
-      "summary": {
-        "en": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
-      },
-      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c465283ad7da4f79",
-      "publishedAt": "2026-12-14T17:35:19Z",
-      "source": "STAT",
-      "title": {
-        "en": "Ohio reports first measles death in decades, in Wayne County"
-      },
-      "summary": {
-        "en": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland."
-      },
-      "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "00efb4b61d3eb7cf",
-      "publishedAt": "2026-12-14T17:13:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Cabaletta halts testing of autoimmune cell therapy after patient death"
-      },
-      "summary": {
-        "en": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns."
-      },
-      "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
