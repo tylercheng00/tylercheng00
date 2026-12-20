@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-20T04:03:10.965084Z",
+  "updatedAt": "2026-12-20T11:46:14.970793Z",
   "items": [
+    {
+      "id": "914e9fdfa9f17384",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation"
+      },
+      "summary": {
+        "en": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01342-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8cd615ad7f38123d",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb"
+      },
+      "summary": {
+        "en": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-68173-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "4af85788073377f3",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
+      },
+      "summary": {
+        "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80874-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "cd4b2f8cd6ecc6d7",
       "publishedAt": "2026-12-19T12:00:00Z",
@@ -2568,72 +2634,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bdbbe1e4e898596f",
-      "publishedAt": "2026-12-14T16:34:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study"
-      },
-      "summary": {
-        "en": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting."
-      },
-      "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c900e77e00f3985b",
-      "publishedAt": "2026-12-14T14:17:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "ASH ‘26: Carvykti’s edge, Disc’s second act and a Jakafi successor"
-      },
-      "summary": {
-        "en": "Some analysts came away from ASH skeptical a Gilead drug can compete with the leading multiple myeloma cell therapy. Meanwhile, a few emerging medicines could change how myelofibrosis is treated."
-      },
-      "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e8de2396d9e1a716",
-      "publishedAt": "2026-12-14T12:49:25Z",
-      "source": "STAT",
-      "title": {
-        "en": "What does it mean to be ‘cured’ of a cancer?"
-      },
-      "summary": {
-        "en": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical…"
-      },
-      "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
