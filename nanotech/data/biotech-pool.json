@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:58:21.819133Z",
+  "updatedAt": "2026-12-20T04:03:10.965084Z",
   "items": [
     {
       "id": "cd4b2f8cd6ecc6d7",
@@ -134,6 +134,28 @@
       }
     },
     {
+      "id": "e43c0c4a6b3e4d5e",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
+      },
+      "summary": {
+        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84717-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "b8e461ada7ebdd73",
       "publishedAt": "2026-12-19T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -210,28 +232,6 @@
         "en": "Modified pea protein-iota carrageenan interactions for developing pea protein-based emulsion gels"
       },
       "url": "https://www.nature.com/articles/s41598-026-84956-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e43c0c4a6b3e4d5e",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
-      },
-      "summary": {
-        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84717-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

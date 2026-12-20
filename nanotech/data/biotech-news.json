@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:58:21.820590Z",
+  "updatedAt": "2026-12-20T04:03:10.967495Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -328,16 +328,16 @@
       }
     },
     {
-      "id": "ae87fb8947f4bc86",
-      "publishedAt": "2026-12-08T00:25:16Z",
+      "id": "ade201e84101f7c7",
+      "publishedAt": "2026-12-17T12:15:25Z",
       "source": "ScienceDaily",
       "title": {
-        "en": "Four tiny molecular changes reveal a new way to rewire living cells"
+        "en": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
       },
       "summary": {
-        "en": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and…"
+        "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
       },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
@@ -350,16 +350,16 @@
       }
     },
     {
-      "id": "ade201e84101f7c7",
-      "publishedAt": "2026-12-17T12:15:25Z",
+      "id": "31dbe4b7e59d7c38",
+      "publishedAt": "2026-12-16T12:50:50Z",
       "source": "ScienceDaily",
       "title": {
-        "en": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
+        "en": "Scientists make healthier bread using an ingredient we usually throw away"
       },
       "summary": {
-        "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
+        "en": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch…"
       },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
