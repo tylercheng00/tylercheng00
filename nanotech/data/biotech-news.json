@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:35:50.294580Z",
+  "updatedAt": "2026-12-21T14:32:45.174223Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,94 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "29e37d73262ebf47",
+      "publishedAt": "2026-12-21T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
+      },
+      "summary": {
+        "en": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA"
+      },
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e95bff3becbd1543",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
+      },
+      "summary": {
+        "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01283-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3a8a4a067a2e92e1",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury"
+      },
+      "summary": {
+        "en": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81310-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2a8f7db63292b8e8",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer"
+      },
+      "summary": {
+        "en": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80381-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "d4b5c079e7bd0b8e",
       "publishedAt": "2026-12-18T16:53:00Z",
@@ -96,50 +184,6 @@
         "en": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories."
       },
       "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "22e286c773cf7233",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
-      },
-      "summary": {
-        "en": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief."
-      },
-      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "17d4fce4b94a1c58",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
-      },
-      "summary": {
-        "en": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion."
-      },
-      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -262,20 +306,20 @@
       }
     },
     {
-      "id": "914e9fdfa9f17384",
-      "publishedAt": "2026-12-20T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "82327a4b9c48221d",
+      "publishedAt": "2026-12-21T09:30:00Z",
+      "source": "STAT",
       "title": {
-        "en": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation"
+        "en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
       },
       "summary": {
-        "en": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation"
+        "en": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”"
       },
-      "url": "https://www.nature.com/articles/s41538-026-01342-0",
+      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -284,42 +328,20 @@
       }
     },
     {
-      "id": "8cd615ad7f38123d",
-      "publishedAt": "2026-12-20T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "d194389ebb8a85cb",
+      "publishedAt": "2026-12-21T08:45:11Z",
+      "source": "ScienceDaily",
       "title": {
-        "en": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb"
+        "en": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold"
       },
       "summary": {
-        "en": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb"
+        "en": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of…"
       },
-      "url": "https://www.nature.com/articles/s41598-026-68173-7",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4af85788073377f3",
-      "publishedAt": "2026-12-20T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
-      },
-      "summary": {
-        "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80874-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",
@@ -338,28 +360,6 @@
         "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "31dbe4b7e59d7c38",
-      "publishedAt": "2026-12-16T12:50:50Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists make healthier bread using an ingredient we usually throw away"
-      },
-      "summary": {
-        "en": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",

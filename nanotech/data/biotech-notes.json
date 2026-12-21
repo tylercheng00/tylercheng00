@@ -1,12 +1,63 @@
 {
   "day": "2026-12-21",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-21T04:35:50.354691Z",
+  "updatedAt": "2026-12-21T14:32:45.245485Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-21": [
+      {
+        "id": "29e37d73262ebf47",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+          "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+          "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
+          "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
+        },
+        "day": "2026-12-21"
+      },
+      {
+        "id": "82327a4b9c48221d",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+          "zh-Hans": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+          "en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。報導寫道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。报道写道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 21 December: Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity. The report says: “The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-21"
+      },
+      {
+        "id": "1fbcd6948e940980",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Incarcerated people should have the right to die",
+          "zh-Hans": "Opinion: Incarcerated people should have the right to die",
+          "en": "Opinion: Incarcerated people should have the right to die"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Incarcerated people should have the right to die」。報導寫道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Incarcerated people should have the right to die」。报道写道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 21 December: Opinion: Incarcerated people should have the right to die. The report says: “Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-21"
+      },
       {
         "id": "d4b5c079e7bd0b8e",
         "publishedAt": "2026-12-18",
@@ -38,57 +89,6 @@
           "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。報導寫道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
           "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
           "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
-        },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "2954665b5af68bd0",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-          "zh-Hans": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-          "en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。報導寫道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "f21329e835c48674",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "‘We have to fly off island for radiation and chemotherapy’",
-          "zh-Hans": "‘We have to fly off island for radiation and chemotherapy’",
-          "en": "‘We have to fly off island for radiation and chemotherapy’"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「‘We have to fly off island for radiation and chemotherapy’」。報導寫道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "22e286c773cf7233",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-          "zh-Hans": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-          "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。報導寫道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
-          "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
         },
         "day": "2026-12-21"
       }
@@ -357,6 +357,57 @@
   },
   "articles": [
     {
+      "id": "29e37d73262ebf47",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+        "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
+        "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
+      },
+      "day": "2026-12-21"
+    },
+    {
+      "id": "82327a4b9c48221d",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+        "zh-Hans": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+        "en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。報導寫道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。报道写道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 21 December: Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity. The report says: “The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-21"
+    },
+    {
+      "id": "1fbcd6948e940980",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Incarcerated people should have the right to die",
+        "zh-Hans": "Opinion: Incarcerated people should have the right to die",
+        "en": "Opinion: Incarcerated people should have the right to die"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Incarcerated people should have the right to die」。報導寫道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Incarcerated people should have the right to die」。报道写道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 21 December: Opinion: Incarcerated people should have the right to die. The report says: “Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-21"
+    },
+    {
       "id": "d4b5c079e7bd0b8e",
       "publishedAt": "2026-12-18",
       "source": "BioPharma Dive",
@@ -387,57 +438,6 @@
         "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。報導寫道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
         "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
         "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
-      },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "2954665b5af68bd0",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-        "zh-Hans": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-        "en": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。報導寫道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this」。报道写道：Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 18 December: Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this. The report says: Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "f21329e835c48674",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "‘We have to fly off island for radiation and chemotherapy’",
-        "zh-Hans": "‘We have to fly off island for radiation and chemotherapy’",
-        "en": "‘We have to fly off island for radiation and chemotherapy’"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「‘We have to fly off island for radiation and chemotherapy’」。報導寫道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「‘We have to fly off island for radiation and chemotherapy’」。报道写道：Distance has always been one of the greatest obstacles for rural cancer patients. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 18 December: ‘We have to fly off island for radiation and chemotherapy’. The report says: Distance has always been one of the greatest obstacles for rural cancer patients. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "22e286c773cf7233",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-        "zh-Hans": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
-        "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。報導寫道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options」。报道写道：For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
-        "en": "STAT, 18 December: In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options. The report says: For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
       },
       "day": "2026-12-21"
     },

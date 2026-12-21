@@ -1,6 +1,336 @@
 {
-  "updatedAt": "2026-12-21T04:35:50.289131Z",
+  "updatedAt": "2026-12-21T14:32:45.171788Z",
   "items": [
+    {
+      "id": "29e37d73262ebf47",
+      "publishedAt": "2026-12-21T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
+      },
+      "summary": {
+        "en": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA"
+      },
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "82327a4b9c48221d",
+      "publishedAt": "2026-12-21T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
+      },
+      "summary": {
+        "en": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”"
+      },
+      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1fbcd6948e940980",
+      "publishedAt": "2026-12-21T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Incarcerated people should have the right to die"
+      },
+      "summary": {
+        "en": "“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated."
+      },
+      "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e95bff3becbd1543",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
+      },
+      "summary": {
+        "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01283-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3a8a4a067a2e92e1",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury"
+      },
+      "summary": {
+        "en": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81310-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2a8f7db63292b8e8",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer"
+      },
+      "summary": {
+        "en": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80381-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e730a49c37191af4",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Base‑optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery"
+      },
+      "summary": {
+        "en": "Base‑optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery"
+      },
+      "url": "https://www.nature.com/articles/s41551-026-01835-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "06fe7bed341d5366",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "From non-targeted profiling to regulatory-relevant evidence: a tiered, multi-omics decision framework for cultivated meat safety"
+      },
+      "summary": {
+        "en": "From non-targeted profiling to regulatory-relevant evidence: a tiered, multi-omics decision framework for cultivated meat safety"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01304-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "6b6f186f067557dd",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Putting T cell engagers in motion"
+      },
+      "summary": {
+        "en": "Putting T cell engagers in motion"
+      },
+      "url": "https://www.nature.com/articles/s43018-026-01296-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5f7dd8de010224b7",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Effects of co-inoculation of Bradyrhizobium diazoefficiens USDA110 and Delftia acidovorans RAY209 on Glycine max growth and gene expression under abiotic stress conditions"
+      },
+      "summary": {
+        "en": "Effects of co-inoculation of Bradyrhizobium diazoefficiens USDA110 and Delftia acidovorans RAY209 on Glycine max growth and gene expression under abiotic stress conditions"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82328-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cb14be739f06c9fd",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations"
+      },
+      "summary": {
+        "en": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations"
+      },
+      "url": "https://www.nature.com/articles/s41565-026-02364-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fe3f7fc19ffa0eb3",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors"
+      },
+      "summary": {
+        "en": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85191-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "98c8d28e55545b07",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "An infrared-controlled T cell-engaging nanorobot targets nucleolin for mechanically controlled immunotherapy in solid tumors"
+      },
+      "summary": {
+        "en": "An infrared-controlled T cell-engaging nanorobot targets nucleolin for mechanically controlled immunotherapy in solid tumors"
+      },
+      "url": "https://www.nature.com/articles/s43018-026-01288-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "00bc452d01ed1637",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "LLM-assisted functional gene annotation"
+      },
+      "summary": {
+        "en": "LLM-assisted functional gene annotation"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-73722-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "acf90d3b5b2c5855",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Modern genetic near-infrared probes powering deep multimodal imaging and multiplexed biosensing"
+      },
+      "summary": {
+        "en": "Modern genetic near-infrared probes powering deep multimodal imaging and multiplexed biosensing"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03316-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "914e9fdfa9f17384",
       "publishedAt": "2026-12-20T00:00:00Z",
@@ -530,6 +860,28 @@
       }
     },
     {
+      "id": "2aa265139b01720d",
+      "publishedAt": "2026-12-18T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
+      },
+      "summary": {
+        "en": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy."
+      },
+      "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "22e286c773cf7233",
       "publishedAt": "2026-12-18T09:30:00Z",
       "source": "STAT",
@@ -562,28 +914,6 @@
         "en": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion."
       },
       "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2aa265139b01720d",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
-      },
-      "summary": {
-        "en": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy."
-      },
-      "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -2304,336 +2634,6 @@
         "en": "Read on Nature Biotechnology",
         "zh-Hant": "前往 Nature Biotechnology",
         "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "067f3815aebe80d2",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Additive-free lyophilization of balloon flower root-derived nanovesicles for long-term stable and bioactive wound therapeutics"
-      },
-      "summary": {
-        "en": "Additive-free lyophilization of balloon flower root-derived nanovesicles for long-term stable and bioactive wound therapeutics"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83729-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "93db238e67e85580",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
-      },
-      "summary": {
-        "en": "Carboxy methyl chitosan-albumin nanocarrier as potent co-delivery system against hepatocarcinoma: in vitro studies"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83401-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1aa67191a5e25c04",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Bacteria trigger lipopeptide assembly for immune memory"
-      },
-      "summary": {
-        "en": "Bacteria trigger lipopeptide assembly for immune memory"
-      },
-      "url": "https://www.nature.com/articles/s41563-026-02831-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4bea055a70eebe40",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A food-derived supramolecular hydrogel for viable Spirulina platensis: co-assembly, gastrointestinal protection and intestinal barrier modulation"
-      },
-      "summary": {
-        "en": "A food-derived supramolecular hydrogel for viable Spirulina platensis: co-assembly, gastrointestinal protection and intestinal barrier modulation"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01358-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "47d618ae80ae6d32",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A pectin-based formulation preserves milk fat globule membrane organization in stored human milk"
-      },
-      "summary": {
-        "en": "A pectin-based formulation preserves milk fat globule membrane organization in stored human milk"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01259-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ab93a5002f5792fe",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Integrated isopropanol/sodium citrate aqueous two-phase extraction and AB-8 macroporous resin enrichment of tea saponin from Camellia oleifera seed cake"
-      },
-      "summary": {
-        "en": "Integrated isopropanol/sodium citrate aqueous two-phase extraction and AB-8 macroporous resin enrichment of tea saponin from Camellia oleifera seed cake"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82452-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "41eba9a73ff8d1dd",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "An rGO-FET-based aptasensor for quantification of the Streptococcus agalactiae"
-      },
-      "summary": {
-        "en": "An rGO-FET-based aptasensor for quantification of the Streptococcus agalactiae"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84089-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e50f0308fe8a5f16",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "CRISPR was meant to transform medicine. What’s holding it back?"
-      },
-      "summary": {
-        "en": "CRISPR was meant to transform medicine. What’s holding it back?"
-      },
-      "url": "https://www.nature.com/articles/d41586-026-04036-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "83ffc44fb079d0e5",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Enzymatic defluorination of perfluorooctanoic acid by an evolutionarily distinct haloacid dehalogenase"
-      },
-      "summary": {
-        "en": "Enzymatic defluorination of perfluorooctanoic acid by an evolutionarily distinct haloacid dehalogenase"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80785-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "67699966119c2ddd",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling"
-      },
-      "summary": {
-        "en": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03326-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c8c2b0669b546ac5",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A programmable CbAgo-mediated platform for multiplexed microRNA detection"
-      },
-      "summary": {
-        "en": "A programmable CbAgo-mediated platform for multiplexed microRNA detection"
-      },
-      "url": "https://www.nature.com/articles/s44328-026-00125-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1b846a40a7d62bf9",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Regenerative potential of dental pulp-derived neural crest stem cells loaded on zinc-substituted hydroxyapatite scaffolds in mouse craniofacial bone defect models"
-      },
-      "summary": {
-        "en": "Regenerative potential of dental pulp-derived neural crest stem cells loaded on zinc-substituted hydroxyapatite scaffolds in mouse craniofacial bone defect models"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-77861-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "721e1ad805e589b9",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis"
-      },
-      "summary": {
-        "en": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis"
-      },
-      "url": "https://www.nature.com/articles/s41563-026-02823-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4e2a0f7e44af837c",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "High-contrast photo-crosslinking MS of dynamic protein complexes"
-      },
-      "summary": {
-        "en": "High-contrast photo-crosslinking MS of dynamic protein complexes"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03393-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e0389c3e4a3fdd99",
-      "publishedAt": "2026-12-14T22:32:01Z",
-      "source": "STAT",
-      "title": {
-        "en": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap"
-      },
-      "summary": {
-        "en": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned."
-      },
-      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
