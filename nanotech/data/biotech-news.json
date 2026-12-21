@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:14:04.483538Z",
+  "updatedAt": "2026-12-21T04:35:50.294580Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -262,20 +262,20 @@
       }
     },
     {
-      "id": "e5df96f987fe2247",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
+      "id": "914e9fdfa9f17384",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "FDA probes tumor links to Zolgensma gene therapy"
+        "en": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation"
       },
       "summary": {
-        "en": "FDA probes tumor links to Zolgensma gene therapy"
+        "en": "Multi-omics insights into food microbiomes: innovations in shelf-life extension and bio-preservation"
       },
-      "url": "https://www.nature.com/articles/s41587-026-03413-9",
+      "url": "https://www.nature.com/articles/s41538-026-01342-0",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -284,20 +284,20 @@
       }
     },
     {
-      "id": "bfabc529185e25e0",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
+      "id": "8cd615ad7f38123d",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
+        "en": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb"
       },
       "summary": {
-        "en": "Quantifying single-cell CRISPR–Cas9 edits at scale"
+        "en": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb"
       },
-      "url": "https://www.nature.com/articles/s41587-026-03421-9",
+      "url": "https://www.nature.com/articles/s41598-026-68173-7",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -306,20 +306,20 @@
       }
     },
     {
-      "id": "c65125d54f9c43eb",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "source": "Nature Biotechnology",
+      "id": "4af85788073377f3",
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": "Nature Biotechnology subject",
       "title": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
+        "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
       },
       "summary": {
-        "en": "First plasmid DNA immunotherapy gets FDA nod"
+        "en": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication"
       },
-      "url": "https://www.nature.com/articles/s41587-026-03412-w",
+      "url": "https://www.nature.com/articles/s41467-026-80874-1",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
