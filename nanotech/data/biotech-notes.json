@@ -1,12 +1,46 @@
 {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-21T14:32:45.245485Z",
+  "updatedAt": "2026-12-21T23:09:51.828310Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-21": [
+    "2026-12-22": [
+      {
+        "id": "bdba0f2041a274c4",
+        "publishedAt": "2026-12-21",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+        "title": {
+          "zh-Hant": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "zh-Hans": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。報導寫道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。报道写道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+          "en": "BioPharma Dive, 21 December: AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger. The report says: A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
+        },
+        "day": "2026-12-22"
+      },
+      {
+        "id": "c44c9ffc4acd9e67",
+        "publishedAt": "2026-12-21",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+        "title": {
+          "zh-Hant": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+          "zh-Hans": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+          "en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。報導寫道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。报道写道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-22"
+      },
       {
         "id": "29e37d73262ebf47",
         "publishedAt": "2026-12-21",
@@ -22,8 +56,44 @@
           "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
           "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
         },
-        "day": "2026-12-21"
+        "day": "2026-12-22"
       },
+      {
+        "id": "cd6272b7a42dccd5",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "NIH launches first long Covid drug trial for young people",
+          "zh-Hans": "NIH launches first long Covid drug trial for young people",
+          "en": "NIH launches first long Covid drug trial for young people"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「NIH launches first long Covid drug trial for young people」。報導寫道：Long Covid patients have been calling for more clinical trials for years. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+          "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
+        },
+        "day": "2026-12-22"
+      },
+      {
+        "id": "90476c9c0e487137",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+          "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+          "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-22"
+      }
+    ],
+    "2026-12-21": [
       {
         "id": "82327a4b9c48221d",
         "publishedAt": "2026-12-21",
@@ -42,6 +112,57 @@
         "day": "2026-12-21"
       },
       {
+        "id": "fea4187d6586758a",
+        "publishedAt": "2026-12-21",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+        "title": {
+          "zh-Hant": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+          "zh-Hans": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+          "en": "Amgen wagers more than $500M on a startup’s RNAi drugs"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。報導寫道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。报道写道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 21 December: Amgen wagers more than $500M on a startup’s RNAi drugs. The report says: Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-21"
+      },
+      {
+        "id": "534ef5d5825cd786",
+        "publishedAt": "2026-12-21",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+        "title": {
+          "zh-Hant": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+          "zh-Hans": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+          "en": "Novartis immune drug inherited in buyout deal stumbles in latest key test"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Novartis immune drug inherited in buyout deal stumbles in latest key test」。報導寫道：Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Novartis immune drug inherited in buyout deal stumbles in latest key test」。报道写道：Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 21 December: Novartis immune drug inherited in buyout deal stumbles in latest key test. The report says: Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-21"
+      },
+      {
+        "id": "1ec99e968f7095bd",
+        "publishedAt": "2026-12-21",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+        "title": {
+          "zh-Hant": "Senate passes healthcare package in Congress’ final hours",
+          "zh-Hans": "Senate passes healthcare package in Congress’ final hours",
+          "en": "Senate passes healthcare package in Congress’ final hours"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Senate passes healthcare package in Congress’ final hours」。報導寫道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Senate passes healthcare package in Congress’ final hours」。报道写道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 21 December: Senate passes healthcare package in Congress’ final hours. The report says: The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-21"
+      },
+      {
         "id": "1fbcd6948e940980",
         "publishedAt": "2026-12-21",
         "source": "STAT",
@@ -55,40 +176,6 @@
           "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Incarcerated people should have the right to die」。報導寫道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Incarcerated people should have the right to die」。报道写道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 21 December: Opinion: Incarcerated people should have the right to die. The report says: “Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "d4b5c079e7bd0b8e",
-        "publishedAt": "2026-12-18",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-        "title": {
-          "zh-Hant": "Novo to undercut Lilly on price with new obesity drug",
-          "zh-Hans": "Novo to undercut Lilly on price with new obesity drug",
-          "en": "Novo to undercut Lilly on price with new obesity drug"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「Novo to undercut Lilly on price with new obesity drug」。報導寫道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-          "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Novo to undercut Lilly on price with new obesity drug」。报道写道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-          "en": "BioPharma Dive, 18 December: Novo to undercut Lilly on price with new obesity drug. The report says: Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-        },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "3f2ff16dc2014a96",
-        "publishedAt": "2026-12-18",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
-        "title": {
-          "zh-Hant": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-          "zh-Hans": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-          "en": "Tenaya to offload gene therapy work; EyePoint cuts more staff"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。報導寫道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
-          "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
-          "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
         },
         "day": "2026-12-21"
       }
@@ -266,96 +353,43 @@
         },
         "day": "2026-12-19"
       }
-    ],
-    "2026-12-18": [
-      {
-        "id": "a7897d0986aad608",
-        "publishedAt": "2026-12-16",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-        "title": {
-          "zh-Hant": "Adicet cuts staff, gives up on autoimmune cell therapy",
-          "zh-Hans": "Adicet cuts staff, gives up on autoimmune cell therapy",
-          "en": "Adicet cuts staff, gives up on autoimmune cell therapy"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Adicet cuts staff, gives up on autoimmune cell therapy」。報導寫道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Adicet cuts staff, gives up on autoimmune cell therapy」。报道写道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 16 December: Adicet cuts staff, gives up on autoimmune cell therapy. The report says: Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "0ee92cb4f688cab4",
-        "publishedAt": "2026-12-16",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-        "title": {
-          "zh-Hant": "GSK gains COPD drug in buyout of stealthy startup",
-          "zh-Hans": "GSK gains COPD drug in buyout of stealthy startup",
-          "en": "GSK gains COPD drug in buyout of stealthy startup"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「GSK gains COPD drug in buyout of stealthy startup」。報導寫道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "667db29a9daf4621",
-        "publishedAt": "2026-12-16",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
-        "title": {
-          "zh-Hant": "Cellular & Gene Therapy Guidances",
-          "zh-Hans": "Cellular & Gene Therapy Guidances",
-          "en": "Cellular & Gene Therapy Guidances"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Cellular & Gene Therapy Guidances」。報導寫道：This page contains a listing of cellular and gene therapy guidances. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Cellular & Gene Therapy Guidances」。报道写道：This page contains a listing of cellular and gene therapy guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 16 December: Cellular & Gene Therapy Guidances. The report says: This page contains a listing of cellular and gene therapy guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "e8db96421821ea81",
-        "publishedAt": "2026-12-16",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-          "zh-Hans": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-          "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos」。報導寫道：After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos」。报道写道：After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 16 December: After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos. The report says: After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      },
-      {
-        "id": "9b4373b2d4ac7c01",
-        "publishedAt": "2026-12-16",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
-        "title": {
-          "zh-Hant": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
-          "zh-Hans": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
-          "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。報導寫道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。报道写道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 16 December: Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits. The report says: The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-18"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "bdba0f2041a274c4",
+      "publishedAt": "2026-12-21",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+      "title": {
+        "zh-Hant": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "zh-Hans": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。報導寫道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。报道写道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+        "en": "BioPharma Dive, 21 December: AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger. The report says: A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
+      },
+      "day": "2026-12-22"
+    },
+    {
+      "id": "c44c9ffc4acd9e67",
+      "publishedAt": "2026-12-21",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+      "title": {
+        "zh-Hant": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+        "zh-Hans": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+        "en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。報導寫道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。报道写道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-22"
+    },
     {
       "id": "29e37d73262ebf47",
       "publishedAt": "2026-12-21",
@@ -371,7 +405,41 @@
         "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
         "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
       },
-      "day": "2026-12-21"
+      "day": "2026-12-22"
+    },
+    {
+      "id": "cd6272b7a42dccd5",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "NIH launches first long Covid drug trial for young people",
+        "zh-Hans": "NIH launches first long Covid drug trial for young people",
+        "en": "NIH launches first long Covid drug trial for young people"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「NIH launches first long Covid drug trial for young people」。報導寫道：Long Covid patients have been calling for more clinical trials for years. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+        "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
+      },
+      "day": "2026-12-22"
+    },
+    {
+      "id": "90476c9c0e487137",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+        "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+        "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-22"
     },
     {
       "id": "82327a4b9c48221d",
@@ -391,6 +459,57 @@
       "day": "2026-12-21"
     },
     {
+      "id": "fea4187d6586758a",
+      "publishedAt": "2026-12-21",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+      "title": {
+        "zh-Hant": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+        "zh-Hans": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+        "en": "Amgen wagers more than $500M on a startup’s RNAi drugs"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。報導寫道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。报道写道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 21 December: Amgen wagers more than $500M on a startup’s RNAi drugs. The report says: Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-21"
+    },
+    {
+      "id": "534ef5d5825cd786",
+      "publishedAt": "2026-12-21",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+      "title": {
+        "zh-Hant": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+        "zh-Hans": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+        "en": "Novartis immune drug inherited in buyout deal stumbles in latest key test"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Novartis immune drug inherited in buyout deal stumbles in latest key test」。報導寫道：Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Novartis immune drug inherited in buyout deal stumbles in latest key test」。报道写道：Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 21 December: Novartis immune drug inherited in buyout deal stumbles in latest key test. The report says: Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-21"
+    },
+    {
+      "id": "1ec99e968f7095bd",
+      "publishedAt": "2026-12-21",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+      "title": {
+        "zh-Hant": "Senate passes healthcare package in Congress’ final hours",
+        "zh-Hans": "Senate passes healthcare package in Congress’ final hours",
+        "en": "Senate passes healthcare package in Congress’ final hours"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Senate passes healthcare package in Congress’ final hours」。報導寫道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Senate passes healthcare package in Congress’ final hours」。报道写道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 21 December: Senate passes healthcare package in Congress’ final hours. The report says: The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-21"
+    },
+    {
       "id": "1fbcd6948e940980",
       "publishedAt": "2026-12-21",
       "source": "STAT",
@@ -404,40 +523,6 @@
         "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Incarcerated people should have the right to die」。報導寫道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Incarcerated people should have the right to die」。报道写道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 21 December: Opinion: Incarcerated people should have the right to die. The report says: “Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "d4b5c079e7bd0b8e",
-      "publishedAt": "2026-12-18",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-      "title": {
-        "zh-Hant": "Novo to undercut Lilly on price with new obesity drug",
-        "zh-Hans": "Novo to undercut Lilly on price with new obesity drug",
-        "en": "Novo to undercut Lilly on price with new obesity drug"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「Novo to undercut Lilly on price with new obesity drug」。報導寫道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
-        "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Novo to undercut Lilly on price with new obesity drug」。报道写道：Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
-        "en": "BioPharma Dive, 18 December: Novo to undercut Lilly on price with new obesity drug. The report says: Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
-      },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "3f2ff16dc2014a96",
-      "publishedAt": "2026-12-18",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
-      "title": {
-        "zh-Hant": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-        "zh-Hans": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-        "en": "Tenaya to offload gene therapy work; EyePoint cuts more staff"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。報導寫道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期標題先看對照組和主要終點有沒有一起公佈，不要只記達標兩個字。",
-        "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「Tenaya to offload gene therapy work; EyePoint cuts more staff」。报道写道：Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. 三期标题先看对照组和主要终点有没有一起公布，不要只记达标两个字。",
-        "en": "BioPharma Dive, 18 December: Tenaya to offload gene therapy work; EyePoint cuts more staff. The report says: Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. On a phase 3 headline, read the control arm and the primary endpoint before repeating the word positive."
       },
       "day": "2026-12-21"
     },
@@ -610,91 +695,6 @@
         "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-19"
-    },
-    {
-      "id": "a7897d0986aad608",
-      "publishedAt": "2026-12-16",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-      "title": {
-        "zh-Hant": "Adicet cuts staff, gives up on autoimmune cell therapy",
-        "zh-Hans": "Adicet cuts staff, gives up on autoimmune cell therapy",
-        "en": "Adicet cuts staff, gives up on autoimmune cell therapy"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「Adicet cuts staff, gives up on autoimmune cell therapy」。報導寫道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「Adicet cuts staff, gives up on autoimmune cell therapy」。报道写道：Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 16 December: Adicet cuts staff, gives up on autoimmune cell therapy. The report says: Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "0ee92cb4f688cab4",
-      "publishedAt": "2026-12-16",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-      "title": {
-        "zh-Hant": "GSK gains COPD drug in buyout of stealthy startup",
-        "zh-Hans": "GSK gains COPD drug in buyout of stealthy startup",
-        "en": "GSK gains COPD drug in buyout of stealthy startup"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 16 日 的報導，題目是「GSK gains COPD drug in buyout of stealthy startup」。報導寫道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 16 日 的报道，题目是「GSK gains COPD drug in buyout of stealthy startup」。报道写道：A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 16 December: GSK gains COPD drug in buyout of stealthy startup. The report says: A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "667db29a9daf4621",
-      "publishedAt": "2026-12-16",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
-      "title": {
-        "zh-Hant": "Cellular & Gene Therapy Guidances",
-        "zh-Hans": "Cellular & Gene Therapy Guidances",
-        "en": "Cellular & Gene Therapy Guidances"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Cellular & Gene Therapy Guidances」。報導寫道：This page contains a listing of cellular and gene therapy guidances. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Cellular & Gene Therapy Guidances」。报道写道：This page contains a listing of cellular and gene therapy guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 16 December: Cellular & Gene Therapy Guidances. The report says: This page contains a listing of cellular and gene therapy guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "e8db96421821ea81",
-      "publishedAt": "2026-12-16",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-        "zh-Hans": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-        "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 16 日 的報導，題目是「After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos」。報導寫道：After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 16 日 的报道，题目是「After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos」。报道写道：After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 16 December: After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos. The report says: After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
-    },
-    {
-      "id": "9b4373b2d4ac7c01",
-      "publishedAt": "2026-12-16",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
-      "title": {
-        "zh-Hant": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
-        "zh-Hans": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits",
-        "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 16 日 的報導，題目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。報導寫道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 16 日 的报道，题目是「Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits」。报道写道：The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 16 December: Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits. The report says: The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing… Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-18"
     }
   ],
   "disclaimer": {

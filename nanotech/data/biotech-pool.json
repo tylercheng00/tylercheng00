@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-21T14:32:45.171788Z",
+  "updatedAt": "2026-12-21T23:09:51.745940Z",
   "items": [
+    {
+      "id": "fea4187d6586758a",
+      "publishedAt": "2026-12-21T18:05:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Amgen wagers more than $500M on a startup’s RNAi drugs"
+      },
+      "summary": {
+        "en": "Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation."
+      },
+      "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cd6272b7a42dccd5",
+      "publishedAt": "2026-12-21T17:53:08Z",
+      "source": "STAT",
+      "title": {
+        "en": "NIH launches first long Covid drug trial for young people"
+      },
+      "summary": {
+        "en": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue."
+      },
+      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "534ef5d5825cd786",
+      "publishedAt": "2026-12-21T17:15:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Novartis immune drug inherited in buyout deal stumbles in latest key test"
+      },
+      "summary": {
+        "en": "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside."
+      },
+      "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bdba0f2041a274c4",
+      "publishedAt": "2026-12-21T16:39:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
+      },
+      "summary": {
+        "en": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
+      },
+      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c44c9ffc4acd9e67",
+      "publishedAt": "2026-12-21T15:41:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team"
+      },
+      "summary": {
+        "en": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected."
+      },
+      "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "90476c9c0e487137",
+      "publishedAt": "2026-12-21T14:46:55Z",
+      "source": "STAT",
+      "title": {
+        "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
+      },
+      "summary": {
+        "en": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area."
+      },
+      "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1ec99e968f7095bd",
+      "publishedAt": "2026-12-21T14:35:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Senate passes healthcare package in Congress’ final hours"
+      },
+      "summary": {
+        "en": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk."
+      },
+      "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "29e37d73262ebf47",
       "publishedAt": "2026-12-21T09:30:00Z",
@@ -200,6 +354,50 @@
       }
     },
     {
+      "id": "21d1cd04f41e25c6",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Centrifugation-based generation of ASC-like mesenchymal cells with a distinct molecular profile"
+      },
+      "summary": {
+        "en": "Centrifugation-based generation of ASC-like mesenchymal cells with a distinct molecular profile"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84084-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e29113846efbec93",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Versatile mammalian genome editing with an engineered TnpB system for in vivo therapeutic rescue and multiplex gene-edited pigs"
+      },
+      "summary": {
+        "en": "Versatile mammalian genome editing with an engineered TnpB system for in vivo therapeutic rescue and multiplex gene-edited pigs"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80589-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "5f7dd8de010224b7",
       "publishedAt": "2026-12-21T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -210,6 +408,28 @@
         "en": "Effects of co-inoculation of Bradyrhizobium diazoefficiens USDA110 and Delftia acidovorans RAY209 on Glycine max growth and gene expression under abiotic stress conditions"
       },
       "url": "https://www.nature.com/articles/s41598-026-82328-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3aa4e464088d5160",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "An Appelmans protocol-evolved bacteriophage cocktail effectively treats S. aureus -induced murine mastitis"
+      },
+      "summary": {
+        "en": "An Appelmans protocol-evolved bacteriophage cocktail effectively treats S. aureus -induced murine mastitis"
+      },
+      "url": "https://www.nature.com/articles/s41522-026-01240-z",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -266,6 +486,28 @@
       }
     },
     {
+      "id": "162899e973220241",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "The dual mechanism of poloxamer shear protection in bioprocessing"
+      },
+      "summary": {
+        "en": "The dual mechanism of poloxamer shear protection in bioprocessing"
+      },
+      "url": "https://www.nature.com/articles/s44573-026-00057-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "98c8d28e55545b07",
       "publishedAt": "2026-12-21T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -310,6 +552,28 @@
       }
     },
     {
+      "id": "dc1a5ef08b7239a8",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A snapshot of cell wall and middle lamella dissolution of Puccinia triticina infected Thatcher wheat and potential involvement of invertase and mannosidase in disease development"
+      },
+      "summary": {
+        "en": "A snapshot of cell wall and middle lamella dissolution of Puccinia triticina infected Thatcher wheat and potential involvement of invertase and mannosidase in disease development"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84806-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "acf90d3b5b2c5855",
       "publishedAt": "2026-12-21T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -320,6 +584,28 @@
         "en": "Modern genetic near-infrared probes powering deep multimodal imaging and multiplexed biosensing"
       },
       "url": "https://www.nature.com/articles/s41592-026-03316-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b2915db3cd3529af",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Donor-dependent effects of medroxyprogesterone acetate on HIV-1 clade C transmitted/founder virus replication in human cervical explants"
+      },
+      "summary": {
+        "en": "Donor-dependent effects of medroxyprogesterone acetate on HIV-1 clade C transmitted/founder virus replication in human cervical explants"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84698-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2348,292 +2634,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9b49bf6d87182a74",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome"
-      },
-      "summary": {
-        "en": "Cell membrane-coated lipid nanoparticles with enzymatic functionalization for management of acute respiratory distress syndrome"
-      },
-      "url": "https://www.nature.com/articles/s41563-026-02832-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a1b264f7054347fe",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Enhanced production of nattokinase from Bacillus subtilis SPI1 isolated from fermented Ananas comosus"
-      },
-      "summary": {
-        "en": "Enhanced production of nattokinase from Bacillus subtilis SPI1 isolated from fermented Ananas comosus"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-72456-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f5a725dd7a52a719",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling"
-      },
-      "summary": {
-        "en": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03360-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "10b427a2c5be155a",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Principles of fluorinated RNA origami for serum-stable nanodevices"
-      },
-      "summary": {
-        "en": "Principles of fluorinated RNA origami for serum-stable nanodevices"
-      },
-      "url": "https://www.nature.com/articles/s41565-026-02359-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "33d8e1b63c17b7e3",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Biological pacemaker enables device-free rhythm restoration and rescue of syncope-like episodes"
-      },
-      "summary": {
-        "en": "Biological pacemaker enables device-free rhythm restoration and rescue of syncope-like episodes"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79370-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ead7f6f6b0508001",
-      "publishedAt": "2026-12-15T18:57:49Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA Grand Rounds - Real-World Evidence Series: Reducing Uncertainty in Regulatory Decisions with Real-World Evidence at the Center for Biologics Evaluation and Research - 01/28/2027"
-      },
-      "summary": {
-        "en": "This session will feature the Real-World Evidence (RWE) Program at the FDA’s Center for Biologics Evaluation and Research (CBER), with RWE case studies illustrating statistical and epidemiological aspects of the use of real-world data (RWD)"
-      },
-      "url": "http://www.fda.gov/science-research/fda-grand-rounds/fda-grand-rounds-real-world-evidence-series-reducing-uncertainty-regulatory-decisions-real-world",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6042d9b034d6bf9f",
-      "publishedAt": "2026-12-15T16:57:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study"
-      },
-      "summary": {
-        "en": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease."
-      },
-      "url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "393bd0310c383185",
-      "publishedAt": "2026-12-15T16:37:40Z",
-      "source": "FDA",
-      "title": {
-        "en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
-      },
-      "summary": {
-        "en": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cfbdcef6d237b709",
-      "publishedAt": "2026-12-15T15:24:11Z",
-      "source": "STAT",
-      "title": {
-        "en": "Congress bans disability discrimination in organ transplants"
-      },
-      "summary": {
-        "en": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant."
-      },
-      "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "18f613e29c58b4d9",
-      "publishedAt": "2026-12-15T14:52:27Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
-      },
-      "summary": {
-        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ea8889d228dbcf34",
-      "publishedAt": "2026-12-15T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Medical school should split into physician and surgery tracks"
-      },
-      "summary": {
-        "en": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\""
-      },
-      "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "4a98c8d7f365304f",
-      "publishedAt": "2026-12-15T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan"
-      },
-      "summary": {
-        "en": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes."
-      },
-      "url": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "014886839f512aa7",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Volumetric imaging"
-      },
-      "summary": {
-        "en": "Volumetric imaging"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03380-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
