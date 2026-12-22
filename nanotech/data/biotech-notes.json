@@ -1,12 +1,63 @@
 {
   "day": "2026-12-22",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-22T00:10:36.199406Z",
+  "updatedAt": "2026-12-22T13:39:48.587952Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-22": [
+      {
+        "id": "ab702dcac861b588",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+          "zh-Hans": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+          "en": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。報導寫道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-22"
+      },
+      {
+        "id": "b5bb8e974481a08f",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "The new drug talk parents — and physicians — are having with teens",
+          "zh-Hans": "The new drug talk parents — and physicians — are having with teens",
+          "en": "The new drug talk parents — and physicians — are having with teens"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-22"
+      },
+      {
+        "id": "910b1c71353cd8c6",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Influencers promote testosterone for women. The science says something very different",
+          "zh-Hans": "Opinion: Influencers promote testosterone for women. The science says something very different",
+          "en": "Opinion: Influencers promote testosterone for women. The science says something very different"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Influencers promote testosterone for women. The science says something very different」。報導寫道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Influencers promote testosterone for women. The science says something very different」。报道写道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: Opinion: Influencers promote testosterone for women. The science says something very different. The report says: “An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-22"
+      },
       {
         "id": "bdba0f2041a274c4",
         "publishedAt": "2026-12-21",
@@ -38,57 +89,6 @@
           "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。報導寫道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。报道写道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-22"
-      },
-      {
-        "id": "29e37d73262ebf47",
-        "publishedAt": "2026-12-21",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-          "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-          "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
-          "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
-        },
-        "day": "2026-12-22"
-      },
-      {
-        "id": "cd6272b7a42dccd5",
-        "publishedAt": "2026-12-21",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "NIH launches first long Covid drug trial for young people",
-          "zh-Hans": "NIH launches first long Covid drug trial for young people",
-          "en": "NIH launches first long Covid drug trial for young people"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「NIH launches first long Covid drug trial for young people」。報導寫道：Long Covid patients have been calling for more clinical trials for years. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
-          "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
-        },
-        "day": "2026-12-22"
-      },
-      {
-        "id": "90476c9c0e487137",
-        "publishedAt": "2026-12-21",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-22"
       }
@@ -357,6 +357,57 @@
   },
   "articles": [
     {
+      "id": "ab702dcac861b588",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+        "zh-Hans": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+        "en": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。報導寫道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-22"
+    },
+    {
+      "id": "b5bb8e974481a08f",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "The new drug talk parents — and physicians — are having with teens",
+        "zh-Hans": "The new drug talk parents — and physicians — are having with teens",
+        "en": "The new drug talk parents — and physicians — are having with teens"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-22"
+    },
+    {
+      "id": "910b1c71353cd8c6",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Influencers promote testosterone for women. The science says something very different",
+        "zh-Hans": "Opinion: Influencers promote testosterone for women. The science says something very different",
+        "en": "Opinion: Influencers promote testosterone for women. The science says something very different"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Influencers promote testosterone for women. The science says something very different」。報導寫道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Influencers promote testosterone for women. The science says something very different」。报道写道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: Opinion: Influencers promote testosterone for women. The science says something very different. The report says: “An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-22"
+    },
+    {
       "id": "bdba0f2041a274c4",
       "publishedAt": "2026-12-21",
       "source": "BioPharma Dive",
@@ -387,57 +438,6 @@
         "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。報導寫道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。报道写道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-22"
-    },
-    {
-      "id": "29e37d73262ebf47",
-      "publishedAt": "2026-12-21",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-        "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
-        "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
-      },
-      "day": "2026-12-22"
-    },
-    {
-      "id": "cd6272b7a42dccd5",
-      "publishedAt": "2026-12-21",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "NIH launches first long Covid drug trial for young people",
-        "zh-Hans": "NIH launches first long Covid drug trial for young people",
-        "en": "NIH launches first long Covid drug trial for young people"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「NIH launches first long Covid drug trial for young people」。報導寫道：Long Covid patients have been calling for more clinical trials for years. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
-        "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
-      },
-      "day": "2026-12-22"
-    },
-    {
-      "id": "90476c9c0e487137",
-      "publishedAt": "2026-12-21",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-        "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-        "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-22"
     },

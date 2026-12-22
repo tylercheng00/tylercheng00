@@ -1,6 +1,314 @@
 {
-  "updatedAt": "2026-12-22T00:10:36.043182Z",
+  "updatedAt": "2026-12-22T13:39:48.525163Z",
   "items": [
+    {
+      "id": "278cfd4b1f984ef4",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "3 numbers showing what’s at stake if China biotech deals are stifled"
+      },
+      "summary": {
+        "en": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions."
+      },
+      "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ab702dcac861b588",
+      "publishedAt": "2026-12-22T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault"
+      },
+      "summary": {
+        "en": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes."
+      },
+      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b5bb8e974481a08f",
+      "publishedAt": "2026-12-22T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "The new drug talk parents — and physicians — are having with teens"
+      },
+      "summary": {
+        "en": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers."
+      },
+      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "910b1c71353cd8c6",
+      "publishedAt": "2026-12-22T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Influencers promote testosterone for women. The science says something very different"
+      },
+      "summary": {
+        "en": "“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman."
+      },
+      "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e4bbd7f9cbebcb00",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "LNP-based mRNA delivery as therapeutic option for the treatment of ocular surface diseases"
+      },
+      "summary": {
+        "en": "LNP-based mRNA delivery as therapeutic option for the treatment of ocular surface diseases"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11668-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e208192f36cfbd92",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Light-responsive microparticle interfaces for spatially selective release of affinity-captured cells"
+      },
+      "summary": {
+        "en": "Light-responsive microparticle interfaces for spatially selective release of affinity-captured cells"
+      },
+      "url": "https://www.nature.com/articles/s43246-026-01448-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f33c14449b29abf5",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Soumbala and artisanal peanut oil from rural Burkina Faso: inter-commune quality variability, microbiological safety and candidate technological improvements"
+      },
+      "summary": {
+        "en": "Soumbala and artisanal peanut oil from rural Burkina Faso: inter-commune quality variability, microbiological safety and candidate technological improvements"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85309-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1d3c955c2fb12586",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "mTRACE: modification-enabled tracking of RNA-associated cellular events"
+      },
+      "summary": {
+        "en": "mTRACE: modification-enabled tracking of RNA-associated cellular events"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03363-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "648c05d051d589e7",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling"
+      },
+      "summary": {
+        "en": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-79523-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e9adb7726af608f0",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Effects of protein level and Aspergillus niger inoculation on ensiled cassava pulp–Indigofera zollingerianamixtures: nutritional quality and rumen fermentation"
+      },
+      "summary": {
+        "en": "Effects of protein level and Aspergillus niger inoculation on ensiled cassava pulp–Indigofera zollingerianamixtures: nutritional quality and rumen fermentation"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85253-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d03b10d5f85e57f5",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease"
+      },
+      "summary": {
+        "en": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81375-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3812137a29a5049b",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibiotic development"
+      },
+      "summary": {
+        "en": "Locking RNA-binding proteins using macrocyclic peptides as a strategy for antibiotic development"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81100-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "31f97a9ba4fb0814",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation"
+      },
+      "summary": {
+        "en": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation"
+      },
+      "url": "https://www.nature.com/articles/s42256-026-01366-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "89850d29750f573e",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from Bacillus thuringiensis"
+      },
+      "summary": {
+        "en": "Molecular architecture and activation mechanism of the Vpb4Ea1 insecticidal protein from Bacillus thuringiensis"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-81372-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "fea4187d6586758a",
       "publishedAt": "2026-12-21T18:05:00Z",
@@ -2322,314 +2630,6 @@
         "en": "Storage stability and deterioration kinetics of newly developed CARI egg Peda under different packaging conditions"
       },
       "url": "https://www.nature.com/articles/s41598-026-77414-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a96d108d2953a83a",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Beauty at a cost: choroidal ischemia and NAION after filler injection"
-      },
-      "summary": {
-        "en": "Beauty at a cost: choroidal ischemia and NAION after filler injection"
-      },
-      "url": "https://www.nature.com/articles/s41433-026-05093-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b23364cef7f79a8f",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Codon degeneracy expands the design space for prime editing"
-      },
-      "summary": {
-        "en": "Codon degeneracy expands the design space for prime editing"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03375-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "76eb974d606d4c96",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "PCSK9 base editing enters the clinic: promise, durability and open questions"
-      },
-      "summary": {
-        "en": "PCSK9 base editing enters the clinic: promise, durability and open questions"
-      },
-      "url": "https://www.nature.com/articles/s41392-026-03111-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "661ad3d2efb20112",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Whole genome sequencing and in vitro assays reveal the biocontrol and plant growth promoting potential of Streptomyces cavourensis strain SAI-25"
-      },
-      "summary": {
-        "en": "Whole genome sequencing and in vitro assays reveal the biocontrol and plant growth promoting potential of Streptomyces cavourensis strain SAI-25"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83659-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "49de075d80757095",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Long-read sequencing resolves thousands of microbial genomes in parallel"
-      },
-      "summary": {
-        "en": "Long-read sequencing resolves thousands of microbial genomes in parallel"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03361-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "23f70c27afa4e4b2",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Exploring the brewing potential of olive-derived Pichia isolates for non-alcoholic beer with distinct volatile and sensory profiles"
-      },
-      "summary": {
-        "en": "Exploring the brewing potential of olive-derived Pichia isolates for non-alcoholic beer with distinct volatile and sensory profiles"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-81907-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "86be779072f1534e",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Purification and antibacterial activity study of antimicrobial peptide ZY4 based on self-cleavage technology"
-      },
-      "summary": {
-        "en": "Purification and antibacterial activity study of antimicrobial peptide ZY4 based on self-cleavage technology"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84329-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e00f611e4d78e40e",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Integrated phenotypic and molecular diversity analysis of Broccoli (Brassica oleracea (L.) var. italica Plenck) germplasm and doubled-haploid inbred lines"
-      },
-      "summary": {
-        "en": "Integrated phenotypic and molecular diversity analysis of Broccoli (Brassica oleracea (L.) var. italica Plenck) germplasm and doubled-haploid inbred lines"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84006-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f6a42f06f6547f18",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "The dual antibacterial and anticancer functions of a novel indole-indene derivative compound-encapsulated PEG400-OA nanoparticles: in vitro and in silico analysis"
-      },
-      "summary": {
-        "en": "The dual antibacterial and anticancer functions of a novel indole-indene derivative compound-encapsulated PEG400-OA nanoparticles: in vitro and in silico analysis"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84099-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ac775c53904d1643",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Functional genetic landscape of antibiotic sensitivity across the pneumococcal pangenome reveals conserved and lineage-specific vulnerabilities"
-      },
-      "summary": {
-        "en": "Functional genetic landscape of antibiotic sensitivity across the pneumococcal pangenome reveals conserved and lineage-specific vulnerabilities"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-79908-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "bd57d0546e93c9f0",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Resilience to bioprinting-induced cellular stress by heat shock preconditioning"
-      },
-      "summary": {
-        "en": "Resilience to bioprinting-induced cellular stress by heat shock preconditioning"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83128-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d172c41f77bc9609",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Green tea extract-loaded polyvinyl alcohol and basil seed gum electrospun nanofibers as an active packaging layer for baguette bread preservation"
-      },
-      "summary": {
-        "en": "Green tea extract-loaded polyvinyl alcohol and basil seed gum electrospun nanofibers as an active packaging layer for baguette bread preservation"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84580-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "235e0ac4dab449f8",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Talin oxidation regulates cellular mechanotransduction"
-      },
-      "summary": {
-        "en": "Talin oxidation regulates cellular mechanotransduction"
-      },
-      "url": "https://www.nature.com/articles/s41565-026-02317-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a6747bfbc8d34985",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Tailoring texture in a mycelium yogurt alternative using oat bran fractions"
-      },
-      "summary": {
-        "en": "Tailoring texture in a mycelium yogurt alternative using oat bran fractions"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01365-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
