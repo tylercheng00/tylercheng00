@@ -1,12 +1,29 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-22T13:39:48.587952Z",
+  "updatedAt": "2026-12-22T21:36:37.757626Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-22": [
+    "2026-12-23": [
+      {
+        "id": "34a51dba3afa69f0",
+        "publishedAt": "2026-12-22",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+        "title": {
+          "zh-Hant": "Gilead’s multiple myeloma cell therapy approved by FDA",
+          "zh-Hans": "Gilead’s multiple myeloma cell therapy approved by FDA",
+          "en": "Gilead’s multiple myeloma cell therapy approved by FDA"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Gilead’s multiple myeloma cell therapy approved by FDA」。報導寫道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+          "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Gilead’s multiple myeloma cell therapy approved by FDA」。报道写道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+          "en": "BioPharma Dive, 22 December: Gilead’s multiple myeloma cell therapy approved by FDA. The report says: Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+        },
+        "day": "2026-12-23"
+      },
       {
         "id": "ab702dcac861b588",
         "publishedAt": "2026-12-22",
@@ -22,7 +39,41 @@
           "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-22"
+        "day": "2026-12-23"
+      },
+      {
+        "id": "c35df9393a7979a0",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+          "zh-Hans": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+          "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。報導寫道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。报道写道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
+      },
+      {
+        "id": "f324858b210e57d3",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Deaths caused by infectious diseases are falling, study reports",
+          "zh-Hans": "Deaths caused by infectious diseases are falling, study reports",
+          "en": "Deaths caused by infectious diseases are falling, study reports"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Deaths caused by infectious diseases are falling, study reports」。報導寫道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
       },
       {
         "id": "b5bb8e974481a08f",
@@ -38,6 +89,25 @@
           "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "id": "aba756835f7526e6",
+        "publishedAt": "2026-12-22",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+        "title": {
+          "zh-Hant": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+          "zh-Hans": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+          "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。報導寫道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。报道写道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 22 December: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street. The report says: After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-22"
       },
@@ -91,25 +161,6 @@
           "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-22"
-      }
-    ],
-    "2026-12-21": [
-      {
-        "id": "82327a4b9c48221d",
-        "publishedAt": "2026-12-21",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-          "zh-Hans": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-          "en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。報導寫道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。报道写道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 21 December: Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity. The report says: “The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-21"
       },
       {
         "id": "fea4187d6586758a",
@@ -125,6 +176,25 @@
           "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。報導寫道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。报道写道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 21 December: Amgen wagers more than $500M on a startup’s RNAi drugs. The report says: Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-22"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "id": "cd6272b7a42dccd5",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "NIH launches first long Covid drug trial for young people",
+          "zh-Hans": "NIH launches first long Covid drug trial for young people",
+          "en": "NIH launches first long Covid drug trial for young people"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「NIH launches first long Covid drug trial for young people」。報導寫道：Long Covid patients have been calling for more clinical trials for years. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+          "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
         },
         "day": "2026-12-21"
       },
@@ -146,6 +216,23 @@
         "day": "2026-12-21"
       },
       {
+        "id": "90476c9c0e487137",
+        "publishedAt": "2026-12-21",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+          "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+          "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-21"
+      },
+      {
         "id": "1ec99e968f7095bd",
         "publishedAt": "2026-12-21",
         "source": "BioPharma Dive",
@@ -163,19 +250,19 @@
         "day": "2026-12-21"
       },
       {
-        "id": "1fbcd6948e940980",
+        "id": "29e37d73262ebf47",
         "publishedAt": "2026-12-21",
         "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+        "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
         "title": {
-          "zh-Hant": "Opinion: Incarcerated people should have the right to die",
-          "zh-Hans": "Opinion: Incarcerated people should have the right to die",
-          "en": "Opinion: Incarcerated people should have the right to die"
+          "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+          "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+          "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
         },
         "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Incarcerated people should have the right to die」。報導寫道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Incarcerated people should have the right to die」。报道写道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 21 December: Opinion: Incarcerated people should have the right to die. The report says: “Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
+          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
+          "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
         },
         "day": "2026-12-21"
       }
@@ -266,96 +353,26 @@
         },
         "day": "2026-12-20"
       }
-    ],
-    "2026-12-19": [
-      {
-        "id": "975b0e97c61ae3ed",
-        "publishedAt": "2026-12-17",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-        "title": {
-          "zh-Hant": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-          "zh-Hans": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-          "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 17 日 的報導，題目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。報導寫道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-19"
-      },
-      {
-        "id": "49b97087c78a3fa7",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "When is Tamiflu actually effective? New research puts antiviral to test",
-          "zh-Hans": "When is Tamiflu actually effective? New research puts antiviral to test",
-          "en": "When is Tamiflu actually effective? New research puts antiviral to test"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「When is Tamiflu actually effective? New research puts antiviral to test」。報導寫道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-19"
-      },
-      {
-        "id": "168d2dc1d8276439",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-          "zh-Hans": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-          "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。報導寫道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-19"
-      },
-      {
-        "id": "3e5535f8005a02f9",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-          "zh-Hans": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-          "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。報導寫道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-19"
-      },
-      {
-        "id": "1c5a3ee1de6d1d3f",
-        "publishedAt": "2026-12-17",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "How health insurers built a system that ensures they come out ahead",
-          "zh-Hans": "How health insurers built a system that ensures they come out ahead",
-          "en": "How health insurers built a system that ensures they come out ahead"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「How health insurers built a system that ensures they come out ahead」。報導寫道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-19"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "34a51dba3afa69f0",
+      "publishedAt": "2026-12-22",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+      "title": {
+        "zh-Hant": "Gilead’s multiple myeloma cell therapy approved by FDA",
+        "zh-Hans": "Gilead’s multiple myeloma cell therapy approved by FDA",
+        "en": "Gilead’s multiple myeloma cell therapy approved by FDA"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Gilead’s multiple myeloma cell therapy approved by FDA」。報導寫道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
+        "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Gilead’s multiple myeloma cell therapy approved by FDA」。报道写道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
+        "en": "BioPharma Dive, 22 December: Gilead’s multiple myeloma cell therapy approved by FDA. The report says: Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+      },
+      "day": "2026-12-23"
+    },
     {
       "id": "ab702dcac861b588",
       "publishedAt": "2026-12-22",
@@ -371,7 +388,41 @@
         "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-22"
+      "day": "2026-12-23"
+    },
+    {
+      "id": "c35df9393a7979a0",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "zh-Hans": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。報導寫道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。报道写道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
+    },
+    {
+      "id": "f324858b210e57d3",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Deaths caused by infectious diseases are falling, study reports",
+        "zh-Hans": "Deaths caused by infectious diseases are falling, study reports",
+        "en": "Deaths caused by infectious diseases are falling, study reports"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Deaths caused by infectious diseases are falling, study reports」。報導寫道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
     },
     {
       "id": "b5bb8e974481a08f",
@@ -387,6 +438,23 @@
         "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
+    },
+    {
+      "id": "aba756835f7526e6",
+      "publishedAt": "2026-12-22",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "title": {
+        "zh-Hant": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+        "zh-Hans": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+        "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。報導寫道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。报道写道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 22 December: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street. The report says: After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-22"
     },
@@ -442,23 +510,6 @@
       "day": "2026-12-22"
     },
     {
-      "id": "82327a4b9c48221d",
-      "publishedAt": "2026-12-21",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-        "zh-Hans": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-        "en": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。報導寫道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity」。报道写道：“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 21 December: Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity. The report says: “The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.” Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-21"
-    },
-    {
       "id": "fea4187d6586758a",
       "publishedAt": "2026-12-21",
       "source": "BioPharma Dive",
@@ -472,6 +523,23 @@
         "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。報導寫道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Amgen wagers more than $500M on a startup’s RNAi drugs」。报道写道：Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 21 December: Amgen wagers more than $500M on a startup’s RNAi drugs. The report says: Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-22"
+    },
+    {
+      "id": "cd6272b7a42dccd5",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "NIH launches first long Covid drug trial for young people",
+        "zh-Hans": "NIH launches first long Covid drug trial for young people",
+        "en": "NIH launches first long Covid drug trial for young people"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「NIH launches first long Covid drug trial for young people」。報導寫道：Long Covid patients have been calling for more clinical trials for years. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+        "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
       },
       "day": "2026-12-21"
     },
@@ -493,6 +561,23 @@
       "day": "2026-12-21"
     },
     {
+      "id": "90476c9c0e487137",
+      "publishedAt": "2026-12-21",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+        "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+        "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-21"
+    },
+    {
       "id": "1ec99e968f7095bd",
       "publishedAt": "2026-12-21",
       "source": "BioPharma Dive",
@@ -510,19 +595,19 @@
       "day": "2026-12-21"
     },
     {
-      "id": "1fbcd6948e940980",
+      "id": "29e37d73262ebf47",
       "publishedAt": "2026-12-21",
       "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Opinion: Incarcerated people should have the right to die",
-        "zh-Hans": "Opinion: Incarcerated people should have the right to die",
-        "en": "Opinion: Incarcerated people should have the right to die"
+        "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+        "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
+        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
       },
       "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Opinion: Incarcerated people should have the right to die」。報導寫道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Opinion: Incarcerated people should have the right to die」。报道写道：“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 21 December: Opinion: Incarcerated people should have the right to die. The report says: “Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
+        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
+        "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
       },
       "day": "2026-12-21"
     },
@@ -610,91 +695,6 @@
         "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-20"
-    },
-    {
-      "id": "975b0e97c61ae3ed",
-      "publishedAt": "2026-12-17",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-      "title": {
-        "zh-Hant": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-        "zh-Hans": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-        "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 17 日 的報導，題目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。報導寫道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 17 日 的报道，题目是「Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer」。报道写道：News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 17 December: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer. The report says: News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-19"
-    },
-    {
-      "id": "49b97087c78a3fa7",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "When is Tamiflu actually effective? New research puts antiviral to test",
-        "zh-Hans": "When is Tamiflu actually effective? New research puts antiviral to test",
-        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「When is Tamiflu actually effective? New research puts antiviral to test」。報導寫道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「When is Tamiflu actually effective? New research puts antiviral to test」。报道写道：Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: When is Tamiflu actually effective? New research puts antiviral to test. The report says: Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-19"
-    },
-    {
-      "id": "168d2dc1d8276439",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-        "zh-Hans": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。報導寫道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?」。报道写道：When it comes to family medicine, “medical schools have a messaging problem.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?. The report says: When it comes to family medicine, “medical schools have a messaging problem.” Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-19"
-    },
-    {
-      "id": "3e5535f8005a02f9",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-        "zh-Hans": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。報導寫道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「Opinion: I have MS. When I broke my leg, I learned something about chronic illness」。报道写道：“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: Opinion: I have MS. When I broke my leg, I learned something about chronic illness. The report says: “Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-19"
-    },
-    {
-      "id": "1c5a3ee1de6d1d3f",
-      "publishedAt": "2026-12-17",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "How health insurers built a system that ensures they come out ahead",
-        "zh-Hans": "How health insurers built a system that ensures they come out ahead",
-        "en": "How health insurers built a system that ensures they come out ahead"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 17 日 的報導，題目是「How health insurers built a system that ensures they come out ahead」。報導寫道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 17 日 的报道，题目是「How health insurers built a system that ensures they come out ahead」。报道写道：A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 17 December: How health insurers built a system that ensures they come out ahead. The report says: A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-19"
     }
   ],
   "disclaimer": {

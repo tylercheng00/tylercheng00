@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-22T13:39:48.525163Z",
+  "updatedAt": "2026-12-22T21:36:37.684985Z",
   "items": [
+    {
+      "id": "aba756835f7526e6",
+      "publishedAt": "2026-12-22T17:20:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
+      },
+      "summary": {
+        "en": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers."
+      },
+      "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "34a51dba3afa69f0",
+      "publishedAt": "2026-12-22T17:06:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Gilead’s multiple myeloma cell therapy approved by FDA"
+      },
+      "summary": {
+        "en": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class."
+      },
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c35df9393a7979a0",
+      "publishedAt": "2026-12-22T15:52:19Z",
+      "source": "STAT",
+      "title": {
+        "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+      },
+      "summary": {
+        "en": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S."
+      },
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f324858b210e57d3",
+      "publishedAt": "2026-12-22T15:41:42Z",
+      "source": "STAT",
+      "title": {
+        "en": "Deaths caused by infectious diseases are falling, study reports"
+      },
+      "summary": {
+        "en": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023."
+      },
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "278cfd4b1f984ef4",
       "publishedAt": "2026-12-22T12:00:00Z",
@@ -90,6 +178,28 @@
       }
     },
     {
+      "id": "474c2cb1954f66c9",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
+      },
+      "summary": {
+        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11538-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "e4bbd7f9cbebcb00",
       "publishedAt": "2026-12-22T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -122,6 +232,50 @@
         "en": "Light-responsive microparticle interfaces for spatially selective release of affinity-captured cells"
       },
       "url": "https://www.nature.com/articles/s43246-026-01448-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "53afb932bf1e426a",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Multifunctional keratin-based ionic nanogels with enhanced antimicrobial activity and catalytic performance"
+      },
+      "summary": {
+        "en": "Multifunctional keratin-based ionic nanogels with enhanced antimicrobial activity and catalytic performance"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84298-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2a3c65bc6fa6384f",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation"
+      },
+      "summary": {
+        "en": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80864-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -232,6 +386,28 @@
         "en": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease"
       },
       "url": "https://www.nature.com/articles/s41598-026-81375-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7e363edc33a50356",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Identification of superior drought-tolerant genotypes of durum wheat based on gene expression assay and agronomic traits"
+      },
+      "summary": {
+        "en": "Identification of superior drought-tolerant genotypes of durum wheat based on gene expression assay and agronomic traits"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85324-y",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2458,182 +2634,6 @@
         "en": "Read on FDA biologics",
         "zh-Hant": "前往 FDA biologics",
         "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9fb1106dd26579a3",
-      "publishedAt": "2026-12-16T12:55:10Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Do Not Use In Vitro Diagnostic (IVD) Blood Collection Tubes to Prepare Blood or Blood Components for Patient Reinjection: FDA Safety Communication"
-      },
-      "summary": {
-        "en": "The U.S. Food and Drug Administration (FDA) is warning health care providers not to use in vitro diagnostic (IVD) blood collection tubes to collect and centrifuge blood for reinjection into patients."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/do-not-use-in-vitro-diagnostic-ivd-blood-collection-tubes-prepare-blood-or-blood-components-patient",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "cd5ef8820d107f9d",
-      "publishedAt": "2026-12-16T12:52:53Z",
-      "source": "STAT",
-      "title": {
-        "en": "Senate hearing puts pressure on whole-leaf kratom"
-      },
-      "summary": {
-        "en": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI."
-      },
-      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "65c69885af8c1000",
-      "publishedAt": "2026-12-16T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
-      },
-      "summary": {
-        "en": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health."
-      },
-      "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f453314c9d3918ff",
-      "publishedAt": "2026-12-16T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: What my OCD taught me about doctoring in the age of AI"
-      },
-      "summary": {
-        "en": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”"
-      },
-      "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c54d1a944fd18391",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids"
-      },
-      "summary": {
-        "en": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80432-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "107efba4596f74b1",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Identifying cellular mechanics using confinement force microscopy"
-      },
-      "summary": {
-        "en": "Identifying cellular mechanics using confinement force microscopy"
-      },
-      "url": "https://www.nature.com/articles/s41580-026-01059-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5ba54d3698d80af4",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Multivariate screening and multi-scale structural characterization of starch digestion resistance among diverse yam (Dioscorea spp.) accessions"
-      },
-      "summary": {
-        "en": "Multivariate screening and multi-scale structural characterization of starch digestion resistance among diverse yam (Dioscorea spp.) accessions"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-79022-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9460dd79057f7b9a",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Storage stability and deterioration kinetics of newly developed CARI egg Peda under different packaging conditions"
-      },
-      "summary": {
-        "en": "Storage stability and deterioration kinetics of newly developed CARI egg Peda under different packaging conditions"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-77414-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",

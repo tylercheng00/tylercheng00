@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:39:48.527301Z",
+  "updatedAt": "2026-12-22T21:36:37.686957Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,28 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "34a51dba3afa69f0",
+      "publishedAt": "2026-12-22T17:06:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Gilead’s multiple myeloma cell therapy approved by FDA"
+      },
+      "summary": {
+        "en": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class."
+      },
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "278cfd4b1f984ef4",
       "publishedAt": "2026-12-22T12:00:00Z",
@@ -56,6 +78,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "474c2cb1954f66c9",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
+      },
+      "summary": {
+        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11538-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -130,28 +174,6 @@
       }
     },
     {
-      "id": "29e37d73262ebf47",
-      "publishedAt": "2026-12-21T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
-      },
-      "summary": {
-        "en": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA"
-      },
-      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "e95bff3becbd1543",
       "publishedAt": "2026-12-21T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -188,50 +210,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2a8f7db63292b8e8",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer"
-      },
-      "summary": {
-        "en": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80381-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d4b5c079e7bd0b8e",
-      "publishedAt": "2026-12-18T16:53:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Novo to undercut Lilly on price with new obesity drug"
-      },
-      "summary": {
-        "en": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share."
-      },
-      "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",
@@ -284,6 +262,72 @@
       }
     },
     {
+      "id": "c35df9393a7979a0",
+      "publishedAt": "2026-12-22T15:52:19Z",
+      "source": "STAT",
+      "title": {
+        "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+      },
+      "summary": {
+        "en": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S."
+      },
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f324858b210e57d3",
+      "publishedAt": "2026-12-22T15:41:42Z",
+      "source": "STAT",
+      "title": {
+        "en": "Deaths caused by infectious diseases are falling, study reports"
+      },
+      "summary": {
+        "en": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023."
+      },
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a31e01c0f31eb1a4",
+      "publishedAt": "2026-12-22T15:37:12Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Stanford scientists discover a surprising seafood that may reverse signs of aging"
+      },
+      "summary": {
+        "en": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "b5bb8e974481a08f",
       "publishedAt": "2026-12-22T09:30:00Z",
       "source": "STAT",
@@ -306,60 +350,16 @@
       }
     },
     {
-      "id": "910b1c71353cd8c6",
-      "publishedAt": "2026-12-22T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Influencers promote testosterone for women. The science says something very different"
-      },
-      "summary": {
-        "en": "“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman."
-      },
-      "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d194389ebb8a85cb",
-      "publishedAt": "2026-12-21T08:45:11Z",
+      "id": "2d839ed34d33a472",
+      "publishedAt": "2026-12-22T03:47:23Z",
       "source": "ScienceDaily",
       "title": {
-        "en": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold"
+        "en": "This bacteria-powered computer gets more powerful as it grows"
       },
       "summary": {
-        "en": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of…"
+        "en": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in…"
       },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ade201e84101f7c7",
-      "publishedAt": "2026-12-17T12:15:25Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
-      },
-      "summary": {
-        "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
