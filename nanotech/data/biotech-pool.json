@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-22T21:36:37.684985Z",
+  "updatedAt": "2026-12-22T22:49:39.868465Z",
   "items": [
+    {
+      "id": "ab59e168ad9980d9",
+      "publishedAt": "2026-12-22T21:16:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "AstraZeneca axes bispecific cancer drug in research setback"
+      },
+      "summary": {
+        "en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said."
+      },
+      "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "aba756835f7526e6",
       "publishedAt": "2026-12-22T17:20:00Z",
@@ -2612,28 +2634,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ed22f6c9b5cb801f",
-      "publishedAt": "2026-12-16T12:56:27Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "2026 Safety and Availability Communications"
-      },
-      "summary": {
-        "en": "Listing of 2026 Safety and Availability Communications"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/2026-safety-and-availability-communications",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",

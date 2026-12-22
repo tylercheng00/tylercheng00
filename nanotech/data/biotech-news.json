@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:36:37.686957Z",
+  "updatedAt": "2026-12-22T22:49:39.871070Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,28 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "ab59e168ad9980d9",
+      "publishedAt": "2026-12-22T21:16:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "AstraZeneca axes bispecific cancer drug in research setback"
+      },
+      "summary": {
+        "en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said."
+      },
+      "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "34a51dba3afa69f0",
       "publishedAt": "2026-12-22T17:06:00Z",
@@ -140,28 +162,6 @@
         "en": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
       },
       "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "c44c9ffc4acd9e67",
-      "publishedAt": "2026-12-21T15:41:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team"
-      },
-      "summary": {
-        "en": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had expected."
-      },
-      "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
