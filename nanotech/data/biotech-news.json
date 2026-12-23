@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:49:39.871070Z",
+  "updatedAt": "2026-12-23T05:13:17.924490Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,28 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "b6902e636ba0d9bb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
+      },
+      "summary": {
+        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
+      },
+      "url": "https://www.nature.com/articles/s41392-026-03148-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "ab59e168ad9980d9",
       "publishedAt": "2026-12-22T21:16:00Z",
@@ -184,28 +206,6 @@
         "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
       },
       "url": "https://www.nature.com/articles/s41538-026-01283-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3a8a4a067a2e92e1",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury"
-      },
-      "summary": {
-        "en": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-81310-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

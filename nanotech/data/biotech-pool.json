@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-22T22:49:39.868465Z",
+  "updatedAt": "2026-12-23T05:13:17.922403Z",
   "items": [
+    {
+      "id": "b6902e636ba0d9bb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
+      },
+      "summary": {
+        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
+      },
+      "url": "https://www.nature.com/articles/s41392-026-03148-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "83535d22b75699b9",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Exploration and analysis of biomolecule incorporated GaN based cylindrical gate all around FET for high performance biosensing applications"
+      },
+      "summary": {
+        "en": "Exploration and analysis of biomolecule incorporated GaN based cylindrical gate all around FET for high performance biosensing applications"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85086-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bc2531ed3a3ad26d",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Complete mitochondrial genome sequence characterization of the Polish Apis mellifera carnica “Dobra” breeding line"
+      },
+      "summary": {
+        "en": "Complete mitochondrial genome sequence characterization of the Polish Apis mellifera carnica “Dobra” breeding line"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-85124-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ffd2920271385a2d",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Engineering P4 satellite phage particles with single and dual antimicrobial actions"
+      },
+      "summary": {
+        "en": "Engineering P4 satellite phage particles with single and dual antimicrobial actions"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-69914-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "ab59e168ad9980d9",
       "publishedAt": "2026-12-22T21:16:00Z",
@@ -2542,94 +2630,6 @@
         "en": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
       },
       "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f7572ecf3aa98ba1",
-      "publishedAt": "2026-12-16T16:50:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Xenon bounces back with surprise win in depression study"
-      },
-      "summary": {
-        "en": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future."
-      },
-      "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a7897d0986aad608",
-      "publishedAt": "2026-12-16T16:27:35Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Adicet cuts staff, gives up on autoimmune cell therapy"
-      },
-      "summary": {
-        "en": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic."
-      },
-      "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d98913e8edcb030a",
-      "publishedAt": "2026-12-16T15:20:34Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Potency Assurance for Cellular and Gene Therapy Products | Guidance for Industry"
-      },
-      "summary": {
-        "en": "This guidance provides recommendations for developing a science- and risk-based strategy to help assure the potency of a human cellular therapy or gene therapy (CGT) product."
-      },
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/potency-assurance-cellular-and-gene-therapy-products-guidance-industry",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6f8e674b31cb0daa",
-      "publishedAt": "2026-12-16T15:13:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
-      },
-      "summary": {
-        "en": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors."
-      },
-      "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
       "linkLabel": {
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
