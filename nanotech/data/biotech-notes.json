@@ -1,11 +1,98 @@
 {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-23T13:17:59.668369Z",
+  "updatedAt": "2026-12-23T21:25:35.791366Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
+    "2026-12-24": [
+      {
+        "id": "d10435549a62200d",
+        "publishedAt": "2026-12-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+        "title": {
+          "zh-Hant": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+          "zh-Hans": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+          "en": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。報導寫道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      },
+      {
+        "id": "cfe1d1597f38d4b9",
+        "publishedAt": "2026-12-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+        "title": {
+          "zh-Hant": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+          "zh-Hans": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+          "en": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。報導寫道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。报道写道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 December: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine. The report says: The appearance of a severe neurological side effect in an immune drug study spooked investors. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      },
+      {
+        "id": "07c6b81cf74f54ee",
+        "publishedAt": "2026-12-23",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+          "zh-Hans": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+          "en": "Scientists show a surgery could help prosthetics feel like a natural extension of the body"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。報導寫道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      },
+      {
+        "id": "8cdba9d93ca49561",
+        "publishedAt": "2026-12-23",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "How health insurance decides who deserves care and coverage",
+          "zh-Hans": "How health insurance decides who deserves care and coverage",
+          "en": "How health insurance decides who deserves care and coverage"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      },
+      {
+        "id": "bf4b8923453624ce",
+        "publishedAt": "2026-12-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+        "title": {
+          "zh-Hant": "Where does Duchenne drug research go from here?",
+          "zh-Hans": "Where does Duchenne drug research go from here?",
+          "en": "Where does Duchenne drug research go from here?"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Where does Duchenne drug research go from here?」。報導寫道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      }
+    ],
     "2026-12-23": [
       {
         "id": "de82601a6bb9b5f0",
@@ -266,96 +353,94 @@
         },
         "day": "2026-12-21"
       }
-    ],
-    "2026-12-20": [
-      {
-        "id": "17d4fce4b94a1c58",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
-          "zh-Hans": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
-          "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。報導寫道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-20"
-      },
-      {
-        "id": "d8ec3398592a9053",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "CDC director announces some laid-off employees are returning to agency",
-          "zh-Hans": "CDC director announces some laid-off employees are returning to agency",
-          "en": "CDC director announces some laid-off employees are returning to agency"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「CDC director announces some laid-off employees are returning to agency」。報導寫道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「CDC director announces some laid-off employees are returning to agency」。报道写道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 18 December: CDC director announces some laid-off employees are returning to agency. The report says: The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-20"
-      },
-      {
-        "id": "b015a414a41f6f67",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-          "zh-Hans": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-          "en": "JAMA expresses concern over ‘Havana syndrome’ investigations"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。報導寫道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。报道写道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 18 December: JAMA expresses concern over ‘Havana syndrome’ investigations. The report says: Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-20"
-      },
-      {
-        "id": "5d0a12dcdcee777f",
-        "publishedAt": "2026-12-18",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-        "title": {
-          "zh-Hant": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-          "zh-Hans": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-          "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。報導寫道：Genmab’s revenue is mostly based on royalties. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-20"
-      },
-      {
-        "id": "2aa265139b01720d",
-        "publishedAt": "2026-12-18",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-          "zh-Hans": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-          "en": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。報導寫道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。报道写道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-20"
-      }
     ]
   },
   "articles": [
+    {
+      "id": "d10435549a62200d",
+      "publishedAt": "2026-12-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "title": {
+        "zh-Hant": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+        "zh-Hans": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+        "en": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。報導寫道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-24"
+    },
+    {
+      "id": "cfe1d1597f38d4b9",
+      "publishedAt": "2026-12-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "title": {
+        "zh-Hant": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+        "zh-Hans": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+        "en": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。報導寫道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。报道写道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 December: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine. The report says: The appearance of a severe neurological side effect in an immune drug study spooked investors. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-24"
+    },
+    {
+      "id": "07c6b81cf74f54ee",
+      "publishedAt": "2026-12-23",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "zh-Hans": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "en": "Scientists show a surgery could help prosthetics feel like a natural extension of the body"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。報導寫道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-24"
+    },
+    {
+      "id": "8cdba9d93ca49561",
+      "publishedAt": "2026-12-23",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "How health insurance decides who deserves care and coverage",
+        "zh-Hans": "How health insurance decides who deserves care and coverage",
+        "en": "How health insurance decides who deserves care and coverage"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-24"
+    },
+    {
+      "id": "bf4b8923453624ce",
+      "publishedAt": "2026-12-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+      "title": {
+        "zh-Hant": "Where does Duchenne drug research go from here?",
+        "zh-Hans": "Where does Duchenne drug research go from here?",
+        "en": "Where does Duchenne drug research go from here?"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Where does Duchenne drug research go from here?」。報導寫道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-24"
+    },
     {
       "id": "de82601a6bb9b5f0",
       "publishedAt": "2026-12-23",
@@ -610,91 +695,6 @@
         "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
       },
       "day": "2026-12-21"
-    },
-    {
-      "id": "17d4fce4b94a1c58",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
-        "zh-Hans": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
-        "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。報導寫道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「How influencers twisted the ‘sunscreen paradox’ into a false cancer scare」。报道写道：A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 18 December: How influencers twisted the ‘sunscreen paradox’ into a false cancer scare. The report says: A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-20"
-    },
-    {
-      "id": "d8ec3398592a9053",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "CDC director announces some laid-off employees are returning to agency",
-        "zh-Hans": "CDC director announces some laid-off employees are returning to agency",
-        "en": "CDC director announces some laid-off employees are returning to agency"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「CDC director announces some laid-off employees are returning to agency」。報導寫道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「CDC director announces some laid-off employees are returning to agency」。报道写道：The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 18 December: CDC director announces some laid-off employees are returning to agency. The report says: The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-20"
-    },
-    {
-      "id": "b015a414a41f6f67",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-        "zh-Hans": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-        "en": "JAMA expresses concern over ‘Havana syndrome’ investigations"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。報導寫道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「JAMA expresses concern over ‘Havana syndrome’ investigations」。报道写道：Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 18 December: JAMA expresses concern over ‘Havana syndrome’ investigations. The report says: Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-20"
-    },
-    {
-      "id": "5d0a12dcdcee777f",
-      "publishedAt": "2026-12-18",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-      "title": {
-        "zh-Hant": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-        "zh-Hans": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-        "en": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 18 日 的報導，題目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。報導寫道：Genmab’s revenue is mostly based on royalties. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 18 日 的报道，题目是「From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future」。报道写道：Genmab’s revenue is mostly based on royalties. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 18 December: From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future. The report says: Genmab’s revenue is mostly based on royalties. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-20"
-    },
-    {
-      "id": "2aa265139b01720d",
-      "publishedAt": "2026-12-18",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-        "zh-Hans": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-        "en": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 18 日 的報導，題目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。報導寫道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 18 日 的报道，题目是「Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better」。报道写道：“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 18 December: Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better. The report says: “We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-20"
     }
   ],
   "disclaimer": {

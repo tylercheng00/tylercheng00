@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:17:59.592747Z",
+  "updatedAt": "2026-12-23T21:25:35.739197Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -19,6 +19,72 @@
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
+    {
+      "id": "8c5afb8ce31dbcf4",
+      "publishedAt": "2026-12-23T19:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "New vaccine tested in mice may prevent stomach cancer"
+      },
+      "summary": {
+        "en": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer."
+      },
+      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d10435549a62200d",
+      "publishedAt": "2026-12-23T16:01:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+      },
+      "summary": {
+        "en": "A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest."
+      },
+      "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cfe1d1597f38d4b9",
+      "publishedAt": "2026-12-23T12:42:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+      },
+      "summary": {
+        "en": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials."
+      },
+      "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "d5f80829cb37155b",
       "publishedAt": "2026-12-23T09:30:00Z",
@@ -93,7 +159,7 @@
         "en": "AstraZeneca axes bispecific cancer drug in research setback"
       },
       "summary": {
-        "en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said."
+        "en": "The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said."
       },
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
       "linkLabel": {
@@ -122,50 +188,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "278cfd4b1f984ef4",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "3 numbers showing what’s at stake if China biotech deals are stifled"
-      },
-      "summary": {
-        "en": "As U.S. companies license promising drugs from Chinese biotechs, federal officials are weighing new investment restrictions that could reshape — or shrink — a deal-making boom worth billions."
-      },
-      "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ab702dcac861b588",
-      "publishedAt": "2026-12-22T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault"
-      },
-      "summary": {
-        "en": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes."
-      },
-      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -218,28 +240,6 @@
       }
     },
     {
-      "id": "bdba0f2041a274c4",
-      "publishedAt": "2026-12-21T16:39:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
-      },
-      "summary": {
-        "en": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
-      },
-      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "42e521656eae3c80",
       "publishedAt": "2026-12-13T02:00:44Z",
       "source": "ScienceDaily",
@@ -284,16 +284,16 @@
       }
     },
     {
-      "id": "de82601a6bb9b5f0",
-      "publishedAt": "2026-12-23T09:30:00Z",
+      "id": "07c6b81cf74f54ee",
+      "publishedAt": "2026-12-23T19:00:00Z",
       "source": "STAT",
       "title": {
-        "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
+        "en": "Scientists show a surgery could help prosthetics feel like a natural extension of the body"
       },
       "summary": {
-        "en": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt."
+        "en": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users."
       },
-      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -306,16 +306,16 @@
       }
     },
     {
-      "id": "f2d42872f3b700f1",
-      "publishedAt": "2026-12-23T09:30:00Z",
+      "id": "8cdba9d93ca49561",
+      "publishedAt": "2026-12-23T14:38:55Z",
       "source": "STAT",
       "title": {
-        "en": "3 numbers to watch in the struggle against chronic disease"
+        "en": "How health insurance decides who deserves care and coverage"
       },
       "summary": {
-        "en": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic."
+        "en": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed."
       },
-      "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",

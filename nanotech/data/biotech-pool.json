@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-23T13:17:59.590175Z",
+  "updatedAt": "2026-12-23T21:25:35.737430Z",
   "items": [
+    {
+      "id": "8c5afb8ce31dbcf4",
+      "publishedAt": "2026-12-23T19:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "New vaccine tested in mice may prevent stomach cancer"
+      },
+      "summary": {
+        "en": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer."
+      },
+      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "07c6b81cf74f54ee",
+      "publishedAt": "2026-12-23T19:00:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Scientists show a surgery could help prosthetics feel like a natural extension of the body"
+      },
+      "summary": {
+        "en": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users."
+      },
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d10435549a62200d",
+      "publishedAt": "2026-12-23T16:01:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+      },
+      "summary": {
+        "en": "A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest."
+      },
+      "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "bf4b8923453624ce",
+      "publishedAt": "2026-12-23T15:01:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Where does Duchenne drug research go from here?"
+      },
+      "summary": {
+        "en": "Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder."
+      },
+      "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8cdba9d93ca49561",
+      "publishedAt": "2026-12-23T14:38:55Z",
+      "source": "STAT",
+      "title": {
+        "en": "How health insurance decides who deserves care and coverage"
+      },
+      "summary": {
+        "en": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed."
+      },
+      "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "cfe1d1597f38d4b9",
+      "publishedAt": "2026-12-23T12:42:00Z",
+      "source": "BioPharma Dive",
+      "title": {
+        "en": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+      },
+      "summary": {
+        "en": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials."
+      },
+      "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "linkLabel": {
+        "en": "Read on BioPharma Dive",
+        "zh-Hant": "前往 BioPharma Dive",
+        "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "d5f80829cb37155b",
       "publishedAt": "2026-12-23T09:30:00Z",
@@ -156,6 +288,72 @@
       }
     },
     {
+      "id": "96d41d165eb0fb46",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A wearable biohybrid closed-loop system enables sustained and adaptive living-cell therapy"
+      },
+      "summary": {
+        "en": "A wearable biohybrid closed-loop system enables sustained and adaptive living-cell therapy"
+      },
+      "url": "https://www.nature.com/articles/s41467-026-80075-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "12dd2ca930831ba2",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A comprehensive isolation of human gut microbes using a novel broad-spectrum culture medium"
+      },
+      "summary": {
+        "en": "A comprehensive isolation of human gut microbes using a novel broad-spectrum culture medium"
+      },
+      "url": "https://www.nature.com/articles/s41522-026-01225-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e1e2657e56b0cfd3",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20"
+      },
+      "summary": {
+        "en": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77279-x",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "a969692276f9e38f",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -200,6 +398,28 @@
       }
     },
     {
+      "id": "1d6eabe266594574",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Model of integrin binding as a function of light-induced variations in forces exerted on cells via RGD-terminated, photoswitchable azobenzene surfaces"
+      },
+      "summary": {
+        "en": "Model of integrin binding as a function of light-induced variations in forces exerted on cells via RGD-terminated, photoswitchable azobenzene surfaces"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-84334-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "773da4cd536f5e9f",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -210,6 +430,50 @@
         "en": "Effect of raw-milk fat reduction on the lipid composition and volatile compounds of yak-milk Qula"
       },
       "url": "https://www.nature.com/articles/s41538-026-01315-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "10c301b2b50ae59f",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Scaffold-guided peptide carrier engineering and functional carrier prioritization for antisense peptide nucleic acid antibacterials"
+      },
+      "summary": {
+        "en": "Scaffold-guided peptide carrier engineering and functional carrier prioritization for antisense peptide nucleic acid antibacterials"
+      },
+      "url": "https://www.nature.com/articles/s44259-026-00312-6",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a13a1652fb2219c8",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "reLoaD: An open-source, modular and low-cost Framework for Centrifugal Microfluidic Platforms"
+      },
+      "summary": {
+        "en": "reLoaD: An open-source, modular and low-cost Framework for Centrifugal Microfluidic Platforms"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-80586-y",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -339,7 +603,7 @@
         "en": "AstraZeneca axes bispecific cancer drug in research setback"
       },
       "summary": {
-        "en": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said."
+        "en": "The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said."
       },
       "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
       "linkLabel": {
@@ -2366,270 +2630,6 @@
         "en": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three"
       },
       "url": "https://www.nature.com/articles/s41467-026-81117-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "23c58ef14cbe5143",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "The Artemis I mission reshaped seed amino acid composition and post-flight plant growth in a genotype-dependent manner"
-      },
-      "summary": {
-        "en": "The Artemis I mission reshaped seed amino acid composition and post-flight plant growth in a genotype-dependent manner"
-      },
-      "url": "https://www.nature.com/articles/s41526-026-00693-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "de2313899f796480",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A context-aware single-cell proteomics analysis pipeline"
-      },
-      "summary": {
-        "en": "A context-aware single-cell proteomics analysis pipeline"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-81115-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a0e6f2ffa0eb83d6",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Nematicidal activity of Artemisia annua and Melia azedarach extract and their essential oil nanoemulsions on citrus nematode, Tylenchulus semipentrans"
-      },
-      "summary": {
-        "en": "Nematicidal activity of Artemisia annua and Melia azedarach extract and their essential oil nanoemulsions on citrus nematode, Tylenchulus semipentrans"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84827-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9aa4c03b280eb947",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment"
-      },
-      "summary": {
-        "en": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-81139-7",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "975b0e97c61ae3ed",
-      "publishedAt": "2026-12-17T17:13:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer"
-      },
-      "summary": {
-        "en": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices."
-      },
-      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "49b97087c78a3fa7",
-      "publishedAt": "2026-12-17T13:22:36Z",
-      "source": "STAT",
-      "title": {
-        "en": "When is Tamiflu actually effective? New research puts antiviral to test"
-      },
-      "summary": {
-        "en": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds."
-      },
-      "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "168d2dc1d8276439",
-      "publishedAt": "2026-12-17T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-      },
-      "summary": {
-        "en": "When it comes to family medicine, “medical schools have a messaging problem.”"
-      },
-      "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3e5535f8005a02f9",
-      "publishedAt": "2026-12-17T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-      },
-      "summary": {
-        "en": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland."
-      },
-      "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1c5a3ee1de6d1d3f",
-      "publishedAt": "2026-12-17T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "How health insurers built a system that ensures they come out ahead"
-      },
-      "summary": {
-        "en": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts."
-      },
-      "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b4ccdca13b19ae7c",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Optimization of bloodstain removal from cotton using a protease–lipase formulation from Yarrowia lipolytica"
-      },
-      "summary": {
-        "en": "Optimization of bloodstain removal from cotton using a protease–lipase formulation from Yarrowia lipolytica"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-80745-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1fd52b12aa8a9c75",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Dye-decorated agar-based mini robots with reversible optical propulsion capability: proof of concept"
-      },
-      "summary": {
-        "en": "Dye-decorated agar-based mini robots with reversible optical propulsion capability: proof of concept"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84072-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2ac30866bdc898db",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans"
-      },
-      "summary": {
-        "en": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83808-5",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
