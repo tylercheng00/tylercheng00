@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:13:17.924490Z",
+  "updatedAt": "2026-12-23T13:17:59.592747Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -20,6 +20,28 @@
   ],
   "items": [
     {
+      "id": "d5f80829cb37155b",
+      "publishedAt": "2026-12-23T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Your AI remembers your health history. Can you take it with you?"
+      },
+      "summary": {
+        "en": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl."
+      },
+      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "b6902e636ba0d9bb",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -30,6 +52,28 @@
         "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
       },
       "url": "https://www.nature.com/articles/s41392-026-03148-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "872e45a9bf82d7aa",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
+      },
+      "summary": {
+        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
+      },
+      "url": "https://www.nature.com/articles/s44286-026-00470-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -196,28 +240,6 @@
       }
     },
     {
-      "id": "e95bff3becbd1543",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
-      },
-      "summary": {
-        "en": "Machine learning-assisted optimization of essential omega-3 production in the yeast Apiotrichum brassicae"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01283-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "42e521656eae3c80",
       "publishedAt": "2026-12-13T02:00:44Z",
       "source": "ScienceDaily",
@@ -262,16 +284,16 @@
       }
     },
     {
-      "id": "c35df9393a7979a0",
-      "publishedAt": "2026-12-22T15:52:19Z",
+      "id": "de82601a6bb9b5f0",
+      "publishedAt": "2026-12-23T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+        "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
       },
       "summary": {
-        "en": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S."
+        "en": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt."
       },
-      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -284,16 +306,16 @@
       }
     },
     {
-      "id": "f324858b210e57d3",
-      "publishedAt": "2026-12-22T15:41:42Z",
+      "id": "f2d42872f3b700f1",
+      "publishedAt": "2026-12-23T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "Deaths caused by infectious diseases are falling, study reports"
+        "en": "3 numbers to watch in the struggle against chronic disease"
       },
       "summary": {
-        "en": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023."
+        "en": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic."
       },
-      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -320,28 +342,6 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b5bb8e974481a08f",
-      "publishedAt": "2026-12-22T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "The new drug talk parents — and physicians — are having with teens"
-      },
-      "summary": {
-        "en": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers."
-      },
-      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",

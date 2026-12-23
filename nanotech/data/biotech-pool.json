@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-23T05:13:17.922403Z",
+  "updatedAt": "2026-12-23T13:17:59.590175Z",
   "items": [
+    {
+      "id": "d5f80829cb37155b",
+      "publishedAt": "2026-12-23T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Your AI remembers your health history. Can you take it with you?"
+      },
+      "summary": {
+        "en": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl."
+      },
+      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "de82601a6bb9b5f0",
+      "publishedAt": "2026-12-23T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
+      },
+      "summary": {
+        "en": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt."
+      },
+      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f2d42872f3b700f1",
+      "publishedAt": "2026-12-23T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "3 numbers to watch in the struggle against chronic disease"
+      },
+      "summary": {
+        "en": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic."
+      },
+      "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e5680f9a4a068f6f",
+      "publishedAt": "2026-12-23T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "STAT’s most memorable photos of 2026"
+      },
+      "summary": {
+        "en": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…"
+      },
+      "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "b6902e636ba0d9bb",
       "publishedAt": "2026-12-23T00:00:00Z",
@@ -24,6 +112,116 @@
       }
     },
     {
+      "id": "872e45a9bf82d7aa",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
+      },
+      "summary": {
+        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
+      },
+      "url": "https://www.nature.com/articles/s44286-026-00470-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5a591f5cd4b89efb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Wild and untamed Patagonian brew"
+      },
+      "summary": {
+        "en": "Wild and untamed Patagonian brew"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03438-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a969692276f9e38f",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Combined effects of ZnO nanoparticles and Bacillus subtilis bacteria on the mechanical and durability properties of self-healing concrete"
+      },
+      "summary": {
+        "en": "Combined effects of ZnO nanoparticles and Bacillus subtilis bacteria on the mechanical and durability properties of self-healing concrete"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-82244-9",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "aafa10b627ef69d2",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Production of PCL-based bilayered nanofibrous patches functionalized with human amniotic membrane"
+      },
+      "summary": {
+        "en": "Production of PCL-based bilayered nanofibrous patches functionalized with human amniotic membrane"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-81751-z",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "773da4cd536f5e9f",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Effect of raw-milk fat reduction on the lipid composition and volatile compounds of yak-milk Qula"
+      },
+      "summary": {
+        "en": "Effect of raw-milk fat reduction on the lipid composition and volatile compounds of yak-milk Qula"
+      },
+      "url": "https://www.nature.com/articles/s41538-026-01315-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "83535d22b75699b9",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -34,6 +232,28 @@
         "en": "Exploration and analysis of biomolecule incorporated GaN based cylindrical gate all around FET for high performance biosensing applications"
       },
       "url": "https://www.nature.com/articles/s41598-026-85086-7",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d18af823ba2d3028",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Biocontrol potential of endophytic Calidifontibacillus erzurumensis CL24 against fungal pathogen Fusarium solani Cu–F in Cucumis sativus L."
+      },
+      "summary": {
+        "en": "Biocontrol potential of endophytic Calidifontibacillus erzurumensis CL24 against fungal pathogen Fusarium solani Cu–F in Cucumis sativus L."
+      },
+      "url": "https://www.nature.com/articles/s41598-026-79159-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -78,6 +298,28 @@
         "en": "Engineering P4 satellite phage particles with single and dual antimicrobial actions"
       },
       "url": "https://www.nature.com/articles/s41598-026-69914-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "92f11b0feff72b86",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery"
+      },
+      "summary": {
+        "en": "A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery"
+      },
+      "url": "https://www.nature.com/articles/s41551-026-01859-5",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -386,6 +628,28 @@
         "en": "SWARM resolves nanopore signal interference between RNA modification types and reveals splicing-shaped pseudouridylation"
       },
       "url": "https://www.nature.com/articles/s41467-026-80864-3",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "218cc21ceeff9555",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Micro_INIA, a locally developed microbial consortium enhances compost maturity in sugarcane residue systems under semi-arid field conditions"
+      },
+      "summary": {
+        "en": "Micro_INIA, a locally developed microbial consortium enhances compost maturity in sugarcane residue systems under semi-arid field conditions"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-73383-0",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2370,270 +2634,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "880f2ca8a63bad79",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
-      },
-      "summary": {
-        "en": "MLD-GP38 and nucleoprotein show distinct protective efficacy in a novel CCHFV mRNA–LNP platform"
-      },
-      "url": "https://www.nature.com/articles/s41541-026-01626-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3f9d0c10d84f8684",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Retinas, robots and rainforests: experts explain a year of remarkable science"
-      },
-      "summary": {
-        "en": "Retinas, robots and rainforests: experts explain a year of remarkable science"
-      },
-      "url": "https://www.nature.com/articles/d41586-026-03860-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a08ad57cd9dd4bd4",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Improving tissue engineered vascular graft performance using an experimental-computational approach"
-      },
-      "summary": {
-        "en": "Improving tissue engineered vascular graft performance using an experimental-computational approach"
-      },
-      "url": "https://www.nature.com/articles/s41536-026-00530-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "dbac37e818632ebf",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste"
-      },
-      "summary": {
-        "en": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste"
-      },
-      "url": "https://www.nature.com/articles/s41538-026-01366-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "323fd621c4b0cb41",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing"
-      },
-      "summary": {
-        "en": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing"
-      },
-      "url": "https://www.nature.com/articles/s41592-026-03353-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0e426cb3a5ff0135",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "A gel-top model for characterizing mesenchymal features of glioblastoma cells"
-      },
-      "summary": {
-        "en": "A gel-top model for characterizing mesenchymal features of glioblastoma cells"
-      },
-      "url": "https://www.nature.com/articles/s43246-026-01438-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "04e4783b10810656",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Standardizing in vitro amyloid-β1–42 toxicity assessment: the impact of peptide aggregation, neuronal differentiation and viability readout"
-      },
-      "summary": {
-        "en": "Standardizing in vitro amyloid-β1–42 toxicity assessment: the impact of peptide aggregation, neuronal differentiation and viability readout"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84803-6",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "0ee92cb4f688cab4",
-      "publishedAt": "2026-12-16T21:00:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "GSK gains COPD drug in buyout of stealthy startup"
-      },
-      "summary": {
-        "en": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
-      },
-      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "667db29a9daf4621",
-      "publishedAt": "2026-12-16T20:07:43Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Cellular & Gene Therapy Guidances"
-      },
-      "summary": {
-        "en": "This page contains a listing of cellular and gene therapy guidances."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/cellular-gene-therapy-guidances",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e8db96421821ea81",
-      "publishedAt": "2026-12-16T20:00:54Z",
-      "source": "STAT",
-      "title": {
-        "en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos"
-      },
-      "summary": {
-        "en": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome."
-      },
-      "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9b4373b2d4ac7c01",
-      "publishedAt": "2026-12-16T19:41:39Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Important Information on Use of Unauthorized Human Immunodeficiency Virus (HIV) Blood Sample Self-Collection Kits"
-      },
-      "summary": {
-        "en": "The Food and Drug Administration is advising the public and places where HIV self-testing programs are available, that HIV blood sample self-collection kits are being marketed in the United States without required FDA marketing authorization."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-use-unauthorized-human-immunodeficiency-virus-hiv-blood-sample-self-collection",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b4367bc4c9e5b851",
-      "publishedAt": "2026-12-16T17:14:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Alkermes pops on new data for sleep drug"
-      },
-      "summary": {
-        "en": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
-      },
-      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",

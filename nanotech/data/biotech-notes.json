@@ -1,12 +1,46 @@
 {
   "day": "2026-12-23",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-23T05:13:17.983591Z",
+  "updatedAt": "2026-12-23T13:17:59.668369Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-23": [
+      {
+        "id": "de82601a6bb9b5f0",
+        "publishedAt": "2026-12-23",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+          "zh-Hans": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+          "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。報導寫道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。报道写道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 23 December: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most. The report says: Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
+      },
+      {
+        "id": "e5680f9a4a068f6f",
+        "publishedAt": "2026-12-23",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "STAT’s most memorable photos of 2026",
+          "zh-Hans": "STAT’s most memorable photos of 2026",
+          "en": "STAT’s most memorable photos of 2026"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「STAT’s most memorable photos of 2026」。報導寫道：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「STAT’s most memorable photos of 2026」。报道写道：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 23 December: STAT’s most memorable photos of 2026. The report says: This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
+      },
       {
         "id": "ab59e168ad9980d9",
         "publishedAt": "2026-12-22",
@@ -55,40 +89,6 @@
           "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。報導寫道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-23"
-      },
-      {
-        "id": "c35df9393a7979a0",
-        "publishedAt": "2026-12-22",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-          "zh-Hans": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-          "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。報導寫道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。报道写道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-23"
-      },
-      {
-        "id": "f324858b210e57d3",
-        "publishedAt": "2026-12-22",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Deaths caused by infectious diseases are falling, study reports",
-          "zh-Hans": "Deaths caused by infectious diseases are falling, study reports",
-          "en": "Deaths caused by infectious diseases are falling, study reports"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Deaths caused by infectious diseases are falling, study reports」。報導寫道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-23"
       }
@@ -357,6 +357,40 @@
   },
   "articles": [
     {
+      "id": "de82601a6bb9b5f0",
+      "publishedAt": "2026-12-23",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+        "zh-Hans": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+        "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。報導寫道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。报道写道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 23 December: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most. The report says: Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
+    },
+    {
+      "id": "e5680f9a4a068f6f",
+      "publishedAt": "2026-12-23",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "STAT’s most memorable photos of 2026",
+        "zh-Hans": "STAT’s most memorable photos of 2026",
+        "en": "STAT’s most memorable photos of 2026"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「STAT’s most memorable photos of 2026」。報導寫道：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「STAT’s most memorable photos of 2026」。报道写道：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 23 December: STAT’s most memorable photos of 2026. The report says: This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
+    },
+    {
       "id": "ab59e168ad9980d9",
       "publishedAt": "2026-12-22",
       "source": "BioPharma Dive",
@@ -404,40 +438,6 @@
         "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。報導寫道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-23"
-    },
-    {
-      "id": "c35df9393a7979a0",
-      "publishedAt": "2026-12-22",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-        "zh-Hans": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-        "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。報導寫道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。报道写道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-23"
-    },
-    {
-      "id": "f324858b210e57d3",
-      "publishedAt": "2026-12-22",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Deaths caused by infectious diseases are falling, study reports",
-        "zh-Hans": "Deaths caused by infectious diseases are falling, study reports",
-        "en": "Deaths caused by infectious diseases are falling, study reports"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Deaths caused by infectious diseases are falling, study reports」。報導寫道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-23"
     },
