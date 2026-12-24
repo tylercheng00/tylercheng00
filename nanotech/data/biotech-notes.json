@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-24T13:27:25.714923Z",
+  "updatedAt": "2026-12-24T21:22:25.875464Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-24": [
+    "2026-12-25": [
       {
         "id": "c8163f742c291b04",
         "publishedAt": "2026-12-24",
@@ -22,7 +22,7 @@
           "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-24"
+        "day": "2026-12-25"
       },
       {
         "id": "d10435549a62200d",
@@ -39,7 +39,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-24"
+        "day": "2026-12-25"
       },
       {
         "id": "cfe1d1597f38d4b9",
@@ -56,7 +56,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。报道写道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 23 December: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine. The report says: The appearance of a severe neurological side effect in an immune drug study spooked investors. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-24"
+        "day": "2026-12-25"
       },
       {
         "id": "07c6b81cf74f54ee",
@@ -73,7 +73,7 @@
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-24"
+        "day": "2026-12-25"
       },
       {
         "id": "bf4b8923453624ce",
@@ -90,10 +90,27 @@
           "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-24"
+        "day": "2026-12-25"
       }
     ],
-    "2026-12-23": [
+    "2026-12-24": [
+      {
+        "id": "8cdba9d93ca49561",
+        "publishedAt": "2026-12-23",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "How health insurance decides who deserves care and coverage",
+          "zh-Hans": "How health insurance decides who deserves care and coverage",
+          "en": "How health insurance decides who deserves care and coverage"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      },
       {
         "id": "de82601a6bb9b5f0",
         "publishedAt": "2026-12-23",
@@ -109,7 +126,7 @@
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。报道写道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most. The report says: Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-23"
+        "day": "2026-12-24"
       },
       {
         "id": "e5680f9a4a068f6f",
@@ -126,7 +143,7 @@
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「STAT’s most memorable photos of 2026」。报道写道：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: STAT’s most memorable photos of 2026. The report says: This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-23"
+        "day": "2026-12-24"
       },
       {
         "id": "ab59e168ad9980d9",
@@ -139,11 +156,11 @@
           "en": "AstraZeneca axes bispecific cancer drug in research setback"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「AstraZeneca axes bispecific cancer drug in research setback」。報導寫道：The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「AstraZeneca axes bispecific cancer drug in research setback」。报道写道：The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 22 December: AstraZeneca axes bispecific cancer drug in research setback. The report says: The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「AstraZeneca axes bispecific cancer drug in research setback」。報導寫道：The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「AstraZeneca axes bispecific cancer drug in research setback」。报道写道：The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 22 December: AstraZeneca axes bispecific cancer drug in research setback. The report says: The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-23"
+        "day": "2026-12-24"
       },
       {
         "id": "34a51dba3afa69f0",
@@ -159,6 +176,59 @@
           "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Gilead’s multiple myeloma cell therapy approved by FDA」。報導寫道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
           "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Gilead’s multiple myeloma cell therapy approved by FDA」。报道写道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
           "en": "BioPharma Dive, 22 December: Gilead’s multiple myeloma cell therapy approved by FDA. The report says: Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+        },
+        "day": "2026-12-24"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "id": "aba756835f7526e6",
+        "publishedAt": "2026-12-22",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+        "title": {
+          "zh-Hant": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+          "zh-Hans": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+          "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。報導寫道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。报道写道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 22 December: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street. The report says: After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
+      },
+      {
+        "id": "c35df9393a7979a0",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+          "zh-Hans": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+          "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。報導寫道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。报道写道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
+      },
+      {
+        "id": "f324858b210e57d3",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Deaths caused by infectious diseases are falling, study reports",
+          "zh-Hans": "Deaths caused by infectious diseases are falling, study reports",
+          "en": "Deaths caused by infectious diseases are falling, study reports"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Deaths caused by infectious diseases are falling, study reports」。報導寫道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-23"
       },
@@ -178,26 +248,26 @@
           "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-23"
+      },
+      {
+        "id": "b5bb8e974481a08f",
+        "publishedAt": "2026-12-22",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "The new drug talk parents — and physicians — are having with teens",
+          "zh-Hans": "The new drug talk parents — and physicians — are having with teens",
+          "en": "The new drug talk parents — and physicians — are having with teens"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-23"
       }
     ],
     "2026-12-22": [
-      {
-        "id": "aba756835f7526e6",
-        "publishedAt": "2026-12-22",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
-        "title": {
-          "zh-Hant": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
-          "zh-Hans": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
-          "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。報導寫道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。报道写道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 22 December: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street. The report says: After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-22"
-      },
       {
         "id": "910b1c71353cd8c6",
         "publishedAt": "2026-12-22",
@@ -212,40 +282,6 @@
           "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Influencers promote testosterone for women. The science says something very different」。報導寫道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Influencers promote testosterone for women. The science says something very different」。报道写道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 22 December: Opinion: Influencers promote testosterone for women. The science says something very different. The report says: “An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-22"
-      },
-      {
-        "id": "bdba0f2041a274c4",
-        "publishedAt": "2026-12-21",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-        "title": {
-          "zh-Hant": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
-          "zh-Hans": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
-          "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。報導寫道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
-          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。报道写道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
-          "en": "BioPharma Dive, 21 December: AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger. The report says: A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
-        },
-        "day": "2026-12-22"
-      },
-      {
-        "id": "c44c9ffc4acd9e67",
-        "publishedAt": "2026-12-21",
-        "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
-        "title": {
-          "zh-Hant": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-          "zh-Hans": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-          "en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team"
-        },
-        "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。報導寫道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。报道写道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-22"
       },
@@ -265,9 +301,7 @@
           "en": "BioPharma Dive, 21 December: Amgen wagers more than $500M on a startup’s RNAi drugs. The report says: Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding limitation. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-22"
-      }
-    ],
-    "2026-12-21": [
+      },
       {
         "id": "cd6272b7a42dccd5",
         "publishedAt": "2026-12-21",
@@ -283,7 +317,7 @@
           "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
           "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
         },
-        "day": "2026-12-21"
+        "day": "2026-12-22"
       },
       {
         "id": "534ef5d5825cd786",
@@ -300,58 +334,24 @@
           "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Novartis immune drug inherited in buyout deal stumbles in latest key test」。报道写道：Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 21 December: Novartis immune drug inherited in buyout deal stumbles in latest key test. The report says: Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-21"
+        "day": "2026-12-22"
       },
       {
-        "id": "90476c9c0e487137",
-        "publishedAt": "2026-12-21",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-          "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "1ec99e968f7095bd",
+        "id": "bdba0f2041a274c4",
         "publishedAt": "2026-12-21",
         "source": "BioPharma Dive",
-        "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+        "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
         "title": {
-          "zh-Hant": "Senate passes healthcare package in Congress’ final hours",
-          "zh-Hans": "Senate passes healthcare package in Congress’ final hours",
-          "en": "Senate passes healthcare package in Congress’ final hours"
+          "zh-Hant": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "zh-Hans": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+          "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
         },
         "body": {
-          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Senate passes healthcare package in Congress’ final hours」。報導寫道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Senate passes healthcare package in Congress’ final hours」。报道写道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "BioPharma Dive, 21 December: Senate passes healthcare package in Congress’ final hours. The report says: The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. Keep the date, the subject and the number. Drop the adjectives from the release."
+          "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。報導寫道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+          "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。报道写道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+          "en": "BioPharma Dive, 21 December: AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger. The report says: A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
         },
-        "day": "2026-12-21"
-      },
-      {
-        "id": "29e37d73262ebf47",
-        "publishedAt": "2026-12-21",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-          "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-          "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
-          "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
-          "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
-        },
-        "day": "2026-12-21"
+        "day": "2026-12-22"
       }
     ]
   },
@@ -371,7 +371,7 @@
         "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-24"
+      "day": "2026-12-25"
     },
     {
       "id": "d10435549a62200d",
@@ -388,7 +388,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-24"
+      "day": "2026-12-25"
     },
     {
       "id": "cfe1d1597f38d4b9",
@@ -405,7 +405,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。报道写道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 23 December: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine. The report says: The appearance of a severe neurological side effect in an immune drug study spooked investors. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-24"
+      "day": "2026-12-25"
     },
     {
       "id": "07c6b81cf74f54ee",
@@ -422,7 +422,7 @@
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-24"
+      "day": "2026-12-25"
     },
     {
       "id": "bf4b8923453624ce",
@@ -438,6 +438,23 @@
         "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Where does Duchenne drug research go from here?」。報導寫道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-25"
+    },
+    {
+      "id": "8cdba9d93ca49561",
+      "publishedAt": "2026-12-23",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "How health insurance decides who deserves care and coverage",
+        "zh-Hans": "How health insurance decides who deserves care and coverage",
+        "en": "How health insurance decides who deserves care and coverage"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-24"
     },
@@ -456,7 +473,7 @@
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。报道写道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most. The report says: Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-23"
+      "day": "2026-12-24"
     },
     {
       "id": "e5680f9a4a068f6f",
@@ -473,7 +490,7 @@
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「STAT’s most memorable photos of 2026」。报道写道：This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: STAT’s most memorable photos of 2026. The report says: This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-23"
+      "day": "2026-12-24"
     },
     {
       "id": "ab59e168ad9980d9",
@@ -486,11 +503,11 @@
         "en": "AstraZeneca axes bispecific cancer drug in research setback"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「AstraZeneca axes bispecific cancer drug in research setback」。報導寫道：The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「AstraZeneca axes bispecific cancer drug in research setback」。报道写道：The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 22 December: AstraZeneca axes bispecific cancer drug in research setback. The report says: The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「AstraZeneca axes bispecific cancer drug in research setback」。報導寫道：The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「AstraZeneca axes bispecific cancer drug in research setback」。报道写道：The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 22 December: AstraZeneca axes bispecific cancer drug in research setback. The report says: The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-23"
+      "day": "2026-12-24"
     },
     {
       "id": "34a51dba3afa69f0",
@@ -506,6 +523,57 @@
         "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Gilead’s multiple myeloma cell therapy approved by FDA」。報導寫道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 獲批要分清是完整批准還是加速批准，標籤上的試驗做到第幾個月。",
         "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Gilead’s multiple myeloma cell therapy approved by FDA」。报道写道：Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. 获批要分清是完整批准还是加速批准，标签上的试验做到第几个月。",
         "en": "BioPharma Dive, 22 December: Gilead’s multiple myeloma cell therapy approved by FDA. The report says: Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class. Check whether the approval is traditional or accelerated, and how many months of the trial are actually on the label."
+      },
+      "day": "2026-12-24"
+    },
+    {
+      "id": "aba756835f7526e6",
+      "publishedAt": "2026-12-22",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "title": {
+        "zh-Hant": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+        "zh-Hans": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+        "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。報導寫道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。报道写道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 22 December: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street. The report says: After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
+    },
+    {
+      "id": "c35df9393a7979a0",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "zh-Hans": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+        "en": "Supervised drug consumption site in Rhode Island is sued by Justice Department"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。報導寫道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Supervised drug consumption site in Rhode Island is sued by Justice Department」。报道写道：The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-23"
+    },
+    {
+      "id": "f324858b210e57d3",
+      "publishedAt": "2026-12-22",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Deaths caused by infectious diseases are falling, study reports",
+        "zh-Hans": "Deaths caused by infectious diseases are falling, study reports",
+        "en": "Deaths caused by infectious diseases are falling, study reports"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Deaths caused by infectious diseases are falling, study reports」。報導寫道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-23"
     },
@@ -527,21 +595,21 @@
       "day": "2026-12-23"
     },
     {
-      "id": "aba756835f7526e6",
+      "id": "b5bb8e974481a08f",
       "publishedAt": "2026-12-22",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
       "title": {
-        "zh-Hant": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
-        "zh-Hans": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
-        "en": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street"
+        "zh-Hant": "The new drug talk parents — and physicians — are having with teens",
+        "zh-Hans": "The new drug talk parents — and physicians — are having with teens",
+        "en": "The new drug talk parents — and physicians — are having with teens"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 22 日 的報導，題目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。報導寫道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「Vertex’s muscular dystrophy drug receives mixed reception on Wall Street」。报道写道：After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 22 December: Vertex’s muscular dystrophy drug receives mixed reception on Wall Street. The report says: After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-22"
+      "day": "2026-12-23"
     },
     {
       "id": "910b1c71353cd8c6",
@@ -557,40 +625,6 @@
         "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Influencers promote testosterone for women. The science says something very different」。報導寫道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Influencers promote testosterone for women. The science says something very different」。报道写道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 22 December: Opinion: Influencers promote testosterone for women. The science says something very different. The report says: “An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-22"
-    },
-    {
-      "id": "bdba0f2041a274c4",
-      "publishedAt": "2026-12-21",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
-      "title": {
-        "zh-Hant": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
-        "zh-Hans": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
-        "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。報導寫道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
-        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。报道写道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
-        "en": "BioPharma Dive, 21 December: AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger. The report says: A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
-      },
-      "day": "2026-12-22"
-    },
-    {
-      "id": "c44c9ffc4acd9e67",
-      "publishedAt": "2026-12-21",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
-      "title": {
-        "zh-Hant": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-        "zh-Hans": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
-        "en": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team"
-      },
-      "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。報導寫道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「FDA unveils new way to speed drug trials; Sarepta streamlines leadership team」。报道写道：A proposed rule could eliminate some of the administrative work involved in starting clinical studies. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 21 December: FDA unveils new way to speed drug trials; Sarepta streamlines leadership team. The report says: A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-22"
     },
@@ -626,7 +660,7 @@
         "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「NIH launches first long Covid drug trial for young people」。报道写道：Long Covid patients have been calling for more clinical trials for years. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
         "en": "STAT, 21 December: NIH launches first long Covid drug trial for young people. The report says: Long Covid patients have been calling for more clinical trials for years. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
       },
-      "day": "2026-12-21"
+      "day": "2026-12-22"
     },
     {
       "id": "534ef5d5825cd786",
@@ -643,58 +677,24 @@
         "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Novartis immune drug inherited in buyout deal stumbles in latest key test」。报道写道：Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 21 December: Novartis immune drug inherited in buyout deal stumbles in latest key test. The report says: Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-21"
+      "day": "2026-12-22"
     },
     {
-      "id": "90476c9c0e487137",
-      "publishedAt": "2026-12-21",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-        "zh-Hans": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-        "en": "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。報導寫道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「New cases of the coronavirus MERS confirmed in China, raising questions about spread」。报道写道：China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 21 December: New cases of the coronavirus MERS confirmed in China, raising questions about spread. The report says: China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "1ec99e968f7095bd",
+      "id": "bdba0f2041a274c4",
       "publishedAt": "2026-12-21",
       "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+      "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
       "title": {
-        "zh-Hant": "Senate passes healthcare package in Congress’ final hours",
-        "zh-Hans": "Senate passes healthcare package in Congress’ final hours",
-        "en": "Senate passes healthcare package in Congress’ final hours"
+        "zh-Hant": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "zh-Hans": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+        "en": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger"
       },
       "body": {
-        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「Senate passes healthcare package in Congress’ final hours」。報導寫道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「Senate passes healthcare package in Congress’ final hours」。报道写道：The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "BioPharma Dive, 21 December: Senate passes healthcare package in Congress’ final hours. The report says: The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk. Keep the date, the subject and the number. Drop the adjectives from the release."
+        "zh-Hant": "BioPharma Dive 在 12 月 21 日 的報導，題目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。報導寫道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有沒有病人入組，比平台名稱重要。沒有入組就不要寫成臨床結果。",
+        "zh-Hans": "BioPharma Dive 在 12 月 21 日 的报道，题目是「AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger」。报道写道：A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. 有没有病人入组，比平台名称重要。没有入组就不要写成临床结果。",
+        "en": "BioPharma Dive, 21 December: AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger. The report says: A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week. Whether anyone has been dosed matters more than the platform name. No dosing means it is not a clinical result."
       },
-      "day": "2026-12-21"
-    },
-    {
-      "id": "29e37d73262ebf47",
-      "publishedAt": "2026-12-21",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-        "zh-Hans": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-        "en": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 21 日 的報導，題目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。報導寫道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 載體論文先分清是體外、小鼠還是人。倍數不能跨這三層直接比較。",
-        "zh-Hans": "STAT 在 12 月 21 日 的报道，题目是「Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt」。报道写道：Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA 载体论文先分清是体外、小鼠还是人。倍数不能跨这三层直接比较。",
-        "en": "STAT, 21 December: Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt. The report says: Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA For a delivery paper, separate in vitro, mouse and human. A fold-change does not travel across those three."
-      },
-      "day": "2026-12-21"
+      "day": "2026-12-22"
     }
   ],
   "disclaimer": {
