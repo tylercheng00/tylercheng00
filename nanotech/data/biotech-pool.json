@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-24T05:19:12.293977Z",
+  "updatedAt": "2026-12-24T13:27:25.652605Z",
   "items": [
+    {
+      "id": "c8163f742c291b04",
+      "publishedAt": "2026-12-24T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: Women’s health needs more than recognition. It needs science"
+      },
+      "summary": {
+        "en": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin."
+      },
+      "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "c13aaee4d4116728",
       "publishedAt": "2026-12-24T00:00:00Z",
@@ -244,6 +266,28 @@
       }
     },
     {
+      "id": "5a591f5cd4b89efb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Wild and untamed Patagonian brew"
+      },
+      "summary": {
+        "en": "Wild and untamed Patagonian brew"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03438-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "b6902e636ba0d9bb",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -280,28 +324,6 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5a591f5cd4b89efb",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Wild and untamed Patagonian brew"
-      },
-      "summary": {
-        "en": "Wild and untamed Patagonian brew"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03438-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2608,28 +2630,6 @@
         "en": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization"
       },
       "url": "https://www.nature.com/articles/s41598-026-84927-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e6d6ffd7c610c9bc",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Whole-organism phenomics for developmental and reproductive toxicity screening"
-      },
-      "summary": {
-        "en": "Whole-organism phenomics for developmental and reproductive toxicity screening"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84623-8",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

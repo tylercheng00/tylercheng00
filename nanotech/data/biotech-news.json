@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:19:12.296421Z",
+  "updatedAt": "2026-12-24T13:27:25.654845Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -16,6 +16,7 @@
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
     "fail fda-biologics: HTTP Error 404: Not Found",
+    "fail nature-biotech: HTTP Error 503: Backend is unhealthy",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
@@ -108,50 +109,6 @@
       }
     },
     {
-      "id": "b6902e636ba0d9bb",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
-      },
-      "summary": {
-        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
-      },
-      "url": "https://www.nature.com/articles/s41392-026-03148-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "872e45a9bf82d7aa",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
-      },
-      "summary": {
-        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
-      },
-      "url": "https://www.nature.com/articles/s44286-026-00470-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ab59e168ad9980d9",
       "publishedAt": "2026-12-22T21:16:00Z",
       "source": "BioPharma Dive",
@@ -188,28 +145,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "474c2cb1954f66c9",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
-      },
-      "summary": {
-        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
-      },
-      "url": "https://www.nature.com/articles/s42003-026-11538-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -262,20 +197,20 @@
       }
     },
     {
-      "id": "c13aaee4d4116728",
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "source": "Nature Biotechnology subject",
+      "id": "c8163f742c291b04",
+      "publishedAt": "2026-12-24T09:30:00Z",
+      "source": "STAT",
       "title": {
-        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+        "en": "Opinion: Women’s health needs more than recognition. It needs science"
       },
       "summary": {
-        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+        "en": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin."
       },
-      "url": "https://www.nature.com/articles/s41598-026-77939-y",
+      "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
@@ -306,20 +241,20 @@
       }
     },
     {
-      "id": "8cdba9d93ca49561",
-      "publishedAt": "2026-12-23T14:38:55Z",
-      "source": "STAT",
+      "id": "5a591f5cd4b89efb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology",
       "title": {
-        "en": "How health insurance decides who deserves care and coverage"
+        "en": "Wild and untamed Patagonian brew"
       },
       "summary": {
-        "en": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed."
+        "en": "Wild and untamed Patagonian brew"
       },
-      "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+      "url": "https://www.nature.com/articles/s41587-026-03438-0",
       "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
@@ -364,6 +299,28 @@
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",
         "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "014886839f512aa7",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Volumetric imaging"
+      },
+      "summary": {
+        "en": "Volumetric imaging"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03380-1",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",

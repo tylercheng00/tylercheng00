@@ -1,12 +1,29 @@
 {
   "day": "2026-12-24",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-24T05:19:12.366371Z",
+  "updatedAt": "2026-12-24T13:27:25.714923Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-24": [
+      {
+        "id": "c8163f742c291b04",
+        "publishedAt": "2026-12-24",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: Women’s health needs more than recognition. It needs science",
+          "zh-Hans": "Opinion: Women’s health needs more than recognition. It needs science",
+          "en": "Opinion: Women’s health needs more than recognition. It needs science"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 24 日 的報導，題目是「Opinion: Women’s health needs more than recognition. It needs science」。報導寫道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-24"
+      },
       {
         "id": "d10435549a62200d",
         "publishedAt": "2026-12-23",
@@ -55,23 +72,6 @@
           "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。報導寫道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-24"
-      },
-      {
-        "id": "8cdba9d93ca49561",
-        "publishedAt": "2026-12-23",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "How health insurance decides who deserves care and coverage",
-          "zh-Hans": "How health insurance decides who deserves care and coverage",
-          "en": "How health insurance decides who deserves care and coverage"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-24"
       },
@@ -357,6 +357,23 @@
   },
   "articles": [
     {
+      "id": "c8163f742c291b04",
+      "publishedAt": "2026-12-24",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: Women’s health needs more than recognition. It needs science",
+        "zh-Hans": "Opinion: Women’s health needs more than recognition. It needs science",
+        "en": "Opinion: Women’s health needs more than recognition. It needs science"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 24 日 的報導，題目是「Opinion: Women’s health needs more than recognition. It needs science」。報導寫道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-24"
+    },
+    {
       "id": "d10435549a62200d",
       "publishedAt": "2026-12-23",
       "source": "BioPharma Dive",
@@ -404,23 +421,6 @@
         "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。報導寫道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-24"
-    },
-    {
-      "id": "8cdba9d93ca49561",
-      "publishedAt": "2026-12-23",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "How health insurance decides who deserves care and coverage",
-        "zh-Hans": "How health insurance decides who deserves care and coverage",
-        "en": "How health insurance decides who deserves care and coverage"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-24"
     },
