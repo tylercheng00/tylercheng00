@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-23T22:39:47.894801Z",
+  "updatedAt": "2026-12-24T05:19:12.293977Z",
   "items": [
+    {
+      "id": "c13aaee4d4116728",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+      },
+      "summary": {
+        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77939-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "8c5afb8ce31dbcf4",
       "publishedAt": "2026-12-23T19:00:00Z",
@@ -332,28 +354,6 @@
       }
     },
     {
-      "id": "e1e2657e56b0cfd3",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20"
-      },
-      "summary": {
-        "en": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-77279-x",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "a969692276f9e38f",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -474,6 +474,28 @@
         "en": "reLoaD: An open-source, modular and low-cost Framework for Centrifugal Microfluidic Platforms"
       },
       "url": "https://www.nature.com/articles/s41598-026-80586-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e1e2657e56b0cfd3",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20"
+      },
+      "summary": {
+        "en": "In vitro antibacterial activity of clarithromycin-incorporated bimetallic silver-zinc oxide nanoparticles synthesized by gamma-rays against multidrug-resistant Helicobacter pylori strain HP-ASM20"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77279-x",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -816,28 +838,6 @@
       }
     },
     {
-      "id": "e4bbd7f9cbebcb00",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "LNP-based mRNA delivery as therapeutic option for the treatment of ocular surface diseases"
-      },
-      "summary": {
-        "en": "LNP-based mRNA delivery as therapeutic option for the treatment of ocular surface diseases"
-      },
-      "url": "https://www.nature.com/articles/s42003-026-11668-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "e208192f36cfbd92",
       "publishedAt": "2026-12-22T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -980,6 +980,28 @@
         "en": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling"
       },
       "url": "https://www.nature.com/articles/s41598-026-79523-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "e4bbd7f9cbebcb00",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "LNP-based mRNA delivery as therapeutic option for the treatment of ocular surface diseases"
+      },
+      "summary": {
+        "en": "LNP-based mRNA delivery as therapeutic option for the treatment of ocular surface diseases"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11668-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -2608,28 +2630,6 @@
         "en": "Whole-organism phenomics for developmental and reproductive toxicity screening"
       },
       "url": "https://www.nature.com/articles/s41598-026-84623-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "7e428a08278e2d4a",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three"
-      },
-      "summary": {
-        "en": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-81117-z",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
