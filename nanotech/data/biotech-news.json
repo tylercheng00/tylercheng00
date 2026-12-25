@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:35:10.747111Z",
+  "updatedAt": "2026-12-25T05:01:32.463023Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -16,6 +16,7 @@
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
     "fail fda-biologics: HTTP Error 404: Not Found",
+    "fail nature-nbt: HTTP Error 503: Backend is unhealthy",
     "fail nature-biotech: HTTP Error 503: Backend is unhealthy",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
@@ -153,50 +154,6 @@
       }
     },
     {
-      "id": "42e521656eae3c80",
-      "publishedAt": "2026-12-13T02:00:44Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
-      },
-      "summary": {
-        "en": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "711fe91e3a6c0fe1",
-      "publishedAt": "2026-12-13T00:55:40Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "A forgotten part of the female body may hold clues to infertility and cancer"
-      },
-      "summary": {
-        "en": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "c8163f742c291b04",
       "publishedAt": "2026-12-24T09:30:00Z",
       "source": "STAT",
@@ -233,28 +190,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "5a591f5cd4b89efb",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Wild and untamed Patagonian brew"
-      },
-      "summary": {
-        "en": "Wild and untamed Patagonian brew"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03438-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
@@ -307,20 +242,42 @@
       }
     },
     {
-      "id": "014886839f512aa7",
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "source": "Nature Biotechnology",
+      "id": "d194389ebb8a85cb",
+      "publishedAt": "2026-12-21T08:45:11Z",
+      "source": "ScienceDaily",
       "title": {
-        "en": "Volumetric imaging"
+        "en": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold"
       },
       "summary": {
-        "en": "Volumetric imaging"
+        "en": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of…"
       },
-      "url": "https://www.nature.com/articles/s41587-026-03380-1",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
       "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "ade201e84101f7c7",
+      "publishedAt": "2026-12-17T12:15:25Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
+      },
+      "summary": {
+        "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
       },
       "langNote": {
         "en": "Source language: English",
