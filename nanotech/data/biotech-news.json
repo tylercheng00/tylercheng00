@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:24:28.012512Z",
+  "updatedAt": "2026-12-25T22:34:19.974216Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -14,6 +14,8 @@
     "pubmed-eutils"
   ],
   "errors": [
+    "fail fda-press: HTTP Error 404: Not Found",
+    "fail fda-biologics: HTTP Error 404: Not Found",
     "fail nature-nbt: HTTP Error 503: Backend is unhealthy",
     "fail nature-biotech: HTTP Error 503: Backend is unhealthy",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
@@ -56,28 +58,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a5cd90fe293a06fb",
-      "publishedAt": "2026-12-23T13:46:30Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria"
-      },
-      "summary": {
-        "en": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM)."
-      },
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -166,160 +146,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "742b8ee5b851d3c2",
-      "publishedAt": "2026-12-22T16:05:09Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Approved Cellular and Gene Therapy Products"
-      },
-      "summary": {
-        "en": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP)."
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f71897622ac4db98",
-      "publishedAt": "2026-12-21T17:08:48Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "10 Facts about What FDA Does and Does Not Approve"
-      },
-      "summary": {
-        "en": "Is It Really \"FDA Approved\"? Maybe you’ve seen these words on a company’s website or in a commercial promoting a product or treatment. Here are some facts about products that are, and aren’t, FDA approved."
-      },
-      "url": "http://www.fda.gov/consumers/consumer-updates/10-facts-about-what-fda-does-and-does-not-approve",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "a36be42ffccc9233",
-      "publishedAt": "2026-12-21T16:59:52Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "What Does FDA Approve? Part 2"
-      },
-      "summary": {
-        "en": "The growing spread of rumors, misinformation and disinformation about science, medicine, and the FDA, is putting patients and consumers at risk. FDA is here to provide the facts."
-      },
-      "url": "http://www.fda.gov/consumers/consumer-updates/what-does-fda-approve-part-2",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "6eb1947053e30fff",
-      "publishedAt": "2026-12-18T22:34:36Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use"
-      },
-      "summary": {
-        "en": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8c8dcc286b8ab0e1",
-      "publishedAt": "2026-12-18T16:47:26Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer"
-      },
-      "summary": {
-        "en": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through…"
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "393bd0310c383185",
-      "publishedAt": "2026-12-15T16:37:40Z",
-      "source": "FDA",
-      "title": {
-        "en": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
-      },
-      "summary": {
-        "en": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer."
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "18f613e29c58b4d9",
-      "publishedAt": "2026-12-15T14:52:27Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
-      },
-      "summary": {
-        "en": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",

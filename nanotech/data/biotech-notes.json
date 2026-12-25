@@ -1,7 +1,7 @@
 {
   "day": "2026-12-26",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-25T21:24:28.086010Z",
+  "updatedAt": "2026-12-25T22:34:20.023783Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
@@ -42,23 +42,6 @@
         "day": "2026-12-26"
       },
       {
-        "id": "a5cd90fe293a06fb",
-        "publishedAt": "2026-12-23",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
-        "title": {
-          "zh-Hant": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
-          "zh-Hans": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
-          "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 23 日 的報導，題目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。報導寫道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 23 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-26"
-      },
-      {
         "id": "cfe1d1597f38d4b9",
         "publishedAt": "2026-12-23",
         "source": "BioPharma Dive",
@@ -91,9 +74,7 @@
           "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-26"
-      }
-    ],
-    "2026-12-25": [
+      },
       {
         "id": "bf4b8923453624ce",
         "publishedAt": "2026-12-23",
@@ -109,8 +90,10 @@
           "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-25"
-      },
+        "day": "2026-12-26"
+      }
+    ],
+    "2026-12-25": [
       {
         "id": "8cdba9d93ca49561",
         "publishedAt": "2026-12-23",
@@ -125,6 +108,23 @@
           "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-25"
+      },
+      {
+        "id": "a5cd90fe293a06fb",
+        "publishedAt": "2026-12-23",
+        "source": "FDA biologics",
+        "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
+        "title": {
+          "zh-Hant": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
+          "zh-Hans": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
+          "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria"
+        },
+        "body": {
+          "zh-Hant": "FDA biologics 在 12 月 23 日 的報導，題目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。報導寫道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "FDA biologics, 23 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-25"
       },
@@ -391,23 +391,6 @@
       "day": "2026-12-26"
     },
     {
-      "id": "a5cd90fe293a06fb",
-      "publishedAt": "2026-12-23",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
-      "title": {
-        "zh-Hant": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
-        "zh-Hans": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
-        "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 23 日 的報導，題目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。報導寫道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 23 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-26"
-    },
-    {
       "id": "cfe1d1597f38d4b9",
       "publishedAt": "2026-12-23",
       "source": "BioPharma Dive",
@@ -456,7 +439,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-25"
+      "day": "2026-12-26"
     },
     {
       "id": "8cdba9d93ca49561",
@@ -472,6 +455,23 @@
         "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「How health insurance decides who deserves care and coverage」。報導寫道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-25"
+    },
+    {
+      "id": "a5cd90fe293a06fb",
+      "publishedAt": "2026-12-23",
+      "source": "FDA biologics",
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
+      "title": {
+        "zh-Hant": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
+        "zh-Hans": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria",
+        "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria"
+      },
+      "body": {
+        "zh-Hant": "FDA biologics 在 12 月 23 日 的報導，題目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。報導寫道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "FDA biologics, 23 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-25"
     },
