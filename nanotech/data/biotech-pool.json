@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:16:30.227823Z",
+  "updatedAt": "2026-12-25T21:24:28.008289Z",
   "items": [
     {
       "id": "c8163f742c291b04",
@@ -148,6 +148,50 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a5cd90fe293a06fb",
+      "publishedAt": "2026-12-23T13:46:30Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria"
+      },
+      "summary": {
+        "en": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM)."
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fe93070e59684737",
+      "publishedAt": "2026-12-23T13:46:29Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Blood Guidances"
+      },
+      "summary": {
+        "en": "This page contains a listing of Blood Guidances guidances."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -706,6 +750,28 @@
       }
     },
     {
+      "id": "742b8ee5b851d3c2",
+      "publishedAt": "2026-12-22T16:05:09Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Approved Cellular and Gene Therapy Products"
+      },
+      "summary": {
+        "en": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP)."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "c35df9393a7979a0",
       "publishedAt": "2026-12-22T15:52:19Z",
       "source": "STAT",
@@ -1168,6 +1234,28 @@
       }
     },
     {
+      "id": "a09986d786827a41",
+      "publishedAt": "2026-12-21T21:19:29Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "TECARTUS"
+      },
+      "summary": {
+        "en": "For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). For the treatment of adult patients with relapsed/refractory mantle cell lymphoma (r/r MCL)."
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "fea4187d6586758a",
       "publishedAt": "2026-12-21T18:05:00Z",
       "source": "BioPharma Dive",
@@ -1226,6 +1314,50 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f71897622ac4db98",
+      "publishedAt": "2026-12-21T17:08:48Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "10 Facts about What FDA Does and Does Not Approve"
+      },
+      "summary": {
+        "en": "Is It Really \"FDA Approved\"? Maybe you’ve seen these words on a company’s website or in a commercial promoting a product or treatment. Here are some facts about products that are, and aren’t, FDA approved."
+      },
+      "url": "http://www.fda.gov/consumers/consumer-updates/10-facts-about-what-fda-does-and-does-not-approve",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "a36be42ffccc9233",
+      "publishedAt": "2026-12-21T16:59:52Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "What Does FDA Approve? Part 2"
+      },
+      "summary": {
+        "en": "The growing spread of rumors, misinformation and disinformation about science, medicine, and the FDA, is putting patients and consumers at risk. FDA is here to provide the facts."
+      },
+      "url": "http://www.fda.gov/consumers/consumer-updates/what-does-fda-approve-part-2",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -1314,6 +1446,50 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "840c14999869d0ee",
+      "publishedAt": "2026-12-21T14:00:30Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Accelerating Rare disease Cures (ARC) Program"
+      },
+      "summary": {
+        "en": "CDER’s Accelerating Rare disease Cures (ARC) Program brings together CDER’s collective expertise and activities to provide strategic overview and coordination of CDER’s rare disease activities."
+      },
+      "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "4d4ed31b16d17129",
+      "publishedAt": "2026-12-21T13:54:44Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Informative Bayesian Methods in Pediatric Clinical Trials"
+      },
+      "summary": {
+        "en": "This document provides the Agency's recommendations for using informative Bayesian statistical methods in pediatric drug development programs."
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/informative-bayesian-methods-pediatric-clinical-trials",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2158,6 +2334,160 @@
       }
     },
     {
+      "id": "6eb1947053e30fff",
+      "publishedAt": "2026-12-18T22:34:36Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use"
+      },
+      "summary": {
+        "en": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine."
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "3e83324846d7eaae",
+      "publishedAt": "2026-12-18T18:22:35Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FDA Expedited Investigational New Drug (IND) Pilot Program"
+      },
+      "summary": {
+        "en": "The FDA Expedited IND Pilot Program is an initiative under HHS Operation TrialBlazer designed to evaluate new approaches for accelerating first-in-human (FIH) clinical trials in the United States while maintaining FDA's rigorous standards for participant safety and scientific…"
+      },
+      "url": "http://www.fda.gov/industry/fda-actions-accelerate-and-modernize-early-and-late-stage-clinical-development/fda-expedited-investigational-new-drug-ind-pilot-program",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "391c952319599de7",
+      "publishedAt": "2026-12-18T18:14:16Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Regulatory and Information Exchange with Strategic International Partners"
+      },
+      "summary": {
+        "en": "In support of this mission element, the FDA’s Center for Biologics Evaluation and Research (CBER) exchanges critical regulatory information on an on-going basis with foreign regulatory counterparts using a range of mechanisms. CBER undertakes information exchanges with…"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "d37fdf19ab4c9b6b",
+      "publishedAt": "2026-12-18T17:54:20Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Vaccines Research and Review"
+      },
+      "summary": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Vaccines Research and Review"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-vaccines-research-and-review",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "f075246e848cae0b",
+      "publishedAt": "2026-12-18T17:54:09Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Tissues and Advanced Therapies"
+      },
+      "summary": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Tissues and Advanced Therapies"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-tissues-and-advanced-therapies",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "056386fb64b7d8ab",
+      "publishedAt": "2026-12-18T17:53:55Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Compliance and Biologics Quality"
+      },
+      "summary": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Compliance And Biologics Quality"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-compliance-and-biologics-quality",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7a72b1467440c0e4",
+      "publishedAt": "2026-12-18T17:53:38Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Biostatistics and Epidemiology"
+      },
+      "summary": {
+        "en": "Office of Biostatistics and Epidemiology presentation and meeting materials for the Foreign Regulatory Seminar (Web-Based)"
+      },
+      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-biostatistics-and-epidemiology",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "d4b5c079e7bd0b8e",
       "publishedAt": "2026-12-18T16:53:00Z",
       "source": "BioPharma Dive",
@@ -2172,6 +2502,28 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "8c8dcc286b8ab0e1",
+      "publishedAt": "2026-12-18T16:47:26Z",
+      "source": "FDA",
+      "title": {
+        "en": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer"
+      },
+      "summary": {
+        "en": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through…"
+      },
+      "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "linkLabel": {
+        "en": "Read on FDA",
+        "zh-Hant": "前往 FDA",
+        "zh-Hans": "前往 FDA"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2282,358 +2634,6 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f21329e835c48674",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "‘We have to fly off island for radiation and chemotherapy’"
-      },
-      "summary": {
-        "en": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories."
-      },
-      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2aa265139b01720d",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
-      },
-      "summary": {
-        "en": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy."
-      },
-      "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "22e286c773cf7233",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options"
-      },
-      "summary": {
-        "en": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief."
-      },
-      "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "17d4fce4b94a1c58",
-      "publishedAt": "2026-12-18T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare"
-      },
-      "summary": {
-        "en": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion."
-      },
-      "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3003eb8317f394c3",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures"
-      },
-      "summary": {
-        "en": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-81144-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9fc422f5ddee188d",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics"
-      },
-      "summary": {
-        "en": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-81234-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9d8ba192f91636ea",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Genome-wide analysis of DTX family genes in cassava (Manihot esculenta Crantz)"
-      },
-      "summary": {
-        "en": "Genome-wide analysis of DTX family genes in cassava (Manihot esculenta Crantz)"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-82593-5",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "07f2b3b3a86c2d95",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat"
-      },
-      "summary": {
-        "en": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat"
-      },
-      "url": "https://www.nature.com/articles/s41467-026-80013-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "1404f99ca16cb603",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Engineering a male-specific fluorescent reporter using doublesex alternative splicing in the Mediterranean fruit fly"
-      },
-      "summary": {
-        "en": "Engineering a male-specific fluorescent reporter using doublesex alternative splicing in the Mediterranean fruit fly"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84157-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "2a873f5a02189df4",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Comparative phytochemical characterization, biological activities and ex vivo skin permeation of Lathyrus latifolius extracts from parent plants and in vitro shoot cultures"
-      },
-      "summary": {
-        "en": "Comparative phytochemical characterization, biological activities and ex vivo skin permeation of Lathyrus latifolius extracts from parent plants and in vitro shoot cultures"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-83560-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e485c6baf2a88717",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Relative toxicity of fosthiazate and oxamyl nanoformulations and their conventional formulations against the root knot nematode, Meloidogyne incognita infecting eggplant"
-      },
-      "summary": {
-        "en": "Relative toxicity of fosthiazate and oxamyl nanoformulations and their conventional formulations against the root knot nematode, Meloidogyne incognita infecting eggplant"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-78115-y",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "250c9585e5791b5a",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "The lectin-like protein HvAb1 is a key component in the underwater adhesion of Hydra"
-      },
-      "summary": {
-        "en": "The lectin-like protein HvAb1 is a key component in the underwater adhesion of Hydra"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84761-z",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3730bcd397686ccc",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents"
-      },
-      "summary": {
-        "en": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84691-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b81bf6b1f18b9a64",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Characterization of cells released from arm explants of the feather star Antedon bifida and their potential relevance to human tissue repair"
-      },
-      "summary": {
-        "en": "Characterization of cells released from arm explants of the feather star Antedon bifida and their potential relevance to human tissue repair"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84670-1",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "03e3135a0f6b2ac8",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Functionalized magnetic bentonite nanocomposite as a support for diaphorase immobilization in biocatalytic applications"
-      },
-      "summary": {
-        "en": "Functionalized magnetic bentonite nanocomposite as a support for diaphorase immobilization in biocatalytic applications"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84675-w",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "9fe883232ff27efb",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization"
-      },
-      "summary": {
-        "en": "Green synthesis of silver nanoparticles using spittlebug foam with physicochemical, metabolomic and biological characterization"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84927-9",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
