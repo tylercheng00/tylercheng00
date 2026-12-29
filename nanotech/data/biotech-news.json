@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:34:16.174358Z",
+  "updatedAt": "2026-12-29T14:42:18.943038Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -88,28 +88,6 @@
       }
     },
     {
-      "id": "d5f80829cb37155b",
-      "publishedAt": "2026-12-23T09:30:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "Opinion: Your AI remembers your health history. Can you take it with you?"
-      },
-      "summary": {
-        "en": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl."
-      },
-      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "ab59e168ad9980d9",
       "publishedAt": "2026-12-22T21:16:00Z",
       "source": "BioPharma Dive",
@@ -154,16 +132,16 @@
       }
     },
     {
-      "id": "fada33cd0f92d85c",
-      "publishedAt": "2026-12-28T09:30:00Z",
+      "id": "6c2c7c486f98d59c",
+      "publishedAt": "2026-12-29T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic"
+        "en": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
       },
       "summary": {
-        "en": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”"
+        "en": "Access to drug prevention education often depends on where a young person goes to school."
       },
-      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -176,16 +154,38 @@
       }
     },
     {
-      "id": "64d824bc6dd461dc",
+      "id": "0b3827a73aa9ad17",
+      "publishedAt": "2026-12-29T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "3 questions about drug and addiction policy to watch"
+      },
+      "summary": {
+        "en": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply."
+      },
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "fada33cd0f92d85c",
       "publishedAt": "2026-12-28T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "Opinion: HIV prevention is being held back by American health policy"
+        "en": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic"
       },
       "summary": {
-        "en": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”"
+        "en": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”"
       },
-      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -252,28 +252,6 @@
         "en": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of…"
       },
       "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "linkLabel": {
-        "en": "Read on ScienceDaily",
-        "zh-Hant": "前往 ScienceDaily",
-        "zh-Hans": "前往 ScienceDaily"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "ade201e84101f7c7",
-      "publishedAt": "2026-12-17T12:15:25Z",
-      "source": "ScienceDaily",
-      "title": {
-        "en": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant"
-      },
-      "summary": {
-        "en": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight…"
-      },
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
       "linkLabel": {
         "en": "Read on ScienceDaily",
         "zh-Hant": "前往 ScienceDaily",

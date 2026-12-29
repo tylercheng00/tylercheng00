@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-29T01:34:16.171415Z",
+  "updatedAt": "2026-12-29T14:42:18.939966Z",
   "items": [
+    {
+      "id": "6c2c7c486f98d59c",
+      "publishedAt": "2026-12-29T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
+      },
+      "summary": {
+        "en": "Access to drug prevention education often depends on where a young person goes to school."
+      },
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0b3827a73aa9ad17",
+      "publishedAt": "2026-12-29T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "3 questions about drug and addiction policy to watch"
+      },
+      "summary": {
+        "en": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply."
+      },
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "fada33cd0f92d85c",
       "publishedAt": "2026-12-28T09:30:00Z",
@@ -2590,50 +2634,6 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8c8dcc286b8ab0e1",
-      "publishedAt": "2026-12-18T16:47:26Z",
-      "source": "FDA",
-      "title": {
-        "en": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer"
-      },
-      "summary": {
-        "en": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through…"
-      },
-      "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "linkLabel": {
-        "en": "Read on FDA",
-        "zh-Hant": "前往 FDA",
-        "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d8ec3398592a9053",
-      "publishedAt": "2026-12-18T15:27:03Z",
-      "source": "STAT",
-      "title": {
-        "en": "CDC director announces some laid-off employees are returning to agency"
-      },
-      "summary": {
-        "en": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs."
-      },
-      "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
       },
       "langNote": {
         "en": "Source language: English",
