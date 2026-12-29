@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:42:18.939966Z",
+  "updatedAt": "2026-12-29T22:17:37.045144Z",
   "items": [
     {
       "id": "6c2c7c486f98d59c",
@@ -166,6 +166,28 @@
         "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
       },
       "url": "https://www.nature.com/articles/s41598-026-77939-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "82791bd81353fc6e",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Geometric design of DNA nanostructures with non-planar curved helices"
+      },
+      "summary": {
+        "en": "Geometric design of DNA nanostructures with non-planar curved helices"
+      },
+      "url": "https://www.nature.com/articles/s41565-026-02353-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
@@ -442,28 +464,6 @@
       }
     },
     {
-      "id": "5a591f5cd4b89efb",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "source": "Nature Biotechnology",
-      "title": {
-        "en": "Wild and untamed Patagonian brew"
-      },
-      "summary": {
-        "en": "Wild and untamed Patagonian brew"
-      },
-      "url": "https://www.nature.com/articles/s41587-026-03438-0",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology",
-        "zh-Hant": "前往 Nature Biotechnology",
-        "zh-Hans": "前往 Nature Biotechnology"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
       "id": "b6902e636ba0d9bb",
       "publishedAt": "2026-12-23T00:00:00Z",
       "source": "Nature Biotechnology subject",
@@ -500,6 +500,28 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "5a591f5cd4b89efb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology",
+      "title": {
+        "en": "Wild and untamed Patagonian brew"
+      },
+      "summary": {
+        "en": "Wild and untamed Patagonian brew"
+      },
+      "url": "https://www.nature.com/articles/s41587-026-03438-0",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology",
+        "zh-Hant": "前往 Nature Biotechnology",
+        "zh-Hans": "前往 Nature Biotechnology"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2612,28 +2634,6 @@
         "en": "Read on FDA biologics",
         "zh-Hant": "前往 FDA biologics",
         "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d4b5c079e7bd0b8e",
-      "publishedAt": "2026-12-18T16:53:00Z",
-      "source": "BioPharma Dive",
-      "title": {
-        "en": "Novo to undercut Lilly on price with new obesity drug"
-      },
-      "summary": {
-        "en": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share."
-      },
-      "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
-      "linkLabel": {
-        "en": "Read on BioPharma Dive",
-        "zh-Hant": "前往 BioPharma Dive",
-        "zh-Hans": "前往 BioPharma Dive"
       },
       "langNote": {
         "en": "Source language: English",

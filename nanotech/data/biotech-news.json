@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:42:18.943038Z",
+  "updatedAt": "2026-12-29T22:17:37.047229Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -16,8 +16,6 @@
   "errors": [
     "fail fda-press: HTTP Error 404: Not Found",
     "fail fda-biologics: HTTP Error 404: Not Found",
-    "fail nature-nbt: HTTP Error 503: Backend is unhealthy",
-    "fail nature-biotech: HTTP Error 503: Backend is unhealthy",
     "fail fierce-biotech: HTTP Error 403: Forbidden"
   ],
   "items": [
@@ -88,6 +86,50 @@
       }
     },
     {
+      "id": "b6902e636ba0d9bb",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
+      },
+      "summary": {
+        "en": "AI-designed protein assemblies: programmable RNA delivery beyond natural capsid geometries"
+      },
+      "url": "https://www.nature.com/articles/s41392-026-03148-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "872e45a9bf82d7aa",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
+      },
+      "summary": {
+        "en": "Interpretable patterning rules by integrating mechanistic modeling and deep learning"
+      },
+      "url": "https://www.nature.com/articles/s44286-026-00470-4",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "ab59e168ad9980d9",
       "publishedAt": "2026-12-22T21:16:00Z",
       "source": "BioPharma Dive",
@@ -124,6 +166,28 @@
         "en": "Read on BioPharma Dive",
         "zh-Hant": "前往 BioPharma Dive",
         "zh-Hans": "前往 BioPharma Dive"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "474c2cb1954f66c9",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
+      },
+      "summary": {
+        "en": "Liver-directed gene therapy alleviates both systemic and neurological manifestations in the aceruloplasminemia mouse model"
+      },
+      "url": "https://www.nature.com/articles/s42003-026-11538-5",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -190,6 +254,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "c13aaee4d4116728",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+      },
+      "summary": {
+        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+      },
+      "url": "https://www.nature.com/articles/s41598-026-77939-y",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
