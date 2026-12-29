@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-28T15:49:50.794592Z",
+  "updatedAt": "2026-12-29T00:41:50.387821Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-28": [
+    "2026-12-29": [
       {
         "id": "fada33cd0f92d85c",
         "publishedAt": "2026-12-28",
@@ -22,7 +22,7 @@
           "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。报道写道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 28 December: Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic. The report says: “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       },
       {
         "id": "64d824bc6dd461dc",
@@ -39,7 +39,7 @@
           "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: HIV prevention is being held back by American health policy」。报道写道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 28 December: Opinion: HIV prevention is being held back by American health policy. The report says: “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       },
       {
         "id": "bba1a6ab8b8f0fa8",
@@ -56,7 +56,7 @@
           "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「California extending genetic privacy protections to life and disability insurance on Jan. 1」。报道写道：A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 28 December: California extending genetic privacy protections to life and disability insurance on Jan. 1. The report says: A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       },
       {
         "id": "73f1d06d715b5598",
@@ -73,7 +73,7 @@
           "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「We wish we’d written that: STAT staffers share their favorite stories of 2026」。报道写道：STAT staffers are sharing their favorite stories of 2026 — that they wish they had written. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 28 December: We wish we’d written that: STAT staffers share their favorite stories of 2026. The report says: STAT staffers are sharing their favorite stories of 2026 — that they wish they had written. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       },
       {
         "id": "c8163f742c291b04",
@@ -90,10 +90,78 @@
           "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       }
     ],
-    "2026-12-27": [
+    "2026-12-28": [
+      {
+        "id": "d10435549a62200d",
+        "publishedAt": "2026-12-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+        "title": {
+          "zh-Hant": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+          "zh-Hans": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+          "en": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。報導寫道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-28"
+      },
+      {
+        "id": "cfe1d1597f38d4b9",
+        "publishedAt": "2026-12-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+        "title": {
+          "zh-Hant": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+          "zh-Hans": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+          "en": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。報導寫道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。报道写道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 December: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine. The report says: The appearance of a severe neurological side effect in an immune drug study spooked investors. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-28"
+      },
+      {
+        "id": "07c6b81cf74f54ee",
+        "publishedAt": "2026-12-23",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+          "zh-Hans": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+          "en": "Scientists show a surgery could help prosthetics feel like a natural extension of the body"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。報導寫道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-28"
+      },
+      {
+        "id": "bf4b8923453624ce",
+        "publishedAt": "2026-12-23",
+        "source": "BioPharma Dive",
+        "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+        "title": {
+          "zh-Hant": "Where does Duchenne drug research go from here?",
+          "zh-Hans": "Where does Duchenne drug research go from here?",
+          "en": "Where does Duchenne drug research go from here?"
+        },
+        "body": {
+          "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Where does Duchenne drug research go from here?」。報導寫道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-28"
+      },
       {
         "id": "8cdba9d93ca49561",
         "publishedAt": "2026-12-23",
@@ -109,8 +177,10 @@
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-27"
-      },
+        "day": "2026-12-28"
+      }
+    ],
+    "2026-12-27": [
       {
         "id": "a5cd90fe293a06fb",
         "publishedAt": "2026-12-23",
@@ -178,9 +248,7 @@
           "en": "STAT, 23 December: STAT’s most memorable photos of 2026. The report says: This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-27"
-      }
-    ],
-    "2026-12-26": [
+      },
       {
         "id": "ab59e168ad9980d9",
         "publishedAt": "2026-12-22",
@@ -196,8 +264,10 @@
           "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「AstraZeneca axes bispecific cancer drug in research setback」。报道写道：The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 22 December: AstraZeneca axes bispecific cancer drug in research setback. The report says: The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-26"
-      },
+        "day": "2026-12-27"
+      }
+    ],
+    "2026-12-26": [
       {
         "id": "34a51dba3afa69f0",
         "publishedAt": "2026-12-22",
@@ -265,9 +335,7 @@
           "en": "STAT, 22 December: Supervised drug consumption site in Rhode Island is sued by Justice Department. The report says: The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-26"
-      }
-    ],
-    "2026-12-25": [
+      },
       {
         "id": "f324858b210e57d3",
         "publishedAt": "2026-12-22",
@@ -283,75 +351,7 @@
           "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-25"
-      },
-      {
-        "id": "ab702dcac861b588",
-        "publishedAt": "2026-12-22",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
-          "zh-Hans": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
-          "en": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。報導寫道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-25"
-      },
-      {
-        "id": "b5bb8e974481a08f",
-        "publishedAt": "2026-12-22",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "The new drug talk parents — and physicians — are having with teens",
-          "zh-Hans": "The new drug talk parents — and physicians — are having with teens",
-          "en": "The new drug talk parents — and physicians — are having with teens"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-25"
-      },
-      {
-        "id": "910b1c71353cd8c6",
-        "publishedAt": "2026-12-22",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: Influencers promote testosterone for women. The science says something very different",
-          "zh-Hans": "Opinion: Influencers promote testosterone for women. The science says something very different",
-          "en": "Opinion: Influencers promote testosterone for women. The science says something very different"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Influencers promote testosterone for women. The science says something very different」。報導寫道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Influencers promote testosterone for women. The science says something very different」。报道写道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 22 December: Opinion: Influencers promote testosterone for women. The science says something very different. The report says: “An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-25"
-      },
-      {
-        "id": "a09986d786827a41",
-        "publishedAt": "2026-12-21",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus",
-        "title": {
-          "zh-Hant": "TECARTUS",
-          "zh-Hans": "TECARTUS",
-          "en": "TECARTUS"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 21 日 的報導，題目是「TECARTUS」。報導寫道：For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 21 日 的报道，题目是「TECARTUS」。报道写道：For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 21 December: TECARTUS. The report says: For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-25"
+        "day": "2026-12-26"
       }
     ]
   },
@@ -371,7 +371,7 @@
         "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。报道写道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 28 December: Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic. The report says: “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     },
     {
       "id": "64d824bc6dd461dc",
@@ -388,7 +388,7 @@
         "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: HIV prevention is being held back by American health policy」。报道写道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 28 December: Opinion: HIV prevention is being held back by American health policy. The report says: “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     },
     {
       "id": "bba1a6ab8b8f0fa8",
@@ -405,7 +405,7 @@
         "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「California extending genetic privacy protections to life and disability insurance on Jan. 1」。报道写道：A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 28 December: California extending genetic privacy protections to life and disability insurance on Jan. 1. The report says: A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     },
     {
       "id": "73f1d06d715b5598",
@@ -422,7 +422,7 @@
         "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「We wish we’d written that: STAT staffers share their favorite stories of 2026」。报道写道：STAT staffers are sharing their favorite stories of 2026 — that they wish they had written. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 28 December: We wish we’d written that: STAT staffers share their favorite stories of 2026. The report says: STAT staffers are sharing their favorite stories of 2026 — that they wish they had written. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     },
     {
       "id": "c8163f742c291b04",
@@ -438,6 +438,74 @@
         "zh-Hant": "STAT 在 12 月 24 日 的報導，題目是「Opinion: Women’s health needs more than recognition. It needs science」。報導寫道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-29"
+    },
+    {
+      "id": "d10435549a62200d",
+      "publishedAt": "2026-12-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "title": {
+        "zh-Hant": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+        "zh-Hans": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+        "en": "Compass’ closely watched psychedelic medicine to get speedy FDA review"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。報導寫道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-28"
+    },
+    {
+      "id": "cfe1d1597f38d4b9",
+      "publishedAt": "2026-12-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+      "title": {
+        "zh-Hant": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+        "zh-Hans": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+        "en": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。報導寫道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine」。报道写道：The appearance of a severe neurological side effect in an immune drug study spooked investors. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 December: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine. The report says: The appearance of a severe neurological side effect in an immune drug study spooked investors. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-28"
+    },
+    {
+      "id": "07c6b81cf74f54ee",
+      "publishedAt": "2026-12-23",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "zh-Hans": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+        "en": "Scientists show a surgery could help prosthetics feel like a natural extension of the body"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。報導寫道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Scientists show a surgery could help prosthetics feel like a natural extension of the body」。报道写道：A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-28"
+    },
+    {
+      "id": "bf4b8923453624ce",
+      "publishedAt": "2026-12-23",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+      "title": {
+        "zh-Hant": "Where does Duchenne drug research go from here?",
+        "zh-Hans": "Where does Duchenne drug research go from here?",
+        "en": "Where does Duchenne drug research go from here?"
+      },
+      "body": {
+        "zh-Hant": "BioPharma Dive 在 12 月 23 日 的報導，題目是「Where does Duchenne drug research go from here?」。報導寫道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-28"
     },
@@ -456,7 +524,7 @@
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-27"
+      "day": "2026-12-28"
     },
     {
       "id": "a5cd90fe293a06fb",
@@ -541,7 +609,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 22 日 的报道，题目是「AstraZeneca axes bispecific cancer drug in research setback」。报道写道：The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 22 December: AstraZeneca axes bispecific cancer drug in research setback. The report says: The British drugmaker’s decision to shelve volrustomig — once projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-26"
+      "day": "2026-12-27"
     },
     {
       "id": "34a51dba3afa69f0",
@@ -626,75 +694,7 @@
         "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Deaths caused by infectious diseases are falling, study reports」。报道写道：Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 22 December: Deaths caused by infectious diseases are falling, study reports. The report says: Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-25"
-    },
-    {
-      "id": "ab702dcac861b588",
-      "publishedAt": "2026-12-22",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
-        "zh-Hans": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
-        "en": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。報導寫道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Smokers barely get lung cancer screening — and it’s not their fault」。报道写道：Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 22 December: Opinion: Smokers barely get lung cancer screening — and it’s not their fault. The report says: Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-25"
-    },
-    {
-      "id": "b5bb8e974481a08f",
-      "publishedAt": "2026-12-22",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "The new drug talk parents — and physicians — are having with teens",
-        "zh-Hans": "The new drug talk parents — and physicians — are having with teens",
-        "en": "The new drug talk parents — and physicians — are having with teens"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「The new drug talk parents — and physicians — are having with teens」。報導寫道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「The new drug talk parents — and physicians — are having with teens」。报道写道：A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 22 December: The new drug talk parents — and physicians — are having with teens. The report says: A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-25"
-    },
-    {
-      "id": "910b1c71353cd8c6",
-      "publishedAt": "2026-12-22",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: Influencers promote testosterone for women. The science says something very different",
-        "zh-Hans": "Opinion: Influencers promote testosterone for women. The science says something very different",
-        "en": "Opinion: Influencers promote testosterone for women. The science says something very different"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 22 日 的報導，題目是「Opinion: Influencers promote testosterone for women. The science says something very different」。報導寫道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 22 日 的报道，题目是「Opinion: Influencers promote testosterone for women. The science says something very different」。报道写道：“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 22 December: Opinion: Influencers promote testosterone for women. The science says something very different. The report says: “An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-25"
-    },
-    {
-      "id": "a09986d786827a41",
-      "publishedAt": "2026-12-21",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus",
-      "title": {
-        "zh-Hant": "TECARTUS",
-        "zh-Hans": "TECARTUS",
-        "en": "TECARTUS"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 21 日 的報導，題目是「TECARTUS」。報導寫道：For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 21 日 的报道，题目是「TECARTUS」。报道写道：For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 21 December: TECARTUS. The report says: For the treatment of adult patients with relapsed or refractory (r/r) B-cell precursor acute lymphoblastic leukemia (B-ALL). Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-25"
+      "day": "2026-12-26"
     }
   ],
   "disclaimer": {
