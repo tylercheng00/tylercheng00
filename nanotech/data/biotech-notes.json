@@ -1,12 +1,63 @@
 {
   "day": "2026-12-30",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-30T05:28:02.070083Z",
+  "updatedAt": "2026-12-30T13:50:20.398447Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-30": [
+      {
+        "id": "9b9476de99e1ca6c",
+        "publishedAt": "2026-12-30",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: How the U.S. medical school association thinks about AI",
+          "zh-Hans": "Opinion: How the U.S. medical school association thinks about AI",
+          "en": "Opinion: How the U.S. medical school association thinks about AI"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「Opinion: How the U.S. medical school association thinks about AI」。報導寫道：“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: How the U.S. medical school association thinks about AI」。报道写道：“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 December: Opinion: How the U.S. medical school association thinks about AI. The report says: “Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-30"
+      },
+      {
+        "id": "b4360c9a40eab14b",
+        "publishedAt": "2026-12-30",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+          "zh-Hans": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+          "en": "Opinion: STAT readers’ hottest takes on medicine in 2026"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「Opinion: STAT readers’ hottest takes on medicine in 2026」。報導寫道：Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: STAT readers’ hottest takes on medicine in 2026」。报道写道：Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 December: Opinion: STAT readers’ hottest takes on medicine in 2026. The report says: Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-30"
+      },
+      {
+        "id": "0a51572efbd7c87d",
+        "publishedAt": "2026-12-30",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "8 charts that show just how broken the U.S. health insurance system really is",
+          "zh-Hans": "8 charts that show just how broken the U.S. health insurance system really is",
+          "en": "8 charts that show just how broken the U.S. health insurance system really is"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「8 charts that show just how broken the U.S. health insurance system really is」。報導寫道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「8 charts that show just how broken the U.S. health insurance system really is」。报道写道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 30 December: 8 charts that show just how broken the U.S. health insurance system really is. The report says: STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-30"
+      },
       {
         "id": "6c2c7c486f98d59c",
         "publishedAt": "2026-12-29",
@@ -38,57 +89,6 @@
           "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「3 questions about drug and addiction policy to watch」。報導寫道：Overdoses are back to pre-pandemic levels. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「3 questions about drug and addiction policy to watch」。报道写道：Overdoses are back to pre-pandemic levels. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 29 December: 3 questions about drug and addiction policy to watch. The report says: Overdoses are back to pre-pandemic levels. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-30"
-      },
-      {
-        "id": "fada33cd0f92d85c",
-        "publishedAt": "2026-12-28",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-          "zh-Hans": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-          "en": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 28 日 的報導，題目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。報導寫道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。报道写道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 28 December: Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic. The report says: “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-30"
-      },
-      {
-        "id": "64d824bc6dd461dc",
-        "publishedAt": "2026-12-28",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: HIV prevention is being held back by American health policy",
-          "zh-Hans": "Opinion: HIV prevention is being held back by American health policy",
-          "en": "Opinion: HIV prevention is being held back by American health policy"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 28 日 的報導，題目是「Opinion: HIV prevention is being held back by American health policy」。報導寫道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: HIV prevention is being held back by American health policy」。报道写道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 28 December: Opinion: HIV prevention is being held back by American health policy. The report says: “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-30"
-      },
-      {
-        "id": "bba1a6ab8b8f0fa8",
-        "publishedAt": "2026-12-28",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-          "zh-Hans": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-          "en": "California extending genetic privacy protections to life and disability insurance on Jan. 1"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 28 日 的報導，題目是「California extending genetic privacy protections to life and disability insurance on Jan. 1」。報導寫道：A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「California extending genetic privacy protections to life and disability insurance on Jan. 1」。报道写道：A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 28 December: California extending genetic privacy protections to life and disability insurance on Jan. 1. The report says: A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-30"
       }
@@ -357,6 +357,57 @@
   },
   "articles": [
     {
+      "id": "9b9476de99e1ca6c",
+      "publishedAt": "2026-12-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: How the U.S. medical school association thinks about AI",
+        "zh-Hans": "Opinion: How the U.S. medical school association thinks about AI",
+        "en": "Opinion: How the U.S. medical school association thinks about AI"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「Opinion: How the U.S. medical school association thinks about AI」。報導寫道：“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: How the U.S. medical school association thinks about AI」。报道写道：“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 December: Opinion: How the U.S. medical school association thinks about AI. The report says: “Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-30"
+    },
+    {
+      "id": "b4360c9a40eab14b",
+      "publishedAt": "2026-12-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+        "zh-Hans": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+        "en": "Opinion: STAT readers’ hottest takes on medicine in 2026"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「Opinion: STAT readers’ hottest takes on medicine in 2026」。報導寫道：Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: STAT readers’ hottest takes on medicine in 2026」。报道写道：Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 December: Opinion: STAT readers’ hottest takes on medicine in 2026. The report says: Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-30"
+    },
+    {
+      "id": "0a51572efbd7c87d",
+      "publishedAt": "2026-12-30",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "8 charts that show just how broken the U.S. health insurance system really is",
+        "zh-Hans": "8 charts that show just how broken the U.S. health insurance system really is",
+        "en": "8 charts that show just how broken the U.S. health insurance system really is"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「8 charts that show just how broken the U.S. health insurance system really is」。報導寫道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「8 charts that show just how broken the U.S. health insurance system really is」。报道写道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 30 December: 8 charts that show just how broken the U.S. health insurance system really is. The report says: STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-30"
+    },
+    {
       "id": "6c2c7c486f98d59c",
       "publishedAt": "2026-12-29",
       "source": "STAT",
@@ -387,57 +438,6 @@
         "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「3 questions about drug and addiction policy to watch」。報導寫道：Overdoses are back to pre-pandemic levels. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「3 questions about drug and addiction policy to watch」。报道写道：Overdoses are back to pre-pandemic levels. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 29 December: 3 questions about drug and addiction policy to watch. The report says: Overdoses are back to pre-pandemic levels. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-30"
-    },
-    {
-      "id": "fada33cd0f92d85c",
-      "publishedAt": "2026-12-28",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-        "zh-Hans": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
-        "en": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 28 日 的報導，題目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。報導寫道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。报道写道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 28 December: Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic. The report says: “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-30"
-    },
-    {
-      "id": "64d824bc6dd461dc",
-      "publishedAt": "2026-12-28",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: HIV prevention is being held back by American health policy",
-        "zh-Hans": "Opinion: HIV prevention is being held back by American health policy",
-        "en": "Opinion: HIV prevention is being held back by American health policy"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 28 日 的報導，題目是「Opinion: HIV prevention is being held back by American health policy」。報導寫道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: HIV prevention is being held back by American health policy」。报道写道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 28 December: Opinion: HIV prevention is being held back by American health policy. The report says: “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-30"
-    },
-    {
-      "id": "bba1a6ab8b8f0fa8",
-      "publishedAt": "2026-12-28",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-        "zh-Hans": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
-        "en": "California extending genetic privacy protections to life and disability insurance on Jan. 1"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 28 日 的報導，題目是「California extending genetic privacy protections to life and disability insurance on Jan. 1」。報導寫道：A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「California extending genetic privacy protections to life and disability insurance on Jan. 1」。报道写道：A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 28 December: California extending genetic privacy protections to life and disability insurance on Jan. 1. The report says: A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-30"
     },

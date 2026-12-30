@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-30T05:28:01.997431Z",
+  "updatedAt": "2026-12-30T13:50:20.342414Z",
   "items": [
+    {
+      "id": "9b9476de99e1ca6c",
+      "publishedAt": "2026-12-30T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: How the U.S. medical school association thinks about AI"
+      },
+      "summary": {
+        "en": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders."
+      },
+      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b4360c9a40eab14b",
+      "publishedAt": "2026-12-30T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "Opinion: STAT readers’ hottest takes on medicine in 2026"
+      },
+      "summary": {
+        "en": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader."
+      },
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "0a51572efbd7c87d",
+      "publishedAt": "2026-12-30T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "8 charts that show just how broken the U.S. health insurance system really is"
+      },
+      "summary": {
+        "en": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly."
+      },
+      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "6c2c7c486f98d59c",
       "publishedAt": "2026-12-29T09:30:00Z",
@@ -2564,72 +2630,6 @@
         "en": "Foreign Regulatory Seminar (Web-Based) - Office of Vaccines Research and Review"
       },
       "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-vaccines-research-and-review",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "f075246e848cae0b",
-      "publishedAt": "2026-12-18T17:54:09Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Tissues and Advanced Therapies"
-      },
-      "summary": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Tissues and Advanced Therapies"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-tissues-and-advanced-therapies",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "056386fb64b7d8ab",
-      "publishedAt": "2026-12-18T17:53:55Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Compliance and Biologics Quality"
-      },
-      "summary": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Compliance And Biologics Quality"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-compliance-and-biologics-quality",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "7a72b1467440c0e4",
-      "publishedAt": "2026-12-18T17:53:38Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Biostatistics and Epidemiology"
-      },
-      "summary": {
-        "en": "Office of Biostatistics and Epidemiology presentation and meeting materials for the Foreign Regulatory Seminar (Web-Based)"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-biostatistics-and-epidemiology",
       "linkLabel": {
         "en": "Read on FDA biologics",
         "zh-Hant": "前往 FDA biologics",
