@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:50:20.342414Z",
+  "updatedAt": "2026-12-30T22:16:21.306612Z",
   "items": [
     {
       "id": "9b9476de99e1ca6c",
@@ -112,6 +112,28 @@
       }
     },
     {
+      "id": "6ab05e3472fd3955",
+      "publishedAt": "2026-12-28T14:47:26Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "FAQs: What happens to EUAs when a public health emergency ends?"
+      },
+      "summary": {
+        "en": "Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends."
+      },
+      "url": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "fada33cd0f92d85c",
       "publishedAt": "2026-12-28T09:30:00Z",
       "source": "STAT",
@@ -192,6 +214,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "2809aa45a4172161",
+      "publishedAt": "2026-12-27T20:25:12Z",
+      "source": "FDA biologics",
+      "title": {
+        "en": "Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry"
+      },
+      "summary": {
+        "en": "This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM)."
+      },
+      "url": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria-guidance-industry",
+      "linkLabel": {
+        "en": "Read on FDA biologics",
+        "zh-Hant": "前往 FDA biologics",
+        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2586,50 +2630,6 @@
         "en": "The FDA Expedited IND Pilot Program is an initiative under HHS Operation TrialBlazer designed to evaluate new approaches for accelerating first-in-human (FIH) clinical trials in the United States while maintaining FDA's rigorous standards for participant safety and scientific…"
       },
       "url": "http://www.fda.gov/industry/fda-actions-accelerate-and-modernize-early-and-late-stage-clinical-development/fda-expedited-investigational-new-drug-ind-pilot-program",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "391c952319599de7",
-      "publishedAt": "2026-12-18T18:14:16Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Regulatory and Information Exchange with Strategic International Partners"
-      },
-      "summary": {
-        "en": "In support of this mission element, the FDA’s Center for Biologics Evaluation and Research (CBER) exchanges critical regulatory information on an on-going basis with foreign regulatory counterparts using a range of mechanisms. CBER undertakes information exchanges with…"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/regulatory-and-information-exchange-strategic-international-partners-0",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "d37fdf19ab4c9b6b",
-      "publishedAt": "2026-12-18T17:54:20Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Vaccines Research and Review"
-      },
-      "summary": {
-        "en": "Foreign Regulatory Seminar (Web-Based) - Office of Vaccines Research and Review"
-      },
-      "url": "http://www.fda.gov/vaccines-blood-biologics/international-activities/foreign-regulatory-seminar-web-based-office-vaccines-research-and-review",
       "linkLabel": {
         "en": "Read on FDA biologics",
         "zh-Hant": "前往 FDA biologics",
