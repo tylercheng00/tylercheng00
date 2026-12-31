@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-31T14:01:24.463668Z",
+  "updatedAt": "2026-12-31T22:00:03.008971Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
-    "2026-12-31": [
+    "2027-01-01": [
       {
         "id": "f59514d1c98a36ae",
         "publishedAt": "2026-12-31",
@@ -22,7 +22,7 @@
           "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「Opinion: The most-read First Opinions of 2026」。报道写道：STAT’s most read First Opinion essay of 2026 was no surprise. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 31 December: Opinion: The most-read First Opinions of 2026. The report says: STAT’s most read First Opinion essay of 2026 was no surprise. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-31"
+        "day": "2027-01-01"
       },
       {
         "id": "d6d4f9905814673d",
@@ -39,7 +39,7 @@
           "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「3 trends to watch in trust in science」。报道写道：The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 31 December: 3 trends to watch in trust in science. The report says: The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-31"
+        "day": "2027-01-01"
       },
       {
         "id": "9b9476de99e1ca6c",
@@ -56,7 +56,7 @@
           "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: How the U.S. medical school association thinks about AI」。报道写道：“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 December: Opinion: How the U.S. medical school association thinks about AI. The report says: “Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-31"
+        "day": "2027-01-01"
       },
       {
         "id": "b4360c9a40eab14b",
@@ -73,7 +73,7 @@
           "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: STAT readers’ hottest takes on medicine in 2026」。报道写道：Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 December: Opinion: STAT readers’ hottest takes on medicine in 2026. The report says: Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-31"
+        "day": "2027-01-01"
       },
       {
         "id": "0a51572efbd7c87d",
@@ -90,10 +90,44 @@
           "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「8 charts that show just how broken the U.S. health insurance system really is」。报道写道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 December: 8 charts that show just how broken the U.S. health insurance system really is. The report says: STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-31"
+        "day": "2027-01-01"
       }
     ],
-    "2026-12-30": [
+    "2026-12-31": [
+      {
+        "id": "6c2c7c486f98d59c",
+        "publishedAt": "2026-12-29",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+          "zh-Hans": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+          "en": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。報導寫道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。报道写道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 29 December: Opinion: We taught Americans to quit smoking. We can do the same for drugs. The report says: Access to drug prevention education often depends on where a young person goes to school. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-31"
+      },
+      {
+        "id": "0b3827a73aa9ad17",
+        "publishedAt": "2026-12-29",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "3 questions about drug and addiction policy to watch",
+          "zh-Hans": "3 questions about drug and addiction policy to watch",
+          "en": "3 questions about drug and addiction policy to watch"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「3 questions about drug and addiction policy to watch」。報導寫道：Overdoses are back to pre-pandemic levels. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「3 questions about drug and addiction policy to watch」。报道写道：Overdoses are back to pre-pandemic levels. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 29 December: 3 questions about drug and addiction policy to watch. The report says: Overdoses are back to pre-pandemic levels. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-31"
+      },
       {
         "id": "6ab05e3472fd3955",
         "publishedAt": "2026-12-28",
@@ -109,7 +143,7 @@
           "zh-Hans": "FDA biologics 在 12 月 28 日 的报道，题目是「FAQs: What happens to EUAs when a public health emergency ends?」。报道写道：Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 28 December: FAQs: What happens to EUAs when a public health emergency ends?. The report says: Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-30"
+        "day": "2026-12-31"
       },
       {
         "id": "fada33cd0f92d85c",
@@ -126,7 +160,7 @@
           "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。报道写道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 28 December: Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic. The report says: “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-30"
+        "day": "2026-12-31"
       },
       {
         "id": "64d824bc6dd461dc",
@@ -143,8 +177,10 @@
           "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: HIV prevention is being held back by American health policy」。报道写道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 28 December: Opinion: HIV prevention is being held back by American health policy. The report says: “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-30"
-      },
+        "day": "2026-12-31"
+      }
+    ],
+    "2026-12-30": [
       {
         "id": "bba1a6ab8b8f0fa8",
         "publishedAt": "2026-12-28",
@@ -178,9 +214,7 @@
           "en": "STAT, 28 December: We wish we’d written that: STAT staffers share their favorite stories of 2026. The report says: STAT staffers are sharing their favorite stories of 2026 — that they wish they had written. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-30"
-      }
-    ],
-    "2026-12-29": [
+      },
       {
         "id": "2809aa45a4172161",
         "publishedAt": "2026-12-27",
@@ -196,7 +230,7 @@
           "zh-Hans": "FDA biologics 在 12 月 27 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 27 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-29"
+        "day": "2026-12-30"
       },
       {
         "id": "c8163f742c291b04",
@@ -213,7 +247,7 @@
           "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-29"
+        "day": "2026-12-30"
       },
       {
         "id": "d10435549a62200d",
@@ -230,8 +264,10 @@
           "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-29"
-      },
+        "day": "2026-12-30"
+      }
+    ],
+    "2026-12-29": [
       {
         "id": "cfe1d1597f38d4b9",
         "publishedAt": "2026-12-23",
@@ -265,9 +301,7 @@
           "en": "STAT, 23 December: Scientists show a surgery could help prosthetics feel like a natural extension of the body. The report says: A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-29"
-      }
-    ],
-    "2026-12-28": [
+      },
       {
         "id": "bf4b8923453624ce",
         "publishedAt": "2026-12-23",
@@ -283,7 +317,7 @@
           "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       },
       {
         "id": "8cdba9d93ca49561",
@@ -300,7 +334,7 @@
           "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       },
       {
         "id": "a5cd90fe293a06fb",
@@ -317,41 +351,7 @@
           "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "FDA biologics, 23 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
         },
-        "day": "2026-12-28"
-      },
-      {
-        "id": "fe93070e59684737",
-        "publishedAt": "2026-12-23",
-        "source": "FDA biologics",
-        "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-        "title": {
-          "zh-Hant": "Blood Guidances",
-          "zh-Hans": "Blood Guidances",
-          "en": "Blood Guidances"
-        },
-        "body": {
-          "zh-Hant": "FDA biologics 在 12 月 23 日 的報導，題目是「Blood Guidances」。報導寫道：This page contains a listing of Blood Guidances guidances. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Blood Guidances」。报道写道：This page contains a listing of Blood Guidances guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "FDA biologics, 23 December: Blood Guidances. The report says: This page contains a listing of Blood Guidances guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-28"
-      },
-      {
-        "id": "de82601a6bb9b5f0",
-        "publishedAt": "2026-12-23",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-          "zh-Hans": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-          "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。報導寫道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。报道写道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 23 December: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most. The report says: Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-28"
+        "day": "2026-12-29"
       }
     ]
   },
@@ -371,7 +371,7 @@
         "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「Opinion: The most-read First Opinions of 2026」。报道写道：STAT’s most read First Opinion essay of 2026 was no surprise. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 31 December: Opinion: The most-read First Opinions of 2026. The report says: STAT’s most read First Opinion essay of 2026 was no surprise. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-31"
+      "day": "2027-01-01"
     },
     {
       "id": "d6d4f9905814673d",
@@ -388,7 +388,7 @@
         "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「3 trends to watch in trust in science」。报道写道：The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 31 December: 3 trends to watch in trust in science. The report says: The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-31"
+      "day": "2027-01-01"
     },
     {
       "id": "9b9476de99e1ca6c",
@@ -405,7 +405,7 @@
         "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: How the U.S. medical school association thinks about AI」。报道写道：“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 December: Opinion: How the U.S. medical school association thinks about AI. The report says: “Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-31"
+      "day": "2027-01-01"
     },
     {
       "id": "b4360c9a40eab14b",
@@ -422,7 +422,7 @@
         "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「Opinion: STAT readers’ hottest takes on medicine in 2026」。报道写道：Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 December: Opinion: STAT readers’ hottest takes on medicine in 2026. The report says: Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-31"
+      "day": "2027-01-01"
     },
     {
       "id": "0a51572efbd7c87d",
@@ -438,6 +438,40 @@
         "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「8 charts that show just how broken the U.S. health insurance system really is」。報導寫道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「8 charts that show just how broken the U.S. health insurance system really is」。报道写道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 December: 8 charts that show just how broken the U.S. health insurance system really is. The report says: STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2027-01-01"
+    },
+    {
+      "id": "6c2c7c486f98d59c",
+      "publishedAt": "2026-12-29",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+        "zh-Hans": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+        "en": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。報導寫道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。报道写道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 29 December: Opinion: We taught Americans to quit smoking. We can do the same for drugs. The report says: Access to drug prevention education often depends on where a young person goes to school. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-31"
+    },
+    {
+      "id": "0b3827a73aa9ad17",
+      "publishedAt": "2026-12-29",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "3 questions about drug and addiction policy to watch",
+        "zh-Hans": "3 questions about drug and addiction policy to watch",
+        "en": "3 questions about drug and addiction policy to watch"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「3 questions about drug and addiction policy to watch」。報導寫道：Overdoses are back to pre-pandemic levels. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「3 questions about drug and addiction policy to watch」。报道写道：Overdoses are back to pre-pandemic levels. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 29 December: 3 questions about drug and addiction policy to watch. The report says: Overdoses are back to pre-pandemic levels. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-31"
     },
@@ -456,7 +490,7 @@
         "zh-Hans": "FDA biologics 在 12 月 28 日 的报道，题目是「FAQs: What happens to EUAs when a public health emergency ends?」。报道写道：Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "FDA biologics, 28 December: FAQs: What happens to EUAs when a public health emergency ends?. The report says: Answers to frequently asked questions about what happens to Emergency Use Authorizations (EUAs), and medical products available under EUA, when a public health emergency ends. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-30"
+      "day": "2026-12-31"
     },
     {
       "id": "fada33cd0f92d85c",
@@ -473,7 +507,7 @@
         "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic」。报道写道：“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 28 December: Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic. The report says: “Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.” Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-30"
+      "day": "2026-12-31"
     },
     {
       "id": "64d824bc6dd461dc",
@@ -490,7 +524,7 @@
         "zh-Hans": "STAT 在 12 月 28 日 的报道，题目是「Opinion: HIV prevention is being held back by American health policy」。报道写道：“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 28 December: Opinion: HIV prevention is being held back by American health policy. The report says: “HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.” Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-30"
+      "day": "2026-12-31"
     },
     {
       "id": "bba1a6ab8b8f0fa8",
@@ -541,7 +575,7 @@
         "zh-Hans": "FDA biologics 在 12 月 27 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "FDA biologics, 27 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria | Guidance for Industry. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-29"
+      "day": "2026-12-30"
     },
     {
       "id": "c8163f742c291b04",
@@ -558,7 +592,7 @@
         "zh-Hans": "STAT 在 12 月 24 日 的报道，题目是「Opinion: Women’s health needs more than recognition. It needs science」。报道写道：Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 24 December: Opinion: Women’s health needs more than recognition. It needs science. The report says: Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-29"
+      "day": "2026-12-30"
     },
     {
       "id": "d10435549a62200d",
@@ -575,7 +609,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Compass’ closely watched psychedelic medicine to get speedy FDA review」。报道写道：A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 23 December: Compass’ closely watched psychedelic medicine to get speedy FDA review. The report says: A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-29"
+      "day": "2026-12-30"
     },
     {
       "id": "cfe1d1597f38d4b9",
@@ -626,7 +660,7 @@
         "zh-Hans": "BioPharma Dive 在 12 月 23 日 的报道，题目是「Where does Duchenne drug research go from here?」。报道写道：Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "BioPharma Dive, 23 December: Where does Duchenne drug research go from here?. The report says: Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     },
     {
       "id": "8cdba9d93ca49561",
@@ -643,7 +677,7 @@
         "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「How health insurance decides who deserves care and coverage」。报道写道：Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 23 December: How health insurance decides who deserves care and coverage. The report says: Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     },
     {
       "id": "a5cd90fe293a06fb",
@@ -660,41 +694,7 @@
         "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria」。报道写道：This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "FDA biologics, 23 December: Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria. The report says: This guidance document provides you, blood establishments that collect blood and blood components, with FDA’s revised recommendations to reduce the risk of transfusion-transmitted malaria (TTM). Keep the date, the subject and the number. Drop the adjectives from the release."
       },
-      "day": "2026-12-28"
-    },
-    {
-      "id": "fe93070e59684737",
-      "publishedAt": "2026-12-23",
-      "source": "FDA biologics",
-      "url": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances",
-      "title": {
-        "zh-Hant": "Blood Guidances",
-        "zh-Hans": "Blood Guidances",
-        "en": "Blood Guidances"
-      },
-      "body": {
-        "zh-Hant": "FDA biologics 在 12 月 23 日 的報導，題目是「Blood Guidances」。報導寫道：This page contains a listing of Blood Guidances guidances. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "FDA biologics 在 12 月 23 日 的报道，题目是「Blood Guidances」。报道写道：This page contains a listing of Blood Guidances guidances. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "FDA biologics, 23 December: Blood Guidances. The report says: This page contains a listing of Blood Guidances guidances. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-28"
-    },
-    {
-      "id": "de82601a6bb9b5f0",
-      "publishedAt": "2026-12-23",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-        "zh-Hans": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-        "en": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 23 日 的報導，題目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。報導寫道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 23 日 的报道，题目是「Alan Behm had health insurance through his truck driving job. It failed him when he needed it most」。报道写道：Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 23 December: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most. The report says: Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-28"
+      "day": "2026-12-29"
     }
   ],
   "disclaimer": {

@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-31T14:01:24.393667Z",
+  "updatedAt": "2026-12-31T22:00:02.917872Z",
   "items": [
+    {
+      "id": "1aa0688b8dacdbc2",
+      "publishedAt": "2026-12-31T10:27:35Z",
+      "source": "ScienceDaily",
+      "title": {
+        "en": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound"
+      },
+      "summary": {
+        "en": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain."
+      },
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "linkLabel": {
+        "en": "Read on ScienceDaily",
+        "zh-Hant": "前往 ScienceDaily",
+        "zh-Hans": "前往 ScienceDaily"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
     {
       "id": "f59514d1c98a36ae",
       "publishedAt": "2026-12-31T09:30:00Z",
@@ -2608,28 +2630,6 @@
         "en": "Selenium-loaded chitosan nanoparticles enhance imipenem activity against carbapenem-resistant Acinetobacter baumannii"
       },
       "url": "https://www.nature.com/articles/s41598-026-85027-4",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e3edf7f3bfe21f3f",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Hydrophobically modified chitosan nanocarriers for co-delivery of amoxicillin and lansoprazole against Helicobacter pylori"
-      },
-      "summary": {
-        "en": "Hydrophobically modified chitosan nanocarriers for co-delivery of amoxicillin and lansoprazole against Helicobacter pylori"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84694-7",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
