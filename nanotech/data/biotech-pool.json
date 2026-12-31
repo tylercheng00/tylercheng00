@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:22:59.172400Z",
+  "updatedAt": "2026-12-31T05:29:36.077941Z",
   "items": [
     {
       "id": "9b9476de99e1ca6c",
@@ -60,6 +60,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1c418af023742276",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "source": "PubMed · mAbs",
+      "title": {
+        "en": "V for viscosity: systematic benchmarking of predictive models for therapeutic antibodies reveals key viscosity drivers"
+      },
+      "summary": {
+        "en": "mAbs. PMID 43259002."
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259002/",
+      "linkLabel": {
+        "en": "Read on PubMed",
+        "zh-Hant": "前往 PubMed",
+        "zh-Hans": "前往 PubMed"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2612,28 +2634,6 @@
         "en": "Read on FDA",
         "zh-Hant": "前往 FDA",
         "zh-Hans": "前往 FDA"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "3e83324846d7eaae",
-      "publishedAt": "2026-12-18T18:22:35Z",
-      "source": "FDA biologics",
-      "title": {
-        "en": "FDA Expedited Investigational New Drug (IND) Pilot Program"
-      },
-      "summary": {
-        "en": "The FDA Expedited IND Pilot Program is an initiative under HHS Operation TrialBlazer designed to evaluate new approaches for accelerating first-in-human (FIH) clinical trials in the United States while maintaining FDA's rigorous standards for participant safety and scientific…"
-      },
-      "url": "http://www.fda.gov/industry/fda-actions-accelerate-and-modernize-early-and-late-stage-clinical-development/fda-expedited-investigational-new-drug-ind-pilot-program",
-      "linkLabel": {
-        "en": "Read on FDA biologics",
-        "zh-Hant": "前往 FDA biologics",
-        "zh-Hans": "前往 FDA biologics"
       },
       "langNote": {
         "en": "Source language: English",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:22:59.177548Z",
+  "updatedAt": "2026-12-31T05:29:36.080331Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -210,6 +210,28 @@
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
         "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "1c418af023742276",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "source": "PubMed · mAbs",
+      "title": {
+        "en": "V for viscosity: systematic benchmarking of predictive models for therapeutic antibodies reveals key viscosity drivers"
+      },
+      "summary": {
+        "en": "mAbs. PMID 43259002."
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259002/",
+      "linkLabel": {
+        "en": "Read on PubMed",
+        "zh-Hant": "前往 PubMed",
+        "zh-Hans": "前往 PubMed"
       },
       "langNote": {
         "en": "Source language: English",
