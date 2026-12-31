@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:29:36.080331Z",
+  "updatedAt": "2026-12-31T14:01:24.395796Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -30,28 +30,6 @@
         "en": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders."
       },
       "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
-      "linkLabel": {
-        "en": "Read on STAT",
-        "zh-Hant": "前往 STAT",
-        "zh-Hans": "前往 STAT"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "8c5afb8ce31dbcf4",
-      "publishedAt": "2026-12-23T19:00:00Z",
-      "source": "STAT",
-      "title": {
-        "en": "New vaccine tested in mice may prevent stomach cancer"
-      },
-      "summary": {
-        "en": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer."
-      },
-      "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -240,16 +218,16 @@
       }
     },
     {
-      "id": "b4360c9a40eab14b",
-      "publishedAt": "2026-12-30T09:30:00Z",
+      "id": "f59514d1c98a36ae",
+      "publishedAt": "2026-12-31T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "Opinion: STAT readers’ hottest takes on medicine in 2026"
+        "en": "Opinion: The most-read First Opinions of 2026"
       },
       "summary": {
-        "en": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader."
+        "en": "STAT’s most read First Opinion essay of 2026 was no surprise."
       },
-      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
@@ -262,16 +240,38 @@
       }
     },
     {
-      "id": "0a51572efbd7c87d",
+      "id": "d6d4f9905814673d",
+      "publishedAt": "2026-12-31T09:30:00Z",
+      "source": "STAT",
+      "title": {
+        "en": "3 trends to watch in trust in science"
+      },
+      "summary": {
+        "en": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off"
+      },
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+      "linkLabel": {
+        "en": "Read on STAT",
+        "zh-Hant": "前往 STAT",
+        "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "b4360c9a40eab14b",
       "publishedAt": "2026-12-30T09:30:00Z",
       "source": "STAT",
       "title": {
-        "en": "8 charts that show just how broken the U.S. health insurance system really is"
+        "en": "Opinion: STAT readers’ hottest takes on medicine in 2026"
       },
       "summary": {
-        "en": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly."
+        "en": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader."
       },
-      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
       "linkLabel": {
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",

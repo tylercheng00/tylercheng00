@@ -1,12 +1,46 @@
 {
   "day": "2026-12-31",
   "timezone": "Asia/Hong_Kong",
-  "updatedAt": "2026-12-31T05:29:36.148018Z",
+  "updatedAt": "2026-12-31T14:01:24.463668Z",
   "perDay": 5,
   "historyDays": 4,
   "origin": "wire",
   "days": {
     "2026-12-31": [
+      {
+        "id": "f59514d1c98a36ae",
+        "publishedAt": "2026-12-31",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "Opinion: The most-read First Opinions of 2026",
+          "zh-Hans": "Opinion: The most-read First Opinions of 2026",
+          "en": "Opinion: The most-read First Opinions of 2026"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 31 日 的報導，題目是「Opinion: The most-read First Opinions of 2026」。報導寫道：STAT’s most read First Opinion essay of 2026 was no surprise. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「Opinion: The most-read First Opinions of 2026」。报道写道：STAT’s most read First Opinion essay of 2026 was no surprise. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 31 December: Opinion: The most-read First Opinions of 2026. The report says: STAT’s most read First Opinion essay of 2026 was no surprise. Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-31"
+      },
+      {
+        "id": "d6d4f9905814673d",
+        "publishedAt": "2026-12-31",
+        "source": "STAT",
+        "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+        "title": {
+          "zh-Hant": "3 trends to watch in trust in science",
+          "zh-Hans": "3 trends to watch in trust in science",
+          "en": "3 trends to watch in trust in science"
+        },
+        "body": {
+          "zh-Hant": "STAT 在 12 月 31 日 的報導，題目是「3 trends to watch in trust in science」。報導寫道：The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+          "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「3 trends to watch in trust in science」。报道写道：The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+          "en": "STAT, 31 December: 3 trends to watch in trust in science. The report says: The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off Keep the date, the subject and the number. Drop the adjectives from the release."
+        },
+        "day": "2026-12-31"
+      },
       {
         "id": "9b9476de99e1ca6c",
         "publishedAt": "2026-12-30",
@@ -55,40 +89,6 @@
           "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「8 charts that show just how broken the U.S. health insurance system really is」。報導寫道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
           "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「8 charts that show just how broken the U.S. health insurance system really is」。报道写道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
           "en": "STAT, 30 December: 8 charts that show just how broken the U.S. health insurance system really is. The report says: STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-31"
-      },
-      {
-        "id": "6c2c7c486f98d59c",
-        "publishedAt": "2026-12-29",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-          "zh-Hans": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-          "en": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。報導寫道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。报道写道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 29 December: Opinion: We taught Americans to quit smoking. We can do the same for drugs. The report says: Access to drug prevention education often depends on where a young person goes to school. Keep the date, the subject and the number. Drop the adjectives from the release."
-        },
-        "day": "2026-12-31"
-      },
-      {
-        "id": "0b3827a73aa9ad17",
-        "publishedAt": "2026-12-29",
-        "source": "STAT",
-        "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
-        "title": {
-          "zh-Hant": "3 questions about drug and addiction policy to watch",
-          "zh-Hans": "3 questions about drug and addiction policy to watch",
-          "en": "3 questions about drug and addiction policy to watch"
-        },
-        "body": {
-          "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「3 questions about drug and addiction policy to watch」。報導寫道：Overdoses are back to pre-pandemic levels. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-          "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「3 questions about drug and addiction policy to watch」。报道写道：Overdoses are back to pre-pandemic levels. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-          "en": "STAT, 29 December: 3 questions about drug and addiction policy to watch. The report says: Overdoses are back to pre-pandemic levels. Keep the date, the subject and the number. Drop the adjectives from the release."
         },
         "day": "2026-12-31"
       }
@@ -357,6 +357,40 @@
   },
   "articles": [
     {
+      "id": "f59514d1c98a36ae",
+      "publishedAt": "2026-12-31",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "Opinion: The most-read First Opinions of 2026",
+        "zh-Hans": "Opinion: The most-read First Opinions of 2026",
+        "en": "Opinion: The most-read First Opinions of 2026"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 31 日 的報導，題目是「Opinion: The most-read First Opinions of 2026」。報導寫道：STAT’s most read First Opinion essay of 2026 was no surprise. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「Opinion: The most-read First Opinions of 2026」。报道写道：STAT’s most read First Opinion essay of 2026 was no surprise. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 31 December: Opinion: The most-read First Opinions of 2026. The report says: STAT’s most read First Opinion essay of 2026 was no surprise. Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-31"
+    },
+    {
+      "id": "d6d4f9905814673d",
+      "publishedAt": "2026-12-31",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+      "title": {
+        "zh-Hant": "3 trends to watch in trust in science",
+        "zh-Hans": "3 trends to watch in trust in science",
+        "en": "3 trends to watch in trust in science"
+      },
+      "body": {
+        "zh-Hant": "STAT 在 12 月 31 日 的報導，題目是「3 trends to watch in trust in science」。報導寫道：The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
+        "zh-Hans": "STAT 在 12 月 31 日 的报道，题目是「3 trends to watch in trust in science」。报道写道：The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
+        "en": "STAT, 31 December: 3 trends to watch in trust in science. The report says: The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off Keep the date, the subject and the number. Drop the adjectives from the release."
+      },
+      "day": "2026-12-31"
+    },
+    {
       "id": "9b9476de99e1ca6c",
       "publishedAt": "2026-12-30",
       "source": "STAT",
@@ -404,40 +438,6 @@
         "zh-Hant": "STAT 在 12 月 30 日 的報導，題目是「8 charts that show just how broken the U.S. health insurance system really is」。報導寫道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
         "zh-Hans": "STAT 在 12 月 30 日 的报道，题目是「8 charts that show just how broken the U.S. health insurance system really is」。报道写道：STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
         "en": "STAT, 30 December: 8 charts that show just how broken the U.S. health insurance system really is. The report says: STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-31"
-    },
-    {
-      "id": "6c2c7c486f98d59c",
-      "publishedAt": "2026-12-29",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-        "zh-Hans": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-        "en": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。報導寫道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「Opinion: We taught Americans to quit smoking. We can do the same for drugs」。报道写道：Access to drug prevention education often depends on where a young person goes to school. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 29 December: Opinion: We taught Americans to quit smoking. We can do the same for drugs. The report says: Access to drug prevention education often depends on where a young person goes to school. Keep the date, the subject and the number. Drop the adjectives from the release."
-      },
-      "day": "2026-12-31"
-    },
-    {
-      "id": "0b3827a73aa9ad17",
-      "publishedAt": "2026-12-29",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
-      "title": {
-        "zh-Hant": "3 questions about drug and addiction policy to watch",
-        "zh-Hans": "3 questions about drug and addiction policy to watch",
-        "en": "3 questions about drug and addiction policy to watch"
-      },
-      "body": {
-        "zh-Hant": "STAT 在 12 月 29 日 的報導，題目是「3 questions about drug and addiction policy to watch」。報導寫道：Overdoses are back to pre-pandemic levels. 先把日期、對象和數字記下來。新聞稿裡的形容詞可以先丟掉。",
-        "zh-Hans": "STAT 在 12 月 29 日 的报道，题目是「3 questions about drug and addiction policy to watch」。报道写道：Overdoses are back to pre-pandemic levels. 先把日期、对象和数字记下来。新闻稿里的形容词可以先丢掉。",
-        "en": "STAT, 29 December: 3 questions about drug and addiction policy to watch. The report says: Overdoses are back to pre-pandemic levels. Keep the date, the subject and the number. Drop the adjectives from the release."
       },
       "day": "2026-12-31"
     },
