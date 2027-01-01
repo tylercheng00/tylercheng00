@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:50:25.768194Z",
+  "updatedAt": "2027-01-01T14:40:22.392149Z",
   "refreshHours": 6,
   "generator": "nanotech/scripts/fetch_biotech_news.py",
   "sources": [
@@ -328,16 +328,16 @@
       }
     },
     {
-      "id": "c13aaee4d4116728",
-      "publishedAt": "2026-12-24T00:00:00Z",
+      "id": "eb756ff53632a739",
+      "publishedAt": "2026-12-30T00:00:00Z",
       "source": "Nature Biotechnology subject",
       "title": {
-        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+        "en": "Confining chaos: 3′UTRs keep intrinsically disordered regions in check"
       },
       "summary": {
-        "en": "A simplified culture protocol for dermal–epidermal composites to investigate hair follicle neogenesis"
+        "en": "Confining chaos: 3′UTRs keep intrinsically disordered regions in check"
       },
-      "url": "https://www.nature.com/articles/s41598-026-77939-y",
+      "url": "https://www.nature.com/articles/s41392-026-03162-w",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",

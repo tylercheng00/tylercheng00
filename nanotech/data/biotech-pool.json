@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:50:25.765205Z",
+  "updatedAt": "2027-01-01T14:40:22.390619Z",
   "items": [
     {
       "id": "1aa0688b8dacdbc2",
@@ -134,6 +134,28 @@
       }
     },
     {
+      "id": "eb756ff53632a739",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Confining chaos: 3′UTRs keep intrinsically disordered regions in check"
+      },
+      "summary": {
+        "en": "Confining chaos: 3′UTRs keep intrinsically disordered regions in check"
+      },
+      "url": "https://www.nature.com/articles/s41392-026-03162-w",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
       "id": "1c418af023742276",
       "publishedAt": "2026-12-30T00:00:00Z",
       "source": "PubMed · mAbs",
@@ -192,6 +214,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "4f78d1b51e5757bb",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "Ceria nanoparticles reverse tau pathology in apolipoprotein E ε4 through mitochondrial redox and phosphatase regulation"
+      },
+      "summary": {
+        "en": "Ceria nanoparticles reverse tau pathology in apolipoprotein E ε4 through mitochondrial redox and phosphatase regulation"
+      },
+      "url": "https://www.nature.com/articles/s41392-026-03067-8",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2586,50 +2630,6 @@
         "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
       },
       "url": "https://www.nature.com/articles/s41598-026-84717-3",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "b8e461ada7ebdd73",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Multifunctional surface integrity and biological behavior of µ-EDM-induced SLM printed Ti-alloy"
-      },
-      "summary": {
-        "en": "Multifunctional surface integrity and biological behavior of µ-EDM-induced SLM printed Ti-alloy"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84588-8",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e7cc95197dd627a5",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Selenium-loaded chitosan nanoparticles enhance imipenem activity against carbapenem-resistant Acinetobacter baumannii"
-      },
-      "summary": {
-        "en": "Selenium-loaded chitosan nanoparticles enhance imipenem activity against carbapenem-resistant Acinetobacter baumannii"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-85027-4",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
