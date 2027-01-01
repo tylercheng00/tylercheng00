@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:40:22.390619Z",
+  "updatedAt": "2027-01-01T22:22:23.749599Z",
   "items": [
     {
       "id": "1aa0688b8dacdbc2",
@@ -214,6 +214,28 @@
         "en": "Read on STAT",
         "zh-Hant": "前往 STAT",
         "zh-Hans": "前往 STAT"
+      },
+      "langNote": {
+        "en": "Source language: English",
+        "zh-Hant": "原文為英文",
+        "zh-Hans": "原文为英文"
+      }
+    },
+    {
+      "id": "7d938da3be43d4f6",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "source": "Nature Biotechnology subject",
+      "title": {
+        "en": "X-PIE: ensemble modeling of protein interaction heterogeneity from in-cell cross-linking mass spectrometry"
+      },
+      "summary": {
+        "en": "X-PIE: ensemble modeling of protein interaction heterogeneity from in-cell cross-linking mass spectrometry"
+      },
+      "url": "https://www.nature.com/articles/s41592-026-03378-2",
+      "linkLabel": {
+        "en": "Read on Nature Biotechnology subject",
+        "zh-Hant": "前往 Nature Biotechnology subject",
+        "zh-Hans": "前往 Nature Biotechnology subject"
       },
       "langNote": {
         "en": "Source language: English",
@@ -2608,28 +2630,6 @@
         "en": "Glucose uptake during vertebrate regeneration differs locally and systemically with the extent of tissue loss"
       },
       "url": "https://www.nature.com/articles/s41536-026-00526-2",
-      "linkLabel": {
-        "en": "Read on Nature Biotechnology subject",
-        "zh-Hant": "前往 Nature Biotechnology subject",
-        "zh-Hans": "前往 Nature Biotechnology subject"
-      },
-      "langNote": {
-        "en": "Source language: English",
-        "zh-Hant": "原文為英文",
-        "zh-Hans": "原文为英文"
-      }
-    },
-    {
-      "id": "e43c0c4a6b3e4d5e",
-      "publishedAt": "2026-12-19T00:00:00Z",
-      "source": "Nature Biotechnology subject",
-      "title": {
-        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
-      },
-      "summary": {
-        "en": "Drought-induced physiological and metabolic shifts linked to trehalose pathway gene expression in Glycine max"
-      },
-      "url": "https://www.nature.com/articles/s41598-026-84717-3",
       "linkLabel": {
         "en": "Read on Nature Biotechnology subject",
         "zh-Hant": "前往 Nature Biotechnology subject",
